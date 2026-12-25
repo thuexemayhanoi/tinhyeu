@@ -1,0 +1,14 @@
+{"tr":"TR-128","ten":"Tỏ tình bằng karaoke: máy chấm 32, cô ấy chấm 100",
+"mo":"Máy chấm 32 điểm|cô ấy chấm 100",
+"nhac":[["MUS-013",0,5],["MUS-006",5,7]],
+"canh":[
+{"bg":"BG-002","a":"310> m21 e3 fnotes@0-9","b":"770< m1 e9 fsweat@0.6-9 n=A","may":"rong","noi":[["A","Em ơi... ớ ơ... hờ hớ!"]]},
+{"bg":"BG-002","a":"540> m10 e9 e22@2 n=cam","may":"giat A","ke":"Tôi hát dở nhất công ty. Chuyện này ai cũng biết."},
+{"bg":"BG-006","a":"250> ng m23 e5 e2@2","do":["banA"],"may":"rong","ke":"Nhưng bài hôm nay tôi tự viết, tặng đúng một người."},
+{"bg":"BG-002","a":"310> m1 m21@2.4 e5 e3@2.4 fnotes@2.4-9 n=B","b":"770< m1 e2 e8@1.6 e5@2.8 n=A","may":"gan","noi":[["A","Bài này tên là... Gửi Mây."]],"giay":4.4},
+{"bg":"BG-002","a":"300> m1 m14@2 e7 e19@2 n=800,760","may":"rong","vat_x":750,"vat_y":560,"ke":"Hát xong, máy chấm điểm.","vat":["bang",[[1.6,"32 điểm"]]],"giay":4},
+{"bg":"BG-002","a":"760< m1 m10@2.6 e19 e8@1 e5@2.6 n=B","b":"330> m1 m11@2.8 e21 e4@2.8 n=A","may":"gan","noi":[["B","Máy hỏng rồi. Em chấm 100!"]],"giay":4.4},
+{"bg":"BG-004","a":"380> m29 e5 e3@3","b":"700< m29 e5 e2@3","may":"rong"}],
+"chot":"Anh hát lạc tông, nhưng lòng không lạc.",
+"bai":"Đi karaoke với công ty, thế nào cũng có một người cầm mic là cả phòng kiếm cớ đi rửa tay. Ở công ty này, người đó là Đậu.\n\nVậy mà tối ấy anh xung phong hát đầu tiên. Bài hát không có trong máy, vì anh tự viết. Tên bài: Gửi Mây.\n\nAnh hát lệch tông từ câu đầu, vào nhịp sai ba lần, đoạn cao thì vỡ giọng. Máy chấm thẳng tay 32 điểm. Anh cúi mặt định trả mic thì nghe Mây nói máy hỏng rồi, em chấm 100.\n\nTỏ tình đâu cần hát hay, chỉ cần người nghe hiểu mình hát cho ai.\n\nBài tủ mỗi lần đi karaoke của bạn là gì? Để lại tên bài, tối nay mình mở nghe thử.\n\nHoạt hình ngắn, nhạc nền vui, không có giọng hát thật đâu nha.",
+"the":["#karaoke","#totinh","#chuyencongso","#haihuoc","#BuoiXinh"]}

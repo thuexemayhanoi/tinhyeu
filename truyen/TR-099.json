@@ -1,0 +1,14 @@
+{"tr":"TR-099","ten":"Viên kẹo thứ 100 ở trạm xăng có kèm mảnh giấy",
+"mo":"Viên kẹo thứ 100|có kèm mảnh giấy",
+"nhac":[["MUS-014",0,5],["MUS-001",5,8]],
+"canh":[
+{"bg":"BG-003","b":"540> m1 e8 e5@1.6 p5r n=down","may":"rong","giay":3.4},
+{"bg":"BG-003","a":"300> m1 e1 n=B","b":"720< m1 e2 e9@2.4 n=A","do":[["PRP-023",860,{"s":0.9}]],"may":"rong","ke":"Sáng nào tôi cũng ghé trạm xăng này. Anh ấy chỉ nói đúng một câu.","noi":[["A","Đầy bình nhé?"]]},
+{"bg":"BG-003","b":"300> m1 e2 e4@2.6 n=800,800","may":"rong","vat_x":770,"vat_y":600,"ke":"Rồi lẳng lặng gửi tôi một viên kẹo.","vat":["lich",[[0.6,"1|Viên kẹo"],[1.7,"38|Viên kẹo"],[2.8,"99|Viên kẹo"]]],"giay":4.6},
+{"bg":"BG-005","b":"540> m1 e24 e5@2.6 p24r n=down","may":"lui B","ke":"Kẹo tôi cất hết vào hũ. Xăng thì dạo này hay cạn lạ lùng."},
+{"bg":"BG-003","b":"300> m1 e7 e8@1.8 n=800,860","may":"rong","vat_x":700,"vat_y":560,"ke":"Viên thứ 100, giấy gói có chữ.","vat":["giay","Chủ nhật đi ăn kem với anh nhé?",1.4],"sfx":[[1.2,"SFX-013",-3]]},
+{"bg":"BG-003","a":"310> m10 e5 e22@2.6 n=B","b":"760< m1 m11@.4 e4 e21@2.2 n=A","may":"gan","noi":[["B","Hôm nay anh nói nhiều chữ thế!"],["A","Anh tập viết cả tuần đó."]]},
+{"bg":"BG-001","a":"400> m34 e2","b":"690< m34 e3","may":"rong"}],
+"chot":"Đổ đầy bình cho em, để em đi đâu cũng nhớ anh.",
+"bai":"Người ít nói thường tỏ tình bằng cách nào? Có người gửi nhạc, có người thả tim dạo. Còn Đậu thì gửi kẹo.\n\nAnh đứng ở trạm xăng đầu phố, cả buổi sáng nói đúng ba chữ: đầy bình nhé. Mây ghé mỗi ngày, lần nào nhận tiền thối cũng thấy kèm một viên kẹo nhỏ. Hỏi thì anh quay đi lau vòi xăng.\n\nMột viên, mười viên, chín mươi chín viên. Hũ kẹo ở nhà Mây gần đầy, còn bình xăng thì tự nhiên hay cạn.\n\nTới viên thứ một trăm, tờ giấy gói có thêm dòng chữ nắn nót rủ đi ăn kem.\n\nTheo bạn thì viên kẹo thứ mấy là Mây biết rồi? Đoán thử xem.\n\nPhim ngắn hoạt hình, xem chưa tới một phút.",
+"the":["#yeutham","#crush","#nguoiitnoi","#truyentinhyeu","#BuoiXinh"]}

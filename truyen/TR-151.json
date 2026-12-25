@@ -1,0 +1,14 @@
+{"tr":"TR-151","ten":"Quán cũ đổi chủ, chủ mới là người yêu cũ",
+"mo":"Quán cũ đổi chủ|chủ mới là người cũ",
+"nhac":[["MUS-022",0,5],["MUS-026",5,8]],
+"canh":[
+{"bg":"BG-002","a":"770< m1 e1 e8@1.4 p7r n=B","b":"300> m1 e24 e8@1.2 n=A","may":"rong","giay":3.6,"sfx":[[0.2,"SFX-020",0]]},
+{"bg":"BG-013","b":"540> m20 e24 e11@2.4","may":"rong","ke":"Hai năm rồi, tôi mới dám ghé lại quán mình từng hẹn hò."},
+{"bg":"BG-002","b":"250> ng m1 e11 e24@2.4 n=down","do":["ban2"],"may":"rong","ke":"Vẫn bàn này, vẫn hai cái ghế. Chỉ thiếu một người."},
+{"bg":"BG-002","a":"770< m1 e2 p7r n=B","b":"310> m1 e8 e12@2.4 n=A","may":"gan","noi":[["A","Vẫn ít đường, nhiều sữa hả em?"],["B","Anh là chủ quán này sao?"]]},
+{"bg":"BG-002","a":"540> m1 e19 e2@2.6 p7r n=down","may":"lui A","ke":"Nghe tin quán sắp đóng cửa, anh gom hết tiền mua lại."},
+{"bg":"BG-002","a":"770< m10 e22 e5@2.4 n=B","b":"310> m1 m16@2.4 e9 e23@2.4 n=A","may":"gan","noi":[["B","Mua lại làm gì vậy anh?"],["A","Tại có người thích ngồi bàn này."]]},
+{"bg":"BG-002","a":"250> ng m1 e2 n=B","b":"840< ng m1 e5 e2@2 n=A","do":["ban2","coc2"],"may":"rong"}],
+"chot":"Anh giữ quán, vì sợ em về không còn chỗ.",
+"bai":"Có những con đường mình đi vòng suốt hai năm, chỉ vì ở đó có một quán cà phê.\n\nMây cũng vậy. Quán nằm góc phố, bàn sát cửa sổ, nơi hai đứa từng ngồi chung mỗi chiều thứ bảy. Chia tay rồi, cô không ghé nữa.\n\nHôm nay cô đánh liều đẩy cửa bước vào. Quán đổi chủ thật, nhưng menu cũ, nhạc cũ, cái bàn ấy vẫn để trống. Người bưng cà phê ra nhớ cô uống ít đường, nhiều sữa. Là Đậu.\n\nHóa ra lúc quán sắp dẹp, anh gom tiền mua lại. Anh không gọi, không nhắn. Anh chỉ giữ một chỗ ngồi.\n\nNếu gặp lại người cũ ở quán quen, bạn sẽ ngồi xuống hay quay ra?\n\nPhim hoạt hình có nhạc, hợp xem buổi tối.",
+"the":["#nguoiyeucu","#quancaphe","#tamtrang","#gaplai","#BuoiXinh"]}

@@ -1,0 +1,14 @@
+{"tr":"TR-059","ten":"Áo khoác anh để lại, tôi giữ suốt hai mùa đông",
+"mo":"Áo anh để lại|tôi giữ hai mùa đông",
+"nhac":[["MUS-011",0,4],["MUS-027",4,7]],
+"canh":[
+{"bg":"BG-013","b":"540> m1 e24 p12r n=down","may":"rong","giay":3.4},
+{"bg":"BG-019","a":"310> m22+p12 e2 e11@3 n=B","b":"770< m1 e12 n=A","do":[["PRP-018",90]],"may":"rong","ke":"Hôm anh bay sang Canada, trời Hà Nội lạnh lắm.","noi":[["A","Em giữ áo này cho ấm."]]},
+{"bg":"BG-005","b":"540> m1 e24 e11@2.4 p12r n=down","may":"lui B","ke":"Đêm nào lạnh, tôi lại lấy áo ra ôm. Mùi của anh phai dần rồi."},
+{"bg":"BG-006","a":"420> m19 e19 e5@3.4","may":"rong","noi_x":960,"noi":[["A","Bên này âm 20 độ, nhớ cái áo ghê."],["B","Nhớ áo hay nhớ em?"]]},
+{"bg":"BG-019","b":"540> m26*.7 e7 e8@2.4 p12l","may":"rong","ke":"Mùa đông thứ hai, tôi mang áo ra Nội Bài đón anh."},
+{"bg":"BG-019","a":"310> m1 e22 e2@2 n=B","b":"770< m1 e23 e5@2.2 p12l n=A","do":[["PRP-018",90]],"may":"gan","noi":[["A","Áo cũ vậy mà em còn giữ à?"],["B","Trả anh nè. Em trả luôn cả em."]]},
+{"bg":"BG-019","a":"330> m30 e3","b":"760< m30 e23","do":[["PRP-018",90]],"may":"rong"}],
+"chot":"Áo giữ ấm em, em giữ chỗ cho anh.",
+"bai":"Hà Nội, Nội Bài, một chiếc áo khoác rộng hơn người mặc hai cỡ. Yêu xa có khi chỉ gói trong bấy nhiêu.\n\nHôm Đậu bay sang Canada, anh cởi áo đưa cho Mây rồi nói vội một câu cho ấm. Mùa đông đầu, áo còn mùi nắng của anh. Sang mùa thứ hai thì chỉ còn mùi nước xả vải, nhưng Mây vẫn ôm mỗi khi trời trở gió.\n\nBên kia âm hai mươi độ, anh gọi về than nhớ cái áo. Nhớ áo hay nhớ em, Mây hỏi vậy mà anh cười hoài không trả lời.\n\nĐến ngày ra sân bay đón, cô trả áo, tiện thể trả luôn người giữ áo.\n\nBạn đang giữ món đồ nào của người ở xa? Kể mình nghe với.\n\nBật nhạc nhỏ rồi xem nhé.",
+"the":["#yeuxa","#noibai","#muadong","#gapnhauroi","#BuoiXinh"]}

@@ -1,0 +1,14 @@
+{"tr":"TR-017","ten":"Chiếc khăn len dài thêm mỗi lần anh quay lại Đà Lạt",
+"mo":"Năm thứ năm|khăn đã dài gấp đôi",
+"nhac":[["MUS-004",0,5],["MUS-028",5,8]],
+"canh":[
+{"bg":"BG-018","b":"540> m1 e24 p11r n=cam","may":"rong","giay":3.2},
+{"bg":"BG-018","a":"300> m9 e3 n=B","b":"770< m1 e1 e2@1 p11l n=A","do":[["PRP-018",90]],"may":"rong","noi":[["A","Cô chủ ơi, bán anh cái khăn này!"],["B","Chưa xong đâu. Năm sau anh ghé lấy nhé."]]},
+{"bg":"BG-005","b":"540> m1 e24 p11r n=down","may":"lui B","ke":"Anh về xuôi rồi, tôi lại ngồi đan thêm một đoạn."},
+{"bg":"BG-013","b":"300> m20 e7","may":"rong","vat_x":770,"vat_y":560,"ke":"Mùa lạnh nào anh cũng quay lại hỏi khăn.","vat":["lich",[[0.5,"2|Năm thứ"],[1.6,"3|Năm thứ"],[2.7,"4|Năm thứ"]]],"giay":4.4},
+{"bg":"BG-018","a":"310> m1 e2 e21@1.8 n=B","b":"770< m1 e2 e5@2.2 p11l n=A","do":[["PRP-018",90]],"may":"gan","noi":[["A","Năm năm rồi, khăn xong chưa em?"],["B","Xong thì anh đâu quay lại nữa."]]},
+{"bg":"BG-018","a":"310> m10 e5 e3@2 n=B","b":"770< m1 m11@2 e8 e4@2 n=A","do":[["PRP-018",90]],"may":"gan","noi":[["A","Vậy đan tiếp đi. Lần này anh ở lại."]]},
+{"bg":"BG-020","a":"420> m28 e3","b":"650> m28 e2","may":"theo"}],
+"chot":"Mỗi mùa lạnh, em đan thêm một mũi nhớ.",
+"bai":"Bạn có từng cố tình làm chậm một việc, chỉ để người ta còn lý do quay lại không?\n\nMây mở tiệm len nhỏ ở Đà Lạt. Mùa lạnh năm ấy có anh khách tên Đậu ghé hỏi mua chiếc khăn đỏ đang đan dở. Mây bảo chưa xong, năm sau anh ghé lấy.\n\nNăm sau anh ghé thật. Khăn vẫn chưa xong. Năm sau nữa cũng vậy.\n\nTới năm thứ năm, chiếc khăn dài đủ quấn cho hai người, anh mới hỏi sao đan lâu thế. Mây cười: xong thì anh đâu quay lại nữa.\n\nCó những món đồ không bao giờ bán, vì người đan đâu có định bán.\n\nĐà Lạt của bạn gắn với ai? Nhắn tên người đó ở dưới nhé.\n\nTruyện hoạt hình ngắn, có nhạc và chữ.",
+"the":["#dalat","#mualanh","#khanlen","#truyentinhyeu","#BuoiXinh"]}

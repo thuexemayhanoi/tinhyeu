@@ -1,0 +1,14 @@
+{"tr":"TR-048","ten":"Hai năm tôi đeo đồng hồ theo giờ nước Đức",
+"mo":"Hai năm tôi sống|theo giờ nước Đức",
+"nhac":[["MUS-010",0,4],["MUS-005",4,7]],
+"canh":[
+{"bg":"BG-005","b":"300> m17 e24 e20@2","may":"rong","vat_x":770,"vat_y":580,"vat":["lich","18:00|Giờ Đức",0.3],"giay":3.4},
+{"bg":"BG-006","a":"540> m19 e2 e3@2.6","may":"rong","ke":"Anh làm việc bên Đức, chậm hơn mình 6 tiếng.","noi":[["A","Anh tan ca rồi, em ngủ chưa?"]]},
+{"bg":"BG-005","b":"540> m15 e20 e5@2.6","may":"lui B","ke":"Anh tan ca thì ở đây đã nửa đêm. Lần nào tôi cũng nói chưa."},
+{"bg":"BG-019","b":"300> m1 m26*.8@2.6 e7 e3@2.6 n=800,760","may":"rong","vat_x":770,"vat_y":600,"ke":"Ngày anh về, tôi chỉnh lại đồng hồ.","vat":["lich",[[0.6,"03:15|Giờ Đức"],[2.4,"09:15|Giờ Việt"]]],"giay":4.6},
+{"bg":"BG-009","a":"310> m22+p13 e5 e2@2.4 n=B","b":"770< m1 e2 e8@2.2 e12@3.4 n=A","may":"rong","noi":[["A","Đừng canh giờ nữa. Lấy anh nhé?"]],"giay":4.6},
+{"bg":"BG-009","a":"310> m1 m21@1.8 e7 e3@1.8 n=B","b":"770< m21 e23 n=A","may":"gan","ke":"Đồng hồ đứng đúng phút ấy. Tôi không thay pin nữa.","noi":[["B","Dạ, em chờ câu này hai năm rồi!"]]},
+{"bg":"BG-011","a":"400> m40 e3","b":"680< m40 e2","may":"rong"}],
+"chot":"Từ nay mình chung một múi giờ.",
+"bai":"Đồng hồ trên tay Mây lúc nào cũng chậm sáu tiếng. Bạn bè tưởng hỏng, bảo đem sửa, cô chỉ cười.\n\nĐậu làm việc ở Đức. Anh ăn trưa thì cô ăn tối, anh tan ca thì cô đã nên đi ngủ từ lâu. Để khỏi phải cộng trừ, Mây chỉnh hẳn đồng hồ theo giờ của anh, rồi sống như vậy suốt hai năm.\n\nĐêm nào anh hỏi em ngủ chưa, cô cũng đáp chưa, dù mắt díp lại.\n\nNgày anh về, cô chỉnh kim lại giờ Việt Nam. Chiều hôm đó, bên hồ, kim dừng đúng phút anh mở hộp nhẫn ra.\n\nBạn và người ấy lệch nhau mấy múi giờ? Viết con số xuống dưới, xem ai xa nhất nào.\n\nXem hết đoạn cuối nha, phim ngắn thôi.",
+"the":["#yeuxa","#muigio","#cauhon","#phimhoathinhngan","#BuoiXinh"]}

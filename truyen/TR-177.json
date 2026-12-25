@@ -1,0 +1,14 @@
+{"tr":"TR-177","ten":"7 tỉnh, 7 căn nhà thuê, một tấm biển Nhà",
+"mo":"Bảy căn nhà thuê|một tấm biển Nhà",
+"nhac":[["MUS-003",0,5],["MUS-025",5,8]],
+"canh":[
+{"bg":"BG-003","a":"310> m1 e22 n=B","b":"770< m1 e2 n=A","do":[["PRP-018",90],["PRP-018",980]],"may":"rong","noi":[["A","Anh lại phải chuyển tỉnh rồi em."]]},
+{"bg":"BG-012","a":"320> m9 e3","b":"760< m21 e3","may":"rong","vat_y":440,"ke":"Căn thứ nhất ở gần biển.","vat":["bang","Nhà",0.5],"giay":3.2},
+{"bg":"BG-020","a":"420> m28 e2","b":"650> m28 e4","may":"theo","vat_y":440,"ke":"Căn thứ ba ở trên đồi, gió suốt ngày.","vat":["bang","Nhà",0.5],"giay":3.8},
+{"bg":"BG-008","a":"420> m39 e2","b":"650> m39 e4","may":"rong","vat_y":440,"ke":"Căn thứ năm cứ mưa là dột.","vat":["bang","Nhà",0.5],"giay":3.4},
+{"bg":"BG-006","a":"770< m1 e11 n=B","b":"310> m14 e19 e11@2.4 n=down","do":[["PRP-018",560]],"may":"gan","ke":"Tới căn thứ bảy, tôi mệt quá.","noi":[["B","Rốt cuộc nhà mình ở đâu hả anh?"]]},
+{"bg":"BG-006","a":"760< m1 e5 e2@1.8 n=B","b":"310> m1 e8 e23@2.4 n=A","may":"rong","ke":"Anh không trả lời, chỉ treo tấm biển lên.","vat_y":440,"vat":["bang","Nhà",1.6],"giay":4.8},
+{"bg":"BG-007","a":"420> m31 e2","b":"600> m31 e6","may":"rong"}],
+"chot":"Ở đâu có em, ở đó là nhà.",
+"bai":"Bảy năm, bảy tỉnh, bảy lần gói đồ vào hai chiếc vali. Theo chồng là kỹ sư công trình thì Mây quen rồi.\n\nCăn đầu gần biển, cát vào tận giường. Căn thứ ba trên đồi, gió hú cả đêm. Căn thứ năm hễ mưa là dột, hai đứa lấy ô che rồi ngồi cười.\n\nĐi tới đâu, việc đầu tiên Đậu làm cũng là treo một tấm biển gỗ nhỏ, trên đó chỉ có một chữ: Nhà.\n\nĐến căn thứ bảy, Mây mệt, hỏi rốt cuộc nhà mình ở đâu. Anh không nói gì, lẳng lặng đi tìm cái đinh.\n\nGửi câu này cho người từng theo bạn qua những căn phòng trọ chật chội nhé: ở đâu có em, ở đó là nhà.\n\nPhim hoạt hình ngắn, có nhạc.",
+"the":["#caunoihay","#nhatro","#vochongtre","#binhyen","#BuoiXinh"]}

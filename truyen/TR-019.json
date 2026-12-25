@@ -1,0 +1,14 @@
+{"tr":"TR-019","ten":"Vợ chồng giận nhau, 20 tờ giấy note dán khắp nhà",
+"mo":"Chiến tranh lạnh|bằng 20 tờ giấy vàng",
+"nhac":[["MUS-012",0,5],["MUS-030",5,8]],
+"canh":[
+{"bg":"BG-007","a":"760> m12 e15","b":"320< m12 e16 fvein@0-9","may":"rong","giay":3.4,"sfx":[[0.6,"SFX-022",-2]]},
+{"bg":"BG-007","b":"540> m13 e16 e15@2 n=up","may":"rong","ke":"Hai vợ chồng giận nhau, cả ngày chỉ nói bằng giấy.","vat":["giay",[[0.8,"Tờ 1: Em đang giận!"],[3.0,"Tờ 2: Anh thấy rồi."]]],"giay":5.4},
+{"bg":"BG-006","a":"540> m10 e9 e22@2.6 n=up","may":"rong","vat":["giay",[[0.4,"Tờ 9: Cơm trong nồi. Tự ăn đi."],[3.0,"Tờ 10: Ngon lắm. Mà anh vẫn giận."]]],"giay":6},
+{"bg":"BG-005","b":"540> m1 e15 e9@1.4 e5@3 n=up","may":"rong","vat":["giay",[[0.5,"Tờ 19: Đêm nay lạnh, đắp chăn vào nhé."]]],"giay":4.6},
+{"bg":"BG-007","a":"540> m1 m21@3 e7 e8@1.2 e4@3 n=up","may":"rong","vat":["giay",[[0.6,"Tờ 20: Hết giấy rồi. Nói chuyện nha?"]]],"giay":4.8},
+{"bg":"BG-007","a":"770< m10 e22 e4@2.2 n=B","b":"310> m1 m11@2 e5 e4@2 n=A","may":"gan","noi":[["A","Anh xin lỗi vợ."],["B","Em cũng hết giận từ tờ số 9."]]},
+{"bg":"BG-007","a":"360> m37 e21 e3@2.6","b":"720> m37 e15 e4@2.6","may":"rong"}],
+"chot":"Giận thì giận, nhưng nhớ mặc áo ấm.",
+"bai":"Nội quy khi vợ chồng giận nhau ở nhà Mây và Đậu:\n\nMột, không ai được nói trước. Hai, muốn nói gì thì viết ra giấy vàng, dán lên tủ lạnh. Ba, giận mấy cũng phải chừa cơm.\n\nSáng ra trên tủ có tờ số một: em đang giận. Trưa có tờ số chín, dặn cơm trong nồi. Tối lại thêm tờ mười chín, dặn đêm lạnh nhớ đắp chăn. Đọc tới đây là biết trận này sắp hòa.\n\nTờ hai mươi là tờ cuối của xấp giấy. Không còn chỗ viết nữa, hai đứa đành nhìn nhau, rồi cùng phì cười.\n\nNhà bạn giận nhau thì ai là người làm hòa trước? Gắn thẻ người đó vào đây cho công bằng.\n\nHoạt hình ngắn cho các cặp hay dỗi.",
+"the":["#vochong","#giadinh","#gianhon","#haihuoc","#BuoiXinh"]}
