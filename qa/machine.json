@@ -62,7 +62,7 @@
    },
    {
     "do": "thời gian vẽ nền một khung 1080×1920",
-    "gia_tri": 30.4835,
+    "gia_tri": 29.527,
     "nguong": 140,
     "don_vi": "ms",
     "diem": 10.0
@@ -89,7 +89,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "a15ee3d44325f38b.03466a7518dd.0094f77e4195.36c74deb"
+  "khoa": "282c90857b9c7d13.03466a7518dd.0094f77e4195.7c4b1a43"
  },
  "BG-002": {
   "id": "BG-002",
@@ -154,10 +154,10 @@
    },
    {
     "do": "thời gian vẽ nền một khung 1080×1920",
-    "gia_tri": 35.5232,
+    "gia_tri": 47.4778,
     "nguong": 140,
     "don_vi": "ms",
-    "diem": 10.0
+    "diem": 9.81
    },
    {
     "do": "khác bối cảnh giống nhất (BG-013)",
@@ -181,7 +181,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "e3333f97ceb80edf.94388573afde.70feb5817c70.36c74deb"
+  "khoa": "9c87d5b9a32faa08.94388573afde.70feb5817c70.7c4b1a43"
  },
  "BG-003": {
   "id": "BG-003",
@@ -246,7 +246,7 @@
    },
    {
     "do": "thời gian vẽ nền một khung 1080×1920",
-    "gia_tri": 19.514,
+    "gia_tri": 32.5654,
     "nguong": 140,
     "don_vi": "ms",
     "diem": 10.0
@@ -273,7 +273,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "adbe87f224fc60a8.8b26fbd5de69.59c1eb467d41.36c74deb"
+  "khoa": "0e83916bfae68b4c.8b26fbd5de69.59c1eb467d41.7c4b1a43"
  },
  "BG-004": {
   "id": "BG-004",
@@ -338,10 +338,10 @@
    },
    {
     "do": "thời gian vẽ nền một khung 1080×1920",
-    "gia_tri": 61.8321,
+    "gia_tri": 73.6391,
     "nguong": 140,
     "don_vi": "ms",
-    "diem": 9.45
+    "diem": 9.16
    },
    {
     "do": "khác bối cảnh giống nhất (BG-006)",
@@ -365,7 +365,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "71310ea3611b5ada.2d70baf313be.46648d29868a.36c74deb"
+  "khoa": "da645320fe5f7522.2d70baf313be.46648d29868a.7c4b1a43"
  },
  "BG-005": {
   "id": "BG-005",
@@ -430,7 +430,7 @@
    },
    {
     "do": "thời gian vẽ nền một khung 1080×1920",
-    "gia_tri": 23.5473,
+    "gia_tri": 34.7344,
     "nguong": 140,
     "don_vi": "ms",
     "diem": 10.0
@@ -457,7 +457,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "c91abc7b28b9b216.4e23b6d20f07.532e4621e162.36c74deb"
+  "khoa": "b3224ca44cdfa5ea.4e23b6d20f07.532e4621e162.7c4b1a43"
  },
  "BG-006": {
   "id": "BG-006",
@@ -522,7 +522,7 @@
    },
    {
     "do": "thời gian vẽ nền một khung 1080×1920",
-    "gia_tri": 32.384,
+    "gia_tri": 20.8941,
     "nguong": 140,
     "don_vi": "ms",
     "diem": 10.0
@@ -549,7 +549,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "d65dcbf8add16a85.ddfd09b9a5b6.c7b7bd724918.36c74deb"
+  "khoa": "4a41b3bea7ec5301.ddfd09b9a5b6.c7b7bd724918.7c4b1a43"
  },
  "BG-007": {
   "id": "BG-007",
@@ -614,7 +614,7 @@
    },
    {
     "do": "thời gian vẽ nền một khung 1080×1920",
-    "gia_tri": 32.0463,
+    "gia_tri": 28.825,
     "nguong": 140,
     "don_vi": "ms",
     "diem": 10.0
@@ -641,7 +641,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "8b5fde71fc9ce15e.34459347ded0.82e5e7a58d13.36c74deb"
+  "khoa": "f1149214b8bd772e.34459347ded0.82e5e7a58d13.7c4b1a43"
  },
  "BG-008": {
   "id": "BG-008",
@@ -706,7 +706,7 @@
    },
    {
     "do": "thời gian vẽ nền một khung 1080×1920",
-    "gia_tri": 24.7475,
+    "gia_tri": 36.1728,
     "nguong": 140,
     "don_vi": "ms",
     "diem": 10.0
@@ -733,7 +733,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "4ed1167de63cbc5f.49aba6b7d271.b6e82d8c13e8.36c74deb"
+  "khoa": "5dfc4ea46538c3cd.49aba6b7d271.b6e82d8c13e8.7c4b1a43"
  },
  "BG-009": {
   "id": "BG-009",
@@ -798,7 +798,7 @@
    },
    {
     "do": "thời gian vẽ nền một khung 1080×1920",
-    "gia_tri": 27.3438,
+    "gia_tri": 28.3695,
     "nguong": 140,
     "don_vi": "ms",
     "diem": 10.0
@@ -825,7 +825,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "1453eeb10290ed98.0dd75768de21.81b80470b228.36c74deb"
+  "khoa": "811d07d510e385aa.0dd75768de21.81b80470b228.7c4b1a43"
  },
  "BG-010": {
   "id": "BG-010",
@@ -890,7 +890,7 @@
    },
    {
     "do": "thời gian vẽ nền một khung 1080×1920",
-    "gia_tri": 39.8739,
+    "gia_tri": 37.9011,
     "nguong": 140,
     "don_vi": "ms",
     "diem": 10.0
@@ -917,7 +917,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "6aa9e2e555c9a9cb.f9a38c129ad0.c0724bc4f220.36c74deb"
+  "khoa": "8fe247cca7d2218b.f9a38c129ad0.c0724bc4f220.7c4b1a43"
  },
  "BG-011": {
   "id": "BG-011",
@@ -982,7 +982,7 @@
    },
    {
     "do": "thời gian vẽ nền một khung 1080×1920",
-    "gia_tri": 18.1545,
+    "gia_tri": 28.2523,
     "nguong": 140,
     "don_vi": "ms",
     "diem": 10.0
@@ -1009,7 +1009,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "295c61b0e4178861.46b39116208d.449cf636a5bf.36c74deb"
+  "khoa": "d2af38389806814e.46b39116208d.449cf636a5bf.7c4b1a43"
  },
  "BG-012": {
   "id": "BG-012",
@@ -1074,7 +1074,7 @@
    },
    {
     "do": "thời gian vẽ nền một khung 1080×1920",
-    "gia_tri": 22.6384,
+    "gia_tri": 24.5597,
     "nguong": 140,
     "don_vi": "ms",
     "diem": 10.0
@@ -1101,7 +1101,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "9863b95d53ad753a.2ab696c03938.dc6597f12118.36c74deb"
+  "khoa": "6309827153000720.2ab696c03938.dc6597f12118.7c4b1a43"
  },
  "BG-013": {
   "id": "BG-013",
@@ -1166,7 +1166,7 @@
    },
    {
     "do": "thời gian vẽ nền một khung 1080×1920",
-    "gia_tri": 24.0674,
+    "gia_tri": 30.8419,
     "nguong": 140,
     "don_vi": "ms",
     "diem": 10.0
@@ -1193,7 +1193,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "9f78949149c4727e.0687290de85d.4cb252600b81.36c74deb"
+  "khoa": "9283d5b16b9d2a6a.0687290de85d.4cb252600b81.7c4b1a43"
  },
  "BG-014": {
   "id": "BG-014",
@@ -1258,7 +1258,7 @@
    },
    {
     "do": "thời gian vẽ nền một khung 1080×1920",
-    "gia_tri": 11.6653,
+    "gia_tri": 14.8042,
     "nguong": 140,
     "don_vi": "ms",
     "diem": 10.0
@@ -1285,7 +1285,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "50cd2c187a0ba08e.01de16d9f3fc.e4fe41fe66a5.36c74deb"
+  "khoa": "767dddaf4fffac59.01de16d9f3fc.e4fe41fe66a5.7c4b1a43"
  },
  "BG-015": {
   "id": "BG-015",
@@ -1350,10 +1350,10 @@
    },
    {
     "do": "thời gian vẽ nền một khung 1080×1920",
-    "gia_tri": 41.5137,
+    "gia_tri": 45.7234,
     "nguong": 140,
     "don_vi": "ms",
-    "diem": 9.96
+    "diem": 9.86
    },
    {
     "do": "khác bối cảnh giống nhất (BG-004)",
@@ -1377,7 +1377,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "ce1c201adf1f4139.d74a33eb164e.b3dbc68b9531.36c74deb"
+  "khoa": "d41da12a5e5fdd13.d74a33eb164e.b3dbc68b9531.7c4b1a43"
  },
  "BG-016": {
   "id": "BG-016",
@@ -1442,7 +1442,7 @@
    },
    {
     "do": "thời gian vẽ nền một khung 1080×1920",
-    "gia_tri": 20.0178,
+    "gia_tri": 27.5072,
     "nguong": 140,
     "don_vi": "ms",
     "diem": 10.0
@@ -1469,7 +1469,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "2e6fbb4c9b7ecbe1.27b34a13dc8a.7fee3dc2eea9.36c74deb"
+  "khoa": "84331a21b34dfc6f.27b34a13dc8a.7fee3dc2eea9.7c4b1a43"
  },
  "BG-017": {
   "id": "BG-017",
@@ -1534,7 +1534,7 @@
    },
    {
     "do": "thời gian vẽ nền một khung 1080×1920",
-    "gia_tri": 36.3707,
+    "gia_tri": 25.6208,
     "nguong": 140,
     "don_vi": "ms",
     "diem": 10.0
@@ -1561,7 +1561,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "8656d9083a83e811.39a6d28665e8.4cf7e4a02997.36c74deb"
+  "khoa": "f186ff87650ae237.39a6d28665e8.4cf7e4a02997.7c4b1a43"
  },
  "BG-018": {
   "id": "BG-018",
@@ -1626,7 +1626,7 @@
    },
    {
     "do": "thời gian vẽ nền một khung 1080×1920",
-    "gia_tri": 25.3102,
+    "gia_tri": 33.8937,
     "nguong": 140,
     "don_vi": "ms",
     "diem": 10.0
@@ -1653,7 +1653,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "ceba5797849b208e.eb275f0413cc.d95606c8c7e5.36c74deb"
+  "khoa": "8e1941201bd63779.eb275f0413cc.d95606c8c7e5.7c4b1a43"
  },
  "BG-019": {
   "id": "BG-019",
@@ -1718,7 +1718,7 @@
    },
    {
     "do": "thời gian vẽ nền một khung 1080×1920",
-    "gia_tri": 29.6518,
+    "gia_tri": 23.7032,
     "nguong": 140,
     "don_vi": "ms",
     "diem": 10.0
@@ -1745,7 +1745,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "0ac847da5dd256ef.3869b12e17bd.9c5312341e42.36c74deb"
+  "khoa": "c22d7eb94a72df60.3869b12e17bd.9c5312341e42.7c4b1a43"
  },
  "BG-020": {
   "id": "BG-020",
@@ -1810,10 +1810,10 @@
    },
    {
     "do": "thời gian vẽ nền một khung 1080×1920",
-    "gia_tri": 32.6533,
+    "gia_tri": 41.4825,
     "nguong": 140,
     "don_vi": "ms",
-    "diem": 10.0
+    "diem": 9.96
    },
    {
     "do": "khác bối cảnh giống nhất (BG-009)",
@@ -1837,7 +1837,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "d0eae89e78dd6f5d.a35667bf64a2.75a9385319fc.36c74deb"
+  "khoa": "3aea137978bef11d.a35667bf64a2.75a9385319fc.7c4b1a43"
  },
  "CAM-001": {
   "id": "CAM-001",
@@ -1881,7 +1881,7 @@
    },
    {
     "do": "thời gian vẽ trọn một khung 1080×1920",
-    "gia_tri": 87.2927,
+    "gia_tri": 58.1555,
     "nguong": 520,
     "don_vi": "ms",
     "diem": 10.0
@@ -1894,7 +1894,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "421a99ea5ee05e71.f082c0e06c4f.81d2623dccea.6d3afba6"
+  "khoa": "a3ef81077c3d7f82.f082c0e06c4f.81d2623dccea.7c4b1a43"
  },
  "CAM-002": {
   "id": "CAM-002",
@@ -1938,7 +1938,7 @@
    },
    {
     "do": "thời gian vẽ trọn một khung 1080×1920",
-    "gia_tri": 112.8237,
+    "gia_tri": 76.2218,
     "nguong": 520,
     "don_vi": "ms",
     "diem": 10.0
@@ -1951,11 +1951,11 @@
     "diem": 10.0
    }
   ],
-  "khoa": "2ff5decd270d5f62.425799e2f71c.2aee3cc5e7a8.6d3afba6"
+  "khoa": "5d274d5dc9e730cc.425799e2f71c.2aee3cc5e7a8.7c4b1a43"
  },
  "CAM-003": {
   "id": "CAM-003",
-  "diem_may": 9.79,
+  "diem_may": 10.0,
   "dat": true,
   "phep_do": [
    {
@@ -1995,10 +1995,10 @@
    },
    {
     "do": "thời gian vẽ trọn một khung 1080×1920",
-    "gia_tri": 181.0663,
+    "gia_tri": 104.5223,
     "nguong": 520,
     "don_vi": "ms",
-    "diem": 9.79
+    "diem": 10.0
    },
    {
     "do": "khung hình thật sự chuyển động trong MP4",
@@ -2008,7 +2008,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "f51d786b2ab04a55.985c65e8828a.ef62abecf41b.6d3afba6"
+  "khoa": "73500bd0cafc1523.985c65e8828a.ef62abecf41b.7c4b1a43"
  },
  "CAM-004": {
   "id": "CAM-004",
@@ -2052,7 +2052,7 @@
    },
    {
     "do": "thời gian vẽ trọn một khung 1080×1920",
-    "gia_tri": 78.0576,
+    "gia_tri": 104.9673,
     "nguong": 520,
     "don_vi": "ms",
     "diem": 10.0
@@ -2065,7 +2065,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "69f6296c2e1de244.5bca0e6660b8.79b5d6d925e0.6d3afba6"
+  "khoa": "30f90c93e4bb0df7.5bca0e6660b8.79b5d6d925e0.7c4b1a43"
  },
  "CAM-005": {
   "id": "CAM-005",
@@ -2109,7 +2109,7 @@
    },
    {
     "do": "thời gian vẽ trọn một khung 1080×1920",
-    "gia_tri": 93.5769,
+    "gia_tri": 92.983,
     "nguong": 520,
     "don_vi": "ms",
     "diem": 10.0
@@ -2122,7 +2122,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "1dd57db12a3b0da9.09b907feb77b.df8e522d692a.6d3afba6"
+  "khoa": "a359f8330d70300f.09b907feb77b.df8e522d692a.7c4b1a43"
  },
  "CAM-006": {
   "id": "CAM-006",
@@ -2166,7 +2166,7 @@
    },
    {
     "do": "thời gian vẽ trọn một khung 1080×1920",
-    "gia_tri": 125.2124,
+    "gia_tri": 120.2385,
     "nguong": 520,
     "don_vi": "ms",
     "diem": 10.0
@@ -2179,7 +2179,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "71b531d45232f394.858ce5f0b760.2fe7ea7ffbab.6d3afba6"
+  "khoa": "9a8d5f1a02065dba.858ce5f0b760.2fe7ea7ffbab.7c4b1a43"
  },
  "CAM-007": {
   "id": "CAM-007",
@@ -2223,10 +2223,10 @@
    },
    {
     "do": "thời gian vẽ trọn một khung 1080×1920",
-    "gia_tri": 261.5012,
+    "gia_tri": 242.1567,
     "nguong": 520,
     "don_vi": "ms",
-    "diem": 9.25
+    "diem": 9.38
    },
    {
     "do": "khung hình thật sự chuyển động trong MP4",
@@ -2236,11 +2236,11 @@
     "diem": 10.0
    }
   ],
-  "khoa": "631e975c0a275233.e94b72a6557a.895e445cb3d7.6d3afba6"
+  "khoa": "3280e7ec6d53be91.e94b72a6557a.895e445cb3d7.7c4b1a43"
  },
  "CAM-008": {
   "id": "CAM-008",
-  "diem_may": 8.83,
+  "diem_may": 8.88,
   "dat": true,
   "phep_do": [
    {
@@ -2280,10 +2280,10 @@
    },
    {
     "do": "thời gian vẽ trọn một khung 1080×1920",
-    "gia_tri": 322.7148,
+    "gia_tri": 316.1572,
     "nguong": 520,
     "don_vi": "ms",
-    "diem": 8.83
+    "diem": 8.88
    },
    {
     "do": "khung hình thật sự chuyển động trong MP4",
@@ -2293,11 +2293,11 @@
     "diem": 10.0
    }
   ],
-  "khoa": "2e61ae7301472562.fdce98d2c892.c7f50f760b6e.6d3afba6"
+  "khoa": "89daaa23616d9326.fdce98d2c892.c7f50f760b6e.7c4b1a43"
  },
  "CAM-009": {
   "id": "CAM-009",
-  "diem_may": 7.98,
+  "diem_may": 8.08,
   "dat": true,
   "phep_do": [
    {
@@ -2344,10 +2344,10 @@
    },
    {
     "do": "thời gian vẽ trọn một khung 1080×1920",
-    "gia_tri": 449.1301,
+    "gia_tri": 433.8197,
     "nguong": 520,
     "don_vi": "ms",
-    "diem": 7.98
+    "diem": 8.08
    },
    {
     "do": "khung hình thật sự chuyển động trong MP4",
@@ -2357,7 +2357,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "8d4677b4963f61f2.6e86a969a136.a4fdcb1c494d.6d3afba6"
+  "khoa": "d1346625181c26f5.6e86a969a136.a4fdcb1c494d.7c4b1a43"
  },
  "CAM-010": {
   "id": "CAM-010",
@@ -2394,10 +2394,10 @@
    },
    {
     "do": "thời gian vẽ trọn một khung 1080×1920",
-    "gia_tri": 153.109,
+    "gia_tri": 146.5447,
     "nguong": 520,
     "don_vi": "ms",
-    "diem": 9.98
+    "diem": 10.0
    },
    {
     "do": "khung hình thật sự chuyển động trong MP4",
@@ -2407,11 +2407,11 @@
     "diem": 10.0
    }
   ],
-  "khoa": "d752852804b0dec8.531a2053db5d.1de9f9c7f560.6d3afba6"
+  "khoa": "dffb8d7f7e8c4067.531a2053db5d.1de9f9c7f560.7c4b1a43"
  },
  "CAM-011": {
   "id": "CAM-011",
-  "diem_may": 8.91,
+  "diem_may": 8.95,
   "dat": true,
   "phep_do": [
    {
@@ -2444,10 +2444,10 @@
    },
    {
     "do": "thời gian vẽ trọn một khung 1080×1920",
-    "gia_tri": 310.6168,
+    "gia_tri": 305.5521,
     "nguong": 520,
     "don_vi": "ms",
-    "diem": 8.91
+    "diem": 8.95
    },
    {
     "do": "khung hình thật sự chuyển động trong MP4",
@@ -2457,7 +2457,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "c32df5296dbab857.c93d84ad08c8.45f419be02d0.6d3afba6"
+  "khoa": "7847c6925a0b55fc.c93d84ad08c8.45f419be02d0.7c4b1a43"
  },
  "CAM-012": {
   "id": "CAM-012",
@@ -2494,10 +2494,10 @@
    },
    {
     "do": "thời gian vẽ trọn một khung 1080×1920",
-    "gia_tri": 173.779,
+    "gia_tri": 166.3832,
     "nguong": 520,
     "don_vi": "ms",
-    "diem": 9.84
+    "diem": 9.89
    },
    {
     "do": "khung hình thật sự chuyển động trong MP4",
@@ -2507,7 +2507,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "606b1659ee491a3a.d3a823a6b611.a049a746d54d.6d3afba6"
+  "khoa": "c7adbb50e7bfe8ec.d3a823a6b611.a049a746d54d.7c4b1a43"
  },
  "CHR-001": {
   "id": "CHR-001",
@@ -2564,7 +2564,7 @@
     "diem": 9.85
    }
   ],
-  "khoa": "250821703d2677e8.7e172a574b19.21668784c1c4.65d45fd7"
+  "khoa": "5c27cd91d7f491f8.7e172a574b19.21668784c1c4.7c4b1a43"
  },
  "CHR-002": {
   "id": "CHR-002",
@@ -2621,7 +2621,7 @@
     "diem": 9.69
    }
   ],
-  "khoa": "9e11bf7ddc989ade.33d14126d1c1.6d6c67bf79b5.65d45fd7"
+  "khoa": "17831fdd5f384b36.33d14126d1c1.6d6c67bf79b5.7c4b1a43"
  },
  "EXP-001": {
   "id": "EXP-001",
@@ -2657,7 +2657,7 @@
     "diem": 9.31
    }
   ],
-  "khoa": "a0473ca2fc3dadf2.7bc06151d286.9b148b8fb3cc.65d45fd7"
+  "khoa": "c7e353543bbe36dd.7bc06151d286.9b148b8fb3cc.7c4b1a43"
  },
  "EXP-002": {
   "id": "EXP-002",
@@ -2700,7 +2700,7 @@
     "diem": 9.37
    }
   ],
-  "khoa": "4a34bbb3e7371946.299a6861a4ca.c8b4a312ffd5.65d45fd7"
+  "khoa": "24a09157f995541d.299a6861a4ca.c8b4a312ffd5.7c4b1a43"
  },
  "EXP-003": {
   "id": "EXP-003",
@@ -2743,7 +2743,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "ac1ea28c19d57827.fbc649d2aafb.544d68ec20e4.65d45fd7"
+  "khoa": "a3d906f6f3d66156.fbc649d2aafb.544d68ec20e4.7c4b1a43"
  },
  "EXP-004": {
   "id": "EXP-004",
@@ -2786,7 +2786,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "2c983f4d4cd25be3.b5ce6a250887.2fc759c4256a.65d45fd7"
+  "khoa": "a46f01b5fd09809e.b5ce6a250887.2fc759c4256a.7c4b1a43"
  },
  "EXP-005": {
   "id": "EXP-005",
@@ -2829,7 +2829,7 @@
     "diem": 9.52
    }
   ],
-  "khoa": "26854a11cd3e462e.49f4cdf06968.a6168de041da.65d45fd7"
+  "khoa": "23681d4decc184d4.49f4cdf06968.a6168de041da.7c4b1a43"
  },
  "EXP-006": {
   "id": "EXP-006",
@@ -2872,7 +2872,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "54f8dd041da02727.b5c07b2d693e.7870afe0b4ad.65d45fd7"
+  "khoa": "a18e63bf0e7a3fb2.b5c07b2d693e.7870afe0b4ad.7c4b1a43"
  },
  "EXP-007": {
   "id": "EXP-007",
@@ -2915,7 +2915,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "828d7bbac3ca3433.afb8ae606ae7.cc533906d73b.65d45fd7"
+  "khoa": "eea52ef8b2ef6d1f.afb8ae606ae7.cc533906d73b.7c4b1a43"
  },
  "EXP-008": {
   "id": "EXP-008",
@@ -2958,7 +2958,7 @@
     "diem": 9.29
    }
   ],
-  "khoa": "fbc1d8339cfeaa14.da94bc0afeb4.592f783628e3.65d45fd7"
+  "khoa": "38ab1214fdcca434.da94bc0afeb4.592f783628e3.7c4b1a43"
  },
  "EXP-009": {
   "id": "EXP-009",
@@ -3001,7 +3001,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "37ccba233dc8603e.47f95d1d2e88.945fca8f8b9d.65d45fd7"
+  "khoa": "60df4e203cf054c2.47f95d1d2e88.945fca8f8b9d.7c4b1a43"
  },
  "EXP-010": {
   "id": "EXP-010",
@@ -3044,7 +3044,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "cc7305a60d86214a.95806358c8ac.fa9d76680884.65d45fd7"
+  "khoa": "c1b20cb26179b248.95806358c8ac.fa9d76680884.7c4b1a43"
  },
  "EXP-011": {
   "id": "EXP-011",
@@ -3087,7 +3087,7 @@
     "diem": 9.56
    }
   ],
-  "khoa": "9988298e99af6fdd.4e3a1cb97de4.8561bcd5027b.65d45fd7"
+  "khoa": "7b186f5e5ee3bfa3.4e3a1cb97de4.8561bcd5027b.7c4b1a43"
  },
  "EXP-012": {
   "id": "EXP-012",
@@ -3130,7 +3130,7 @@
     "diem": 9.49
    }
   ],
-  "khoa": "90564adf00e60620.3f3f32defabf.f10973804e4c.65d45fd7"
+  "khoa": "0f2f4e3697e57513.3f3f32defabf.f10973804e4c.7c4b1a43"
  },
  "EXP-013": {
   "id": "EXP-013",
@@ -3173,7 +3173,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "7dd188a0dcdca2db.118b6f850b1b.ab2427a6cd69.65d45fd7"
+  "khoa": "919a2b7e9ec8febe.118b6f850b1b.ab2427a6cd69.7c4b1a43"
  },
  "EXP-014": {
   "id": "EXP-014",
@@ -3216,7 +3216,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "87666793fdf0f485.1e305e3199dc.250488a9f048.65d45fd7"
+  "khoa": "abaaabe8c14615c2.1e305e3199dc.250488a9f048.7c4b1a43"
  },
  "EXP-015": {
   "id": "EXP-015",
@@ -3259,7 +3259,7 @@
     "diem": 9.37
    }
   ],
-  "khoa": "f6d85ba1c9b50781.3884ecffca0e.b919f2ceb9aa.65d45fd7"
+  "khoa": "d540feb76bc4fb82.3884ecffca0e.b919f2ceb9aa.7c4b1a43"
  },
  "EXP-016": {
   "id": "EXP-016",
@@ -3302,7 +3302,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "031e8d1ae35bff13.9392fc36c6e7.7b36768f6c00.65d45fd7"
+  "khoa": "cb48d4179f1a867a.9392fc36c6e7.7b36768f6c00.7c4b1a43"
  },
  "EXP-017": {
   "id": "EXP-017",
@@ -3345,7 +3345,7 @@
     "diem": 9.29
    }
   ],
-  "khoa": "1f1ede74fbb62078.72d52674c9d4.4ddbde8ba420.65d45fd7"
+  "khoa": "283853c9206215cd.72d52674c9d4.4ddbde8ba420.7c4b1a43"
  },
  "EXP-018": {
   "id": "EXP-018",
@@ -3388,7 +3388,7 @@
     "diem": 9.36
    }
   ],
-  "khoa": "448e7507601b346a.f8f25ad3e015.3b6a6a84a2ed.65d45fd7"
+  "khoa": "a11db24b388a6d0d.f8f25ad3e015.3b6a6a84a2ed.7c4b1a43"
  },
  "EXP-019": {
   "id": "EXP-019",
@@ -3431,7 +3431,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "51b27ae53aee92f4.039e34daf5e9.7c72d5ff7b23.65d45fd7"
+  "khoa": "3a4a12a44da14924.039e34daf5e9.7c72d5ff7b23.7c4b1a43"
  },
  "EXP-020": {
   "id": "EXP-020",
@@ -3474,7 +3474,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "8e7807947fd16fe6.2879e666887f.dcdd984541b0.65d45fd7"
+  "khoa": "2f97f22e37ab345f.2879e666887f.dcdd984541b0.7c4b1a43"
  },
  "EXP-021": {
   "id": "EXP-021",
@@ -3517,7 +3517,7 @@
     "diem": 9.75
    }
   ],
-  "khoa": "eaca898d621e57bb.a6b6ab5b423c.8d5fd45fa6af.65d45fd7"
+  "khoa": "dad7cf0e747d0890.a6b6ab5b423c.8d5fd45fa6af.7c4b1a43"
  },
  "EXP-022": {
   "id": "EXP-022",
@@ -3560,7 +3560,7 @@
     "diem": 9.29
    }
   ],
-  "khoa": "4bbddd7639e15bdc.8fe3f7bc31fc.5dea3272e155.65d45fd7"
+  "khoa": "925e8861e8df9e37.8fe3f7bc31fc.5dea3272e155.7c4b1a43"
  },
  "EXP-023": {
   "id": "EXP-023",
@@ -3603,7 +3603,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "b44e0c537d68b3b5.dffb222ffdd5.29650b4f30cd.65d45fd7"
+  "khoa": "b13bc09b3e2ca35c.dffb222ffdd5.29650b4f30cd.7c4b1a43"
  },
  "EXP-024": {
   "id": "EXP-024",
@@ -3646,7 +3646,7 @@
     "diem": 9.13
    }
   ],
-  "khoa": "30f8012a8e0f798a.bc90cd4625a8.862d54f7b67e.65d45fd7"
+  "khoa": "391bddf5631d9e33.bc90cd4625a8.862d54f7b67e.7c4b1a43"
  },
  "MOT-001": {
   "id": "MOT-001",
@@ -3710,7 +3710,7 @@
     "diem": 8.29
    }
   ],
-  "khoa": "5f49bf17e7b9bee5.a20416bb46e6.98bc06588e5f.65d45fd7"
+  "khoa": "19c7b4c7ab374866.a20416bb46e6.98bc06588e5f.7c4b1a43"
  },
  "MOT-002": {
   "id": "MOT-002",
@@ -3767,7 +3767,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "e047df8198c9a765.241892605b1a.4b2920c173ad.65d45fd7"
+  "khoa": "98f9a902fb6f68ba.241892605b1a.4b2920c173ad.7c4b1a43"
  },
  "MOT-003": {
   "id": "MOT-003",
@@ -3824,7 +3824,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "30d6f7d0136c3dff.bb9d2b46c0bc.83865fd56321.65d45fd7"
+  "khoa": "198217536723a35b.bb9d2b46c0bc.83865fd56321.7c4b1a43"
  },
  "MOT-004": {
   "id": "MOT-004",
@@ -3881,7 +3881,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "0b133b41841ad884.4ade9850abf3.975eda078296.65d45fd7"
+  "khoa": "84f415faa50956d2.4ade9850abf3.975eda078296.7c4b1a43"
  },
  "MOT-005": {
   "id": "MOT-005",
@@ -3938,7 +3938,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "6fd2d0a800fd362e.d5c0abb8704b.c7e233d98ad4.65d45fd7"
+  "khoa": "b01b65eb8dded4a0.d5c0abb8704b.c7e233d98ad4.7c4b1a43"
  },
  "MOT-006": {
   "id": "MOT-006",
@@ -3995,7 +3995,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "575046e00a99d461.fe4fc57ae6b9.326699ef1400.65d45fd7"
+  "khoa": "3eec3d469b199869.fe4fc57ae6b9.326699ef1400.7c4b1a43"
  },
  "MOT-007": {
   "id": "MOT-007",
@@ -4052,7 +4052,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "1551d8b6eb1178a6.0d705405114b.409e118e72c9.65d45fd7"
+  "khoa": "72727ca9cbefc8c7.0d705405114b.409e118e72c9.7c4b1a43"
  },
  "MOT-008": {
   "id": "MOT-008",
@@ -4116,7 +4116,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "ca16de7ab2ff5d3d.58d8061e21a9.758cc5515ca7.65d45fd7"
+  "khoa": "1ec8f269972c47d6.58d8061e21a9.758cc5515ca7.7c4b1a43"
  },
  "MOT-009": {
   "id": "MOT-009",
@@ -4173,7 +4173,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "99efd4356dca42f2.b769f63d9534.5282fbe1d5d7.65d45fd7"
+  "khoa": "a2cd7ec9d4097850.b769f63d9534.5282fbe1d5d7.7c4b1a43"
  },
  "MOT-010": {
   "id": "MOT-010",
@@ -4230,7 +4230,7 @@
     "diem": 9.63
    }
   ],
-  "khoa": "27011d8954d2b411.e03b0bd631c7.2105d423d4d1.65d45fd7"
+  "khoa": "fccc2b1a51a8386e.e03b0bd631c7.2105d423d4d1.7c4b1a43"
  },
  "MOT-011": {
   "id": "MOT-011",
@@ -4287,7 +4287,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "b346b5872745690c.749e7c1e6fa5.580a2c746457.65d45fd7"
+  "khoa": "4076dac3f7907720.749e7c1e6fa5.580a2c746457.7c4b1a43"
  },
  "MOT-012": {
   "id": "MOT-012",
@@ -4344,7 +4344,7 @@
     "diem": 9.35
    }
   ],
-  "khoa": "f0c173777613f307.288043e7f9d8.c77b6c94a78d.65d45fd7"
+  "khoa": "7dbb8395b53a991f.288043e7f9d8.c77b6c94a78d.7c4b1a43"
  },
  "MOT-013": {
   "id": "MOT-013",
@@ -4401,7 +4401,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "3018420e9b3fe168.ade203103c3e.e19917f6f2d5.65d45fd7"
+  "khoa": "a1a42a1717d4e145.ade203103c3e.e19917f6f2d5.7c4b1a43"
  },
  "MOT-014": {
   "id": "MOT-014",
@@ -4458,7 +4458,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "c0e7f4b672051cc1.6296b57c351f.f0ce0971af35.65d45fd7"
+  "khoa": "4502b992c0d0eb78.6296b57c351f.f0ce0971af35.7c4b1a43"
  },
  "MOT-015": {
   "id": "MOT-015",
@@ -4522,7 +4522,7 @@
     "diem": 8.73
    }
   ],
-  "khoa": "3af02be942663164.954a6930e4b3.2e2531b0216c.65d45fd7"
+  "khoa": "cbdca3cbc2febecc.954a6930e4b3.2e2531b0216c.7c4b1a43"
  },
  "MOT-016": {
   "id": "MOT-016",
@@ -4579,7 +4579,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "ab163f2dc079935c.66b212167ef9.6e0c9fd2c48a.65d45fd7"
+  "khoa": "51972a02e05fb170.66b212167ef9.6e0c9fd2c48a.7c4b1a43"
  },
  "MOT-017": {
   "id": "MOT-017",
@@ -4643,7 +4643,7 @@
     "diem": 8.81
    }
   ],
-  "khoa": "6ab0a76228bbc47f.32852837fb62.4773a4713d3f.65d45fd7"
+  "khoa": "1970742faf58336d.32852837fb62.4773a4713d3f.7c4b1a43"
  },
  "MOT-018": {
   "id": "MOT-018",
@@ -4700,7 +4700,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "97bcb3ae1f821e8a.66401d53ad03.58a95d7929bb.65d45fd7"
+  "khoa": "be193a8f8c667d8a.66401d53ad03.58a95d7929bb.7c4b1a43"
  },
  "MOT-019": {
   "id": "MOT-019",
@@ -4764,7 +4764,7 @@
     "diem": 9.0
    }
   ],
-  "khoa": "86abe9e2299e1b18.d71a155e05ad.f7643da5f3af.65d45fd7"
+  "khoa": "19b889ffe123981e.d71a155e05ad.f7643da5f3af.7c4b1a43"
  },
  "MOT-020": {
   "id": "MOT-020",
@@ -4821,7 +4821,7 @@
     "diem": 8.44
    }
   ],
-  "khoa": "e125e0bea077866a.85d44708b9f9.f737b12bb997.65d45fd7"
+  "khoa": "5b930afd31d54671.85d44708b9f9.f737b12bb997.7c4b1a43"
  },
  "MOT-021": {
   "id": "MOT-021",
@@ -4878,7 +4878,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "4ee93285bfc8ec04.1fbdf11e5a7a.b32a51376d4a.65d45fd7"
+  "khoa": "6390878a62bd6bc7.1fbdf11e5a7a.b32a51376d4a.7c4b1a43"
  },
  "MOT-022": {
   "id": "MOT-022",
@@ -4935,7 +4935,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "7de1d905c68b7fa4.febf12930d7f.c31af4d1cd55.65d45fd7"
+  "khoa": "5afe2991ddb0c4c5.febf12930d7f.c31af4d1cd55.7c4b1a43"
  },
  "MOT-023": {
   "id": "MOT-023",
@@ -4999,7 +4999,7 @@
     "diem": 9.4
    }
   ],
-  "khoa": "895b0c37ff9d44de.5798153137dc.a6a9464ea3cb.65d45fd7"
+  "khoa": "1274b47f045890fb.5798153137dc.a6a9464ea3cb.7c4b1a43"
  },
  "MOT-024": {
   "id": "MOT-024",
@@ -5063,7 +5063,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "dbbf053b06213499.12400648fd93.d457f69d6c4d.65d45fd7"
+  "khoa": "461bbf0636e5ee50.12400648fd93.d457f69d6c4d.7c4b1a43"
  },
  "MOT-025": {
   "id": "MOT-025",
@@ -5120,7 +5120,7 @@
     "diem": 9.92
    }
   ],
-  "khoa": "b70146cddbb56769.2854bd8539b8.75f8ca3c994b.65d45fd7"
+  "khoa": "63105d34e87e4291.2854bd8539b8.75f8ca3c994b.7c4b1a43"
  },
  "MOT-026": {
   "id": "MOT-026",
@@ -5177,7 +5177,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "757a57caa8474a1b.6adfde4057d1.d240a3600dbb.65d45fd7"
+  "khoa": "b594b2feca438c60.6adfde4057d1.d240a3600dbb.7c4b1a43"
  },
  "MOT-027": {
   "id": "MOT-027",
@@ -5241,7 +5241,7 @@
     "diem": 8.33
    }
   ],
-  "khoa": "7b574401ea40a5c8.552d12add7ae.d7795e94a591.65d45fd7"
+  "khoa": "d4ec4fac9a1e866f.552d12add7ae.d7795e94a591.7c4b1a43"
  },
  "MOT-028": {
   "id": "MOT-028",
@@ -5305,7 +5305,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "102c4a0d1ac28122.70c4be1a29cd.e27dd3118741.65d45fd7"
+  "khoa": "84629f9812c73512.70c4be1a29cd.e27dd3118741.7c4b1a43"
  },
  "MOT-029": {
   "id": "MOT-029",
@@ -5369,7 +5369,7 @@
     "diem": 9.7
    }
   ],
-  "khoa": "636e246a4ce0ca17.3b6a0580ae9b.c3ccfc2dbbc6.65d45fd7"
+  "khoa": "d86656dc142a4501.3b6a0580ae9b.c3ccfc2dbbc6.7c4b1a43"
  },
  "MOT-030": {
   "id": "MOT-030",
@@ -5433,7 +5433,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "aea0be0f32fed4d0.5d9d2c3a4f90.1ab1b1e03706.65d45fd7"
+  "khoa": "274ac809bc5c20ec.5d9d2c3a4f90.1ab1b1e03706.7c4b1a43"
  },
  "MOT-031": {
   "id": "MOT-031",
@@ -5497,7 +5497,7 @@
     "diem": 9.99
    }
   ],
-  "khoa": "eaffa167d2dea8c8.9a6b50c93135.be9cf68dd0d7.65d45fd7"
+  "khoa": "eaf3e26c0e0aa83d.9a6b50c93135.be9cf68dd0d7.7c4b1a43"
  },
  "MOT-032": {
   "id": "MOT-032",
@@ -5561,7 +5561,7 @@
     "diem": 8.47
    }
   ],
-  "khoa": "42eac7958df6bf18.7b8b28ca6ae0.da278ba60a61.65d45fd7"
+  "khoa": "40970f3a425a45b6.7b8b28ca6ae0.da278ba60a61.7c4b1a43"
  },
  "MOT-033": {
   "id": "MOT-033",
@@ -5625,7 +5625,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "24132a0bd5eb3183.25d5fae49777.faba07a0cf72.65d45fd7"
+  "khoa": "a7b374ce71f7da53.25d5fae49777.faba07a0cf72.7c4b1a43"
  },
  "MOT-034": {
   "id": "MOT-034",
@@ -5689,7 +5689,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "e6afc1d4a0f317fb.46996be44c13.b8d0eed2eb83.65d45fd7"
+  "khoa": "87493325573de128.46996be44c13.b8d0eed2eb83.7c4b1a43"
  },
  "MOT-035": {
   "id": "MOT-035",
@@ -5753,7 +5753,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "ac8a2c4b08dd9e16.ec82b0fdeb0e.df2300e0749a.65d45fd7"
+  "khoa": "9c587b02313fafc8.ec82b0fdeb0e.df2300e0749a.7c4b1a43"
  },
  "MOT-036": {
   "id": "MOT-036",
@@ -5817,7 +5817,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "e9c02228e36f89f2.941a6ceb42d7.5a24f5ad018a.65d45fd7"
+  "khoa": "9f31458a608d3b5c.941a6ceb42d7.5a24f5ad018a.7c4b1a43"
  },
  "MOT-037": {
   "id": "MOT-037",
@@ -5881,7 +5881,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "ea54d1ed78fd5fba.c92380618797.e12b0d3f323e.65d45fd7"
+  "khoa": "7fa5794644b2655d.c92380618797.e12b0d3f323e.7c4b1a43"
  },
  "MOT-038": {
   "id": "MOT-038",
@@ -5945,7 +5945,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "7db3a4061200dd2f.8fd97dd87f45.e1b05b083094.65d45fd7"
+  "khoa": "5cef600eb1ce10ba.8fd97dd87f45.e1b05b083094.7c4b1a43"
  },
  "MOT-039": {
   "id": "MOT-039",
@@ -6009,7 +6009,7 @@
     "diem": 8.76
    }
   ],
-  "khoa": "1cc89a6bd47193fc.2f28c013b1ff.2f75ba7bd170.65d45fd7"
+  "khoa": "735abb2bae483e9d.2f28c013b1ff.2f75ba7bd170.7c4b1a43"
  },
  "MOT-040": {
   "id": "MOT-040",
@@ -6080,7 +6080,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "449fa2aa5932fb38.4c03add9f11f.bbb159bed31b.65d45fd7"
+  "khoa": "7624c482c176718c.4c03add9f11f.bbb159bed31b.7c4b1a43"
  },
  "MUS-001": {
   "id": "MUS-001",
@@ -10367,7 +10367,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "0407f7574733dd5e.6d46633a6645.65d45fd7"
+  "khoa": "5880f2fdbc148c1c.6d46633a6645.7c4b1a43"
  },
  "PRP-002": {
   "id": "PRP-002",
@@ -10424,7 +10424,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "fdafdcf575917a15.a513b23bd317.65d45fd7"
+  "khoa": "b4c7cbebda23d239.a513b23bd317.7c4b1a43"
  },
  "PRP-003": {
   "id": "PRP-003",
@@ -10481,7 +10481,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "bc32e164109e68d3.dc858b2d432a.65d45fd7"
+  "khoa": "82dd9dbb197ffbb6.dc858b2d432a.7c4b1a43"
  },
  "PRP-004": {
   "id": "PRP-004",
@@ -10538,7 +10538,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "37b37eec6baeb4b4.b8d14f84790e.65d45fd7"
+  "khoa": "4bd862ba868758fb.b8d14f84790e.7c4b1a43"
  },
  "PRP-005": {
   "id": "PRP-005",
@@ -10595,7 +10595,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "dd6d2d0cece35f27.ce497c83baf0.65d45fd7"
+  "khoa": "80a15e2d03fbee8e.ce497c83baf0.7c4b1a43"
  },
  "PRP-006": {
   "id": "PRP-006",
@@ -10652,7 +10652,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "e866f8383c49289a.614af96b659f.65d45fd7"
+  "khoa": "a01ff04b6fec86b3.614af96b659f.7c4b1a43"
  },
  "PRP-007": {
   "id": "PRP-007",
@@ -10709,7 +10709,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "2a7724b405bca501.7d4a08eac86b.65d45fd7"
+  "khoa": "82092ff67f958bc6.7d4a08eac86b.7c4b1a43"
  },
  "PRP-008": {
   "id": "PRP-008",
@@ -10766,7 +10766,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "44a10e7157aa9245.f456006754de.65d45fd7"
+  "khoa": "8fde49ca05c6103e.f456006754de.7c4b1a43"
  },
  "PRP-009": {
   "id": "PRP-009",
@@ -10823,7 +10823,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "cdd57e3b0cfd0739.2be442abc0c4.65d45fd7"
+  "khoa": "e8d4db616914d0d6.2be442abc0c4.7c4b1a43"
  },
  "PRP-010": {
   "id": "PRP-010",
@@ -10880,7 +10880,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "228259a8fbadcf4f.cd15d746f37d.65d45fd7"
+  "khoa": "424456b010d428ef.cd15d746f37d.7c4b1a43"
  },
  "PRP-011": {
   "id": "PRP-011",
@@ -10937,7 +10937,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "b5f2f29b7437beee.ffb05aedf499.65d45fd7"
+  "khoa": "c34147d93003dc29.ffb05aedf499.7c4b1a43"
  },
  "PRP-012": {
   "id": "PRP-012",
@@ -10994,7 +10994,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "b27caf878cc16fda.d04e30cf6cc7.65d45fd7"
+  "khoa": "56d16d445cc25df7.d04e30cf6cc7.7c4b1a43"
  },
  "PRP-013": {
   "id": "PRP-013",
@@ -11051,7 +11051,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "db56a912bb7d7efa.4e8356084725.65d45fd7"
+  "khoa": "a307e3f4684639f4.4e8356084725.7c4b1a43"
  },
  "PRP-014": {
   "id": "PRP-014",
@@ -11108,7 +11108,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "609bc98a5b890875.5041b2d04659.65d45fd7"
+  "khoa": "c9d19cf1ca7eeded.5041b2d04659.7c4b1a43"
  },
  "PRP-015": {
   "id": "PRP-015",
@@ -11165,7 +11165,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "bee236ee44f01ebf.a2e45687290b.65d45fd7"
+  "khoa": "23d978425e2644db.a2e45687290b.7c4b1a43"
  },
  "PRP-016": {
   "id": "PRP-016",
@@ -11222,7 +11222,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "af0e27bed5d815e5.52011e914840.65d45fd7"
+  "khoa": "218c746e073029b4.52011e914840.7c4b1a43"
  },
  "PRP-017": {
   "id": "PRP-017",
@@ -11279,7 +11279,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "72865ef2def0bac2.62c40357c45a.65d45fd7"
+  "khoa": "4219f61cd254a51d.62c40357c45a.7c4b1a43"
  },
  "PRP-018": {
   "id": "PRP-018",
@@ -11336,7 +11336,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "5c8b443acb6c2098.4f6c0698d2c1.65d45fd7"
+  "khoa": "42085a6f097ddc7c.4f6c0698d2c1.7c4b1a43"
  },
  "PRP-019": {
   "id": "PRP-019",
@@ -11393,7 +11393,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "c086f49308628f7a.15b83fcec496.65d45fd7"
+  "khoa": "d6579667f7038485.15b83fcec496.7c4b1a43"
  },
  "PRP-020": {
   "id": "PRP-020",
@@ -11450,7 +11450,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "cd8783d2e9feac65.da1319772392.65d45fd7"
+  "khoa": "9f0c1006659b9191.da1319772392.7c4b1a43"
  },
  "PRP-021": {
   "id": "PRP-021",
@@ -11507,7 +11507,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "88c16a3322e5e460.bd3f37b946ab.65d45fd7"
+  "khoa": "ce77486332c03975.bd3f37b946ab.7c4b1a43"
  },
  "PRP-022": {
   "id": "PRP-022",
@@ -11564,7 +11564,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "4c6ebed90e6328bb.8867ac478e91.65d45fd7"
+  "khoa": "0d61f80d04db3d9d.8867ac478e91.7c4b1a43"
  },
  "PRP-023": {
   "id": "PRP-023",
@@ -11621,7 +11621,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "6c92d507ab46a5ec.84b2e37cab69.65d45fd7"
+  "khoa": "5f65026212455751.84b2e37cab69.7c4b1a43"
  },
  "PRP-024": {
   "id": "PRP-024",
@@ -11678,7 +11678,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "6adba7e70f653687.825ebec2492f.65d45fd7"
+  "khoa": "0adefa72fcb65eba.825ebec2492f.7c4b1a43"
  },
  "SFX-001": {
   "id": "SFX-001",
@@ -11742,7 +11742,7 @@
     "diem": 7.5
    }
   ],
-  "khoa": "457ca9b5d674e122.bf93cf2dac9e.872c825fc395.3a99b183"
+  "khoa": "f553da8ce6a5ff74.bf93cf2dac9e.872c825fc395.7c4b1a43"
  },
  "SFX-002": {
   "id": "SFX-002",
@@ -11806,7 +11806,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "979fd6860bd31333.1d208c297106.893c7e5c777f.3a99b183"
+  "khoa": "7154a0e6430d84a0.1d208c297106.893c7e5c777f.7c4b1a43"
  },
  "SFX-003": {
   "id": "SFX-003",
@@ -11870,7 +11870,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "ffca458380d51815.72f535b54df4.86b09cf73404.3a99b183"
+  "khoa": "afe4130d72ff7a3b.72f535b54df4.86b09cf73404.7c4b1a43"
  },
  "SFX-004": {
   "id": "SFX-004",
@@ -11934,7 +11934,7 @@
     "diem": 8.75
    }
   ],
-  "khoa": "71d193a895f42195.38e8abef350e.ea2819f89c39.3a99b183"
+  "khoa": "ebc90c4d240cd3d9.38e8abef350e.ea2819f89c39.7c4b1a43"
  },
  "SFX-005": {
   "id": "SFX-005",
@@ -11998,7 +11998,7 @@
     "diem": 8.75
    }
   ],
-  "khoa": "f5b28a81b35b9c68.fa59371bd79a.a4d8c4530cec.3a99b183"
+  "khoa": "98114dcc1dcb809f.fa59371bd79a.a4d8c4530cec.7c4b1a43"
  },
  "SFX-006": {
   "id": "SFX-006",
@@ -12062,7 +12062,7 @@
     "diem": 7.5
    }
   ],
-  "khoa": "56c996ef387353b4.37d80a30eb87.dee2dee33c2f.3a99b183"
+  "khoa": "821d04add11f2954.37d80a30eb87.dee2dee33c2f.7c4b1a43"
  },
  "SFX-007": {
   "id": "SFX-007",
@@ -12126,7 +12126,7 @@
     "diem": 8.75
    }
   ],
-  "khoa": "133d24e69147d6d3.8ed3b03c87ac.16da3e9a5484.3a99b183"
+  "khoa": "0c5c30150f20a92c.8ed3b03c87ac.16da3e9a5484.7c4b1a43"
  },
  "SFX-008": {
   "id": "SFX-008",
@@ -12190,7 +12190,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "d492707df49a4532.2401eeff8172.a50a2da9d7d2.3a99b183"
+  "khoa": "a38dfc76262eb345.2401eeff8172.a50a2da9d7d2.7c4b1a43"
  },
  "SFX-009": {
   "id": "SFX-009",
@@ -12247,7 +12247,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "b761f348ab6f89c4.79d5f9cecc0c.8ab82f5a5ac7.3a99b183"
+  "khoa": "d5abb2267903f2ce.79d5f9cecc0c.8ab82f5a5ac7.7c4b1a43"
  },
  "SFX-010": {
   "id": "SFX-010",
@@ -12311,7 +12311,7 @@
     "diem": 7.5
    }
   ],
-  "khoa": "08f9191772d741c5.7c6b72422725.da26f956292b.3a99b183"
+  "khoa": "339a97eb9e38b1dd.7c6b72422725.da26f956292b.7c4b1a43"
  },
  "SFX-011": {
   "id": "SFX-011",
@@ -12368,7 +12368,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "63bd177a7f4f9265.3f026e454845.5ecc28d52f49.3a99b183"
+  "khoa": "8da6d55b548111fa.3f026e454845.5ecc28d52f49.7c4b1a43"
  },
  "SFX-012": {
   "id": "SFX-012",
@@ -12425,7 +12425,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "864680dccbb490bb.50cb66c1c1cd.d7baf47e19d9.3a99b183"
+  "khoa": "e93db75032fa7242.50cb66c1c1cd.d7baf47e19d9.7c4b1a43"
  },
  "SFX-013": {
   "id": "SFX-013",
@@ -12489,7 +12489,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "a040448ae04ac658.feb23cab3492.9de0f823a1d2.3a99b183"
+  "khoa": "82f9ee02839f70bd.feb23cab3492.9de0f823a1d2.7c4b1a43"
  },
  "SFX-014": {
   "id": "SFX-014",
@@ -12553,7 +12553,7 @@
     "diem": 7.5
    }
   ],
-  "khoa": "b0170536a0af2457.3132ec4b1d74.481f8aef28ee.3a99b183"
+  "khoa": "7e1f7be982a2a5dd.3132ec4b1d74.481f8aef28ee.7c4b1a43"
  },
  "SFX-015": {
   "id": "SFX-015",
@@ -12617,7 +12617,7 @@
     "diem": 8.75
    }
   ],
-  "khoa": "b29502011cc336ad.0922dd8e2b7c.760cd2146192.3a99b183"
+  "khoa": "153d84547ca9d69b.0922dd8e2b7c.760cd2146192.7c4b1a43"
  },
  "SFX-016": {
   "id": "SFX-016",
@@ -12681,7 +12681,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "4d36eef5159b895d.39f0f1ec96f0.4efff8621530.3a99b183"
+  "khoa": "2ae8e55e3cfd0dfa.39f0f1ec96f0.4efff8621530.7c4b1a43"
  },
  "SFX-017": {
   "id": "SFX-017",
@@ -12745,7 +12745,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "0da3de15bf143b24.4db1e0b2ec1d.4317229536ba.3a99b183"
+  "khoa": "d5ff14c497533faa.4db1e0b2ec1d.4317229536ba.7c4b1a43"
  },
  "SFX-018": {
   "id": "SFX-018",
@@ -12809,7 +12809,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "c6d816580b87b10b.85be5c5da995.85da5866fb5e.3a99b183"
+  "khoa": "7f7af09f4b5af2a2.85be5c5da995.85da5866fb5e.7c4b1a43"
  },
  "SFX-019": {
   "id": "SFX-019",
@@ -12873,7 +12873,7 @@
     "diem": 8.75
    }
   ],
-  "khoa": "a6df83284cd58d56.d85946d491f0.750f83caf78d.3a99b183"
+  "khoa": "fdcd3bcf6b9ee36d.d85946d491f0.750f83caf78d.7c4b1a43"
  },
  "SFX-020": {
   "id": "SFX-020",
@@ -12937,7 +12937,7 @@
     "diem": 7.5
    }
   ],
-  "khoa": "20ffa26ec3180d0e.183906055f8a.3849fcda3ea1.3a99b183"
+  "khoa": "ac07ceed6957bb73.183906055f8a.3849fcda3ea1.7c4b1a43"
  },
  "SFX-021": {
   "id": "SFX-021",
@@ -13001,7 +13001,7 @@
     "diem": 8.75
    }
   ],
-  "khoa": "96021a1ff758d3ed.beae9e31453b.5907ddba955c.3a99b183"
+  "khoa": "62e3156d228c1acf.beae9e31453b.5907ddba955c.7c4b1a43"
  },
  "SFX-022": {
   "id": "SFX-022",
@@ -13065,7 +13065,7 @@
     "diem": 8.75
    }
   ],
-  "khoa": "35440a2ec601b94c.9214fad556cb.8614400514df.3a99b183"
+  "khoa": "0020ea9f902e1f9e.9214fad556cb.8614400514df.7c4b1a43"
  },
  "SFX-023": {
   "id": "SFX-023",
@@ -13129,7 +13129,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "74dab5a77c83d5d4.33d7c3065e24.e9264bdb0057.3a99b183"
+  "khoa": "f98456a8df9cd5ca.33d7c3065e24.e9264bdb0057.7c4b1a43"
  },
  "SFX-024": {
   "id": "SFX-024",
@@ -13193,7 +13193,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "4420981f830a34c5.1f2e78544c55.18749843d16b.3a99b183"
+  "khoa": "6585e9a4faa174d9.1f2e78544c55.18749843d16b.7c4b1a43"
  },
  "SFX-025": {
   "id": "SFX-025",
@@ -13257,7 +13257,7 @@
     "diem": 8.75
    }
   ],
-  "khoa": "f0a61beb9239bc0f.8de81a0b6a40.db603881c5ef.3a99b183"
+  "khoa": "02d05f57b4bc2766.8de81a0b6a40.db603881c5ef.7c4b1a43"
  },
  "SFX-026": {
   "id": "SFX-026",
@@ -13321,7 +13321,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "1e066c310ca29b65.430d5a37883a.ef743b4ba053.3a99b183"
+  "khoa": "b7f4b6b576a761b0.430d5a37883a.ef743b4ba053.7c4b1a43"
  },
  "SFX-027": {
   "id": "SFX-027",
@@ -13385,7 +13385,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "d800a8619b02e60a.93d85e08462d.dcc6eac6dec8.3a99b183"
+  "khoa": "2f550ff08029daa1.93d85e08462d.dcc6eac6dec8.7c4b1a43"
  },
  "SFX-028": {
   "id": "SFX-028",
@@ -13449,7 +13449,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "3700aa6985733f1c.d7852fcbfa9f.a7ad15e18242.3a99b183"
+  "khoa": "34fee58882acf875.d7852fcbfa9f.a7ad15e18242.7c4b1a43"
  },
  "SFX-029": {
   "id": "SFX-029",
@@ -13513,7 +13513,7 @@
     "diem": 7.5
    }
   ],
-  "khoa": "e1f3a05e1a499ac4.25d1951c3c0d.d6a3c069eadb.3a99b183"
+  "khoa": "03ba10e2532b1ecd.25d1951c3c0d.d6a3c069eadb.7c4b1a43"
  },
  "SFX-030": {
   "id": "SFX-030",
@@ -13577,7 +13577,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "efc2d64f1a0b2d86.c29408b53625.e09fb42a699b.3a99b183"
+  "khoa": "1e38e4e1a2f9d64d.c29408b53625.e09fb42a699b.7c4b1a43"
  },
  "SFX-031": {
   "id": "SFX-031",
@@ -13641,7 +13641,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "c38c5c773802a73b.a31773bd813f.0df4ac7066f1.3a99b183"
+  "khoa": "676391afdd467e7f.a31773bd813f.0df4ac7066f1.7c4b1a43"
  },
  "SFX-032": {
   "id": "SFX-032",
@@ -13705,7 +13705,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "060236bf88962766.bcd44b98ecdf.f95313e7eb1b.3a99b183"
+  "khoa": "152045dcb4e1b180.bcd44b98ecdf.f95313e7eb1b.7c4b1a43"
  },
  "SFX-033": {
   "id": "SFX-033",
@@ -13776,7 +13776,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "c6f1168e40d5929c.be3351865f88.27d87066d1ac.3a99b183"
+  "khoa": "cb613629161ef526.be3351865f88.27d87066d1ac.7c4b1a43"
  },
  "SFX-034": {
   "id": "SFX-034",
@@ -13847,7 +13847,7 @@
     "diem": 7.5
    }
   ],
-  "khoa": "229e48627b6f0306.08bd366b476b.94da6aa53ab0.3a99b183"
+  "khoa": "5be7cf169623edfd.08bd366b476b.94da6aa53ab0.7c4b1a43"
  },
  "SFX-035": {
   "id": "SFX-035",
@@ -13918,7 +13918,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "eee54e1cc2797edf.2fda01672222.f0ab5e4a275b.3a99b183"
+  "khoa": "f6351feeb505d06e.2fda01672222.f0ab5e4a275b.7c4b1a43"
  },
  "SFX-036": {
   "id": "SFX-036",
@@ -13989,7 +13989,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "3b9805c14444596d.7ecde6123367.8094a0cf2937.3a99b183"
+  "khoa": "1786440e376e819a.7ecde6123367.8094a0cf2937.7c4b1a43"
  },
  "SFX-037": {
   "id": "SFX-037",
@@ -14060,7 +14060,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "266153d5353827e8.b9fc15e157b6.e8b759d47e5a.3a99b183"
+  "khoa": "0b2edaf90bb8f324.b9fc15e157b6.e8b759d47e5a.7c4b1a43"
  },
  "SFX-038": {
   "id": "SFX-038",
@@ -14131,7 +14131,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "5778085fcbcb1aaa.55dc5e21e736.f796b4f54197.3a99b183"
+  "khoa": "a0555d4e364b8789.55dc5e21e736.f796b4f54197.7c4b1a43"
  },
  "SFX-039": {
   "id": "SFX-039",
@@ -14202,7 +14202,7 @@
     "diem": 7.5
    }
   ],
-  "khoa": "75a6f0911a95676c.690b859c431d.b5f164cc3df9.3a99b183"
+  "khoa": "3f4d2f63ed2100d0.690b859c431d.b5f164cc3df9.7c4b1a43"
  },
  "SFX-040": {
   "id": "SFX-040",
@@ -14273,7 +14273,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "c67892a62aed7ea2.3175f1da7cca.cfbecd7186e2.3a99b183"
+  "khoa": "ed6d50edb39be6e8.3175f1da7cca.cfbecd7186e2.7c4b1a43"
  },
  "VOX-001": {
   "id": "VOX-001",

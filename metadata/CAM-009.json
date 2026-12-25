@@ -17,13 +17,13 @@
   "previews/CAM-009.mp4"
  ],
  "qa": {
-  "diem_may": 7.98,
+  "diem_may": 8.08,
   "diem_xem": 8.75,
-  "diem_cuoi": 7.98,
+  "diem_cuoi": 8.08,
   "trang_thai": "ĐẠT",
   "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
   "nghe_thuc_te": "không áp dụng",
-  "phep_do_thap_nhat": "thời gian vẽ trọn một khung 1080×1920 = 449.1301 ms",
+  "phep_do_thap_nhat": "thời gian vẽ trọn một khung 1080×1920 = 433.8197 ms",
   "ghi_chu": "Ba nấc zoom, dừng ở mặt há miệng"
  }
 }

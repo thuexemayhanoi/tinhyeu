@@ -1,0 +1,15 @@
+1
+00:00:00,600 --> 00:00:02,220
+Anh đến muộn mười lăm phút rồi đấy nhé.
+
+2
+00:00:02,670 --> 00:00:05,890
+Anh xin lỗi. Anh chạy đi mua cái này cho em.
+
+3
+00:00:08,600 --> 00:00:09,590
+Kem dâu em thích này!
+
+4
+00:00:10,090 --> 00:00:11,690
+Thôi được rồi, tha cho anh lần này.

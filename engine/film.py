@@ -230,7 +230,7 @@ def make(spec, outdir=None, *, scale=1., jobs=None, crf=19, preset='veryfast', s
     # đo lại trên MP4 cuối, không dùng số của khâu trộn
     a, p = decode_audio(mp4), ffprobe(mp4)
     v = p['video']
-    res = dict(id=spec['id'], file=str(mp4), khung=[v['width'], v['height']], fps=v['r_frame_rate'], so_khung=int(v['nb_read_frames']), so_khung_can=sum(s.scene.n for s in shots), giay=dur,
+    res = dict(id=spec['id'], file=str(mp4.relative_to(ROOT)) if mp4.is_relative_to(ROOT) else str(mp4), khung=[v['width'], v['height']], fps=v['r_frame_rate'], so_khung=int(v['nb_read_frames']), so_khung_can=sum(s.scene.n for s in shots), giay=dur,
                lufs_mp4=round(dsp.lufs(a), 2), true_peak_mp4=round(dsp.true_peak(a), 2), lech_hinh_tieng_ms=round(abs(float(v['duration']) - float(p['audio']['duration'])) * 1000, 1),
                tron=rep, thoai=[dict(giay=round(q[0], 2), cau=s['meta']['text'], may_chep=s['meta']['heard'], cer=s['meta']['cer']) for q, s in zip(says, (x for h in shots for x in h.says))],
                canh_dung_lai=reused, thoi_gian=clock, tai_san=sorted(set().union(*(s.ids() for s in shots), {m[2] for m in music}, {b[2] for b in beds}, {f[1] for f in fx}, spec.get('voices', {}).values())))

@@ -33,8 +33,9 @@ def test_moi_tai_san_co_nguon_giay_phep_metadata_preview():
         m = json.loads((ROOT / f'metadata/{i}.json').read_text('utf-8'))
         assert m['id'] == i and m['source'] == a.source, i
         assert (ROOT / f'previews/{i}.jpg').stat().st_size > 3000, i
-    names = [get(i).name for i in ALL]
-    assert len(set(names)) == len(names)
+    for k in GROUPS:                                    # nhân vật và giọng của họ được trùng tên, cùng nhóm thì không
+        names = [get(i).name for i in ids(k)]
+        assert len(set(names)) == len(names), k
 
 
 def test_khoa_phien_ban_doi_khi_nguon_doi():

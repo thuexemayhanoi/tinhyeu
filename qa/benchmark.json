@@ -1,0 +1,71 @@
+{
+ "may": {
+  "ngay": "2026-12-25",
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+  "so_nhan": 4,
+  "ram_gib": 15.7
+ },
+ "ket_qua": [
+  {
+   "viec": "Hai người, bối cảnh ngoài trời, lia máy (BG-009)",
+   "tien_trinh": 1,
+   "khung": 90,
+   "giay": 11.92,
+   "khung_moi_giay": 7.5,
+   "so_voi_thoi_gian_thuc": 3.97,
+   "ram_dang_dung_gib": 1.3
+  },
+  {
+   "viec": "Hai người, bối cảnh ngoài trời, lia máy (BG-009)",
+   "tien_trinh": 4,
+   "khung": 90,
+   "giay": 3.62,
+   "khung_moi_giay": 24.8,
+   "so_voi_thoi_gian_thuc": 1.21,
+   "ram_dang_dung_gib": 1.5
+  },
+  {
+   "viec": "Cận mặt, nền xóa mờ (CAM-003)",
+   "tien_trinh": 1,
+   "khung": 90,
+   "giay": 17.57,
+   "khung_moi_giay": 5.1,
+   "so_voi_thoi_gian_thuc": 5.86,
+   "ram_dang_dung_gib": 1.5
+  },
+  {
+   "viec": "Cận mặt, nền xóa mờ (CAM-003)",
+   "tien_trinh": 4,
+   "khung": 90,
+   "giay": 5.54,
+   "khung_moi_giay": 16.3,
+   "so_voi_thoi_gian_thuc": 1.85,
+   "ram_dang_dung_gib": 1.5
+  },
+  {
+   "viec": "Dựng nhạc 30 giây, 6 bè (MUS-029)",
+   "tien_trinh": 1,
+   "giay": 4.88,
+   "so_voi_thoi_gian_thuc": 0.16
+  },
+  {
+   "viec": "Tổng hợp một vòng mưa (SFX-033)",
+   "tien_trinh": 1,
+   "giay": 4.52
+  },
+  {
+   "viec": "Đọc một câu thoại",
+   "tien_trinh": 1,
+   "giay": 2.04,
+   "so_voi_thoi_gian_thuc": 0.65,
+   "ram_dang_dung_gib": 1.9
+  },
+  {
+   "viec": "Đọc một câu thoại và nghe kiểm bằng whisper",
+   "tien_trinh": 1,
+   "giay": 18.26,
+   "so_voi_thoi_gian_thuc": 5.65,
+   "ram_dang_dung_gib": 3.7
+  }
+ ]
+}

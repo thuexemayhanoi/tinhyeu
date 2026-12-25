@@ -6,7 +6,7 @@
 ## Phong cách
 
 - **Đậu** (CHR-001, nam): cao gầy, tóc rối có mầm cây trên đầu, áo hoodie xanh ngọc, giày vàng. Hiền, vụng, hay gãi đầu. Mầm cây vươn khi vui, rũ khi buồn.
-- **Mây** (CHR-002, nữ): nhỏ nhắn, tóc tết bồng màu mận, cài đám mây nhỏ có mặt, váy san hô. Lém lỉnh, hay dỗi, dỗi xong là thương. Đám mây đổi nét theo tâm trạng.
+- **Mây** (CHR-002, nữ): nhỏ nhắn, tóc bồng màu mận, cài đám mây nhỏ có mặt, váy san hô. Lém lỉnh, hay dỗi, dỗi xong là thương. Đám mây đổi nét theo tâm trạng.
 - Mặt to, mắt có mí và lông mày riêng, viền mực đậm nhạt; tay chân mảnh nhưng có khớp thật. Phân biệt hai người bằng dáng, nhịp và cách phản ứng, không chỉ bằng màu.
 - Màu nền ấm, ít bão hòa hơn nhân vật để mặt luôn là chỗ sáng nhất.
 
@@ -189,28 +189,28 @@
 | MUS-002 | Kẹo Bông | Chạm mắt lần đầu, quà nhỏ, những khoảnh khắc đáng yêu | ngọt ngào; Đô trưởng, 112 nhịp/phút, 3/4; bè: hát: musicbox, đệm: pizz, nền: strings, đối: celesta |
 | MUS-003 | Góc Quán Quen | Hẹn hò quán cà phê, trò chuyện nhẹ | ngọt ngào; Fa trưởng, 74 nhịp/phút, 4/4; bè: hát: jazzgtr, đệm: epiano, trầm: fbass, trống: kit_phong, bụi: bui |
 | MUS-004 | Thư Tay Màu Hồng | Viết thư, đọc thư, lời tỏ tình chậm rãi | ngọt ngào; Rê trưởng, 70 nhịp/phút, 4/4; bè: hát: piano, đệm: piano, đối: cello |
-| MUS-005 | Dưới Giàn Hoa Giấy | Dạo phố, hẹn hò buổi chiều, không khí dịu và duyên | ngọt ngào; La trưởng, 122 nhịp/phút, 4/4; bè: hát: clarinet, đệm: guitar, trầm: bass, trống: kit_choi, nền: vibes |
+| MUS-005 | Dưới Giàn Hoa Giấy | Dạo phố, hẹn hò buổi chiều, không khí dịu và duyên | ngọt ngào; La trưởng, 96 nhịp/phút, 4/4; bè: hát: clarinet, đệm: harp, trầm: bass |
 | MUS-006 | Ly Kem Hai Thìa | Đút kem, chọc má, trêu nhau vui vẻ | ngọt ngào; Fa trưởng, 96 nhịp/phút, 4/4; bè: hát: whistle, đệm: guitar, trầm: bass, đối: glock, trống: kit_phong |
 | MUS-007 | Cửa Sổ Mưa | Một mình bên cửa sổ, trời mưa, nhớ người ở xa | nhớ nhung; Mi thứ, 66 nhịp/phút, 4/4; bè: hát: piano, đệm: piano, đối: cello, nền: nen |
-| MUS-008 | Tin Nhắn Lúc Nửa Đêm | Nằm nhắn tin, chờ hồi âm, đèn phòng tối | nhớ nhung; La thứ, 70 nhịp/phút, 4/4; bè: hát: vibes, đệm: epiano, trầm: fbass, trống: kit_phong, bụi: bui |
+| MUS-008 | Tin Nhắn Lúc Nửa Đêm | Nằm nhắn tin, chờ hồi âm, đèn phòng tối | nhớ nhung; La thứ, 62 nhịp/phút, 4/4; bè: hát: vibes, đệm: epiano, trầm: fbass, trống: kit_phong, bụi: bui |
 | MUS-009 | Sân Ga Chiều | Tiễn nhau ở ga, sân bay, nhìn theo tàu | nhớ nhung; Rê thứ, 88 nhịp/phút, 3/4; bè: hát: cello, đệm: harp, nền: strings |
 | MUS-010 | Hai Múi Giờ | Gọi video đường dài, chia đôi màn hình, hai nơi cách xa | nhớ nhung; Si thứ, 78 nhịp/phút, 4/4; bè: hát: vibes, đệm: celesta, trầm: fbass, nền: warm, trống: kit_phong |
 | MUS-011 | Bến Gió | Nhớ quê, nhớ người cũ, cảnh sông nước, đồi gió | nhớ nhung; Rê ngũ cung, 62 nhịp/phút, 4/4; bè: hát: tieu, đệm: koto, nền: hoi, đối: cam |
 | MUS-012 | Xe Đạp Đôi | Đi chơi, đạp xe, chạy nhảy ngoài trời | vui; Rê trưởng, 128 nhịp/phút, 4/4; bè: hát: glock, hai: whistle, đệm: steel, trầm: bass, trống: kit_phong |
 | MUS-013 | Chợ Đêm Rộn Ràng | Đi chợ đêm, ăn vặt, phố lồng đèn | vui; La trưởng, 104 nhịp/phút, 4/4; bè: hát: marimba, đệm: epiano, gảy: jazzgtr, trầm: fbass, trống: kit |
 | MUS-014 | Công Viên Thứ Bảy | Cuối tuần thong thả, dắt nhau đi dạo, chụp ảnh | vui; Fa trưởng, 136 nhịp/phút, 4/4; bè: hát: accordion, đệm: piano, trầm: bass, trống: kit_choi |
-| MUS-015 | Nhảy Dưới Mưa | Cảnh phấn khích, nhảy cẫng, chạy tới ôm nhau | vui; Mi trưởng, 112 nhịp/phút, 4/4; bè: hát: calliope, đệm: piano, lấp: celesta, trầm: fbass, nền: warm, trống: kit |
+| MUS-015 | Nhảy Dưới Mưa | Cảnh phấn khích, nhảy cẫng, chạy tới ôm nhau | vui; Mi trưởng, 112 nhịp/phút, 4/4; bè: hát: square, đệm: piano, lấp: celesta, trầm: fbass, nền: warm, trống: kit |
 | MUS-016 | Gấu Bông Đi Lạc | Tình huống dở khóc dở cười, dỗi yêu, rón rén | vui; Đô trưởng, 106 nhịp/phút, 4/4; bè: hát: bassoon, đệm: pizz, trầm: pizz, đối: marimba, trống: kit_choi |
 | MUS-017 | Ghế Trống | Ngồi một mình, chỗ bên cạnh không còn ai | buồn; Đô thứ, 58 nhịp/phút, 4/4; bè: hát: piano, đệm: piano |
 | MUS-018 | Tin Chưa Đọc | Chờ mãi không trả lời, nước mắt rơi | buồn; Fa thăng thứ, 64 nhịp/phút, 4/4; bè: hát: violin, đệm: harp, nền: strings, trầm: cello |
 | MUS-019 | Khoảng Lặng | Hai người im lặng sau cãi vã, không ai mở lời | buồn; Sol thứ, 56 nhịp/phút, 4/4; bè: hát: piano, nền: nen, đối: cello, hơi: hoi |
-| MUS-020 | Mình Dừng Ở Đây | Chia tay, quay lưng đi hai ngả | buồn; Fa thứ, 72 nhịp/phút, 4/4; bè: hát: oboe, đệm: piano, trầm: fbass, nền: strings, trống: kit_phong |
+| MUS-020 | Mình Dừng Ở Đây | Chia tay, quay lưng đi hai ngả | buồn; Fa thứ, 72 nhịp/phút, 4/4; bè: hát: oboe, đệm: piano, trầm: fbass, trống: kit_phong |
 | MUS-021 | Mưa Không Ô | Đi bộ dưới mưa một mình, hối hận | buồn; Đô thăng thứ, 62 nhịp/phút, 4/4; bè: hát: steel, đệm: steel, trầm: fbass, nền: cello, trống: kit_phong, bụi: bui |
 | MUS-022 | Ảnh Cũ Ngả Màu | Lật ảnh cũ, chuyển vào hồi tưởng | hồi tưởng; La giáng trưởng, 82 nhịp/phút, 3/4; bè: hát: musicbox, đệm: piano, nền: choir, bụi: bui |
 | MUS-023 | Mùa Hè Năm Ấy | Nhớ lại những ngày vui đã qua | hồi tưởng; Đô trưởng, 90 nhịp/phút, 4/4; bè: hát: harmonica, đệm: steel, trầm: bass, nền: strings |
 | MUS-024 | Cuộn Băng Cát-xét | Hồi ức mờ nhòe, phim tua lại, giấc mơ | hồi tưởng; Si giáng trưởng, 76 nhịp/phút, 4/4; bè: hát: epiano, đệm: vibes, trầm: fbass, nền: warm, dây: choir, bụi: bui |
 | MUS-025 | Lời Ru Trong Phố | Ký ức tuổi thơ, chuyện kể của người lớn, làng cũ | hồi tưởng; Fa ngũ cung, 60 nhịp/phút, 4/4; bè: hát: bau, đệm: koto, đối: tieu |
-| MUS-026 | Xin Lỗi Nhé | Lời xin lỗi, bắt đầu ngập ngừng rồi mở lòng | làm lành; Mi giáng trưởng, 74 nhịp/phút, 4/4; bè: hát: piano, đệm: piano, nền: strings, đối: horn |
+| MUS-026 | Xin Lỗi Nhé | Lời xin lỗi, bắt đầu ngập ngừng rồi mở lòng | làm lành; Mi giáng trưởng, 78 nhịp/phút, 4/4; bè: hát: piano, đệm: piano, nền: choir |
 | MUS-027 | Nắm Tay Về Nhà | Làm lành rồi cùng đi về, bước chậm bên nhau | làm lành; La trưởng, 88 nhịp/phút, 4/4; bè: hát: violin, đệm: steel, trầm: bass, nền: cello, trống: kit_choi |
 | MUS-028 | Cốc Cacao Nóng | Pha đồ uống làm hòa, ngồi cạnh nhau trong bếp | làm lành; Rê giáng trưởng, 80 nhịp/phút, 4/4; bè: hát: guitar, đệm: epiano, trầm: fbass, trống: kit_phong, nền: warm, bụi: bui |
 | MUS-029 | Cầu Vồng Sau Mưa | Cao trào hạnh phúc, ôm nhau, kết phim | làm lành; Fa trưởng, 94 nhịp/phút, 4/4; bè: hát: strings, đệm: strings, trầm: contra, nền: horn, lấp: glock, trống: kit_nhac |
