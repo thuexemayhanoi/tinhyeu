@@ -1,14 +1,14 @@
 <!-- Tự sinh bởi `python -m pipeline.cli qa`; đừng sửa tay phần bảng. -->
 # Tiến độ và checkpoint
 
-**90/198 tài sản đạt cổng QA ≥ 7,5** · 90 tài sản đã có trong engine · cập nhật 2026-12-25
+**110/198 tài sản đạt cổng QA ≥ 7,5** · 110 tài sản đã có trong engine · cập nhật 2026-12-25
 
 | Nhóm | Cần | Đã dựng | Đạt | Chưa đạt | Chờ xem | Điểm cuối thấp nhất | Trung vị |
 |---|---|---|---|---|---|---|---|
 | CHR characters | 2 | 2 | 2 | 0 | 0 | 8.62 | 8.62 |
 | MOT motions | 40 | 40 | 40 | 0 | 0 | 7.66 | 8.12 |
 | EXP expressions | 24 | 24 | 24 | 0 | 0 | 7.95 | 8.38 |
-| BG backgrounds | 20 | 0 | 0 | 0 | 0 | – | – |
+| BG backgrounds | 20 | 20 | 20 | 0 | 0 | 7.5 | 8.15 |
 | PRP props | 24 | 24 | 24 | 0 | 0 | 7.97 | 8.5 |
 | CAM camera | 12 | 0 | 0 | 0 | 0 | – | – |
 | VOX voices | 6 | 0 | 0 | 0 | 0 | – | – |

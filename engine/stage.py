@@ -49,20 +49,50 @@ def cam_mix(a, b, k):
 _STILL = {}
 
 
-def still_image(bgid, i, layer, soft):
+def _bleed(a):
+    """Lớp xa có chân phẳng suốt bề ngang (tường, nước, phố) được kéo dài xuống đáy, để cận cảnh không hở khe giữa hai lớp."""
+    on = a[..., 3] >= 250
+    low = np.where(on.any(0), on.shape[0] - 1 - on[::-1].argmax(0), -1)
+    mid = int(np.median(low))
+    ok = abs(low - mid) <= 30
+    if mid < 0 or mid >= on.shape[0] - 2 or ok.mean() < .95:
+        return a
+    a = a.copy()
+    row = a[max(0, mid - 34):mid - 2][:, ok].reshape(-1, 4)
+    a[mid - 2:] = np.median(row, axis=0).astype(np.uint8)
+    return a
+
+
+def still_image(bgid, i, layer, soft, bleed=False):
     key = (bgid, i, soft)
     if key not in _STILL:
-        s = skia.Surface(X1 - X0, Y1 - Y0)
+        w, h = X1 - X0, Y1 - Y0
+        s = skia.Surface(w, h)
         c = s.getCanvas()
         c.clear(0)
-        p = skia.Paint()
-        if soft or layer.soft:
-            p.setImageFilter(skia.ImageFilters.Blur(max(soft, layer.soft), max(soft, layer.soft), skia.TileMode.kClamp))
-        c.saveLayer(None, p)
         c.translate(-X0, -Y0)
         layer.still(Pen(c, 0.))
-        c.restore()
-        _STILL[key] = s.makeImageSnapshot().makeRasterImage()
+        img = s.makeImageSnapshot()
+        if bleed:
+            img = skia.Image.fromarray(_bleed(img.toarray(colorType=skia.kRGBA_8888_ColorType)), colorType=skia.kRGBA_8888_ColorType, copy=True)
+        k = max(soft, layer.soft)
+        if k:
+            s = skia.Surface(w, h)
+            s.getCanvas().clear(0)
+            p = skia.Paint()
+            p.setImageFilter(skia.ImageFilters.Blur(k, k, skia.TileMode.kClamp))
+            s.getCanvas().drawImage(img, 0, 0, skia.SamplingOptions(), p)
+            img = s.makeImageSnapshot()
+        A = img.toarray(colorType=skia.kRGBA_8888_ColorType)[..., 3]
+        ys, xs = np.where(A.any(1))[0], np.where(A.any(0))[0]
+        if not len(xs):
+            ys = xs = np.array([0])
+        x0, y0, x1, y1 = int(xs[0]), int(ys[0]), int(xs[-1]) + 1, int(ys[-1]) + 1
+        solid = bool(A[y0:y1, x0:x1].min() == 255)               # cắt phần trống và đánh dấu lớp đục để vẽ nhanh
+        s = skia.Surface.MakeRaster(skia.ImageInfo.MakeN32(x1 - x0, y1 - y0, skia.kOpaque_AlphaType if solid else skia.kPremul_AlphaType))
+        s.getCanvas().clear(0)
+        s.getCanvas().drawImage(img, -x0, -y0)
+        _STILL[key] = s.makeImageSnapshot().makeRasterImage(), X0 + x0, Y0 + y0
     return _STILL[key]
 
 
@@ -75,6 +105,7 @@ class Backdrop:
         self.light = self.b.get('light', Light())
         self.ground = self.b.get('ground', 1500)
         self.spots = self.b.get('spots', {})
+        self.floor = next((i for i, L in enumerate(self.layers) if L.depth == 1 and L.still), 0)
 
     def place(self, c, cam, depth):
         """Biến đổi máy quay cho một độ sâu: vật xa trôi chậm và phóng ít hơn."""
@@ -95,13 +126,12 @@ class Backdrop:
             if L.still:
                 k = clamp(cam.blur) if not front else 0
                 smp = skia.SamplingOptions(skia.FilterMode.kLinear)
-                img = still_image(self.id, i, L, 0)
                 if k < .98:
-                    c.drawImage(img, X0, Y0, smp)
+                    c.drawImage(*still_image(self.id, i, L, 0, i < self.floor), smp)
                 if k > .02:
                     p = skia.Paint()
                     p.setAlphaf(k)
-                    c.drawImage(still_image(self.id, i, L, 13 * (1.15 - .5 * L.depth)), X0, Y0, smp, p)
+                    c.drawImage(*still_image(self.id, i, L, 13 * (1.15 - .5 * L.depth), i < self.floor), smp, p)
             if L.live:
                 L.live(Pen(c, t), t)
             c.restore()

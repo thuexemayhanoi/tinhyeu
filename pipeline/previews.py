@@ -222,7 +222,47 @@ def make_mot(id):
     return [OUT / f'{id}.jpg', clip(sc, id)]
 
 
-MAKE = {'CHR': make_chr, 'EXP': make_exp, 'PRP': make_prp, 'MOT': make_mot}
+class Pan(Scene):
+    """Máy quay lia ngang và đẩy nhẹ qua bối cảnh để lộ thị sai giữa các lớp."""
+    path = None
+
+    def cam(self, i):
+        return self.path(i / max(1, self.n - 1))
+
+
+def place(id, dur=3.):
+    r = {'A': Role('CHR-001', 420, 1, moves=[(0, 'MOT-001')], moods=[(0, 'EXP-002')], looks=[(0, 'B')]), 'B': Role('CHR-002', 830, -1, moves=[(0, 'MOT-001')], moods=[(0, 'EXP-005')], looks=[(0, 'A')], seed='b')}
+    s = Pan(id, dur, r)
+    s.path = lambda u: Cam(lerp(150, 1090, u * u * (3 - 2 * u)), 960, 1 + .10 * math.sin(math.pi * u))
+    return s
+
+
+def make_bg(id):
+    """Bốn khung: đứng trống người, toàn cảnh có hai người, lia hết trái và cận cảnh nền mờ. MP4 lia ngang."""
+    sc = place(id).bake()
+    out = skia.Surface(4 * 432 + 12, 768)
+    c = out.getCanvas()
+    c.clear(0xffffffff)
+    smp = skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear)
+    for j, (v, empty, s) in enumerate(((Cam(620), True, 'trống'), (Cam(620), False, 'toàn cảnh'), (Cam(150), True, 'lia hết trái'), (Cam(620, 830, 1.75, 0, 1.), False, 'cận, nền mờ'))):
+        q = skia.Surface(540, 960)
+        k = q.getCanvas()
+        k.clear(0xff000000)
+        k.scale(.5, .5)
+        if empty:
+            sc.back.draw(k, v, 1.2)
+            sc.back.draw(k, v, 1.2, front=True)
+        else:
+            sc.draw(k, 36, v)
+        x = j * 436
+        c.drawImageRect(q.makeImageSnapshot(), skia.Rect.MakeXYWH(x, 0, 432, 768), smp)
+        g = Pen(c)
+        g.rect(x + 4, 4, 14 + 9.6 * len(s), 26, '#2f2a3d', r=7, a=.72)
+        g.text(s, x + 12, 23, 16, '#ffffff')
+    return [_save(out, id), clip(sc, id, crf=29, scale=.36)]
+
+
+MAKE = {'CHR': make_chr, 'BG': make_bg, 'EXP': make_exp, 'PRP': make_prp, 'MOT': make_mot}
 
 
 def make(id):

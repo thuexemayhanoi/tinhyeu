@@ -1,0 +1,36 @@
+{
+ "id": "BG-009",
+ "name": "Bờ hồ hoàng hôn",
+ "group": "backgrounds",
+ "source": "assets/backgrounds/bg_ngoaitroi.py",
+ "source_sha256": "da96b0ab750bc47366103af9515bc618cede0abbc8102997124f74bc7e40a94f",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "bối cảnh",
+  "ngoài trời",
+  "hoàng hôn",
+  "hẹn hò",
+  "nhớ nhung",
+  "Hà Nội"
+ ],
+ "use": "Dạo hồ, ngồi ghế đá, tâm sự, nhớ nhau.",
+ "ambience": "SFX-039",
+ "floor": "SFX-002",
+ "time": "hoàng hôn",
+ "place": "ngoài trời",
+ "preview": [
+  "previews/BG-009.jpg",
+  "previews/BG-009.mp4"
+ ],
+ "qa": {
+  "diem_may": 8.75,
+  "diem_xem": 8.75,
+  "diem_cuoi": 8.75,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "số lớp vẽ = 4.0",
+  "ghi_chu": "Tháp giữa hồ, hàng liễu, cột nắng trên nước"
+ }
+}

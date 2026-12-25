@@ -1,0 +1,35 @@
+{
+ "id": "BG-003",
+ "name": "Phố cổ nắng ban mai",
+ "group": "backgrounds",
+ "source": "assets/backgrounds/bg_ngoaitroi.py",
+ "source_sha256": "da96b0ab750bc47366103af9515bc618cede0abbc8102997124f74bc7e40a94f",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "bối cảnh",
+  "ngoài trời",
+  "ngày",
+  "hẹn hò",
+  "Hà Nội"
+ ],
+ "use": "Đi dạo, đón nhau, ăn sáng, chờ xe.",
+ "ambience": "SFX-034",
+ "floor": "SFX-002",
+ "time": "ngày",
+ "place": "ngoài trời",
+ "preview": [
+  "previews/BG-003.jpg",
+  "previews/BG-003.mp4"
+ ],
+ "qa": {
+  "diem_may": 7.55,
+  "diem_xem": 8.38,
+  "diem_cuoi": 7.55,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "đổi hình theo thời gian khi máy đứng yên = 0.022",
+  "ghi_chu": "Nhà ống vàng, giàn hoa giấy; mặt tiền nhiều chi tiết, cận cảnh nên bật mờ nền"
+ }
+}

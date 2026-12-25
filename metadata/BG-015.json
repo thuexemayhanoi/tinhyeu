@@ -1,0 +1,35 @@
+{
+ "id": "BG-015",
+ "name": "Thư viện yên tĩnh",
+ "group": "backgrounds",
+ "source": "assets/backgrounds/bg_trongnha.py",
+ "source_sha256": "4929800c23cd6a7b3012b324251b6dad88cd23eb1a63a53b5098c16a0894ae50",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "bối cảnh",
+  "trong nhà",
+  "chiều",
+  "gặp gỡ",
+  "dịu"
+ ],
+ "use": "Gặp gỡ đầu, lén nhìn nhau, học chung, để thư trong sách.",
+ "ambience": "SFX-035",
+ "floor": "SFX-001",
+ "time": "chiều",
+ "place": "trong nhà",
+ "preview": [
+  "previews/BG-015.jpg",
+  "previews/BG-015.mp4"
+ ],
+ "qa": {
+  "diem_may": 8.14,
+  "diem_xem": 8.5,
+  "diem_cuoi": 8.14,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "đổi hình theo thời gian khi máy đứng yên = 0.1131",
+  "ghi_chu": "Kệ sách, cửa vòm, thảm đỏ"
+ }
+}

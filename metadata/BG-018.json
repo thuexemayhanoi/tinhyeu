@@ -1,0 +1,36 @@
+{
+ "id": "BG-018",
+ "name": "Đường lá vàng mùa thu",
+ "group": "backgrounds",
+ "source": "assets/backgrounds/bg_ngoaitroi.py",
+ "source_sha256": "da96b0ab750bc47366103af9515bc618cede0abbc8102997124f74bc7e40a94f",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "bối cảnh",
+  "ngoài trời",
+  "chiều thu",
+  "hồi tưởng",
+  "thu",
+  "Hà Nội"
+ ],
+ "use": "Hồi tưởng, chia tay, gặp lại người cũ, dạo thu.",
+ "ambience": "SFX-039",
+ "floor": "SFX-003",
+ "time": "chiều thu",
+ "place": "ngoài trời",
+ "preview": [
+  "previews/BG-018.jpg",
+  "previews/BG-018.mp4"
+ ],
+ "qa": {
+  "diem_may": 8.1,
+  "diem_xem": 8.62,
+  "diem_cuoi": 8.1,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "đổi hình theo thời gian khi máy đứng yên = 0.1081",
+  "ghi_chu": "Hàng cây vàng, tường cũ, lá rơi"
+ }
+}

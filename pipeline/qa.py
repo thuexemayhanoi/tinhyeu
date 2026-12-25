@@ -247,7 +247,69 @@ def mot(id):
     return r.done()
 
 
-RUN = {'CHR': chr_, 'EXP': exp_, 'PRP': prp, 'MOT': mot}
+# ── bối cảnh ──
+def _back(sc, cam, t=1.2, k=.5, clear=0, people=False):
+    s = skia.Surface(int(W * k), int(H * k))
+    c = s.getCanvas()
+    c.clear(clear)
+    c.scale(k, k)
+    if people:
+        sc.draw(c, int(t * sc.fps), cam)
+    else:
+        sc.back.draw(c, cam, t)
+        sc.back.draw(c, cam, t, front=True)
+    return s.makeImageSnapshot().toarray()[..., [2, 1, 0, 3]].astype(np.float32)
+
+
+def _edge(y):
+    return np.hypot(*np.gradient(y))
+
+
+def bg(id):
+    import time
+    r = Report(id)
+    sc = P.place(id).bake()
+    B = sc.back
+    dep = [L.depth for L in B.layers]
+    r.add('số lớp vẽ', len(dep), 5, 3, 1)
+    r.add('khoảng chiều sâu giữa lớp xa nhất và gần nhất', max(dep) - min(dep), 1., .35, 0)
+    hole = 0.
+    for x, y, z in ((120, 960, 1), (1380, 960, 1), (540, 820, 1), (540, 1100, 1), (120, 820, 1), (1380, 1100, 1), (300, 700, 2.4)):
+        hole = max(hole, (_back(sc, Cam(x, y, z), k=.25)[..., 3] < 250).mean() * 100)
+    r.add('điểm ảnh hở khi máy quay tới giới hạn', hole, 0, .02, 1, '%')
+    base, full = _back(sc, Cam(620)), _back(sc, Cam(620), people=True)
+    m = abs(base[..., :3] - _back(sc, Cam(620), people=True, t=1.2)[..., :3]).max(-1) > 30
+    m[int(H * .5 * .80):] = False                                 # bỏ bóng đổ và sàn
+    r.add('nhân vật nổi khỏi nền (chênh màu trung bình)', abs(base[..., :3] - full[..., :3])[m].mean(), 80, 34, 8)
+    e0, e1 = _edge(lum(base)), _edge(lum(full))
+    r.add('nét nhân vật mạnh hơn nét nền phía sau (lần)', e1[m].mean() / max(.5, e0[m].mean()), 4., 1.5, .7)
+    y = lum(base)
+    r.add('dải sáng tối của khung nền (p95−p5)', np.percentile(y, 95) - np.percentile(y, 5), 110, 45, 10)
+    r.add('đổi hình theo thời gian khi máy đứng yên', abs(base[..., :3] - _back(sc, Cam(620), t=2.2)[..., :3]).mean(), .4, .015, 0)
+    a, b_ = _back(sc, Cam(420), k=.25), _back(sc, Cam(660), k=.25)
+    r.add('lia máy làm khung đổi rõ (thị sai)', abs(a - b_)[..., :3].mean(), 14, 3, 0)
+    c = skia.Surface(W, H)
+    B.draw(c.getCanvas(), Cam(500), 1.)
+    t0 = time.perf_counter()
+    for q in range(6):
+        B.draw(c.getCanvas(), Cam(500 + q * 9), 1 + q / 30)
+        B.draw(c.getCanvas(), Cam(500 + q * 9), 1 + q / 30, front=True)
+        c.flushAndSubmit() if hasattr(c, 'flushAndSubmit') else None
+    r.add('thời gian vẽ nền một khung 1080×1920', (time.perf_counter() - t0) / 6 * 1000, 40, 140, 500, 'ms')
+    for o in ids('BG'):
+        if o not in _NEAR:
+            q = P.place(o)
+            _NEAR[o] = _back(q, Cam(540), k=.06)[..., :3]
+    q = min((abs(_NEAR[id] - _NEAR[o]).mean(), o) for o in ids('BG') if o != id)
+    r.add(f'khác bối cảnh giống nhất ({q[1]})', q[0], 40, 14, 0)
+    L = get(id).body
+    r.yes('khai báo tiếng nền, mặt sàn, nguồn sáng', bool(L.get('amb') and L.get('floor') and L.get('light')))
+    f = P.OUT / f'{id}.mp4'
+    r.add('khung hình thật sự chuyển động trong MP4', motion_energy(f) if f.exists() else 0, 2., .5, 0)
+    return r.done()
+
+
+RUN = {'CHR': chr_, 'BG': bg, 'EXP': exp_, 'PRP': prp, 'MOT': mot}
 
 
 def machine(id):

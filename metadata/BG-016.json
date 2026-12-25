@@ -1,0 +1,35 @@
+{
+ "id": "BG-016",
+ "name": "Bến xe buýt cuối ngày",
+ "group": "backgrounds",
+ "source": "assets/backgrounds/bg_ngoaitroi.py",
+ "source_sha256": "da96b0ab750bc47366103af9515bc618cede0abbc8102997124f74bc7e40a94f",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "bối cảnh",
+  "ngoài trời",
+  "chạng vạng",
+  "gặp gỡ",
+  "giận dỗi"
+ ],
+ "use": "Gặp tình cờ, chờ nhau, giận đứng hai đầu ghế, tiễn về.",
+ "ambience": "SFX-034",
+ "floor": "SFX-002",
+ "time": "chạng vạng",
+ "place": "ngoài trời",
+ "preview": [
+  "previews/BG-016.jpg",
+  "previews/BG-016.mp4"
+ ],
+ "qa": {
+  "diem_may": 8.75,
+  "diem_xem": 8.38,
+  "diem_cuoi": 8.38,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "số lớp vẽ = 4.0",
+  "ghi_chu": "Nhà chờ, biển buýt, xe chạy ngang"
+ }
+}

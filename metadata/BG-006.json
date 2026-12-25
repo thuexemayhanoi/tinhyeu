@@ -1,0 +1,35 @@
+{
+ "id": "BG-006",
+ "name": "Phòng trọ của Đậu",
+ "group": "backgrounds",
+ "source": "assets/backgrounds/bg_trongnha.py",
+ "source_sha256": "4929800c23cd6a7b3012b324251b6dad88cd23eb1a63a53b5098c16a0894ae50",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "bối cảnh",
+  "trong nhà",
+  "đêm",
+  "yêu xa",
+  "phòng nam"
+ ],
+ "use": "Làm khuya, nhớ người yêu, chờ tin nhắn, viết thư, gọi video.",
+ "ambience": "SFX-038",
+ "floor": "SFX-001",
+ "time": "đêm",
+ "place": "trong nhà",
+ "preview": [
+  "previews/BG-006.jpg",
+  "previews/BG-006.mp4"
+ ],
+ "qa": {
+  "diem_may": 8.15,
+  "diem_xem": 8.38,
+  "diem_cuoi": 8.15,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "đổi hình theo thời gian khi máy đứng yên = 0.1155",
+  "ghi_chu": "Bàn máy tính, ghi ta, giấy nhớ; tường trống vừa đủ cho thoại"
+ }
+}

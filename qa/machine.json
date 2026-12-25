@@ -1,4 +1,1844 @@
 {
+ "BG-001": {
+  "id": "BG-001",
+  "diem_may": 7.8,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "số lớp vẽ",
+    "gia_tri": 5.0,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khoảng chiều sâu giữa lớp xa nhất và gần nhất",
+    "gia_tri": 1.3,
+    "nguong": 0.35,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "điểm ảnh hở khi máy quay tới giới hạn",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "nhân vật nổi khỏi nền (chênh màu trung bình)",
+    "gia_tri": 91.7569,
+    "nguong": 34,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nét nhân vật mạnh hơn nét nền phía sau (lần)",
+    "gia_tri": 8.0195,
+    "nguong": 1.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "dải sáng tối của khung nền (p95−p5)",
+    "gia_tri": 89.4072,
+    "nguong": 45,
+    "don_vi": "",
+    "diem": 9.21
+   },
+   {
+    "do": "đổi hình theo thời gian khi máy đứng yên",
+    "gia_tri": 0.0611,
+    "nguong": 0.015,
+    "don_vi": "",
+    "diem": 7.8
+   },
+   {
+    "do": "lia máy làm khung đổi rõ (thị sai)",
+    "gia_tri": 8.8511,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 8.83
+   },
+   {
+    "do": "thời gian vẽ nền một khung 1080×1920",
+    "gia_tri": 30.4835,
+    "nguong": 140,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "khác bối cảnh giống nhất (BG-007)",
+    "gia_tri": 35.8218,
+    "nguong": 14,
+    "don_vi": "",
+    "diem": 9.6
+   },
+   {
+    "do": "khai báo tiếng nền, mặt sàn, nguồn sáng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 6.7788,
+    "nguong": 0.5,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "a15ee3d44325f38b.03466a7518dd.0094f77e4195.36c74deb"
+ },
+ "BG-002": {
+  "id": "BG-002",
+  "diem_may": 7.88,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "số lớp vẽ",
+    "gia_tri": 5.0,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khoảng chiều sâu giữa lớp xa nhất và gần nhất",
+    "gia_tri": 1.0,
+    "nguong": 0.35,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "điểm ảnh hở khi máy quay tới giới hạn",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "nhân vật nổi khỏi nền (chênh màu trung bình)",
+    "gia_tri": 69.1293,
+    "nguong": 34,
+    "don_vi": "",
+    "diem": 9.41
+   },
+   {
+    "do": "nét nhân vật mạnh hơn nét nền phía sau (lần)",
+    "gia_tri": 4.0083,
+    "nguong": 1.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "dải sáng tối của khung nền (p95−p5)",
+    "gia_tri": 136.1538,
+    "nguong": 45,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đổi hình theo thời gian khi máy đứng yên",
+    "gia_tri": 0.0734,
+    "nguong": 0.015,
+    "don_vi": "",
+    "diem": 7.88
+   },
+   {
+    "do": "lia máy làm khung đổi rõ (thị sai)",
+    "gia_tri": 24.0774,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ nền một khung 1080×1920",
+    "gia_tri": 35.5232,
+    "nguong": 140,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "khác bối cảnh giống nhất (BG-013)",
+    "gia_tri": 43.5719,
+    "nguong": 14,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo tiếng nền, mặt sàn, nguồn sáng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 9.0562,
+    "nguong": 0.5,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "e3333f97ceb80edf.94388573afde.70feb5817c70.36c74deb"
+ },
+ "BG-003": {
+  "id": "BG-003",
+  "diem_may": 7.55,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "số lớp vẽ",
+    "gia_tri": 5.0,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khoảng chiều sâu giữa lớp xa nhất và gần nhất",
+    "gia_tri": 1.35,
+    "nguong": 0.35,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "điểm ảnh hở khi máy quay tới giới hạn",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "nhân vật nổi khỏi nền (chênh màu trung bình)",
+    "gia_tri": 83.4276,
+    "nguong": 34,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nét nhân vật mạnh hơn nét nền phía sau (lần)",
+    "gia_tri": 2.9012,
+    "nguong": 1.5,
+    "don_vi": "",
+    "diem": 8.9
+   },
+   {
+    "do": "dải sáng tối của khung nền (p95−p5)",
+    "gia_tri": 140.801,
+    "nguong": 45,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đổi hình theo thời gian khi máy đứng yên",
+    "gia_tri": 0.022,
+    "nguong": 0.015,
+    "don_vi": "",
+    "diem": 7.55
+   },
+   {
+    "do": "lia máy làm khung đổi rõ (thị sai)",
+    "gia_tri": 34.5726,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ nền một khung 1080×1920",
+    "gia_tri": 19.514,
+    "nguong": 140,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "khác bối cảnh giống nhất (BG-009)",
+    "gia_tri": 43.7,
+    "nguong": 14,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo tiếng nền, mặt sàn, nguồn sáng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 11.7373,
+    "nguong": 0.5,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "adbe87f224fc60a8.8b26fbd5de69.59c1eb467d41.36c74deb"
+ },
+ "BG-004": {
+  "id": "BG-004",
+  "diem_may": 8.79,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "số lớp vẽ",
+    "gia_tri": 6.0,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khoảng chiều sâu giữa lớp xa nhất và gần nhất",
+    "gia_tri": 1.4,
+    "nguong": 0.35,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "điểm ảnh hở khi máy quay tới giới hạn",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "nhân vật nổi khỏi nền (chênh màu trung bình)",
+    "gia_tri": 72.8971,
+    "nguong": 34,
+    "don_vi": "",
+    "diem": 9.61
+   },
+   {
+    "do": "nét nhân vật mạnh hơn nét nền phía sau (lần)",
+    "gia_tri": 2.7855,
+    "nguong": 1.5,
+    "don_vi": "",
+    "diem": 8.79
+   },
+   {
+    "do": "dải sáng tối của khung nền (p95−p5)",
+    "gia_tri": 178.2652,
+    "nguong": 45,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đổi hình theo thời gian khi máy đứng yên",
+    "gia_tri": 0.8028,
+    "nguong": 0.015,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "lia máy làm khung đổi rõ (thị sai)",
+    "gia_tri": 31.0114,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ nền một khung 1080×1920",
+    "gia_tri": 61.8321,
+    "nguong": 140,
+    "don_vi": "ms",
+    "diem": 9.45
+   },
+   {
+    "do": "khác bối cảnh giống nhất (BG-006)",
+    "gia_tri": 42.9684,
+    "nguong": 14,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo tiếng nền, mặt sàn, nguồn sáng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 10.4445,
+    "nguong": 0.5,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "71310ea3611b5ada.2d70baf313be.46648d29868a.36c74deb"
+ },
+ "BG-005": {
+  "id": "BG-005",
+  "diem_may": 8.37,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "số lớp vẽ",
+    "gia_tri": 5.0,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khoảng chiều sâu giữa lớp xa nhất và gần nhất",
+    "gia_tri": 1.08,
+    "nguong": 0.35,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "điểm ảnh hở khi máy quay tới giới hạn",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "nhân vật nổi khỏi nền (chênh màu trung bình)",
+    "gia_tri": 77.8941,
+    "nguong": 34,
+    "don_vi": "",
+    "diem": 9.89
+   },
+   {
+    "do": "nét nhân vật mạnh hơn nét nền phía sau (lần)",
+    "gia_tri": 5.8755,
+    "nguong": 1.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "dải sáng tối của khung nền (p95−p5)",
+    "gia_tri": 162.4672,
+    "nguong": 45,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đổi hình theo thời gian khi máy đứng yên",
+    "gia_tri": 0.1495,
+    "nguong": 0.015,
+    "don_vi": "",
+    "diem": 8.37
+   },
+   {
+    "do": "lia máy làm khung đổi rõ (thị sai)",
+    "gia_tri": 29.662,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ nền một khung 1080×1920",
+    "gia_tri": 23.5473,
+    "nguong": 140,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "khác bối cảnh giống nhất (BG-016)",
+    "gia_tri": 43.7253,
+    "nguong": 14,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo tiếng nền, mặt sàn, nguồn sáng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 8.7623,
+    "nguong": 0.5,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "c91abc7b28b9b216.4e23b6d20f07.532e4621e162.36c74deb"
+ },
+ "BG-006": {
+  "id": "BG-006",
+  "diem_may": 8.15,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "số lớp vẽ",
+    "gia_tri": 4.0,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 8.75
+   },
+   {
+    "do": "khoảng chiều sâu giữa lớp xa nhất và gần nhất",
+    "gia_tri": 1.08,
+    "nguong": 0.35,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "điểm ảnh hở khi máy quay tới giới hạn",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "nhân vật nổi khỏi nền (chênh màu trung bình)",
+    "gia_tri": 69.7972,
+    "nguong": 34,
+    "don_vi": "",
+    "diem": 9.45
+   },
+   {
+    "do": "nét nhân vật mạnh hơn nét nền phía sau (lần)",
+    "gia_tri": 4.2976,
+    "nguong": 1.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "dải sáng tối của khung nền (p95−p5)",
+    "gia_tri": 131.136,
+    "nguong": 45,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đổi hình theo thời gian khi máy đứng yên",
+    "gia_tri": 0.1155,
+    "nguong": 0.015,
+    "don_vi": "",
+    "diem": 8.15
+   },
+   {
+    "do": "lia máy làm khung đổi rõ (thị sai)",
+    "gia_tri": 21.7465,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ nền một khung 1080×1920",
+    "gia_tri": 32.384,
+    "nguong": 140,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "khác bối cảnh giống nhất (BG-011)",
+    "gia_tri": 35.11,
+    "nguong": 14,
+    "don_vi": "",
+    "diem": 9.53
+   },
+   {
+    "do": "khai báo tiếng nền, mặt sàn, nguồn sáng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 7.3126,
+    "nguong": 0.5,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "d65dcbf8add16a85.ddfd09b9a5b6.c7b7bd724918.36c74deb"
+ },
+ "BG-007": {
+  "id": "BG-007",
+  "diem_may": 7.82,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "số lớp vẽ",
+    "gia_tri": 4.0,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 8.75
+   },
+   {
+    "do": "khoảng chiều sâu giữa lớp xa nhất và gần nhất",
+    "gia_tri": 1.0,
+    "nguong": 0.35,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "điểm ảnh hở khi máy quay tới giới hạn",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "nhân vật nổi khỏi nền (chênh màu trung bình)",
+    "gia_tri": 90.9093,
+    "nguong": 34,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nét nhân vật mạnh hơn nét nền phía sau (lần)",
+    "gia_tri": 7.1285,
+    "nguong": 1.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "dải sáng tối của khung nền (p95−p5)",
+    "gia_tri": 70.9722,
+    "nguong": 45,
+    "don_vi": "",
+    "diem": 8.5
+   },
+   {
+    "do": "đổi hình theo thời gian khi máy đứng yên",
+    "gia_tri": 0.0639,
+    "nguong": 0.015,
+    "don_vi": "",
+    "diem": 7.82
+   },
+   {
+    "do": "lia máy làm khung đổi rõ (thị sai)",
+    "gia_tri": 16.7558,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ nền một khung 1080×1920",
+    "gia_tri": 32.0463,
+    "nguong": 140,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "khác bối cảnh giống nhất (BG-012)",
+    "gia_tri": 35.1529,
+    "nguong": 14,
+    "don_vi": "",
+    "diem": 9.53
+   },
+   {
+    "do": "khai báo tiếng nền, mặt sàn, nguồn sáng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 7.6767,
+    "nguong": 0.5,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "8b5fde71fc9ce15e.34459347ded0.82e5e7a58d13.36c74deb"
+ },
+ "BG-008": {
+  "id": "BG-008",
+  "diem_may": 8.65,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "số lớp vẽ",
+    "gia_tri": 6.0,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khoảng chiều sâu giữa lớp xa nhất và gần nhất",
+    "gia_tri": 1.15,
+    "nguong": 0.35,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "điểm ảnh hở khi máy quay tới giới hạn",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "nhân vật nổi khỏi nền (chênh màu trung bình)",
+    "gia_tri": 67.3138,
+    "nguong": 34,
+    "don_vi": "",
+    "diem": 9.31
+   },
+   {
+    "do": "nét nhân vật mạnh hơn nét nền phía sau (lần)",
+    "gia_tri": 2.6461,
+    "nguong": 1.5,
+    "don_vi": "",
+    "diem": 8.65
+   },
+   {
+    "do": "dải sáng tối của khung nền (p95−p5)",
+    "gia_tri": 139.9312,
+    "nguong": 45,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đổi hình theo thời gian khi máy đứng yên",
+    "gia_tri": 0.3536,
+    "nguong": 0.015,
+    "don_vi": "",
+    "diem": 9.7
+   },
+   {
+    "do": "lia máy làm khung đổi rõ (thị sai)",
+    "gia_tri": 19.547,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ nền một khung 1080×1920",
+    "gia_tri": 24.7475,
+    "nguong": 140,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "khác bối cảnh giống nhất (BG-016)",
+    "gia_tri": 40.3164,
+    "nguong": 14,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo tiếng nền, mặt sàn, nguồn sáng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 8.0649,
+    "nguong": 0.5,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "4ed1167de63cbc5f.49aba6b7d271.b6e82d8c13e8.36c74deb"
+ },
+ "BG-009": {
+  "id": "BG-009",
+  "diem_may": 8.75,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "số lớp vẽ",
+    "gia_tri": 4.0,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 8.75
+   },
+   {
+    "do": "khoảng chiều sâu giữa lớp xa nhất và gần nhất",
+    "gia_tri": 1.0,
+    "nguong": 0.35,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "điểm ảnh hở khi máy quay tới giới hạn",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "nhân vật nổi khỏi nền (chênh màu trung bình)",
+    "gia_tri": 80.5867,
+    "nguong": 34,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nét nhân vật mạnh hơn nét nền phía sau (lần)",
+    "gia_tri": 7.1933,
+    "nguong": 1.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "dải sáng tối của khung nền (p95−p5)",
+    "gia_tri": 87.673,
+    "nguong": 45,
+    "don_vi": "",
+    "diem": 9.14
+   },
+   {
+    "do": "đổi hình theo thời gian khi máy đứng yên",
+    "gia_tri": 1.9158,
+    "nguong": 0.015,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "lia máy làm khung đổi rõ (thị sai)",
+    "gia_tri": 9.6453,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 9.01
+   },
+   {
+    "do": "thời gian vẽ nền một khung 1080×1920",
+    "gia_tri": 27.3438,
+    "nguong": 140,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "khác bối cảnh giống nhất (BG-020)",
+    "gia_tri": 31.6627,
+    "nguong": 14,
+    "don_vi": "",
+    "diem": 9.2
+   },
+   {
+    "do": "khai báo tiếng nền, mặt sàn, nguồn sáng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 7.1795,
+    "nguong": 0.5,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "1453eeb10290ed98.0dd75768de21.81b80470b228.36c74deb"
+ },
+ "BG-010": {
+  "id": "BG-010",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "số lớp vẽ",
+    "gia_tri": 5.0,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khoảng chiều sâu giữa lớp xa nhất và gần nhất",
+    "gia_tri": 1.0,
+    "nguong": 0.35,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "điểm ảnh hở khi máy quay tới giới hạn",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "nhân vật nổi khỏi nền (chênh màu trung bình)",
+    "gia_tri": 84.0326,
+    "nguong": 34,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nét nhân vật mạnh hơn nét nền phía sau (lần)",
+    "gia_tri": 4.5312,
+    "nguong": 1.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "dải sáng tối của khung nền (p95−p5)",
+    "gia_tri": 145.607,
+    "nguong": 45,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đổi hình theo thời gian khi máy đứng yên",
+    "gia_tri": 1.0934,
+    "nguong": 0.015,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "lia máy làm khung đổi rõ (thị sai)",
+    "gia_tri": 20.1022,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ nền một khung 1080×1920",
+    "gia_tri": 39.8739,
+    "nguong": 140,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "khác bối cảnh giống nhất (BG-009)",
+    "gia_tri": 41.7544,
+    "nguong": 14,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo tiếng nền, mặt sàn, nguồn sáng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 9.5023,
+    "nguong": 0.5,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "6aa9e2e555c9a9cb.f9a38c129ad0.c0724bc4f220.36c74deb"
+ },
+ "BG-011": {
+  "id": "BG-011",
+  "diem_may": 8.52,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "số lớp vẽ",
+    "gia_tri": 4.0,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 8.75
+   },
+   {
+    "do": "khoảng chiều sâu giữa lớp xa nhất và gần nhất",
+    "gia_tri": 1.0,
+    "nguong": 0.35,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "điểm ảnh hở khi máy quay tới giới hạn",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "nhân vật nổi khỏi nền (chênh màu trung bình)",
+    "gia_tri": 70.2057,
+    "nguong": 34,
+    "don_vi": "",
+    "diem": 9.47
+   },
+   {
+    "do": "nét nhân vật mạnh hơn nét nền phía sau (lần)",
+    "gia_tri": 4.615,
+    "nguong": 1.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "dải sáng tối của khung nền (p95−p5)",
+    "gia_tri": 100.768,
+    "nguong": 45,
+    "don_vi": "",
+    "diem": 9.64
+   },
+   {
+    "do": "đổi hình theo thời gian khi máy đứng yên",
+    "gia_tri": 0.1725,
+    "nguong": 0.015,
+    "don_vi": "",
+    "diem": 8.52
+   },
+   {
+    "do": "lia máy làm khung đổi rõ (thị sai)",
+    "gia_tri": 9.9582,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 9.08
+   },
+   {
+    "do": "thời gian vẽ nền một khung 1080×1920",
+    "gia_tri": 18.1545,
+    "nguong": 140,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "khác bối cảnh giống nhất (BG-006)",
+    "gia_tri": 35.11,
+    "nguong": 14,
+    "don_vi": "",
+    "diem": 9.53
+   },
+   {
+    "do": "khai báo tiếng nền, mặt sàn, nguồn sáng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 6.1429,
+    "nguong": 0.5,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "295c61b0e4178861.46b39116208d.449cf636a5bf.36c74deb"
+ },
+ "BG-012": {
+  "id": "BG-012",
+  "diem_may": 8.75,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "số lớp vẽ",
+    "gia_tri": 4.0,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 8.75
+   },
+   {
+    "do": "khoảng chiều sâu giữa lớp xa nhất và gần nhất",
+    "gia_tri": 1.25,
+    "nguong": 0.35,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "điểm ảnh hở khi máy quay tới giới hạn",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "nhân vật nổi khỏi nền (chênh màu trung bình)",
+    "gia_tri": 108.7476,
+    "nguong": 34,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nét nhân vật mạnh hơn nét nền phía sau (lần)",
+    "gia_tri": 14.3495,
+    "nguong": 1.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "dải sáng tối của khung nền (p95−p5)",
+    "gia_tri": 130.3536,
+    "nguong": 45,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đổi hình theo thời gian khi máy đứng yên",
+    "gia_tri": 2.6526,
+    "nguong": 0.015,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "lia máy làm khung đổi rõ (thị sai)",
+    "gia_tri": 16.3425,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ nền một khung 1080×1920",
+    "gia_tri": 22.6384,
+    "nguong": 140,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "khác bối cảnh giống nhất (BG-007)",
+    "gia_tri": 35.1529,
+    "nguong": 14,
+    "don_vi": "",
+    "diem": 9.53
+   },
+   {
+    "do": "khai báo tiếng nền, mặt sàn, nguồn sáng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 8.0191,
+    "nguong": 0.5,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "9863b95d53ad753a.2ab696c03938.dc6597f12118.36c74deb"
+ },
+ "BG-013": {
+  "id": "BG-013",
+  "diem_may": 8.31,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "số lớp vẽ",
+    "gia_tri": 4.0,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 8.75
+   },
+   {
+    "do": "khoảng chiều sâu giữa lớp xa nhất và gần nhất",
+    "gia_tri": 1.0,
+    "nguong": 0.35,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "điểm ảnh hở khi máy quay tới giới hạn",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "nhân vật nổi khỏi nền (chênh màu trung bình)",
+    "gia_tri": 75.7894,
+    "nguong": 34,
+    "don_vi": "",
+    "diem": 9.77
+   },
+   {
+    "do": "nét nhân vật mạnh hơn nét nền phía sau (lần)",
+    "gia_tri": 2.4302,
+    "nguong": 1.5,
+    "don_vi": "",
+    "diem": 8.43
+   },
+   {
+    "do": "dải sáng tối của khung nền (p95−p5)",
+    "gia_tri": 99.0822,
+    "nguong": 45,
+    "don_vi": "",
+    "diem": 9.58
+   },
+   {
+    "do": "đổi hình theo thời gian khi máy đứng yên",
+    "gia_tri": 0.14,
+    "nguong": 0.015,
+    "don_vi": "",
+    "diem": 8.31
+   },
+   {
+    "do": "lia máy làm khung đổi rõ (thị sai)",
+    "gia_tri": 18.1179,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ nền một khung 1080×1920",
+    "gia_tri": 24.0674,
+    "nguong": 140,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "khác bối cảnh giống nhất (BG-020)",
+    "gia_tri": 33.1804,
+    "nguong": 14,
+    "don_vi": "",
+    "diem": 9.34
+   },
+   {
+    "do": "khai báo tiếng nền, mặt sàn, nguồn sáng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 12.5818,
+    "nguong": 0.5,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "9f78949149c4727e.0687290de85d.4cb252600b81.36c74deb"
+ },
+ "BG-014": {
+  "id": "BG-014",
+  "diem_may": 7.5,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "số lớp vẽ",
+    "gia_tri": 3.0,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 7.5
+   },
+   {
+    "do": "khoảng chiều sâu giữa lớp xa nhất và gần nhất",
+    "gia_tri": 0.48,
+    "nguong": 0.35,
+    "don_vi": "",
+    "diem": 8.0
+   },
+   {
+    "do": "điểm ảnh hở khi máy quay tới giới hạn",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "nhân vật nổi khỏi nền (chênh màu trung bình)",
+    "gia_tri": 79.344,
+    "nguong": 34,
+    "don_vi": "",
+    "diem": 9.96
+   },
+   {
+    "do": "nét nhân vật mạnh hơn nét nền phía sau (lần)",
+    "gia_tri": 10.4778,
+    "nguong": 1.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "dải sáng tối của khung nền (p95−p5)",
+    "gia_tri": 108.444,
+    "nguong": 45,
+    "don_vi": "",
+    "diem": 9.94
+   },
+   {
+    "do": "đổi hình theo thời gian khi máy đứng yên",
+    "gia_tri": 0.0176,
+    "nguong": 0.015,
+    "don_vi": "",
+    "diem": 7.52
+   },
+   {
+    "do": "lia máy làm khung đổi rõ (thị sai)",
+    "gia_tri": 27.7688,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ nền một khung 1080×1920",
+    "gia_tri": 11.6653,
+    "nguong": 140,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "khác bối cảnh giống nhất (BG-007)",
+    "gia_tri": 40.5135,
+    "nguong": 14,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo tiếng nền, mặt sàn, nguồn sáng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 9.4323,
+    "nguong": 0.5,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "50cd2c187a0ba08e.01de16d9f3fc.e4fe41fe66a5.36c74deb"
+ },
+ "BG-015": {
+  "id": "BG-015",
+  "diem_may": 8.14,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "số lớp vẽ",
+    "gia_tri": 4.0,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 8.75
+   },
+   {
+    "do": "khoảng chiều sâu giữa lớp xa nhất và gần nhất",
+    "gia_tri": 1.05,
+    "nguong": 0.35,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "điểm ảnh hở khi máy quay tới giới hạn",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "nhân vật nổi khỏi nền (chênh màu trung bình)",
+    "gia_tri": 66.2044,
+    "nguong": 34,
+    "don_vi": "",
+    "diem": 9.25
+   },
+   {
+    "do": "nét nhân vật mạnh hơn nét nền phía sau (lần)",
+    "gia_tri": 3.8508,
+    "nguong": 1.5,
+    "don_vi": "",
+    "diem": 9.85
+   },
+   {
+    "do": "dải sáng tối của khung nền (p95−p5)",
+    "gia_tri": 128.8108,
+    "nguong": 45,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đổi hình theo thời gian khi máy đứng yên",
+    "gia_tri": 0.1131,
+    "nguong": 0.015,
+    "don_vi": "",
+    "diem": 8.14
+   },
+   {
+    "do": "lia máy làm khung đổi rõ (thị sai)",
+    "gia_tri": 28.8119,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ nền một khung 1080×1920",
+    "gia_tri": 41.5137,
+    "nguong": 140,
+    "don_vi": "ms",
+    "diem": 9.96
+   },
+   {
+    "do": "khác bối cảnh giống nhất (BG-004)",
+    "gia_tri": 45.6445,
+    "nguong": 14,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo tiếng nền, mặt sàn, nguồn sáng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 10.479,
+    "nguong": 0.5,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "ce1c201adf1f4139.d74a33eb164e.b3dbc68b9531.36c74deb"
+ },
+ "BG-016": {
+  "id": "BG-016",
+  "diem_may": 8.75,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "số lớp vẽ",
+    "gia_tri": 4.0,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 8.75
+   },
+   {
+    "do": "khoảng chiều sâu giữa lớp xa nhất và gần nhất",
+    "gia_tri": 1.0,
+    "nguong": 0.35,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "điểm ảnh hở khi máy quay tới giới hạn",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "nhân vật nổi khỏi nền (chênh màu trung bình)",
+    "gia_tri": 68.0073,
+    "nguong": 34,
+    "don_vi": "",
+    "diem": 9.35
+   },
+   {
+    "do": "nét nhân vật mạnh hơn nét nền phía sau (lần)",
+    "gia_tri": 3.2396,
+    "nguong": 1.5,
+    "don_vi": "",
+    "diem": 9.24
+   },
+   {
+    "do": "dải sáng tối của khung nền (p95−p5)",
+    "gia_tri": 109.9666,
+    "nguong": 45,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đổi hình theo thời gian khi máy đứng yên",
+    "gia_tri": 1.0476,
+    "nguong": 0.015,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "lia máy làm khung đổi rõ (thị sai)",
+    "gia_tri": 18.8045,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ nền một khung 1080×1920",
+    "gia_tri": 20.0178,
+    "nguong": 140,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "khác bối cảnh giống nhất (BG-008)",
+    "gia_tri": 40.3164,
+    "nguong": 14,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo tiếng nền, mặt sàn, nguồn sáng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 7.5831,
+    "nguong": 0.5,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "2e6fbb4c9b7ecbe1.27b34a13dc8a.7fee3dc2eea9.36c74deb"
+ },
+ "BG-017": {
+  "id": "BG-017",
+  "diem_may": 9.14,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "số lớp vẽ",
+    "gia_tri": 5.0,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khoảng chiều sâu giữa lớp xa nhất và gần nhất",
+    "gia_tri": 1.03,
+    "nguong": 0.35,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "điểm ảnh hở khi máy quay tới giới hạn",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "nhân vật nổi khỏi nền (chênh màu trung bình)",
+    "gia_tri": 98.2617,
+    "nguong": 34,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nét nhân vật mạnh hơn nét nền phía sau (lần)",
+    "gia_tri": 3.1368,
+    "nguong": 1.5,
+    "don_vi": "",
+    "diem": 9.14
+   },
+   {
+    "do": "dải sáng tối của khung nền (p95−p5)",
+    "gia_tri": 102.6588,
+    "nguong": 45,
+    "don_vi": "",
+    "diem": 9.72
+   },
+   {
+    "do": "đổi hình theo thời gian khi máy đứng yên",
+    "gia_tri": 0.3974,
+    "nguong": 0.015,
+    "don_vi": "",
+    "diem": 9.98
+   },
+   {
+    "do": "lia máy làm khung đổi rõ (thị sai)",
+    "gia_tri": 29.388,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ nền một khung 1080×1920",
+    "gia_tri": 36.3707,
+    "nguong": 140,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "khác bối cảnh giống nhất (BG-007)",
+    "gia_tri": 40.8566,
+    "nguong": 14,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo tiếng nền, mặt sàn, nguồn sáng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 12.5244,
+    "nguong": 0.5,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "8656d9083a83e811.39a6d28665e8.4cf7e4a02997.36c74deb"
+ },
+ "BG-018": {
+  "id": "BG-018",
+  "diem_may": 8.1,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "số lớp vẽ",
+    "gia_tri": 5.0,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khoảng chiều sâu giữa lớp xa nhất và gần nhất",
+    "gia_tri": 1.35,
+    "nguong": 0.35,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "điểm ảnh hở khi máy quay tới giới hạn",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "nhân vật nổi khỏi nền (chênh màu trung bình)",
+    "gia_tri": 74.5529,
+    "nguong": 34,
+    "don_vi": "",
+    "diem": 9.7
+   },
+   {
+    "do": "nét nhân vật mạnh hơn nét nền phía sau (lần)",
+    "gia_tri": 8.4004,
+    "nguong": 1.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "dải sáng tối của khung nền (p95−p5)",
+    "gia_tri": 103.4548,
+    "nguong": 45,
+    "don_vi": "",
+    "diem": 9.75
+   },
+   {
+    "do": "đổi hình theo thời gian khi máy đứng yên",
+    "gia_tri": 0.1081,
+    "nguong": 0.015,
+    "don_vi": "",
+    "diem": 8.1
+   },
+   {
+    "do": "lia máy làm khung đổi rõ (thị sai)",
+    "gia_tri": 20.8699,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ nền một khung 1080×1920",
+    "gia_tri": 25.3102,
+    "nguong": 140,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "khác bối cảnh giống nhất (BG-009)",
+    "gia_tri": 38.0571,
+    "nguong": 14,
+    "don_vi": "",
+    "diem": 9.81
+   },
+   {
+    "do": "khai báo tiếng nền, mặt sàn, nguồn sáng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 7.8832,
+    "nguong": 0.5,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "ceba5797849b208e.eb275f0413cc.d95606c8c7e5.36c74deb"
+ },
+ "BG-019": {
+  "id": "BG-019",
+  "diem_may": 7.91,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "số lớp vẽ",
+    "gia_tri": 5.0,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khoảng chiều sâu giữa lớp xa nhất và gần nhất",
+    "gia_tri": 1.35,
+    "nguong": 0.35,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "điểm ảnh hở khi máy quay tới giới hạn",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "nhân vật nổi khỏi nền (chênh màu trung bình)",
+    "gia_tri": 110.2316,
+    "nguong": 34,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nét nhân vật mạnh hơn nét nền phía sau (lần)",
+    "gia_tri": 6.7501,
+    "nguong": 1.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "dải sáng tối của khung nền (p95−p5)",
+    "gia_tri": 118.5694,
+    "nguong": 45,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đổi hình theo thời gian khi máy đứng yên",
+    "gia_tri": 0.0777,
+    "nguong": 0.015,
+    "don_vi": "",
+    "diem": 7.91
+   },
+   {
+    "do": "lia máy làm khung đổi rõ (thị sai)",
+    "gia_tri": 19.2143,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ nền một khung 1080×1920",
+    "gia_tri": 29.6518,
+    "nguong": 140,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "khác bối cảnh giống nhất (BG-001)",
+    "gia_tri": 41.404,
+    "nguong": 14,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo tiếng nền, mặt sàn, nguồn sáng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 10.249,
+    "nguong": 0.5,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "0ac847da5dd256ef.3869b12e17bd.9c5312341e42.36c74deb"
+ },
+ "BG-020": {
+  "id": "BG-020",
+  "diem_may": 9.2,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "số lớp vẽ",
+    "gia_tri": 6.0,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khoảng chiều sâu giữa lớp xa nhất và gần nhất",
+    "gia_tri": 1.3,
+    "nguong": 0.35,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "điểm ảnh hở khi máy quay tới giới hạn",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "nhân vật nổi khỏi nền (chênh màu trung bình)",
+    "gia_tri": 89.9551,
+    "nguong": 34,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nét nhân vật mạnh hơn nét nền phía sau (lần)",
+    "gia_tri": 4.461,
+    "nguong": 1.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "dải sáng tối của khung nền (p95−p5)",
+    "gia_tri": 125.61,
+    "nguong": 45,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đổi hình theo thời gian khi máy đứng yên",
+    "gia_tri": 4.1853,
+    "nguong": 0.015,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "lia máy làm khung đổi rõ (thị sai)",
+    "gia_tri": 14.6342,
+    "nguong": 3,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ nền một khung 1080×1920",
+    "gia_tri": 32.6533,
+    "nguong": 140,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "khác bối cảnh giống nhất (BG-009)",
+    "gia_tri": 31.6627,
+    "nguong": 14,
+    "don_vi": "",
+    "diem": 9.2
+   },
+   {
+    "do": "khai báo tiếng nền, mặt sàn, nguồn sáng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 9.7071,
+    "nguong": 0.5,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "d0eae89e78dd6f5d.a35667bf64a2.75a9385319fc.36c74deb"
+ },
  "CHR-001": {
   "id": "CHR-001",
   "diem_may": 8.64,

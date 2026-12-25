@@ -1,0 +1,35 @@
+{
+ "id": "BG-017",
+ "name": "Tiệm hoa nhỏ",
+ "group": "backgrounds",
+ "source": "assets/backgrounds/bg_trongnha.py",
+ "source_sha256": "4929800c23cd6a7b3012b324251b6dad88cd23eb1a63a53b5098c16a0894ae50",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "bối cảnh",
+  "trong nhà",
+  "sáng",
+  "làm lành",
+  "hẹn hò"
+ ],
+ "use": "Mua hoa xin lỗi, tặng hoa, gặp cô chủ tiệm, ngày kỷ niệm.",
+ "ambience": "SFX-034",
+ "floor": "SFX-002",
+ "time": "sáng",
+ "place": "trong nhà",
+ "preview": [
+  "previews/BG-017.jpg",
+  "previews/BG-017.mp4"
+ ],
+ "qa": {
+  "diem_may": 9.14,
+  "diem_xem": 8.0,
+  "diem_cuoi": 8.0,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "nét nhân vật mạnh hơn nét nền phía sau (lần) = 3.1368",
+  "ghi_chu": "Rất nhiều hoa; bó hoa tiền cảnh che chân khi nhân vật đứng lệch phải"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "BG-008",
+ "name": "Mái hiên phố mưa",
+ "group": "backgrounds",
+ "source": "assets/backgrounds/bg_ngoaitroi.py",
+ "source_sha256": "da96b0ab750bc47366103af9515bc618cede0abbc8102997124f74bc7e40a94f",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "bối cảnh",
+  "ngoài trời",
+  "chiều mưa",
+  "mưa",
+  "buồn",
+  "làm lành"
+ ],
+ "use": "Trú mưa, che ô, chia tay hoặc làm lành dưới mưa.",
+ "ambience": "SFX-033",
+ "floor": "SFX-002",
+ "time": "chiều mưa",
+ "place": "ngoài trời",
+ "preview": [
+  "previews/BG-008.jpg",
+  "previews/BG-008.mp4"
+ ],
+ "qa": {
+  "diem_may": 8.65,
+  "diem_xem": 8.5,
+  "diem_cuoi": 8.5,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "nét nhân vật mạnh hơn nét nền phía sau (lần) = 2.6461",
+  "ghi_chu": "Mái hiên, cửa cuốn, giọt nước và vũng nước; tông xám đúng ý buồn"
+ }
+}
