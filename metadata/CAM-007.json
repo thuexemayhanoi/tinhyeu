@@ -1,0 +1,29 @@
+{
+ "id": "CAM-007",
+ "name": "Chuyển nét xa gần",
+ "group": "camera",
+ "source": "assets/camera/cam_library.py",
+ "source_sha256": "17cabb7c2f4f4cc40ce20b60c68bd1cd068b1d23f6cabf3be98cb1f452388498",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "camera",
+  "rack focus",
+  "nhớ nhung"
+ ],
+ "use": "Người mờ đi, kỷ niệm phía sau hiện rõ; hoặc ngược lại, từ phong cảnh về người.",
+ "preview": [
+  "previews/CAM-007.jpg",
+  "previews/CAM-007.mp4"
+ ],
+ "qa": {
+  "diem_may": 9.17,
+  "diem_xem": 8.25,
+  "diem_cuoi": 8.25,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "máy thật sự chuyển động (so với mức cảm nhận được) = 1.25",
+  "ghi_chu": "Nét chuyển từ người sang đồi lau"
+ }
+}

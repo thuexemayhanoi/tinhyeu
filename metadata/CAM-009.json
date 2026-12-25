@@ -1,0 +1,29 @@
+{
+ "id": "CAM-009",
+ "name": "Giật cận hài",
+ "group": "camera",
+ "source": "assets/camera/cam_library.py",
+ "source_sha256": "17cabb7c2f4f4cc40ce20b60c68bd1cd068b1d23f6cabf3be98cb1f452388498",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "camera",
+  "punch-in",
+  "hài"
+ ],
+ "use": "Phản ứng sốc, giận dỗi buồn cười; ba nấc zoom gắt vào mặt.",
+ "preview": [
+  "previews/CAM-009.jpg",
+  "previews/CAM-009.mp4"
+ ],
+ "qa": {
+  "diem_may": 7.98,
+  "diem_xem": 8.75,
+  "diem_cuoi": 7.98,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "thời gian vẽ trọn một khung 1080×1920 = 449.1301 ms",
+  "ghi_chu": "Ba nấc zoom, dừng ở mặt há miệng"
+ }
+}

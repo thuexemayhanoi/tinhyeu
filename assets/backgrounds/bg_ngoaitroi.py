@@ -7,7 +7,7 @@ DEM = Light(dx=.5, dy=-.7, rim='#ffcf8a', rim_k=.70, tint=(.94, .88, .93), lift=
 TRANG = Light(dx=.6, dy=-.7, rim='#c6d6ff', rim_k=.75, tint=(.88, .89, 1.), lift=.08, shadow='#0d1230', shadow_a=.42, halo='#93a8ff', halo_a=.14)
 
 
-@bg('BG-001', 'Công viên hoa mùa xuân', amb='SFX-035', floor='SFX-003', use='Hẹn đầu, đi dạo, tỏ tình ban ngày.', tags=('hẹn hò', 'xuân'), light=SANG, spots=dict(bench=820, tree=240))
+@bg('BG-001', 'Công viên hoa mùa xuân', loop=True, amb='SFX-035', floor='SFX-003', use='Hẹn đầu, đi dạo, tỏ tình ban ngày.', tags=('hẹn hò', 'xuân'), light=SANG, spots=dict(bench=820, tree=240))
 def _():
     def sky(g):
         band(g, Y0, 1300, (0, '#9fd3f0'), (.5, '#cfeaf3'), (1, '#fff2dd'))
@@ -93,7 +93,7 @@ def _():
     return [Layer(0., sky), Layer(.35, far), Layer(.75, mid), Layer(1., ground, lambda g, t: drift(g, t, 7, ('#ff8fb4', '#e64f8a'), 'cánh hoa', 3, 48, 24, 8)), Layer(1.35, front, soft=8, front=True)]
 
 
-@bg('BG-004', 'Phố đèn lồng đêm', amb='SFX-034', floor='SFX-002', use='Hẹn tối, đi chơi lễ, tỏ tình.', tags=('hẹn hò', 'lãng mạn'), light=DEM, vignette=.24, time='đêm')
+@bg('BG-004', 'Phố đèn lồng đêm', loop=True, amb='SFX-034', floor='SFX-002', use='Hẹn tối, đi chơi lễ, tỏ tình.', tags=('hẹn hò', 'lãng mạn'), light=DEM, vignette=.24, time='đêm')
 def _():
     def sky(g):
         band(g, Y0, 1300, (0, '#17193f'), (.55, '#3a2f63'), (1, '#8a4f6b'))
@@ -193,7 +193,7 @@ def _():
     return [Layer(0., sky), Layer(.3, far), Layer(.8, wall), Layer(1., ground), Layer(1., eave, drops), Layer(1.15, None, front, front=True)]
 
 
-@bg('BG-009', 'Bờ hồ hoàng hôn', amb='SFX-039', floor='SFX-002', use='Dạo hồ, ngồi ghế đá, tâm sự, nhớ nhau.', tags=('hẹn hò', 'nhớ nhung', 'Hà Nội'), light=CHIEU, vignette=.18, time='hoàng hôn', spots=dict(bench=540))
+@bg('BG-009', 'Bờ hồ hoàng hôn', loop=True, amb='SFX-039', floor='SFX-002', use='Dạo hồ, ngồi ghế đá, tâm sự, nhớ nhau.', tags=('hẹn hò', 'nhớ nhung', 'Hà Nội'), light=CHIEU, vignette=.18, time='hoàng hôn', spots=dict(bench=540))
 def _():
     def sky(g):
         band(g, Y0, 1060, (0, '#6a6fb0'), (.35, '#c583ae'), (.68, '#ffa37f'), (1, '#ffdc98'))
@@ -328,7 +328,7 @@ def _():
     return [Layer(0., sky), Layer(.25, far), Layer(.80, train), Layer(1., ground), Layer(1., roof, clock)]
 
 
-@bg('BG-011', 'Sân thượng đêm sao', amb='SFX-038', floor='SFX-002', use='Tâm sự khuya, yêu xa gọi điện, cầu hôn, kỷ niệm.', tags=('lãng mạn', 'yêu xa'), light=TRANG, vignette=.24, time='đêm', spots=dict(rail=540))
+@bg('BG-011', 'Sân thượng đêm sao', loop=True, amb='SFX-038', floor='SFX-002', use='Tâm sự khuya, yêu xa gọi điện, cầu hôn, kỷ niệm.', tags=('lãng mạn', 'yêu xa'), light=TRANG, vignette=.24, time='đêm', spots=dict(rail=540))
 def _():
     def sky(g):
         band(g, Y0, 1300, (0, '#0e1440'), (.5, '#2a2f74'), (.82, '#5f4d93'), (1, '#a86f9c'))
@@ -390,7 +390,7 @@ def _():
     return [Layer(0., sky, shoot), Layer(.28, city), Layer(1., ground), Layer(.95, None, lights)]
 
 
-@bg('BG-012', 'Biển bình minh', amb='SFX-037', floor='SFX-003', use='Đi biển, bắt đầu lại, hồi tưởng, cầu hôn.', tags=('hẹn hò', 'làm lành'), time='bình minh', vignette=.12,
+@bg('BG-012', 'Biển bình minh', loop=True, amb='SFX-037', floor='SFX-003', use='Đi biển, bắt đầu lại, hồi tưởng, cầu hôn.', tags=('hẹn hò', 'làm lành'), time='bình minh', vignette=.12,
     light=Light(dx=-.7, dy=-.5, rim='#ffe0a8', rim_k=.80, tint=(1., .965, .93), shadow='#8a5a62', shadow_a=.26, shadow_len=.46))
 def _():
     def sky(g):
@@ -447,7 +447,7 @@ def _():
     return [Layer(0., sky), Layer(.14, sea, shine), Layer(1., beach, foam), Layer(1.25, None, front, front=False)]
 
 
-@bg('BG-013', 'Cầu sắt chiều gió', amb='SFX-039', floor='SFX-002', use='Dạo cầu, khóa tình yêu, chia tay, nhớ nhau.', tags=('nhớ nhung', 'chia tay', 'Hà Nội'), light=CHIEU, vignette=.18, time='chiều')
+@bg('BG-013', 'Cầu sắt chiều gió', loop=True, amb='SFX-039', floor='SFX-002', use='Dạo cầu, khóa tình yêu, chia tay, nhớ nhau.', tags=('nhớ nhung', 'chia tay', 'Hà Nội'), light=CHIEU, vignette=.18, time='chiều')
 def _():
     def sky(g):
         band(g, Y0, 1250, (0, '#5f7fb8'), (.4, '#a9a3c9'), (.72, '#f7b795'), (1, '#ffe0a0'))
@@ -574,7 +574,7 @@ def _():
     return [Layer(0., sky), Layer(.25, far), Layer(.8, road, cars), Layer(1., shelter)]
 
 
-@bg('BG-018', 'Đường lá vàng mùa thu', amb='SFX-039', floor='SFX-003', use='Hồi tưởng, chia tay, gặp lại người cũ, dạo thu.', tags=('hồi tưởng', 'thu', 'Hà Nội'), vignette=.16, time='chiều thu',
+@bg('BG-018', 'Đường lá vàng mùa thu', loop=True, amb='SFX-039', floor='SFX-003', use='Hồi tưởng, chia tay, gặp lại người cũ, dạo thu.', tags=('hồi tưởng', 'thu', 'Hà Nội'), vignette=.16, time='chiều thu',
     light=Light(dx=.6, dy=-.7, rim='#ffe2a0', rim_k=.75, tint=(1., .965, .90), shadow='#6a3f3a', shadow_a=.28, shadow_len=.4))
 def _():
     A = (('#c9743a', '#e79a42', '#f7c86a'), ('#c95f3f', '#e07f4a', '#f5b070'), ('#cf9330', '#edb84a', '#ffe08a'))
@@ -625,7 +625,7 @@ def _():
     return [Layer(0., sky), Layer(.28, far), Layer(.78, mid), Layer(1., ground, lambda g, t: drift(g, t, 24, ('#e79a42', '#f2c057', '#c9643f', '#dd7f3f'), 'lá', 21, 96, 52, 13)), Layer(1.35, front, soft=9, front=True)]
 
 
-@bg('BG-020', 'Đồi cỏ lau lúc nắng tắt', amb='SFX-039', floor='SFX-003', use='Tỏ tình, thề hẹn, hồi tưởng, kết phim.', tags=('lãng mạn', 'hồi tưởng'), light=CHIEU, vignette=.18, time='hoàng hôn')
+@bg('BG-020', 'Đồi cỏ lau lúc nắng tắt', loop=True, amb='SFX-039', floor='SFX-003', use='Tỏ tình, thề hẹn, hồi tưởng, kết phim.', tags=('lãng mạn', 'hồi tưởng'), light=CHIEU, vignette=.18, time='hoàng hôn')
 def _():
     def sky(g):
         band(g, Y0, 1300, (0, '#7d6fb8'), (.38, '#e08fae'), (.70, '#ffb488'), (1, '#ffe6a8'))

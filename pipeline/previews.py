@@ -262,7 +262,46 @@ def make_bg(id):
     return [_save(out, id), clip(sc, id, crf=29, scale=.36)]
 
 
-MAKE = {'CHR': make_chr, 'BG': make_bg, 'EXP': make_exp, 'PRP': make_prp, 'MOT': make_mot}
+def shot(id, dur=None):
+    """Cảnh thử đúng công dụng của từng camera / chuyển cảnh."""
+    A, B = 'CHR-001', 'CHR-002'
+    two = lambda ma='MOT-001', mb='MOT-001', ea='EXP-002', eb='EXP-005', xa=330, xb=750: {
+        'A': Role(A, xa, 1, moves=[(0, ma)], moods=[(0, ea)], looks=[(0, 'B')]), 'B': Role(B, xb, -1, moves=[(0, mb)], moods=[(0, eb)], looks=[(0, 'A')], seed='b')}
+    n = int(id[-3:])
+    if n == 1:
+        return Scene('BG-009', dur or 4., two(), cams=[(0, id)])
+    if n == 2:
+        return Scene('BG-002', dur or 4., two('MOT-010', 'MOT-011', 'EXP-009', 'EXP-004'), cams=[(0, id)])
+    if n == 3:
+        return Scene('BG-005', dur or 3.6, {'B': Role(B, 540, 1, moods=[(0, 'EXP-012')], moves=[(0, 'MOT-001')])}, cams=[(0, id)])
+    if n == 4:
+        return Scene('BG-018', dur or 4., {'A': Role(A, 420, 1, moves=[(0, 'MOT-028')]), 'B': Role(B, 720, 1, moves=[(0, 'MOT-028')], seed='b')}, cams=[(0, id)])
+    if n == 5:
+        return Scene('BG-014', dur or 3.6, two(ea='EXP-005', eb='EXP-002', xa=250, xb=860), cams=[(0, id)])
+    if n == 6:
+        return Scene('BG-010', dur or 4.2, {'A': Role(A, 640, -1, moods=[(0, 'EXP-011')], moves=[(0, 'MOT-001'), (1.2, 'MOT-014')])}, cams=[(0, id)])
+    if n == 7:
+        return Scene('BG-020', dur or 3.4, {'A': Role(A, 420, 1, moods=[(0, 'EXP-024')], moves=[(0, 'MOT-001')])}, cams=[(0, id)])
+    if n == 8:
+        return Scene('BG-016', dur or 3., two('MOT-013', 'MOT-012', 'EXP-016', 'EXP-015', 320, 770), cams=[(0, id)])
+    if n == 9:
+        return Scene('BG-007', dur or 2.6, {'A': Role(A, 540, 1, moods=[(0, 'EXP-001'), (.5, 'EXP-008')], moves=[(0, 'MOT-001')])}, cams=[(0, id)])
+    if n == 10:
+        return Scene('BG-004', dur or 3., two(), cams=[(0, 'CAM-002'), (.8, id)])
+    if n == 11:
+        return Scene('BG-018', dur or 3., two(), cams=[(0, 'CAM-002'), (.7, id)])
+    b = Scene('BG-005', dur or 4., {'B': Role(B, 540, -1, moods=[(0, 'EXP-024')], moves=[(0, 'MOT-019')], seed='b')})
+    return Scene('BG-006', dur or 4., {'A': Role(A, 540, 1, moods=[(0, 'EXP-002')], moves=[(0, 'MOT-019')])}, cams=[(0, 'CAM-001'), (.6, id, dict(other=b))])
+
+
+def make_cam(id):
+    sc = shot(id).bake()
+    n = 6
+    sheet(sc, [int((j + .5) * sc.n / n) for j in range(n)], OUT / f'{id}.jpg', cols=n, w=280)
+    return [OUT / f'{id}.jpg', clip(sc, id, crf=28, scale=.38)]
+
+
+MAKE = {'CHR': make_chr, 'BG': make_bg, 'CAM': make_cam, 'EXP': make_exp, 'PRP': make_prp, 'MOT': make_mot}
 
 
 def make(id):

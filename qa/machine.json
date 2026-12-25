@@ -1839,6 +1839,676 @@
   ],
   "khoa": "d0eae89e78dd6f5d.a35667bf64a2.75a9385319fc.36c74deb"
  },
+ "CAM-001": {
+  "id": "CAM-001",
+  "diem_may": 7.85,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "giật máy (gia tốc lớn nhất)",
+    "gia_tri": 0.03,
+    "nguong": 6,
+    "don_vi": "px/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "máy thật sự chuyển động (so với mức cảm nhận được)",
+    "gia_tri": 0.6981,
+    "nguong": 0.55,
+    "don_vi": "",
+    "diem": 7.85
+   },
+   {
+    "do": "khung có mặt chủ thể bị cắt hoặc ra ngoài",
+    "gia_tri": 0.0,
+    "nguong": 3,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "bán kính đầu nhỏ nhất trên màn hình",
+    "gia_tri": 140.08,
+    "nguong": 95,
+    "don_vi": "px",
+    "diem": 9.0
+   },
+   {
+    "do": "hở mép bối cảnh",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ trọn một khung 1080×1920",
+    "gia_tri": 87.2927,
+    "nguong": 520,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 0.8596,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "421a99ea5ee05e71.f082c0e06c4f.81d2623dccea.6d3afba6"
+ },
+ "CAM-002": {
+  "id": "CAM-002",
+  "diem_may": 7.69,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "giật máy (gia tốc lớn nhất)",
+    "gia_tri": 0.5067,
+    "nguong": 6,
+    "don_vi": "px/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "máy thật sự chuyển động (so với mức cảm nhận được)",
+    "gia_tri": 0.6286,
+    "nguong": 0.55,
+    "don_vi": "",
+    "diem": 7.69
+   },
+   {
+    "do": "khung có mặt chủ thể bị cắt hoặc ra ngoài",
+    "gia_tri": 0.0,
+    "nguong": 3,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "bán kính đầu nhỏ nhất trên màn hình",
+    "gia_tri": 162.1009,
+    "nguong": 95,
+    "don_vi": "px",
+    "diem": 9.74
+   },
+   {
+    "do": "hở mép bối cảnh",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ trọn một khung 1080×1920",
+    "gia_tri": 112.8237,
+    "nguong": 520,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 1.623,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "2ff5decd270d5f62.425799e2f71c.2aee3cc5e7a8.6d3afba6"
+ },
+ "CAM-003": {
+  "id": "CAM-003",
+  "diem_may": 9.79,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "giật máy (gia tốc lớn nhất)",
+    "gia_tri": 0.2303,
+    "nguong": 6,
+    "don_vi": "px/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "máy thật sự chuyển động (so với mức cảm nhận được)",
+    "gia_tri": 1.9936,
+    "nguong": 0.55,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung có mặt chủ thể bị cắt hoặc ra ngoài",
+    "gia_tri": 0.0,
+    "nguong": 3,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "bán kính đầu nhỏ nhất trên màn hình",
+    "gia_tri": 251.6,
+    "nguong": 95,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "hở mép bối cảnh",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ trọn một khung 1080×1920",
+    "gia_tri": 181.0663,
+    "nguong": 520,
+    "don_vi": "ms",
+    "diem": 9.79
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 1.3099,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "f51d786b2ab04a55.985c65e8828a.ef62abecf41b.6d3afba6"
+ },
+ "CAM-004": {
+  "id": "CAM-004",
+  "diem_may": 9.79,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "giật máy (gia tốc lớn nhất)",
+    "gia_tri": 1.6125,
+    "nguong": 6,
+    "don_vi": "px/khung²",
+    "diem": 9.79
+   },
+   {
+    "do": "máy thật sự chuyển động (so với mức cảm nhận được)",
+    "gia_tri": 11.5463,
+    "nguong": 0.55,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung có mặt chủ thể bị cắt hoặc ra ngoài",
+    "gia_tri": 0.0,
+    "nguong": 3,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "bán kính đầu nhỏ nhất trên màn hình",
+    "gia_tri": 171.4025,
+    "nguong": 95,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "hở mép bối cảnh",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ trọn một khung 1080×1920",
+    "gia_tri": 78.0576,
+    "nguong": 520,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 7.6875,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "69f6296c2e1de244.5bca0e6660b8.79b5d6d925e0.6d3afba6"
+ },
+ "CAM-005": {
+  "id": "CAM-005",
+  "diem_may": 7.59,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "giật máy (gia tốc lớn nhất)",
+    "gia_tri": 5.8218,
+    "nguong": 6,
+    "don_vi": "px/khung²",
+    "diem": 7.59
+   },
+   {
+    "do": "máy thật sự chuyển động (so với mức cảm nhận được)",
+    "gia_tri": 5.1395,
+    "nguong": 0.55,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung có mặt chủ thể bị cắt hoặc ra ngoài",
+    "gia_tri": 0.0,
+    "nguong": 3,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "bán kính đầu nhỏ nhất trên màn hình",
+    "gia_tri": 258.2369,
+    "nguong": 95,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "hở mép bối cảnh",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ trọn một khung 1080×1920",
+    "gia_tri": 93.5769,
+    "nguong": 520,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 6.0287,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "1dd57db12a3b0da9.09b907feb77b.df8e522d692a.6d3afba6"
+ },
+ "CAM-006": {
+  "id": "CAM-006",
+  "diem_may": 8.87,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "giật máy (gia tốc lớn nhất)",
+    "gia_tri": 0.835,
+    "nguong": 6,
+    "don_vi": "px/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "máy thật sự chuyển động (so với mức cảm nhận được)",
+    "gia_tri": 6.1828,
+    "nguong": 0.55,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung có mặt chủ thể bị cắt hoặc ra ngoài",
+    "gia_tri": 0.0,
+    "nguong": 3,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "bán kính đầu nhỏ nhất trên màn hình",
+    "gia_tri": 136.0007,
+    "nguong": 95,
+    "don_vi": "px",
+    "diem": 8.87
+   },
+   {
+    "do": "hở mép bối cảnh",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ trọn một khung 1080×1920",
+    "gia_tri": 125.2124,
+    "nguong": 520,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 4.5838,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "71b531d45232f394.858ce5f0b760.2fe7ea7ffbab.6d3afba6"
+ },
+ "CAM-007": {
+  "id": "CAM-007",
+  "diem_may": 9.17,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "giật máy (gia tốc lớn nhất)",
+    "gia_tri": 0.2129,
+    "nguong": 6,
+    "don_vi": "px/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "máy thật sự chuyển động (so với mức cảm nhận được)",
+    "gia_tri": 1.25,
+    "nguong": 0.55,
+    "don_vi": "",
+    "diem": 9.17
+   },
+   {
+    "do": "khung có mặt chủ thể bị cắt hoặc ra ngoài",
+    "gia_tri": 0.0,
+    "nguong": 3,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "bán kính đầu nhỏ nhất trên màn hình",
+    "gia_tri": 231.2,
+    "nguong": 95,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "hở mép bối cảnh",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ trọn một khung 1080×1920",
+    "gia_tri": 261.5012,
+    "nguong": 520,
+    "don_vi": "ms",
+    "diem": 9.25
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 1.0765,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "631e975c0a275233.e94b72a6557a.895e445cb3d7.6d3afba6"
+ },
+ "CAM-008": {
+  "id": "CAM-008",
+  "diem_may": 8.83,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "giật máy (gia tốc lớn nhất)",
+    "gia_tri": 0.541,
+    "nguong": 6,
+    "don_vi": "px/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "máy thật sự chuyển động (so với mức cảm nhận được)",
+    "gia_tri": 1.6853,
+    "nguong": 0.55,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung có mặt chủ thể bị cắt hoặc ra ngoài",
+    "gia_tri": 0.0,
+    "nguong": 3,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "bán kính đầu nhỏ nhất trên màn hình",
+    "gia_tri": 161.7321,
+    "nguong": 95,
+    "don_vi": "px",
+    "diem": 9.72
+   },
+   {
+    "do": "hở mép bối cảnh",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ trọn một khung 1080×1920",
+    "gia_tri": 322.7148,
+    "nguong": 520,
+    "don_vi": "ms",
+    "diem": 8.83
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 3.2277,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "2e61ae7301472562.fdce98d2c892.c7f50f760b6e.6d3afba6"
+ },
+ "CAM-009": {
+  "id": "CAM-009",
+  "diem_may": 7.98,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "số nấc giật zoom",
+    "gia_tri": 3.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "giây đứng yên sau nấc cuối",
+    "gia_tri": 1.1667,
+    "nguong": 0.3,
+    "don_vi": "s",
+    "diem": 10.0
+   },
+   {
+    "do": "máy thật sự chuyển động (so với mức cảm nhận được)",
+    "gia_tri": 7.9746,
+    "nguong": 0.55,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung có mặt chủ thể bị cắt hoặc ra ngoài",
+    "gia_tri": 0.0,
+    "nguong": 3,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "bán kính đầu nhỏ nhất trên màn hình",
+    "gia_tri": 146.88,
+    "nguong": 95,
+    "don_vi": "px",
+    "diem": 9.23
+   },
+   {
+    "do": "hở mép bối cảnh",
+    "gia_tri": 0.0,
+    "nguong": 0.02,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ trọn một khung 1080×1920",
+    "gia_tri": 449.1301,
+    "nguong": 520,
+    "don_vi": "ms",
+    "diem": 7.98
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 4.0599,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "8d4677b4963f61f2.6e86a969a136.a4fdcb1c494d.6d3afba6"
+ },
+ "CAM-010": {
+  "id": "CAM-010",
+  "diem_may": 8.85,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khung đầu chưa bị lem (khác cảnh gốc)",
+    "gia_tri": 0.0,
+    "nguong": 9,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung cuối trả lại cảnh sạch",
+    "gia_tri": 0.0,
+    "nguong": 9,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "lúc kín nhất che được chỗ cắt (độ lệch còn lại)",
+    "gia_tri": 13.5604,
+    "nguong": 26,
+    "don_vi": "",
+    "diem": 8.85
+   },
+   {
+    "do": "không nhấp nháy (đổi hình lớn nhất giữa hai khung)",
+    "gia_tri": 20.2853,
+    "nguong": 62,
+    "don_vi": "",
+    "diem": 9.67
+   },
+   {
+    "do": "thời gian vẽ trọn một khung 1080×1920",
+    "gia_tri": 153.109,
+    "nguong": 520,
+    "don_vi": "ms",
+    "diem": 9.98
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 2.4662,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "d752852804b0dec8.531a2053db5d.1de9f9c7f560.6d3afba6"
+ },
+ "CAM-011": {
+  "id": "CAM-011",
+  "diem_may": 8.91,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khung đầu chưa bị lem (khác cảnh gốc)",
+    "gia_tri": 0.0,
+    "nguong": 9,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung cuối trả lại cảnh sạch",
+    "gia_tri": 2.8942,
+    "nguong": 9,
+    "don_vi": "",
+    "diem": 9.2
+   },
+   {
+    "do": "lúc kín nhất che được chỗ cắt (độ lệch còn lại)",
+    "gia_tri": 0.0001,
+    "nguong": 26,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "không nhấp nháy (đổi hình lớn nhất giữa hai khung)",
+    "gia_tri": 8.0426,
+    "nguong": 62,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "thời gian vẽ trọn một khung 1080×1920",
+    "gia_tri": 310.6168,
+    "nguong": 520,
+    "don_vi": "ms",
+    "diem": 8.91
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 2.1547,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "c32df5296dbab857.c93d84ad08c8.45f419be02d0.6d3afba6"
+ },
+ "CAM-012": {
+  "id": "CAM-012",
+  "diem_may": 9.83,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "hai ô là hai nơi khác nhau (chênh màu trung bình)",
+    "gia_tri": 41.3807,
+    "nguong": 10,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "mỗi ô có một người khác nhau",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "phần da mặt thấy được trong ô nhỏ hơn",
+    "gia_tri": 13.2508,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "đường chia trắng hồng rõ",
+    "gia_tri": 13.3201,
+    "nguong": 4,
+    "don_vi": "%",
+    "diem": 9.83
+   },
+   {
+    "do": "thời gian vẽ trọn một khung 1080×1920",
+    "gia_tri": 173.779,
+    "nguong": 520,
+    "don_vi": "ms",
+    "diem": 9.84
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 3.841,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "606b1659ee491a3a.d3a823a6b611.a049a746d54d.6d3afba6"
+ },
  "CHR-001": {
   "id": "CHR-001",
   "diem_may": 8.64,

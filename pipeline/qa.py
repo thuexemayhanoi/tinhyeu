@@ -309,7 +309,83 @@ def bg(id):
     return r.done()
 
 
-RUN = {'CHR': chr_, 'BG': bg, 'EXP': exp_, 'PRP': prp, 'MOT': mot}
+# ── camera, chuyển cảnh ──
+def cam(id):
+    import time
+    r = Report(id)
+    sc = P.shot(id).bake()
+    b = get(id).body
+    kind = b['kind']
+    f = P.OUT / f'{id}.mp4'
+    if kind == 'cam':
+        C = [sc.cam(i) for i in range(sc.n)]
+        v = np.array([(c.x, c.y, math.log(c.z), c.roll) for c in C])
+        px = np.stack([v[:, 0] * np.exp(v[:, 2]), v[:, 1] * np.exp(v[:, 2]), v[:, 2] * 540, np.radians(v[:, 3]) * 960], 1)     # quy về pixel ở mép khung
+        acc = abs(np.diff(px, 2, axis=0)).max(1)
+        if id == 'CAM-009':
+            snaps = np.where(abs(np.diff(v[:, 2])) > .08)[0]
+            r.add('số nấc giật zoom', len(np.split(snaps, np.where(np.diff(snaps) > 3)[0] + 1)), 3, 2, 0)
+            r.add('giây đứng yên sau nấc cuối', (sc.n - snaps[-1] - 6) / sc.fps, .8, .3, 0, 's')
+        else:
+            r.add('giật máy (gia tốc lớn nhất)', np.sort(acc)[-3:].mean(), 1.2, 6, 25, 'px/khung²')
+        travel = max(np.ptp(v[:, 0]) / 120, np.ptp(v[:, 1]) / 120, np.ptp(v[:, 2]) / .12, np.ptp(v[:, 3]) / .8, np.ptp([c.front_blur for c in C]) / .8)
+        r.add('máy thật sự chuyển động (so với mức cảm nhận được)', travel, 1.6, .55, 0)
+        out, small = 0, 9e9
+        last = list(sc.roles)[-1]
+        for i, c in enumerate(C):
+            who = list(sc.roles)
+            if id == 'CAM-005':
+                u = i / sc.n
+                who = [who[0]] if u < .3 else [last] if u > .62 else []
+            for k in who:
+                x, y = sc.frames[i].S[k].at('head')
+                X, Y = W / 2 + (x - c.x) * c.z, H / 2 + (y - c.y) * c.z
+                R = .16 * TALL * c.z
+                out += not (R * .55 < X < W - R * .55 and R * .7 < Y < H * .74)
+                small = min(small, R)
+        r.add('khung có mặt chủ thể bị cắt hoặc ra ngoài', out / sc.n * 100, 0, 3, 30, '%')
+        r.add('bán kính đầu nhỏ nhất trên màn hình', small, 170, 95, 40, 'px')
+        hole = max((_back(sc, C[i], t=i / sc.fps, k=.2)[..., 3] < 250).mean() * 100 for i in np.linspace(0, sc.n - 1, 7).astype(int))
+        r.add('hở mép bối cảnh', hole, 0, .02, 1, '%')
+    elif kind == 'trans':
+        t0 = sc.cams[1][0]
+        d = b['dur']
+        im = lambda i, on=True: render.frame(sc if on else bare, i, .2).makeImageSnapshot().toarray()[..., :3].astype(np.float32)
+        import copy
+        bare = copy.copy(sc)
+        bare.cams = sc.cams[:1]
+        a, z = int(round(t0 * sc.fps)), int(round((t0 + d) * sc.fps)) - 1
+        r.add('khung đầu chưa bị lem (khác cảnh gốc)', abs(im(a) - im(a, False)).mean(), 0, 9, 60)
+        r.add('khung cuối trả lại cảnh sạch', abs(im(z) - im(z, False)).mean(), 0, 9, 60)
+        spread = min(np.std(im(i) - im(i).mean((0, 1)), axis=(0, 1)).max() for i in range(a, z))
+        r.add('lúc kín nhất che được chỗ cắt (độ lệch còn lại)', spread, 3, 26, 60)
+        E = np.array([abs(im(i) - im(i - 1)).mean() for i in range(a, z + 1)])
+        r.add('không nhấp nháy (đổi hình lớn nhất giữa hai khung)', E.max(), 14, 62, 140)
+    else:
+        i = int(3. * sc.fps)
+        im = render.frame(sc, i, .25).makeImageSnapshot().toarray()[..., [2, 1, 0]].astype(np.float32)
+        top, bot = im[:int(H * .25 * .44)], im[int(H * .25 * .56):]
+        r.add('hai ô là hai nơi khác nhau (chênh màu trung bình)', np.linalg.norm(top.mean((0, 1)) - bot.mean((0, 1))), 40, 10, 0)
+        o = sc.cams[1][2]['other']
+        from assets.camera import kit as K
+        r.yes('mỗi ô có một người khác nhau', list(sc.roles.values())[0].chr != list(o.roles.values())[0].chr)
+        near = min(((np.abs(q - np.array([242, 224, 214])).sum(-1) < 110).mean() * 100) for q in (top, bot))
+        r.add('phần da mặt thấy được trong ô nhỏ hơn', near, 6, 1.5, 0, '%')
+        div = im[int(H * .25 * .5) - 14:int(H * .25 * .5) + 14]
+        r.add('đường chia trắng hồng rõ', (div.min(-1) > 225).mean() * 100, 14, 4, 0, '%')
+    s = skia.Surface(W, H)
+    t = time.perf_counter()
+    J = np.linspace(sc.n * .3, sc.n - 1, 5).astype(int)
+    sc.draw(s.getCanvas(), int(J[0]))
+    t = time.perf_counter()
+    for i in J:
+        sc.draw(s.getCanvas(), int(i))
+    r.add('thời gian vẽ trọn một khung 1080×1920', (time.perf_counter() - t) / len(J) * 1000, 150, 520, 1500, 'ms')
+    r.add('khung hình thật sự chuyển động trong MP4', motion_energy(f) if f.exists() else 0, .8, .10, 0)
+    return r.done()
+
+
+RUN = {'CHR': chr_, 'BG': bg, 'CAM': cam, 'EXP': exp_, 'PRP': prp, 'MOT': mot}
 
 
 def machine(id):

@@ -1,0 +1,29 @@
+{
+ "id": "CAM-008",
+ "name": "Cầm tay run nhẹ",
+ "group": "camera",
+ "source": "assets/camera/cam_library.py",
+ "source_sha256": "17cabb7c2f4f4cc40ce20b60c68bd1cd068b1d23f6cabf3be98cb1f452388498",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "camera",
+  "cầm tay",
+  "căng"
+ ],
+ "use": "Cãi nhau, chạy tới, hồi hộp; khung sống và gấp hơn.",
+ "preview": [
+  "previews/CAM-008.jpg",
+  "previews/CAM-008.mp4"
+ ],
+ "qa": {
+  "diem_may": 8.83,
+  "diem_xem": 8.12,
+  "diem_cuoi": 8.12,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "thời gian vẽ trọn một khung 1080×1920 = 322.7148 ms",
+  "ghi_chu": "Rung nhẹ, nghiêng nhẹ; khung ảnh tĩnh khó thấy hết"
+ }
+}

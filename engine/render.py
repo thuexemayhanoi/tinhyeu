@@ -76,8 +76,8 @@ def video(scene, out, *, scale=1., jobs=None, crf=19, preset='veryfast', key='',
     run = {}
     queue = list(todo)
     if queue:
-        scene.back.draw(skia.Surface(8, 8).getCanvas(), scene.cam(0), 0.)     # nạp lớp nền trước khi tách tiến trình
-        scene.back.draw(skia.Surface(8, 8).getCanvas(), scene.cam(0), 0., True)
+        for q in [scene] + [c[2]['other'] for c in scene.cams if c[2].get('other') is not None]:
+            q.back.warm()                                        # nạp lớp nền trước khi tách tiến trình
     while queue or run:
         while queue and len(run) < jobs:
             a, b, p = queue.pop(0)

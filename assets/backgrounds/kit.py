@@ -13,11 +13,11 @@ __all__ = ['math', 'skia', 'Light', 'Pen', 'clamp', 'lerp', 'lin', 'mix', 'poly'
            'grass', 'house', 'lamp', 'planks', 'pavers', 'stars', 'moon', 'window', 'hole', 'curtain', 'shelf', 'plant', 'bulbs', 'rain', 'drift', 'water', 'lantern', 'bench_far', 'flowers', 'people', 'pendant', 'fire', 'pool', 'wires', 'frame']
 
 
-def bg(id, name, *, amb, floor, use, tags=(), spots=None, ground=1500, light=None, vignette=.14, time='ngày', place='ngoài trời'):
-    """Trang trí cho hàm trả về danh sách lớp."""
+def bg(id, name, *, amb, floor, use, tags=(), spots=None, ground=1500, light=None, vignette=.14, time='ngày', place='ngoài trời', loop=False):
+    """Trang trí cho hàm trả về danh sách lớp. loop: nền không có chữ nên nối gương được để đi dạo dài."""
     def keep(f):
         asset(id, name, group='backgrounds', tags=('bối cảnh', place, time, *tags), use=use, ambience=amb, floor=floor, time=time, place=place)(
-            dict(layers=f(), light=light or Light(), ground=ground, spots=spots or {}, vignette=vignette, amb=amb, floor=floor))
+            dict(layers=f(), light=light or Light(), ground=ground, spots=spots or {}, vignette=vignette, amb=amb, floor=floor, loop=loop))
         return f
     return keep
 

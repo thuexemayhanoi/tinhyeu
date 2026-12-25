@@ -96,6 +96,9 @@ def still_image(bgid, i, layer, soft, bleed=False):
     return _STILL[key]
 
 
+BLURS = (0., .4, 1.)                                    # các mức mờ hậu cảnh vẽ sẵn; mức ở giữa được hòa từ hai mức cạnh
+
+
 class Backdrop:
     def __init__(self, bgid):
         self.id = bgid if isinstance(bgid, str) else bgid['id']
@@ -107,6 +110,17 @@ class Backdrop:
         self.spots = self.b.get('spots', {})
         self.floor = next((i for i, L in enumerate(self.layers) if L.depth == 1 and L.still), 0)
 
+    def warm(self):
+        """Vẽ sẵn mọi lớp tĩnh (bản nét và bản mờ) trước khi tách tiến trình."""
+        for i, L in enumerate(self.layers):
+            if L.still:
+                for q in BLURS[:1 if L.front else None]:
+                    self.still(i, q)
+
+    def still(self, i, q):
+        L = self.layers[i]
+        return still_image(self.id, i, L, q * 13 * (1.15 - .5 * L.depth), i < self.floor)
+
     def place(self, c, cam, depth):
         """Biến đổi máy quay cho một độ sâu: vật xa trôi chậm và phóng ít hơn."""
         z = 1 + (cam.z - 1) * lerp(.45, 1., min(depth, 1.)) * (1 if depth <= 1 else lerp(1, depth, .6))
@@ -117,24 +131,39 @@ class Backdrop:
         c.scale(z, z)
         c.translate(-(540 + (cam.x - 540) * d), -(960 + (cam.y - 960) * lerp(.30, 1., min(depth, 1.))))
 
-    def draw(self, c, cam, t, front=False, only=None):
+    def draw(self, c, cam, t, front=False):
+        smp = skia.SamplingOptions(skia.FilterMode.kLinear)
         for i, L in enumerate(self.layers):
             if L.front != front:
                 continue
             c.save()
             self.place(c, cam, L.depth)
-            if L.still:
-                k = clamp(cam.blur) if not front else 0
-                smp = skia.SamplingOptions(skia.FilterMode.kLinear)
-                if k < .98:
-                    c.drawImage(*still_image(self.id, i, L, 0, i < self.floor), smp)
-                if k > .02:
+            box = c.getLocalClipBounds()
+            for edge in self.tiles(box):
+                c.save()
+                if edge is not None:                             # ra ngoài mép: nối bằng bản soi gương nên đi dạo dài vẫn liền cảnh
+                    c.translate(2 * edge, 0)
+                    c.scale(-1, 1)
+                    c.clipRect(skia.Rect.MakeLTRB(X0, Y0 - 900, X1, Y1 + 900))
+                if L.still:
+                    k = clamp(cam.blur) if not front else 0.
+                    hi = next(n for n, q in enumerate(BLURS) if q >= k - .02)
+                    lo = max(0, hi - 1)
+                    a = 1. if hi == 0 or BLURS[hi] - k < .02 else (k - BLURS[lo]) / (BLURS[hi] - BLURS[lo])
+                    if a < 1:
+                        c.drawImage(*self.still(i, BLURS[lo]), smp)
                     p = skia.Paint()
-                    p.setAlphaf(k)
-                    c.drawImage(*still_image(self.id, i, L, 13 * (1.15 - .5 * L.depth), i < self.floor), smp, p)
-            if L.live:
-                L.live(Pen(c, t), t)
+                    p.setAlphaf(a)
+                    c.drawImage(*self.still(i, BLURS[hi]), smp, p)
+                if L.live:
+                    L.live(Pen(c, t), t)
+                c.restore()
             c.restore()
+
+    @staticmethod
+    def tiles(box):
+        """Bản gốc, cộng bản soi gương ở mép nào đang lộ trong khung."""
+        return [None] + [X0] * (box.left() < X0) + [X1] * (box.right() > X1)
 
 
 # ── nhân vật trong cảnh ─────────────────────────────────────
@@ -399,6 +428,9 @@ class Scene:
             foot[k], head[k] = {}, None
         first = True
         self.frames = []
+        for _, _, o in self.cams:                                # ô thứ hai của màn hình chia đôi cũng phải tính trước
+            if o.get('other') is not None and not o['other'].frames:
+                o['other'].bake()
         for i in range(-12, self.n):                             # chạy đà 12 khung cho lò xo ổn định
             t = max(0, i) * dt
             items, faces = {}, {}
@@ -595,9 +627,9 @@ class Scene:
             if t + 1e-6 < t0 and j:
                 break
             b = get(cid).body
-            if b.get('kind') == 'trans':
+            if b.get('kind') != 'cam':
                 continue
-            end = next((c[0] for c in self.cams[j + 1:] if get(c[1]).body.get('kind') != 'trans'), self.dur)
+            end = next((c[0] for c in self.cams[j + 1:] if get(c[1]).body.get('kind') == 'cam'), self.dur)
             c = b['fn'](self, i, t - t0, max(.01, end - t0), opt)
             ease = opt.get('blend', 0.)
             cur = cam_mix(cur, c, smooth((t - t0) / ease)) if cur and ease and t - t0 < ease else c
@@ -611,7 +643,14 @@ class Scene:
     # ── vẽ ──
     def draw(self, canvas, i, cam=None):
         t = i / self.fps
-        cam = cam or self.cam(i)
+        if cam is None:
+            for t0, cid, opt in self.cams:
+                b = get(cid).body
+                if b.get('kind') == 'split' and t0 <= t < t0 + opt.get('dur', b['dur']):
+                    b['fn'](self, canvas, i, 0., {**opt, 't0': t0})
+                    self.post(canvas, i, t, None, False)
+                    return
+            cam = self.cam(i)
         self.back.draw(canvas, cam, t)
         canvas.save()
         self.back.place(canvas, cam, 1.)
@@ -692,9 +731,9 @@ class Scene:
                 b['draw'](g, A.t, A.light, held=True, **v)
         return f
 
-    def post(self, canvas, i, t, cam):
-        b = self.back.b
-        canvas.drawImage(vignette(b.get('vignette', .22)), 0, 0)
+    def post(self, canvas, i, t, cam, shade=True):
+        if shade:
+            canvas.drawImage(vignette(self.back.b.get('vignette', .22)), 0, 0)
         for j, (t0, cid, opt) in enumerate(self.cams):
             c = get(cid).body
             if c.get('kind') == 'trans' and t0 <= t < t0 + opt.get('dur', c.get('dur', 1.)):

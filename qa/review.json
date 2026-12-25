@@ -279,6 +279,174 @@
   "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
   "ngay": "2026-12-25"
  },
+ "CAM-001": {
+  "tieu_chi": {
+   "đúng ý đồ": 8.5,
+   "bố cục": 8.5,
+   "độ mượt": 8.5,
+   "giúp kể chuyện": 8.0
+  },
+  "diem": 8.38,
+  "ghi_chu": "Máy trôi rất nhẹ, đủ để khung không chết",
+  "anh_sha": "f082c0e06c4ffc55",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAE80lEQVR4nAXBS49cRxUA4DqnTtV99u3umZ7pmbE94HFiwCBEhEEiAokFqyyyYwcSGzaIn5DfEP4EYsOWRUIUBQmJBbDCUTCJo4ltxfNy99y+73qd4vvgd1UCbNVmX4pgYZpj9DwmGbCJw1KKMIhQyehbolRh8CHTFL2RpDGCwVwBR84VicCRtYyQ01JrCEIZTUKK1GnJoAqpMCBrTSIgg5ZRO+KEIF2/kFqKvW6XaBQPngqtoDx4KjWJA/8KNML9ryhTStzlsdMoHjwHr2C2Wu9IiWN9sNMoTjalVVBWFaGWYnHrSEGmY0iUWEgHCYp53xdSZGqyMxZzGGh9ciE4JCe8SUexuH/ZQ4/f3H/u7ZS9EV9SEw5PtxtuJM6XR/J2gOx45uoJ9aka2gnSE1n3I1RL33QGj/TY7cgYJcfRWJO4yWQjaXYxdkw+6EkABaRWqRgSMpuoVVI3JiTEYYtI0rVBaJWONQlNPO4AtByoz2QmnZFCJxiDk5lEcAFLISJHnQrdsywAFc1TOK5pSbxSw8yp8XjwcyOzdS321HhHdTnr6dDYEh295lSNIt5QEg3dBq2db9AnusUtCA09bbxUAXMrLnxW6iFcyjKXcHmrZ2nRXUzJQi2ur7gsKb/Yygrl378qlinQX9pVpvH5J+laK/m3zWKegftQVStS5/9arErCVN8R79Wz6UH+6R/y/PJt+NOHOdZp/sfPZ+dLJ9+3ydM9Ov9zhdlbP90snxfjLx/Wrk3vvFv1LxP37iPa/jsbfnNyYT5PDn4tv/5fi/nxTf7oxXyh7fzuTXnah+VGqod1XF3PDlNO1FV5JqLR14g6m78D5sjZt34iwgz8r743rWB/+n0Up0oe/vZWHUV+5+evyf2Xuh8WTfIfnmtlb75s7hAkt9tX31+ORfMkOZNj3Dw5WX1BH4yJzD7rp0GcnX687iZ1Rh/oy0Sl+I/psjh5c/fPK5Z7cEHfuWH717dL8yyLn/5INi/11fQNZ5fXG1z2Y25CmlfG9WVJq+kZr05j+LIOB4c4fzaW353BJPj88T5v5vGjX8y6J5G++Bl1fV/0OwzDFLNWTduyaQCmq11+1nM39N+Cvr90fNpT21XfPu/JjvcTN9BoH2/jAMPBD14N0Y8/Ftcm9vGxNwMNWLaDm9w83Spj3X67nVnnmwUOwo5GwlZNbbSxoVvLWNnOmA1ixw521AWUcmhJueUIuyyEathpRTEIB6+VnRKg28xMFhsRWsFFrcRQY7WjEHZR93TUwvLFPYpfr219JoK7V2NVM8z6Cq69FUWrRzNJOxCh0Glu2AUswDsOMoaZh0Uzo339MHz2KEZ8ow53EYDAI2HIKJKGPFNlokmmaSWtGyHnYJ2VwGRKx1Ngf+LcEACXOMSUhQIvECETSgehClckxP3CnQJbW8S1mExkzIOZBWFH5Hs29hz9oXCjRmPwtoiiVdxnEsbM5LnkNucjza4F3AvGK58mjP1+A3oINu1S6IKTpnRuFFiXAodC9ocK+0T4PYmNHRMvu8nWMoo2qxtgOywmmw6mTUXEwU0YFDtaq+MYQK/Se8jksdQRafQ7CDBp/1qB6xfDUMWJwMnUOhI2ReuXXmuOYl+sY5AIkJSOgsOooqTALCJDYBYhRmcymKL0noJTBcwFx3kocmBATdF5F5WILrjAIYQQfPDIgY3xZD3bKYIN/wdMYvZ51CiGwAAAAABJRU5ErkJggg==",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "ngay": "2026-12-25"
+ },
+ "CAM-002": {
+  "tieu_chi": {
+   "đúng ý đồ": 8.5,
+   "bố cục": 8.5,
+   "độ mượt": 8.5,
+   "giúp kể chuyện": 8.5
+  },
+  "diem": 8.5,
+  "ghi_chu": "Đủ hai mặt, còn chỗ phía dưới cho phụ đề",
+  "anh_sha": "425799e2f71cc5fe",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAFI0lEQVR4nAXBy44cZxUA4HNO/VXVVX2r7p6e8fSM7Ul8IwmG4FhRxAIJgkBikwUSQolEFhEbXoH34AVYhAUSEoggJFgShRCwk2CPzDgz0z2Zi7u7+l7Xv845fB/+Kmr9IMm/OO3f30tnX2Tmp3l2NHS3vpsWz57XHw6yzdGp826ZJWaQRYD0WtpsArVvH/YU6f7SHwA5B8luJFRr3dhfuVSjoJ39h9B65eExKrT105RKvxh9hkg0+d8JQqOxuFog4N8iye264QWdUZz3t7R1KNqPJJ3NOlHQHT5Lb93U6N/PlPxG4D368HNjHPjTR7Oa7159+EdyHXj00efkoHzyZewgZI8PiRyoSq8ihKIidYArAHKgZBRQyHSFlRa2TGj1sZ6ZlTx9AufBgv4xG1dQTP6ulybFR4/x0s/4r1fLwliSfNpjUD+53AYWmvgqbOpnfVHpV5d7ynBnRJ5UFGQ6QwFvYebExis2ipWX1CYoYKf1Map7RVnqsBkedyfurnkyHS179ezLFtYHdPTEjw/mwdPZk9WbW5unfhC+npn/jvaKt1+5mA7P6+9cDBezazv3Lx9d7JqDaPriMnZvReNsxq1XhgYD2v7DtTB7OSt+902mjvvp+i3ZTW//dm8b7hX6m7dI7/DH4+9T+bO3i6vjJP/gwWx8Ul7/RWMxOS9/+GPWo2T5wRuz1gkf/DxK9ZRefe1KYPZwkIQlyZsc6Aw63ygl29gH7bnCyn298GHNEfW8Ln4PzSCJb3171epU8/fvLbd8pl+72fUqffDLF2G3jN9/Y0qnR6PGO72TUTm69xN7OF7F9CA9fjHbePeGcX5sb8PppIid74iZP55ux03Ln/BuL5qVf/YaKa3mo67BsvzX+roTzqu/mFrK5mwC63UbzzuL5h3axMXqhtn+Z20zGRbXP0sW+FJzMc2S6NoO/n54zT31btunry4vwlvn0B9dfav+fM/5evij5OjubLV4eOZEadzE9+qZVkFt3dhU9aKZUWE7Fr0NONxOwkzI9jPiTWRNS+okNQ+rFrheS6EmjUqLkDwJLPtaT40whY4lEICOoipAHUEAQgEURFcRFImQgMggERQCrQAgAbgJUBXgbANkAAMPMAO4C1BVEA2AgAESVgSAOQAycAagCisFKgFiAJPD2gKBU4EqgAOKCqBAAuAKKAIQAIg6AsRg5hayTm6TXF1d66qqgmLu5mi2CluyVVVRVBQ1L6eIk7DZnHWTF/WdZhouwq7ji8QOVGJ1mcs6t1FnbHYSL/jK7QRyN/6q32umO2dJq5+AnjTbBxeD6fl2Hy+j6elNY9r1bs5eN77RWfX8hr9vN27Da/k2MO3yzk4RhY3qpfqlT8I1l0rjNhxXfB+Nh+z65LsuBnXPD/xWox1EUatL1DUmCQj2K0bFRuQIKfQrtxSALXQ2CtwzVACZNKQoJJk7bg9g42GjBRg7TjMAtVYGCliSDYCygsdWeB7AhKRYcrqyVV6EK1bJar7WEDYNCCOlqmN6+5yXHvR7nNUD72awWfvs9ymbpLwmSWJI55bNssW4Hoe2msssDkzs5Jd52kqwmLiNLm+VV/Vm4N8Yf21YrKqUtazUkhlsJUJlajUrIZs6OknUi015npDDCqjsCiipK6IIYESVlF0BcES0LFiBnGUioAhrURQnXaqgmsIqCgGLkHosoqi0PndFWMdzYZHs2GdmzocqrFCNhUGcKhFGoat9ZcXsRZ/Z2OkOsjjVSU8Yq+q5YRYuj4VZ5P8/VSqyqi3L2wAAAABJRU5ErkJggg==",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "ngay": "2026-12-25"
+ },
+ "CAM-003": {
+  "tieu_chi": {
+   "đúng ý đồ": 9.0,
+   "bố cục": 8.5,
+   "độ mượt": 8.5,
+   "giúp kể chuyện": 9.0
+  },
+  "diem": 8.75,
+  "ghi_chu": "Đẩy vào khuôn mặt rưng rưng, nền mờ dần",
+  "anh_sha": "985c65e8828ae54f",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAFA0lEQVR4nAXBW29cVxUA4L3W2vtcZubM1fGMHdux49RpHaeqxC19iEC8ICFEFVW88Qv4WzwCEg9IVKIVpUIQwiU0F9HKjeM6cZwZ2+OZOXOue++1+D54QB/9796J/PH9/ec/fZQ9+ojT7//9devOOL7/m0F685vt3c/2Drf//fNUtwCpEWYbhigm/WNvaJReG4JGBxQQYoGmMsgezT3Cblzd2dY0KsqfAJHyu6NaU6bvTglIxb1UIxHeuIsQ0mSzj2hVGFpFaTK7LBSiOWTGuvBf9RDenGkDVuX+FmdNlUXqaN4EJF9F5XKs7b7AfyQ4ReYvSj05dCIYPM1+oABXjtdk9rIu/TV6/iw4ge+EaU2XfKCs1RtZB15MhsNQln86w2f9vaOjztv5jS3vjIXrrxAVJ11A1IfFvvqUf/iJfFw8NYPX6VAxMIddJGDcuQAU3uqVgDg/P6sArK3PBSTnbBcwU77XIQLxz1KtFV+8VkSofOs6whH74TWop0xhE1n8v/6ChMyfHyMBT347A0Th2QxJmI9zQsXZrxdErPS5JZQoVqRBcM0jovCbfwICmycvSANEJiPERK/WmqjRiq2GJGoIkFZJlLgQoTXItWAYtJjAR+AEkbDggCSwVxYRnRJWCJ4y9AQ2mtZECmXuEVVU1gaVS5aEqAVhmhCg8DIKWEV5pgiL7cCSwuLDtceAlh/gI9AMD8xniKr5qyePybe++8GnM4z4R2t/O1Ox+jA6XlBj445/iLht9t8bUGP0bvt2SDu029vVNAr2kg51zMYaNKkT7xtjEH8Bboy0cj9+xZrudpJTTdR3wRFj2zO/cNQqaDphxM+N1CWMv/HBqcAzLsqXCJdtVZ9j7nsSCNYq0bUBPBNsJ1RNVK8d4XQm6yuEaZndGOo6KrO1kABnzQ4iapZjRtQ+nYSo6vZVbUCHkGUGcKoWhdblFZ8ZRITHk3ZbdZ76cU9j/79yGWOU2WlpUDOPQ4Os+FsiVBtfpv0Bmv7vwxtNHD38R+uAYvvJSeO2NtViEexQWORVMEIMh6iH34PWQNN232zUUdBS78yt7tFg8bulWcP4z3+gxja+u+durd/ZurXpbzfvj3rdoGt+Rs2eDbFvPthUBmF4T6MmPW6UrBtX82C+umi0BuPue+XqTXo1umkOcrbdFVwzKr8WxggAzjS9V1kQBuk0rQONs/kVDFQUtMf9LVztKdoctrQoU2TKKY+LwDNQGYC3AM6EPGt4S5hdVCVKiKLsWa5YcP1rx6Ia+pSsAHuMvUJm3VBAaRA0kaWsImGpFyUwi3k7Fy8qiV8pr4TrkljponYGWXygcyvsxXgWzkLwLPZlwcy8wufM0l15e8GYtEbixnPAOK7elOJt6KxIcxkJS7Ucs2eZXaXO6+vhpUIX3cxgKTkYtzttLlg8auu87laxZ8YQYo9PviJw3mV1FYnvb2m75IqQN102Z5aASy/cNM1Kv27nB54vvugsB0VQORdo59d1erptXEw2sWxRGqs810GMyFelwbAt7utTUO/koCw3amdGxfKqiJPgInuxgxpQTw/TuSZK/UWm627i4WHUyCR3deljtBQ6ZuW0KJR66YRlOZ1a4ymt0oInO4Gd/XXdF5YvZ6YpldIHG2e6k9ZJiM3CilL+2+JKB5GydVGP8/cdj0/U+JeV1reSL6/vdc67l9OD6fOxQpCcESA/qacmrtnXjFEo3v0f+evSw6iwncQAAAAASUVORK5CYII=",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "ngay": "2026-12-25"
+ },
+ "CAM-004": {
+  "tieu_chi": {
+   "đúng ý đồ": 8.5,
+   "bố cục": 8.5,
+   "độ mượt": 8.5,
+   "giúp kể chuyện": 8.5
+  },
+  "diem": 8.5,
+  "ghi_chu": "Bám đều, chân không trượt so với nền; nền nối gương nên đi dài được",
+  "anh_sha": "5bca0e6660b8e1d0",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAE9klEQVR4nAXBW29cVxUA4LXXWnuf64w9nhnbsZM40BSCgkS4CCIhVAEPfeMRpS/wd5D6UgG/gn9BqqIWESUC6oTGGMeJ47E99zmXffaV7xN//OGAo569fpyir07puwq7+sX3RjI289ePU7LVG3iQgN6wlVLGECMzexlAKoxGK6mCjJElC/YkFQQWX/RzBe3G9zLpNo0sU9IbXRRJrKrQy1W36mSZi2bBREzkGJgYJRGT9EzEDJKQmaO0xIySkRhxdkHM1alksm8C4XISEGaBiBdWMnWtYMkoWLTzd4bsajaVoW4vSf/PTbA7/poofPMPZrr+yiMTSoQ3Xb6iaS0nsWpp0QXmtra08G0QUyKK6pqIOWAIkAiywO0/lUD/DAD5pfShetcPcU3zGpeAFqeujrUnu9adNK5u2dW+Q6xddqIq0/sbdh7/W8ErTF4cgwG4OLVeCDYTANZhUnGd5jivKTbcTfrvO81KdRuTekrqInBnhRMBghAQIwYrgI5DdPbsQqI6LYpC6/O35SAg/KfOhM39ZalyyeT7kk41UdZ8E/DfTxcxAff5NR831j2/Pr+gfPnlRZM4/+J5soMQXv1L3AbEkwcXf37FQL/5+u9XavKLD776woj3H7Z/ObHxZf7+s4Wqzntnf3Ie4++gXHp6+LMzf7aof/WTTbf0/vcKF22y/8nZ1mycbD+ZD6cBv5UWI2Xd0RV8PFrhweujO7P2MKHedjN/9CHP30L4wb121ixxuFo++djptDj65V0om8PffrRZD5r1k197P34//cNji3uXDz+tAIFmuNEN34hVALG6uIkqlTSXqw2JZCwsYGS0heb58y3g9v6r8dZajg6f+sR/Z6afeWmyO/MLyA7arbfHIht8H0cnFL8s8/6iNjffZuxuIlfXJzvm6VB2L8W5U9ieiDM14Ko6+iu0k8Vaf374hmu+On1kuJYvquy66ur1ZdF2fJP7cxx197fHw/Hu8qe9Dw5vqfThg71SuR/bdG9/sN5/9mA82jE/Ov5oH22orsCCX68EBu/qd31hTVtx6mKcUxYIYL5JOaDJX5cb45Zy4q3RZga+6hr5NrxD58y0NE63q2vhDToBt2+6bjic9ttO2KsikvF6c1cbU6OXzsZqt1ONwbS/N21bN8p7i+DDSIm502EwmIkubMnLKkYnsaMrYEP58lZjjGSnBeDINca6pGgOKowj02jA1PQWw45Xs+2m5mp+upssWetZo9fg+isfZlFDAjeKq3WwFXLOot2+L6zpze6FlXokW/y5uvI4Hog46EOXit4IAgHHbG92q7D927erXMBKHMyyyGloehkud28CpXi9m9rS4+XReicBqve95FhE0WUUKHICIZqk3oEQK3m1FxAPTYEYxR0nBJlgRxUq8CSChoi0LtsY70VCZNT9mG6ih1SmrQjDAH3BNi994d0O3PUhshkp2UbEmrOR9VUvDIWm2jOHiBt/UECsfKb3Y3RtTj2PG1lF7px2NYPQxpnCijm7tozg6ihTIaxwkjvUiUUiHaQlJ6stDVnwtTLMELy0gNii6hIv0G5QWghmBQzeN62AYL2O6Mj4WkkPG9soNpG3yx5WUY0zn3ifUD8Nwu2XHHSQ+1IKa1VWUvQCMTovtBARjPcqRme94BCC9xijDcEpCNGA41yaLAQbZWxFnfgm0YY7h5BujCszbYlE55Su/g+4DSgyhSbfNwAAAABJRU5ErkJggg==",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "ngay": "2026-12-25"
+ },
+ "CAM-005": {
+  "tieu_chi": {
+   "đúng ý đồ": 8.5,
+   "bố cục": 8.5,
+   "độ mượt": 8.0,
+   "giúp kể chuyện": 8.5
+  },
+  "diem": 8.38,
+  "ghi_chu": "Lia từ Đậu sang Mây, có nhịp giữ trước và sau",
+  "anh_sha": "09b907feb77b5d74",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEyklEQVR4nCXLy24kZxUH8P859dWtqy/lvtme2AP2zDgJijQM0kAUIsQ9LFggtskL8BpIvANbXgCxQIgFYYMUYAGJgqLIM44dJ25Pj9t9cXV11+X76hwWs//96PdPeuSquy+f+qjLK37kSV3/4Sf5Qt+5+uTtZ3iw+5fDZKrfUbPCDTVVVhUL2Cpvg4g9QwBIiBt4jIAFRGbH/1CcS55M/+ec/fHVf1iP/CLKSmb02YJYA6qZYSzZ0jmGuryxOLeK/VNhAjGYWZnUIyJWw8y2aZhZrSiMVbBFRCBiIwAzMQBWAy5ngj55dzMNuZ5pyA1dA2DKtwCIZgOAYAgqCiJqAJBW8IhIASLyjTIR+QARmEiSxAQMSVJEGndhCLsaEVPkHwOMHo+UmAmSxkKksl8S5CTDlKKr7g+U/HX+1i4omvLPCMQEub0DEZpZAdLPFSG1IFvAC8w/X4BMoF/pK1hYYkBWxGwLZkN0dP3bCWgn+vO/a9DB+nefgZjUFZ1UoYUMknJWjjtz1Nt5+lyluhmXU3Kb+d71FkyyzKqYKM8XXnC13og3JuGi58883yF5CQ6KsDMhxmrbrtTDklFhfrJrGx+D4WYdroKwvwjuqN3xF+GaGHf997ulYvnDt6nMfvXLsGy25fJ7D+ypW+//unumZfb9d+0XYGQ/ff3bYN2+9+5raH3rnb1+vxZ5+pv2Euj94om9g+59cH8Gw9XT8WKuNBjvTNwhjO+yAJDVfgPc3YxDC6gcLGAkGmWUEe5riXy0+XjWSLqhy3FkTViHcRPG3iqPAmU8tJ9MFPpw898p7ObYAp2BPBjKngl6e3knaVGS2rFjmPk3GgDr7MjBz87TFLPHo1OadtM3F8VsSG8dnvOLUWwCnuwt0gTzwUtO8cfhHqjVRew44rA2CBDBSBOSMe6jN71+KPyn4UCj5PANeOcRrq6nxzFFf/30cUux/tvlj2JzEnW++DnI1391v4vIjwKgudb69NGmLJdLpGe+bi/7emkivnfWAgB/0IKROgB4KvlB8SKst/yoWvh2220tfNNigxaEyOOWXmTPGFr04GcEAKgBgGqAzBnfvjgDN1Q839FSSlEAwHwPCnjzfSiQt6FmwdtqTp4jly/URwZAAQgAwDEAwBJglCBlDJDUgG58vJKvERRoG6gCuwywAi6HAvUKAJcAVOGWDlCavFo3DmqAJRGguAuh2mkpQArP+iqqzoewOvYhRmF664ECbBpor9N48ObIfF1xpV6zyUNXkGbOKLqzXagiGik2Wx3bdX0SXE9wr+99/sZt58TZqchgaETNyAgL7o1J7q/3H+ebj++3L9A+2PWmz7zxscNXEh8cGbVNJ7Qqtmm8ZpDujOPB7T8oyzsf9Vf1Nn5+45VFFX96YQ4v3PqoLrJC/OPis9Mvb3VZkwwLdb4dvTzMoyo/PB+VQ/NwMD97vciX36zuPdpsPY38ue5WfjRehWnSahnjN3E0XBlztb0tr8pyadaLrwvpcpq4bGRlEgZmmPQklF7UNXEp5sP+Yvn3dnl7M7nOzU6COOqBQRoZIYnJt0RqAtNwq5uESdqJd+KovRMwREhJnbVG0FDuKakLcuM4bJle2mm3TCfpdswmaoRAelkuFJh/vWmU9KKYi/4fHNaRn7Ig1wkAAAAASUVORK5CYII=",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "ngay": "2026-12-25"
+ },
+ "CAM-006": {
+  "tieu_chi": {
+   "đúng ý đồ": 9.0,
+   "bố cục": 8.5,
+   "độ mượt": 8.5,
+   "giúp kể chuyện": 9.0
+  },
+  "diem": 8.75,
+  "ghi_chu": "Từ cận mặt buồn lùi ra sân ga vắng, người lệch về một phía",
+  "anh_sha": "858ce5f0b760bc68",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAFFklEQVR4nAXBy26dVxUA4LXWXv/13Ozju49jNw5JIxUTVLspQR1AJW4SCIkIiQeAEYgpD9ARQuINEFMGReoAAUItFClSqZSGQEhSO4ldX1rbJ8fn7v+2916L78PfvjbDUA7/cUrLPz4afNqjr11LfzdmUN+ydQPeBhmTessujtl77fwoMrLcpwvkcHhzq+kFnt03JERcE1JSfiPlgNzs61FsKr7pnppIw9fjsCICMsjWBC4gcMrMbJANMFPA/tZ2ELuzkA//pL9YMMQIQkRACGyY0DAjIzI7UzMG5zKmfsxD+wqpuqIypCxsmJDYgCHCwDIRMjPP7aSBbN8mRfvBUYQCFRsDSgGDQcKAmZAoMGbhJ+TagcH3d3+Y3/46KY7J0eA5MhkcKTESEho2REgcL5KZHKPpEH34CdCE9MLKWPHgEo0YwnPDxhBRUAsQ3/55Z3UV6eFewmDzacGlr8tZlOcpZv0Na5AI2RgyK2vaiYm+3UCKZPR5lM7ERZdN3eV6MS37xqIdGG8IidgYY978Sovi6K9nu1EUmcO/pPU0cKNx0NYx9E4mYxISg4SIZAJaGO0df4S1xt6z3UOoh/yHj3wisWv1Gw2cQN+OLU5xDGPK9zB6nis+6vun0mykmO2GtVY0/PN+rLE0w2YogQ804Y8Pbm++/+5cen5t83/J1aD8vj5bnTPVk/79t5IwKC4WmYGzeeSR3XmrdzCenfnGzjsfP54/+6n7zf6Kmzn92T24G9jx739FDdC9ao116c7L7Xjj8MZNuLH9xH85CXdag4Hd2irhndryg+LX608huYdfJX9VV5aiWNbnaguNgBYe2M7s1mrzWv1Li8vfqWO1vvmoeXzYrbH1024jUqvnMwlo2ahDqJml/SyEjRg7vzxJXru+f/vtnLTbHU0A9Em/ugTVolf0Nat8lD4HGFU7beNg4L6bKOlqbXOooFfbrgRVGD5UKEpfvtcFmNrioF/p2E0/Adbg/psHqAr3xwmoZk8mWyDqKVuD49lyeDJfHln/uPcKQ8Xvttqqdni+DipaF4V/lSv/jab4xelsX1OYlMEeKIvVbFFBXDz14Kp/hpMrah1xRhDGCrnU4w5GF4blRdUYROLvxfrsjsgAwhBW86V0L43Tu5V5b2Umvu5rk4Bl324cLqmMp1CBoPokoG9VET1eK+FDyoZdm/0tOKsyFpGeqIrYCGHFzbxIm9HDXuey+PyKdnH6cq3lnXOZsih6UAqSXNtmE6iczMLxFzgoJ+LFiai1l7qQKy/URsPF1tIb9PfJ9/iFZj03jMV7uSGS40W7PY4GKC/xj/xq+p/hqx0h7MaIp9XFuR/OuNzmB/OQx2ExdlfuIuCnV3laHlKpw4P+OHvwTRBZQRXLPa1Ol38QAHzWbBgSE6f8aHRGz+eTUa9y5yIiB9fV55B5Ok22VaHltGLv6sLusrTzZSIRhyrO5v7klrvDiP/eohIVyXhhX4SeOWh/Fqv6JXyhYkex9We0GaHZX8ky9H6wJDbyfqFkSJa66kUOQxAv1pPbLeYDSnSkRQLSZIs6TcOCpXp8qxAZ273EF5JDAiWoULEJiDLI10VB5mpWeeqmR3POSRoifdC5Ep/4ZadeYcoGtLVqcgUJOVN22J62T1763FMx2WinUzdfTSDKW6RgMahyLI2UWrFKjnasTiOo7OWFK7VwXovJglcVo+KNU3Ho2auYHFqd6Ag7RQNRRRX8iMHY3OClQuVdHRT+D1NZBNxDMDhVAAAAAElFTkSuQmCC",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "ngay": "2026-12-25"
+ },
+ "CAM-007": {
+  "tieu_chi": {
+   "đúng ý đồ": 8.5,
+   "bố cục": 8.0,
+   "độ mượt": 8.5,
+   "giúp kể chuyện": 8.0
+  },
+  "diem": 8.25,
+  "ghi_chu": "Nét chuyển từ người sang đồi lau",
+  "anh_sha": "e94b72a6557aa86b",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAE50lEQVR4nAXByY5cVxkA4PMP554719RdPdrtIsSA7EQJmAVCSCAh9og9j8SKd2DDG4DYhAWKhCJbCgjLdk92T1XVNd3xjHwf/Gl2J2aiujt6UGftnEW1N2ivPvvon4bm9ifv5WmzktnDsNxiX5bSVC3sR7LZad6Toa60GMu+akKecrXTOI581fCrdPLQdNmpKvuqPS14aXvzVRx3TZ++CKNt3R2VceLqjiskZTqIIfZtW2MSm96sc4x0L9YeokZXwinbGa6AGPuw9UGG3mwNoRNtkBH70AiWufeVZSwCN5BGITMtZBKt1ZCGVLQuVyHpayyR4r5nBUIxKdVmKvg4OBUZTOsSrMjVYyYDlVsxlMjZXZ5ILPLoBgaqTMXtKEuKyN7sR2lM98lUJtKun45VTBWeZRxJtMO0EZyvBmEpOe0GdS0xmaqN50HKw0ZydiwHLImel155xldBMZN64ZRml6iQaBZsUTI5MpKlfPP6Dwok/bX8TWC5+suvn3umb99m48D+b7kk5Pk/mx85ZPzGfVgKvn+/uNsyfefPV5rhjbyeB76/6m+2kl/b+dIw6+OXOAG++/1GjZDrP347ZtDTV/rM4c1XPxyPHX38Hcws0/pnv7pINHW/zd/Ejp58OYwNrL7+xVWkcfPzL25JoP8lPDByPbuZkKC8fNgjgaPlMwvUna1HSKRnt0gEe9m1IyQosnMSVHpxTYIye0mCsLD3TJQUuSeCPVEAMaV2KsDRXnNkyPKTaW0qzN0hsKF9NxIi4F5/sPBIM1cJjnGP1jElhLZLEzoRfURME9d6QpmLVUSIaYgCJTRYiZQSIsEyxiyEQISfV0ER8aHxCSHR7es9IlLfzTMiSv7OhETr/w4Iaf/DbYGIz/7tJCFidB4hInUbRMT8rURChO9zRKLFnAkp+d4hIkKpEQEhJkDAuNAICKNeIAKMa0RAih0gBgxtaGsE0frKALjeVYAoAgSESAghAGSAwG9f6sXra352Zi/lYvRjVZ2fV5/P/PbjO/sypcWHt6OXItzXl/Dncv2fr5m74n/tcwDI//HkAN14968vI7YHF+++CCwn30SnnmsOoZ12nVfLUD64zDviVZc4W9hHEbSP3AN47RXO8tAEMTxMmspGx0MyK49PSJke6QdgjBfRvrLGCLzrb1XSVdX2Psnt3Fw1h+u8shfVYK7q1T0MHqG7XkfDDQ/lWWdKyWkq0SvJaZgYm3S6SVjnm7pXsk2C9cQ+JG6yiWMuC1jkMDjeD5uEyosY68KdzAFMkh315NjZ+8mqAexNfm8T8eh0DxNXofaAoRvsrBXal2vDc/lYSeMq370baol1d5EFGR77nbcJrnZbI2HXau54qYwzGjq2wZq1Aa1JfBK234Fdkq5qA1p0oHouipPti08V70/w+Fzo/RRGi57ifNBDoDQarL2TKkQ9D9Ojd9FBspxd2mKq5dSLWeiKMb0QF3k+DT9d3ITDnf/sPUf7a/IiFElHnvLpwnCID9JrdDI9rJao4+HJsiddIAw/WnBGbNbovfGbKrU+utt4MrLvH2Qwxbpfh+DxZLsDE/RoFZwHG/daWqGGtReOxlWNwcmmssIKNFdlXFvEeQ4GcL5KvCX50Eba8bbVpH23a9B44Ll9Wt5E6bw4uW1ddvlUgIHVp2e4k8nV6jTegpmLiert/wEp1LhTi4bNvgAAAABJRU5ErkJggg==",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "ngay": "2026-12-25"
+ },
+ "CAM-008": {
+  "tieu_chi": {
+   "đúng ý đồ": 8.0,
+   "bố cục": 8.0,
+   "độ mượt": 8.0,
+   "giúp kể chuyện": 8.5
+  },
+  "diem": 8.12,
+  "ghi_chu": "Rung nhẹ, nghiêng nhẹ; khung ảnh tĩnh khó thấy hết",
+  "anh_sha": "fdce98d2c8925b6c",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAE0UlEQVR4nAXBzW9jVxUA8HPOPfd92e/ZcewkM+l0ksxMgRaBRmyQWLBBbNggEOqeHX8YQuzYgFiwRIBE2820lRCVQr6mduwktt/3u/ecy++HvxEDweedEqifbQ0G5aiMUGXcKYHKpFEK6jgbgAQ4HQgEzMgTeI5bJiVrawOKlA4UJHATGTTP+coSpPOmthQWJ1/HjPZc31kD2enD0iJMcmY2cDqWOyb6iG+Zcfo8YzJ4liNb4jdcMePoJTKzgQNNmXGcUP7EODWZIYMFVMxY2MgywwFP2Vq0PHRsYRTcwAxpqDhQoo4sY6Y1WYYsbPnZPlDpbOFAyiFJIDQ4LGqKBtEEwZd1EQP0rubZIgSWcOEC0UATAAytKUBVzBtFRJqMe2AM/I1FRODeAIKyCwZBDqwh07j3BIhd2yAA9HxKE+vg8qI8CmFlR/1E8HoydB40e90T+rvxWZkE/A/71ts2Y/9onBXeefRJxPdTP2vr/XriZxgeH3OxMQ3fTs5eL+JN9eH8Vc4r80n6I3I3L7/PSTzcvjk6t8nQnyY/ZtKzw9Pb5XR/8Opk5QqeTuGPZkjv6PPPcGOa+A8l3z6+HP2J+eF3vb3d/OD5L1r7hX7405NZVS8Pfz6zw36I3x4+yN1rOKdy66jwwwcGNyftJE7b3Xeun51hE31yGv0kLsc/+y69ck8//NXZrC/p0OLw6xNZoJPfpiObP04+ldP1TXP6PTlfLaNPGS5u9he/DESD3zy98dCL2X+QXka7uQGXJ+nJyGHuFvXM46QyxUDuL9v9hZgvv3DjI4//WpYSu+ZvUusO//cOMGrx643LckfaJsfbyuBD0UAFwS1WdcK3s+SqTfBmsdaB9sv5powYCe27deJNYv7RpA/t9mob0F5V/70+w1D1fx3IR+a6JIb93//tjfeb3yN6117eY5P67p+oL3q9/bP6hdevrkKbUOcJfBpqjdz2OFTKPA2uNBAVoe2SEKfQVswJkIkoWMIUHXlmYt8+gY0AHxvS1OsS2KWub5Ay8VHMSiWZhfhEo/wCxAF/zCAB4o/Ru8im58qmmOaVfZzvMrtLwounResMFM9oh3DQLYbGUJ7POmf5PXzbwYzX9H4mvW/gfrQKy/Lh7eo+ftznl02ZhmS/BeBdoCiucdnMTeO7Ki52IltffGZ6W0bfANUhvU9977gTO4Dbtg1gsxsx7Jdoor4zl0VUybZrxoK7pjaO3w5TvT4exetj1pc5SUSaWsiy+RHRzTleLrLt84O9WPKpVwOp5gYwAS8KHp0AAGDvVQO5XiRIoKTKRtGAjGkMITbJlNXFh+OiV4gmRarecl6wOoIZjDwizzIgVA6RY8Yp6tgQHFuXMS6yVAyTVM6NSMOyMxFoXw5T52TVBdO6sOpZB1/th0KF/EocPMmuVXGVbPq+3+x9u+66m0625VC9F7fu/aaiqr/pnh6aulp39V3Xb/f9KLT2yaUTqPCuHyd906xq0zG+UF+MKB2TOxrC3GjIg879YFLAU3GJCaOJGWY9S8CaFDQSIVSgDq0LDloOoF7Aeg3Uox0YFAUwgGogAMGgoAgIIhAkBNCgEhSVB6ZYOh7AWO/ISYatD8YUfQs92Kx3xkmKnWORQCroDRnvrapiEAAQVRUhVRVVNUH/D9JV8G59KJ6PAAAAAElFTkSuQmCC",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "ngay": "2026-12-25"
+ },
+ "CAM-009": {
+  "tieu_chi": {
+   "đúng ý đồ": 9.0,
+   "bố cục": 8.5,
+   "độ mượt": 8.5,
+   "giúp kể chuyện": 9.0
+  },
+  "diem": 8.75,
+  "ghi_chu": "Ba nấc zoom, dừng ở mặt há miệng",
+  "anh_sha": "6e86a969a1361872",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAE+klEQVR4nAXBS48cVxUA4HPOfVRVV3VX90z3zLjHY8cog+w4oEgIiQihZImUXwE7Fmz5Maz4AewQa5DlSEnkBNkWHjMTPyYed7vfr6qux617Dt+Hf/tNSk25uPqdAVc85wc6r+Knv+hVS1EXXzb1Bqb2oXNLpoKUImJWShE5uhdpwhKSvkXvgl6fsMJWNybEq1aITVEvT81KXYWDj4tRHtnIulndthG4meg45nrJhIRIhG4yLSkXyT0RlaVvFGHhZSYKGOe0tJoUAhHRkWyIkDNFBI36J9B5W+YvzObXZfz25eeXp0QoAojU7yAS2SQOCUdquNFms3PTMFQzfpJt20hZDnWxLih3iIicF46wrHiRKF20shWh2qebqUG6KapJ9r857QoAakb4w0qQr3qDUpnyTT/UKprtWluDRNCLAJGi2Ao1U15/vyBe54yot7luCM38ViCKCGHBgIjFpgKMzLPa25ai8bMcQKL3jxEUuKc3KITIBIDbxfVjaYe4gMQqVX6bXxGqt+82UyX6Zf22HRGKrQQx+mm+w3Nl7OulIMxyMxlAfNPIreOwO5PyqEtBNv5GQkNVE4Jq2Zu3Lwm/yLqDE44/26bnOZ+peviV3+mPby6y8JNmBt95wJPbX7eKEzCjP9wv3x3Ngj8NbybxVe+Pty53GoXnQHDa/IN0tYbyLxeSXaefibL8+qO7nG6L8fEpY0tXZ8/HwuznX3VXymQPjvuvYncbMu1MfQarFSfZL+GxPaRia/68LcVtvvxcxSa797J0gZzJv5YX6O7y1++3UB7B5RrI2NttZUIVht8sG1f2rpcTqhIYzVxdtXm5K319BGm000tKZCVRhpIUK8xufVKbfRnLz+N4XyV03/qiSuX3H5y2psnD0NnTpuMSOODhNi/rtvtiv4fG1L/a3jBYZ0b3iFTxKps+oc78JlM4AH6kW3EhzXMJ0hJmFxIcGsh+rKlc7+eDTKL4mVqjCepy0LhTi+ufdv54htOVk9RJebSkbu+gjvGgrCbbw1IUX9tMK13hMW7vNHU8aNzwQ21vN3T56sfppehNHvJgNGL9901WmM5c2uGyJ1VCtfv0fbVNSgpanSwI+neGXdc5b6/GVoa56j2/3KiaTh49SbC6E7/594EhQOUQiv8+nbx5+gKTc+0PIoDZozUFYH94UoYWen9dFAdapHO3UULGuAjjLknSbZU+nTTpoHLH+8UD2e1PXd7RAJAYBhXJGmA01dW0oJ0bW0Ou3NZtwULKOAw0CbBSIEJ7i+J2Ex6/eIHxQ9YHxgzPfdoNkvO+Tru6BEBXKQOHvrImiHwVV4dJ9a0zYSdKKy+dFpnVptbXaVqv5+0jaB2ToPWLFEk3lXs/5n5eb8bduGn8+k2g73WBP+qWAmCiUlCQgD/wBDbXdu+XMO21sKn8qqs1AqAiBjQowjV6lHcq5zzwH4zzPnKiTIWhJkx2CMACQMLStg8rCXQkGaqW0bgnqzCEEqkGkzgBZuEmaxh+az1bE+Re0Bjas6A2ziugqhFbN4v/XI0mN68Lhg1GQsquUQmpcBUCoPZ5JLpYG6qL+NOzGO4eInNQiiCgzVdtAFITEBFbrA/JN7VrBLUgMApzsBcWbrRZirALF8DCPp6BZs/gWYC9E2BmFhGGwPQSYU6b0yJgP9z2QYtvlGcR314VIOxZhBmin8WpsD86uZ8bxuFBT/4PXOUIKGPZYn0AAAAASUVORK5CYII=",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "ngay": "2026-12-25"
+ },
+ "CAM-010": {
+  "tieu_chi": {
+   "đúng ý đồ": 9.0,
+   "bố cục": 8.5,
+   "độ mượt": 8.5,
+   "giúp kể chuyện": 8.5
+  },
+  "diem": 8.62,
+  "ghi_chu": "Trái tim khép vào giữa hai khuôn mặt",
+  "anh_sha": "531a2053db5dc0d7",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEuklEQVR4nFWUSW8cVRSF73vvVlXX0F3dbbe77XZsJyGxEhIRRWJGIBCskBgEO/gHIP4VS9ggISQQIBCKEBJCiCEkIs7gxO2py1XV1fXqTZdFGJqzuZujo+8szmXPj1ev74qxGp/5iIvXhqsAIG4OYwC4+/HG+qdODPly+lnk4zm1dpBjJ9HriUcaCABAGgKA1vZ8KxSw7Jvtb1KLo5Nea/QokPW6V/Yv+wQA9KglAAiXFabb1dahj90X/8RLD1rD7VSOTvTVU55PAABEBADAHjtUF89N1lN0j583WM1vR7FhB1NMNT500EMAyg7FUtNypRRbM4/P88Mi8mRd7SXMGVqQq6u9KFCNLHe7ouIPgDHdKic8IOANByLxj/MuBmC9yQxaNijRXqzLgzXCC8GNBOC02ekNdyUBAIC32f2lTTYadnc2gAd+q+PfESGFcXPi/3Y/hU/+jvTjPGqbaRyVfrzLecKD7W6ceNK/0I31/tHaNMmJx9Qhz+uIi712wkfROI3wzx8vw6Vrx7s/vzBeqarvYzx9L6rt3pm169lvZAdr+c6DpUuPnPRwWWb2mllK+n9kN3rPqbM/3fh9ObK/2w9foSS8br5bHu7Hv6ovN3n+5pMPlPTVu6fugNJX33CTQNP2Mz+gguqd0a1I6tNvyVux5e5caMo5W/cjrQs8G4qKJLnInniwCZpXmm+5hmzDS5v33k/Q1tmVt0VfFPNXn27T/Dh5L2g4qPEH0g+FeP7lDsrJYSvu4W17uDGy1lVm4Astpx5Kt1dP2iKE/ZYtlgO01/a9DKH+fDodeGrvJtxNW2q2I7WF7AtNTJifM08ry1uZAcQZPxJV3xXxPgTnZ1T1aO5YcMAaJxQdG9c6wWEU2192N1dgRJ9j3fOC/JYBt3miyFuONtS3DR8kG+VXwLdWL2wfj7eeopc9c4nx/isZI6LBSznZZ/GJxDw7Pt+64g2v8KXD+cbsahTIctx/zBUbcJmI6MA3RPZY9tfP8akstteRB/fmU9uI23mp8p2UBsftAgDcfYCVo0JX9fUzRZMrecSB+Xe6MzCdWQYZJznTjojIEYG1Rs7nzp83hQRu04hK5aiT5A1Zl50uHLmHotXaHZHxIze1hCY0uq+NY57HyJHNS/p7XM4CU6nRDi02DmtbE+jGuAZIWYLpv+Oqp7NJlua3D9RchMfsdWLMYjozgWk1z0UAAB4ZAIDyayfAsbQwSI4hkOCOQDnhcvG/uTJPJabhYSXatfKxjRDkNujWfVVw7gAAHDgAAL4kU5V5warsTIWPAyZqDJf0LK6qLi4mYj8sbNDpM9yLsYPTbjWLg1Ju3eRLzOCCsdkJGi+g+0dowjjD6W4bTgZistO2XqoR/pMri25h+36x4k+6ESrs7ZXBSrUU30OBi4w2X/MyiEBiPUfEWmgW6apuBEFj+GLrFqOBbtI2hqdUgwOP92TjD/puVBu3WEa0feszA7E2IrBowVAUcyEdTwxbQATLG4dtAqZsGGokAgJGzJIQDBYZCSAwGnzhcyWJx8F6XFcQtEauatxiIo+jTSYV+knPNQ4JBBABxwjcP6/24XEGtXOkJDprCTME0qaeBcJq+l8ZfRQ0oLVfNm0y9i8CSvBkgT+hTAAAAABJRU5ErkJggg==",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "ngay": "2026-12-25"
+ },
+ "CAM-011": {
+  "tieu_chi": {
+   "đúng ý đồ": 8.5,
+   "bố cục": 8.0,
+   "độ mượt": 8.5,
+   "giúp kể chuyện": 8.5
+  },
+  "diem": 8.38,
+  "ghi_chu": "Trắng kín ở đỉnh, tia sáng và ám vàng khi mở lại",
+  "anh_sha": "c93d84ad08c8cad6",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEnUlEQVR4nD2UOY9lVxVGv73POXd879Wruewuq7uxZNwIEHIARiQQQ0aARIb4D0j8DcjtgIwEkSFZgqQhITKSxdB0ucGuru4aXlW9O517hr0JbJF/0tIK1ke/+taeVX9z9u2K89jvPCEl/e176yLr5dP3K5PHT/FOSbG3wVkHQbDWmDjUAAGjGEMqYp2xKVpnDVl6umodTUNa1C4PRwsCoJ81rhC9vVo2VobeLEobtmytsQ5irbFFzAQA6tiwlclaY4ukxhrnEhtmsptrY5nNhQdAUMsMeG8ssT2frGFOZwzL/PLeKaD/EqMgFVIiuu9ZDdM/swPT+MLxMBJ10A04RiYFAOQJyCp3ieLM6YZoEmb3+kpCzNXZEMSDBABMf51zkOoTncVTOJcQkjXN2RSjK19fT+wJUCWRZsMxGbq5uuaZ2k/aVzRzSK0fp5xDmbdZCIDCj1Y0IK4yhjSbo0FG4fmDZ/FBPX3+u/9U+3XOAiKEv3we2nZ8/vsNDpvxj3+d6n3irQzpw/P6+cPLl78xUIJkmtTgD/8t//HmJvx6KJ+5ePZBw/rT9zfhbOF+9pXzeGHJAErue++E4rOq/PnRy+L54qs/jufphuVJ3XcX6bRc3sunQgSQ2gd2Gu7CY5J5vNXHMkZ5zYe5a35RDif+/ms/mcAKZilTMD96mI9ZDn95pQcF/+CHV7bd5OXygETm04UCIJDaXspiJ5Z+W5ka5aWLx2Tv/73HtwXCn45D16gQAJqvlpyGxfC3o2Oz7F+1ruxalm58y5W93rTFYQwAAWQ7v4simJuFUZ748kCbrR3mlfnY35EeTh9ZhgIi23nJVzTd6G58emPuqLr8c2H/jkvuH+Wz/qXVPRZWJbxobzEcXJ9Pl2Z60m/ai/zwgqu6Og7rZiHrPa4NAUSonV3VZa7mo92mbMp8uG/Yhmh8SnHut9VgEoRVUd5TnOoQpklC8kHGkALP2mqOfl5PqQgRAEASkANHD2VOUzGSsme/Xpi+n+PeaphSAquq9gcV+1nmR4O9St422uWZfenHo3kIJK7KQRWA3JZzajyPqtu173zZSR5s2paVdPM89wFdEKMK6WPscqduuAt5XJl+c+cX/N2lMy/0G98hSq/ePCSoqnkbKfrp+Purg91nD7753vqknr5udxNWp2/smXqnXDwoCKTEpzMvx/1GyZnH75q5MsvHa0uwvCrFwVbt8osIiTNjoUpgMZp8RSyGfTCUR8w2sVdAARB5ECUJOwNtVGyV4lYZjtJYp3QybI2AABXAtdQx1Mn4CCI8V6eJUbbhrd0szvETkwFlBmeZ292cFi6eGI0rntfEPql3oZhAvRMCQQHVMjLzfYnMamYDFctdEQYhHcopCwgAAG81G8oTuiHINum15GRnpLIJPiVfGJ+/sOkRRqvSmrKut/Yg71cy2Tfq0LrZnbhViaQkBGhhzE4tdg3rgNIkq0Lss9OkKsrxS7SiIOIE6UyVJPuxKROUoxaURAZbZRUoAcCgBWUxyCbPUJs0pWyRYs45FwkZXy5VlCQ71TyzqEYLk8gSkoWhlLTI/z9SCaqiICUyGUaEzP8AZc37bMAQQIYAAAAASUVORK5CYII=",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "ngay": "2026-12-25"
+ },
+ "CAM-012": {
+  "tieu_chi": {
+   "đúng ý đồ": 9.0,
+   "bố cục": 9.0,
+   "độ mượt": 8.5,
+   "giúp kể chuyện": 9.0
+  },
+  "diem": 8.88,
+  "ghi_chu": "Hai phòng hai màu, tim nối giữa đường chia",
+  "anh_sha": "d3a823a6b61110b2",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAFQ0lEQVR4nAXBWW9cZxkA4Pd9v+/sZ84snrHH4xknju2shQRaSilLIoVAFUAtN6hI3KD+ld5zxxVXSHARkVKpFwiJSKliBRBJWkra1K2XjO3EY5/Z58xZv4XnwZ/HDJXsBKvmw1lxFvLKuK3686TuC/9FnC62xCQdLEWbc+4LDaS0kSujk0wn3Y064WBybJRBxEezOodkvCPL3KATxRiR5XFu/HQTpgxowe1mlsvOwjO+yMqL01MGtBQQIRISEiFOtM+Y12lyxvgGlJCo5oHDGONnS0CcEAiTr/e+xFEaE81ehhGReKymktF+X8yIUBxGCQcijTTbq6TfIG4SkWjFRAwx0EQGMlMxBiIwOfcxFwRETDSlzSxX3gGicuX5Die2ZD8UkkzPuJvxlTfh6T4gEbapmAEvqnNOpIQ9JzJzA9BIeOHOieRgmL93Y5URm2uYMLi1znlBzu1FgxVw+fXAEEzfvESMUw76RTNBhOH+sS6qN7tfkFbfWhNDAcX15u6LtAhuhY8En39oLJ+PXIEVeKzM5LJ7IVwx4NLS6MWKwTc9e2rNLnquYESKqbbV02CUgGW0PN2tmTFr7ozWMG7Yu3kzp1a0qxkHovLs0ZzDjdrf4Nt2AOWV7N3UXoirxm8gay3m3zQqqnJ1jyCDaCumiL9xvWqeu5ziyY690jpNdo+CDmbD7Wj9aqInT0ySxOwhd9BujDJ8/IEoDpT99weefagmH4kT7KvP7oB8zh2OmfOLD6zlX1OWt3qo7s+GRBD/6ZWEM/w8LPlOoR5EvdQgMM6/5lqVM07kDUwEPBoGKWJ2MjcLkP0oFQS6K8o5X7npTMt68uhCOBi1Ur1UmmAC2BEyz9BY7UPsQrlySCkdfXwYT/0Atv+xVZiI0LJ0Cc3iEuoAXHlGmxZ4i2XlcJ1/mtHq8pNiPvcEUlq7AXQgrOpbON2eXW51cI+mlTd1wQHtLoIGt9QX0ZXv9nGvG1xXp8FdefGtRM639BsbQ6O7yziBcvNQIJu7E+Pfx8e/BBQfdVVH4+G93vpPAB++PL7tgSREnZr2HDJKwYkKNVYgx8LIAWaZdHKAUaEyBZoQQUcHfUSZQ9XQ/s9iRNDXmoAI+jYigvbfjRAJoJ1AJgAVwfME2ss+AWA8ZwQIITIEaAQlAry7VX7q8SB0MJN2mvbrnsMG47xcsfRwSKU6xOnAq3qCO+AgKQHLg6mhbAPskUu+4nK6yEtFbZB4jqkrPZf4aMPtNCkemaYChUiGKQ1AYUoCDYWtEUArR3Du3j+z28MSDlJE3fC3Jzx2NosvM43+ShiSoIazP7SFwe9Yn3PL8nXnZezq728+C/6g6ZYzPPhzuv7jqPThPxvfufQy+F3i4a/cHBxndYkd8dYsTH5U/cvxAuPvlN53F1Tn9dM/tnzjh+7H/6sRIV9V6cGDcPjf+49Ot3txCTD/rGdppsKdjAFk211hIRA6fF7V6UzN5sFrC6+YdeBAr15JGQP7By2JDNaCBnDknGaW6yc+fK/x9TPKO2rCEfZPKGlp/cW5UwdBzIrQBJJGx9Vp48q/fr/76VQkodw0QMlReo607rHkAsB4CG0HuQxNBtPRVvj2EMGDr1Y/2UxSde/a+OoIB/fmaXM6erb2VT0nJeIoBQT8bYXQbJ99qls1a6P0n/KKW3s1PCy1a9caT8bn26SV1lIHtYW/fkKUDAlYXp0OsYlFfTQwWgWxXgDl2OIKkBT3hX46bpigdKlsL2pl4ybVtS5HF6sjpQPbq5FSSipTAni2RK2UPsMtJaW1biolRaNqKilhzTL/Dwj4outkTaGwAAAAAElFTkSuQmCC",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "ngay": "2026-12-25"
+ },
  "CHR-001": {
   "tieu_chi": {
    "nhận diện": 9.0,
