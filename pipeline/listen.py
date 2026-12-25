@@ -13,16 +13,31 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+# ngưỡng chọn trước khi đo: hạng ≤ 5 trong các bản khác cảm xúc, chất lượng ≥ 6,5, dễ nghe ≥ 6
 MODEL = 'laion/clap-htsat-unfused'
 # tiếng cùng một loại vật chỉ khác bề mặt hay cách dùng: chọn nhầm trong họ không tính là sai loại
 HO = [('SFX-001', 'SFX-002', 'SFX-003', 'SFX-004', 'SFX-021'), ('SFX-005', 'SFX-006'), ('SFX-013', 'SFX-014', 'SFX-015'), ('SFX-009', 'SFX-011'),
       ('SFX-017', 'SFX-019'), ('SFX-023', 'SFX-025'), ('SFX-036', 'SFX-040')]
 
 
-def pcm(path):
+def pcm(path, fill=True):
     r = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(path), '-f', 'f32le', '-ac', '1', '-ar', '48000', '-'], capture_output=True, check=True)
     x = np.frombuffer(r.stdout, np.float32)
-    return np.tile(x, max(1, -(-480000 // len(x))))[:480000] if len(x) < 480000 else x
+    return np.tile(x, max(1, -(-480000 // len(x))))[:480000] if fill and len(x) < 480000 else x
+
+
+def judge(mine, res):
+    """Audiobox-Aesthetics (Meta, trọng số CC BY 4.0) chấm chất lượng thu (PQ) và độ dễ nghe (CE), thang 1–10."""
+    if not mine:
+        return
+    import torch
+    from audiobox_aesthetics.infer import initialize_predictor
+    model = initialize_predictor()
+    for a in range(0, len(mine), 4):
+        batch = [dict(path=torch.from_numpy(pcm(ROOT / f'previews/{i}.ogg', False)[None].copy()), sample_rate=48000) for i in mine[a:a + 4]]
+        for i, r in zip(mine[a:a + 4], model.forward(batch)):
+            res[i].update(chat_luong=round(r['PQ'], 2), de_nghe=round(r['CE'], 2))
+            print(i, 'chất lượng', res[i]['chat_luong'], 'dễ nghe', res[i]['de_nghe'])
 
 
 def main(want):
@@ -60,12 +75,13 @@ def main(want):
         for i in mine:
             s = S[every.index(i)] - hub
             me = L.index(meta[i]['hear'])
-            kin = next((g for g in HO if i in g), ())
+            kin = next((g for g in HO if i in g), ()) if kind == 'SFX' else [j for j in meta if meta[j].get('mood') == meta[i]['mood']]
             rival = [j for j, t in enumerate(L) if j != me and not set(labels[t]) & set(kin)]
             order = np.argsort(-s)
             res[i] = dict(ogg=hashlib.sha256((ROOT / f'previews/{i}.ogg').read_bytes()).hexdigest()[:16], hang=int((s[rival] > s[me]).sum()) + 1, tren=len(rival) + 1,
                           khop=round(float(s[me] + hub[me]), 3), nghe_ra=[f'{L[j]} ({s[j] + hub[j]:.2f})' for j in order[:3]], mo_hinh=MODEL)
             print(i, 'hạng', res[i]['hang'], '/', len(rival) + 1, res[i]['khop'], '|', meta[i]['name'], '→', ' · '.join(res[i]['nghe_ra']))
+    judge([i for i in res if i.startswith(('MUS', 'VOX')) and (i[:3] in want or i in want)], res)
     out.write_text(json.dumps({k: res[k] for k in sorted(res)}, ensure_ascii=False, indent=1) + '\n', 'utf-8')
 
 

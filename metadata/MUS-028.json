@@ -1,0 +1,28 @@
+{
+ "id": "MUS-028",
+ "name": "Cốc Cacao Nóng",
+ "group": "làm lành",
+ "source": "assets/music/mus_lamlanh.py",
+ "source_sha256": "7b1fd685a38072195f963c213d6e5d76002d2d05a9c13a4c9a52db08f4da9005",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
+ "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
+ "tags": [
+  "làm lành",
+  "lofi",
+  "ấm"
+ ],
+ "use": "Pha đồ uống làm hòa, ngồi cạnh nhau trong bếp",
+ "hear": "warm cozy lofi beat with nylon guitar and soft electric piano, soothing",
+ "mood": "làm lành",
+ "key": "Rê giáng trưởng",
+ "bpm": 80,
+ "meter": 4,
+ "stems": [
+  "hát: guitar",
+  "đệm: epiano",
+  "trầm: fbass",
+  "trống: kit_phong",
+  "nền: warm",
+  "bụi: bui"
+ ]
+}

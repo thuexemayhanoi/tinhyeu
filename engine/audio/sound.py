@@ -1,10 +1,10 @@
-"""Lấy âm thanh theo ID: hiệu ứng rời, âm nền lặp liền mạch. Kết quả dựng xong được giữ trong out/cache theo khóa phiên bản."""
+"""Lấy âm thanh theo ID: hiệu ứng rời, âm nền lặp liền mạch, nhạc nền vừa khít thời lượng. Kết quả dựng xong được giữ trong out/cache theo khóa phiên bản."""
 import os
 
 import numpy as np
 
 from engine.registry import ROOT, fingerprint, get
-from . import dsp
+from . import dsp, music as score
 
 SR = dsp.SR
 CACHE = ROOT / 'out/cache/audio'
@@ -45,3 +45,13 @@ def bed(id, dur, seed=0, start=0.):
     n, a = int(round(dur * SR)), int(start * SR) % len(x)
     k = -(-(n + a) // len(x))
     return np.tile(x, (k, 1))[a:a + n]
+
+
+def music(id, dur=None, seed=0):
+    """Bản nhạc dài đúng `dur` giây, câu kết rơi vào cuối; bỏ trống `dur` là chơi trọn bài. −18 LUFS."""
+    return cached(id, f"m{seed}-{'tron' if dur is None else f'{dur:.3f}'}", lambda: score.perform(get(id).body(), dur, seed)[0])
+
+
+def stems(id, dur=None, seed=0):
+    """{bè: âm thanh}; cộng lại đúng bằng `music(id, dur, seed)`."""
+    return score.perform(get(id).body(), dur, seed)[1]

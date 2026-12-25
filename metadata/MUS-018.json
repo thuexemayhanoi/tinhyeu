@@ -1,0 +1,26 @@
+{
+ "id": "MUS-018",
+ "name": "Tin Chưa Đọc",
+ "group": "buồn",
+ "source": "assets/music/mus_buon.py",
+ "source_sha256": "f0444a55262682a550496fa9721b90f17f083ea90ed215bd87e3337de7c299bb",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
+ "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
+ "tags": [
+  "buồn",
+  "violin",
+  "dây"
+ ],
+ "use": "Chờ mãi không trả lời, nước mắt rơi",
+ "hear": "emotional sad violin with strings and harp, heartbreaking",
+ "mood": "buồn",
+ "key": "Fa thăng thứ",
+ "bpm": 64,
+ "meter": 4,
+ "stems": [
+  "hát: violin",
+  "đệm: harp",
+  "nền: strings",
+  "trầm: cello"
+ ]
+}

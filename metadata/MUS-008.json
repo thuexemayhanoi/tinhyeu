@@ -1,0 +1,27 @@
+{
+ "id": "MUS-008",
+ "name": "Tin Nhắn Lúc Nửa Đêm",
+ "group": "nhớ nhung",
+ "source": "assets/music/mus_nhonhung.py",
+ "source_sha256": "9d66d023f089958a0f319e5f61f051b1a9dfbbb263f02e566080a1ac29893dae",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
+ "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
+ "tags": [
+  "nhớ nhung",
+  "lofi",
+  "đêm"
+ ],
+ "use": "Nằm nhắn tin, chờ hồi âm, đèn phòng tối",
+ "hear": "sad lofi hip hop beat, late night, mellow electric piano",
+ "mood": "nhớ nhung",
+ "key": "La thứ",
+ "bpm": 70,
+ "meter": 4,
+ "stems": [
+  "hát: vibes",
+  "đệm: epiano",
+  "trầm: fbass",
+  "trống: kit_phong",
+  "bụi: bui"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "MUS-027",
+ "name": "Nắm Tay Về Nhà",
+ "group": "làm lành",
+ "source": "assets/music/mus_lamlanh.py",
+ "source_sha256": "7b1fd685a38072195f963c213d6e5d76002d2d05a9c13a4c9a52db08f4da9005",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
+ "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
+ "tags": [
+  "làm lành",
+  "guitar",
+  "violin"
+ ],
+ "use": "Làm lành rồi cùng đi về, bước chậm bên nhau",
+ "hear": "warm heartwarming acoustic guitar with violin and light drums",
+ "mood": "làm lành",
+ "key": "La trưởng",
+ "bpm": 88,
+ "meter": 4,
+ "stems": [
+  "hát: violin",
+  "đệm: steel",
+  "trầm: bass",
+  "nền: cello",
+  "trống: kit_choi"
+ ]
+}

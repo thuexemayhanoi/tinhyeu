@@ -1,0 +1,27 @@
+{
+ "id": "MUS-006",
+ "name": "Ly Kem Hai Thìa",
+ "group": "ngọt ngào",
+ "source": "assets/music/mus_ngotngao.py",
+ "source_sha256": "c341942221058d9c525c77313204c7cc33b6a71afe22bfc0510276186a58d43e",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
+ "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
+ "tags": [
+  "ngọt ngào",
+  "ukulele",
+  "huýt sáo"
+ ],
+ "use": "Đút kem, chọc má, trêu nhau vui vẻ",
+ "hear": "cute happy ukulele and whistling tune",
+ "mood": "ngọt ngào",
+ "key": "Fa trưởng",
+ "bpm": 96,
+ "meter": 4,
+ "stems": [
+  "hát: whistle",
+  "đệm: guitar",
+  "trầm: bass",
+  "đối: glock",
+  "trống: kit_phong"
+ ]
+}

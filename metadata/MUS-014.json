@@ -1,0 +1,26 @@
+{
+ "id": "MUS-014",
+ "name": "Công Viên Thứ Bảy",
+ "group": "vui",
+ "source": "assets/music/mus_vui.py",
+ "source_sha256": "c5354277c6a5e7cbfed48cd3f8c8f8b0c15c7f860639299f754949bfd00f3b2c",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
+ "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
+ "tags": [
+  "vui",
+  "swing",
+  "accordion"
+ ],
+ "use": "Cuối tuần thong thả, dắt nhau đi dạo, chụp ảnh",
+ "hear": "swing jazz with accordion, walking bass and brushes, playful french cafe",
+ "mood": "vui",
+ "key": "Fa trưởng",
+ "bpm": 136,
+ "meter": 4,
+ "stems": [
+  "hát: accordion",
+  "đệm: piano",
+  "trầm: bass",
+  "trống: kit_choi"
+ ]
+}

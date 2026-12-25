@@ -1,0 +1,27 @@
+{
+ "id": "MUS-030",
+ "name": "Điệu Valse Cho Hai Người",
+ "group": "làm lành",
+ "source": "assets/music/mus_lamlanh.py",
+ "source_sha256": "7b1fd685a38072195f963c213d6e5d76002d2d05a9c13a4c9a52db08f4da9005",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
+ "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
+ "tags": [
+  "làm lành",
+  "valse",
+  "khiêu vũ"
+ ],
+ "use": "Khiêu vũ cùng nhau, cảnh cưới, kết đẹp",
+ "hear": "elegant romantic orchestral waltz with strings and piano, ballroom dance",
+ "mood": "làm lành",
+ "key": "Sol trưởng",
+ "bpm": 138,
+ "meter": 3,
+ "stems": [
+  "hát: strings",
+  "đệm: piano",
+  "trầm: pizz",
+  "đối: clarinet",
+  "trống: kit_choi"
+ ]
+}

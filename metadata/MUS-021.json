@@ -1,0 +1,29 @@
+{
+ "id": "MUS-021",
+ "name": "Mưa Không Ô",
+ "group": "buồn",
+ "source": "assets/music/mus_buon.py",
+ "source_sha256": "f0444a55262682a550496fa9721b90f17f083ea90ed215bd87e3337de7c299bb",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
+ "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
+ "tags": [
+  "buồn",
+  "guitar",
+  "lofi",
+  "mưa"
+ ],
+ "use": "Đi bộ dưới mưa một mình, hối hận",
+ "hear": "sad acoustic guitar lofi, slow and moody",
+ "mood": "buồn",
+ "key": "Đô thăng thứ",
+ "bpm": 68,
+ "meter": 4,
+ "stems": [
+  "hát: steel",
+  "đệm: guitar",
+  "trầm: fbass",
+  "nền: warm",
+  "trống: kit_phong",
+  "bụi: bui"
+ ]
+}

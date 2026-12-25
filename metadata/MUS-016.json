@@ -1,0 +1,27 @@
+{
+ "id": "MUS-016",
+ "name": "Gấu Bông Đi Lạc",
+ "group": "vui",
+ "source": "assets/music/mus_vui.py",
+ "source_sha256": "c5354277c6a5e7cbfed48cd3f8c8f8b0c15c7f860639299f754949bfd00f3b2c",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
+ "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
+ "tags": [
+  "vui",
+  "hài",
+  "pizzicato"
+ ],
+ "use": "Tình huống dở khóc dở cười, dỗi yêu, rón rén",
+ "hear": "playful comedic pizzicato strings and bassoon, sneaky funny cartoon music",
+ "mood": "vui",
+ "key": "Đô trưởng",
+ "bpm": 106,
+ "meter": 4,
+ "stems": [
+  "hát: bassoon",
+  "đệm: pizz",
+  "trầm: pizz",
+  "đối: marimba",
+  "trống: kit_choi"
+ ]
+}

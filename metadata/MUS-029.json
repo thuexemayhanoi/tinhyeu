@@ -1,0 +1,28 @@
+{
+ "id": "MUS-029",
+ "name": "Cầu Vồng Sau Mưa",
+ "group": "làm lành",
+ "source": "assets/music/mus_lamlanh.py",
+ "source_sha256": "7b1fd685a38072195f963c213d6e5d76002d2d05a9c13a4c9a52db08f4da9005",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
+ "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
+ "tags": [
+  "làm lành",
+  "hoành tráng",
+  "kết phim"
+ ],
+ "use": "Cao trào hạnh phúc, ôm nhau, kết phim",
+ "hear": "uplifting cinematic orchestral pop, joyful climax with strings, piano and drums",
+ "mood": "làm lành",
+ "key": "Fa trưởng",
+ "bpm": 94,
+ "meter": 4,
+ "stems": [
+  "hát: strings",
+  "đệm: piano",
+  "trầm: contra",
+  "nền: horn",
+  "lấp: glock",
+  "trống: kit"
+ ]
+}

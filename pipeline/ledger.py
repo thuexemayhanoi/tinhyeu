@@ -22,7 +22,7 @@ MACHINE, REVIEW = ROOT / 'qa/machine.json', ROOT / 'qa/review.json'
 CRIT = {'CHR': ('nhận diện', 'hình ảnh', 'biểu cảm', 'tái sử dụng'), 'EXP': ('đúng cảm xúc', 'khác biệt', 'nét vẽ', 'hợp cả hai nhân vật'),
         'PRP': ('nhận ra ngay', 'nét vẽ', 'hợp phong cách', 'dùng trong cảnh'), 'MOT': ('đọc được hành động', 'dáng và cân bằng', 'nhịp và chuyển tiếp', 'cảm xúc và tương tác'),
         'BG': ('nhận ra nơi chốn', 'chiều sâu', 'ánh sáng', 'chỗ cho nhân vật'), 'CAM': ('đúng ý đồ', 'bố cục', 'độ mượt', 'giúp kể chuyện'),
-        'VOX': ('rõ lời', 'hợp giới và tuổi', 'biểu cảm', 'sạch'), 'MUS': ('đúng cảm xúc', 'giai điệu và hòa âm', 'phối và cân bằng', 'nối vòng'),
+        'VOX': ('rõ lời', 'hợp giới và tuổi', 'biểu cảm', 'sạch'), 'MUS': ('đúng cảm xúc', 'giai điệu và hòa âm', 'phối và cân bằng', 'khép câu vừa thời lượng'),
         'SFX': ('đúng âm', 'sạch', 'khớp hành động', 'tái sử dụng')}
 AUDIO = ('VOX', 'MUS', 'SFX')
 HOW = {True: 'xem phổ, sóng âm và số đo; CHƯA nghe bằng tai', False: 'xem khung hình preview đã dựng; không xem phát thời gian thực'}

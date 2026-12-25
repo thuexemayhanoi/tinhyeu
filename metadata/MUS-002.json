@@ -1,0 +1,26 @@
+{
+ "id": "MUS-002",
+ "name": "Kẹo Bông",
+ "group": "ngọt ngào",
+ "source": "assets/music/mus_ngotngao.py",
+ "source_sha256": "c341942221058d9c525c77313204c7cc33b6a71afe22bfc0510276186a58d43e",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
+ "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
+ "tags": [
+  "ngọt ngào",
+  "hộp nhạc",
+  "valse"
+ ],
+ "use": "Chạm mắt lần đầu, quà nhỏ, những khoảnh khắc đáng yêu",
+ "hear": "music box waltz, cute sweet lullaby",
+ "mood": "ngọt ngào",
+ "key": "Đô trưởng",
+ "bpm": 112,
+ "meter": 3,
+ "stems": [
+  "hát: musicbox",
+  "đệm: pizz",
+  "nền: strings",
+  "đối: celesta"
+ ]
+}

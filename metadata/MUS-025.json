@@ -1,0 +1,26 @@
+{
+ "id": "MUS-025",
+ "name": "Lời Ru Trong Phố",
+ "group": "hồi tưởng",
+ "source": "assets/music/mus_hoituong.py",
+ "source_sha256": "aa1523a9ec0581451ee87a1bc13951b3b3a4baa53df7696a57a626e07855113c",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
+ "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
+ "tags": [
+  "hồi tưởng",
+  "đàn bầu",
+  "ru"
+ ],
+ "use": "Ký ức tuổi thơ, chuyện kể của người lớn, làng cũ",
+ "hear": "vietnamese traditional monochord lullaby with harp, tender and nostalgic",
+ "mood": "hồi tưởng",
+ "key": "Fa ngũ cung",
+ "bpm": 60,
+ "meter": 4,
+ "stems": [
+  "hát: bau",
+  "đệm: harp",
+  "nền: nen",
+  "đối: tieu"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "MUS-026",
+ "name": "Xin Lỗi Nhé",
+ "group": "làm lành",
+ "source": "assets/music/mus_lamlanh.py",
+ "source_sha256": "7b1fd685a38072195f963c213d6e5d76002d2d05a9c13a4c9a52db08f4da9005",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
+ "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
+ "tags": [
+  "làm lành",
+  "piano",
+  "dây",
+  "hy vọng"
+ ],
+ "use": "Lời xin lỗi, bắt đầu ngập ngừng rồi mở lòng",
+ "hear": "hopeful emotional piano with rising strings, heartfelt apology",
+ "mood": "làm lành",
+ "key": "Mi giáng trưởng",
+ "bpm": 74,
+ "meter": 4,
+ "stems": [
+  "hát: piano",
+  "đệm: piano",
+  "nền: strings",
+  "đối: horn"
+ ]
+}

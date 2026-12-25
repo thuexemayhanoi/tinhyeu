@@ -1,0 +1,26 @@
+{
+ "id": "MUS-001",
+ "name": "Nắng Trên Vai",
+ "group": "ngọt ngào",
+ "source": "assets/music/mus_ngotngao.py",
+ "source_sha256": "c341942221058d9c525c77313204c7cc33b6a71afe22bfc0510276186a58d43e",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
+ "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
+ "tags": [
+  "ngọt ngào",
+  "guitar",
+  "sáo"
+ ],
+ "use": "Hai người ngồi cạnh nhau ngoài trời, cảnh mở đầu yên bình",
+ "hear": "gentle acoustic guitar and flute, warm sweet romantic folk music",
+ "mood": "ngọt ngào",
+ "key": "Sol trưởng",
+ "bpm": 82,
+ "meter": 4,
+ "stems": [
+  "hát: flute",
+  "đệm: guitar",
+  "trầm: bass",
+  "nền: strings"
+ ]
+}

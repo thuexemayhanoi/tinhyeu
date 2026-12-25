@@ -1,0 +1,27 @@
+{
+ "id": "MUS-013",
+ "name": "Chợ Đêm Rộn Ràng",
+ "group": "vui",
+ "source": "assets/music/mus_vui.py",
+ "source_sha256": "c5354277c6a5e7cbfed48cd3f8c8f8b0c15c7f860639299f754949bfd00f3b2c",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
+ "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
+ "tags": [
+  "vui",
+  "funk nhẹ",
+  "phố"
+ ],
+ "use": "Đi chợ đêm, ăn vặt, phố lồng đèn",
+ "hear": "groovy light funk with electric piano, bass and marimba, fun city night",
+ "mood": "vui",
+ "key": "La trưởng",
+ "bpm": 104,
+ "meter": 4,
+ "stems": [
+  "hát: marimba",
+  "đệm: epiano",
+  "gảy: jazzgtr",
+  "trầm: fbass",
+  "trống: kit"
+ ]
+}

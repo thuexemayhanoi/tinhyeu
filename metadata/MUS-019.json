@@ -1,0 +1,26 @@
+{
+ "id": "MUS-019",
+ "name": "Khoảng Lặng",
+ "group": "buồn",
+ "source": "assets/music/mus_buon.py",
+ "source_sha256": "f0444a55262682a550496fa9721b90f17f083ea90ed215bd87e3337de7c299bb",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
+ "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
+ "tags": [
+  "buồn",
+  "ambient",
+  "im lặng"
+ ],
+ "use": "Hai người im lặng sau cãi vã, không ai mở lời",
+ "hear": "dark melancholic ambient drone with sparse piano and cello",
+ "mood": "buồn",
+ "key": "Sol thứ",
+ "bpm": 56,
+ "meter": 4,
+ "stems": [
+  "hát: piano",
+  "nền: nen",
+  "đối: cello",
+  "hơi: hoi"
+ ]
+}

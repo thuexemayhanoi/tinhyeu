@@ -1,0 +1,24 @@
+{
+ "id": "MUS-017",
+ "name": "Ghế Trống",
+ "group": "buồn",
+ "source": "assets/music/mus_buon.py",
+ "source_sha256": "f0444a55262682a550496fa9721b90f17f083ea90ed215bd87e3337de7c299bb",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
+ "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
+ "tags": [
+  "buồn",
+  "piano",
+  "cô đơn"
+ ],
+ "use": "Ngồi một mình, chỗ bên cạnh không còn ai",
+ "hear": "very sad slow solo piano, lonely and sparse",
+ "mood": "buồn",
+ "key": "Đô thứ",
+ "bpm": 58,
+ "meter": 4,
+ "stems": [
+  "hát: piano",
+  "đệm: piano"
+ ]
+}

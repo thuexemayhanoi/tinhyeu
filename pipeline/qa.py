@@ -445,7 +445,81 @@ def sfx(id):
     return r.done()
 
 
-RUN = {'SFX': sfx, 'CHR': chr_, 'BG': bg, 'CAM': cam, 'EXP': exp_, 'PRP': prp, 'MOT': mot}
+def _tune(p, sec):
+    """Giai điệu bè hát của một câu -> [(phách, dài, cao độ, hợp âm lúc ấy)]."""
+    from engine.audio import music
+    n = p['meter']
+    names = sec['chords'].split()
+    return [(t, d, m[0], music.chord(names[min(int(t // n), len(names) - 1)])[1]) for t, d, m, _ in music.read(sec['parts']['hát'], sec['bars'] * n)] if 'hát' in sec['parts'] else []
+
+
+def _moves(id):
+    """Dãy (quãng, tỉ lệ dài) của giai điệu, để so trùng giữa các bản."""
+    p = get(id).body()
+    out = []
+    for sec in p['body']:
+        L = _tune(p, sec)
+        out += [(b[2] - a[2], round(b[1] / a[1], 2)) for a, b in zip(L, L[1:])] + [None]
+    return out
+
+
+def _same(a, b):
+    """Đoạn giai điệu giống hệt dài nhất (số quãng liên tiếp cùng bước đi và cùng nhịp)."""
+    best, row = 0, [0] * (len(b) + 1)
+    for x in a:
+        new = [0] * (len(b) + 1)
+        for j, y in enumerate(b):
+            if x is not None and x == y:
+                new[j + 1] = row[j] + 1
+        row = new
+        best = max(best, *row)
+    return best
+
+
+def mus(id):
+    from engine.audio import dsp, music, sound
+    from engine.registry import ids
+    r, a = Report(id), get(id)
+    p = a.body()
+    x = np.asarray(sound.music(id), float)
+    o = decode(ROOT / f'previews/{id}.ogg')
+    r.add('mức bản phối', abs(dsp.lufs(x) - music.LEVEL), 0, 1.5, 5, 'LU')
+    r.add('bản nghe thử không vỡ tiếng', dsp.true_peak(o), -1.5, -1., 0., 'dBTP')
+    # viết nhạc: nốt dài ở phách mạnh thuộc hợp âm, không chạm nửa cung với hợp âm, giai điệu đi được
+    L = [q for s in (*p['body'], p['end']) for q in _tune(p, s)]
+    strong = [q for q in L if q[1] >= 1 and (q[0] % p['meter'] == 0 or p['meter'] == 4 and q[0] % 4 == 2)]
+    r.add('nốt phách mạnh nằm trong hợp âm', np.mean([q[2] % 12 in q[3] for q in strong]), .92, .72, .4)
+    r.add('nốt dài chạm nửa cung với hợp âm', sum(q[1] >= 1.5 and q[2] % 12 not in q[3] and (q[2] - 1) % 12 in q[3] for q in L) / len(L), 0, .03, .15)
+    leap = [abs(b[2] - c[2]) for s in p['body'] for b, c in zip(_tune(p, s), _tune(p, s)[1:])]
+    r.add('bước nhảy lớn nhất của giai điệu', max(leap), 9, 12, 20, 'nửa cung')
+    r.add('giai điệu không trùng bản khác', max(_same(_moves(id), _moves(j)) for j in ids('MUS') if j != id), 4, 7, 12, 'quãng liên tiếp')
+    # dựng: co đúng thời lượng mà vẫn có câu kết, stem cộng khớp
+    off, close = 0., 0
+    for d in (20., 45.):
+        y, st, _, ok = music.perform(p, d)
+        off = max(off, abs(len(y) / dsp.SR - d) * 1000)
+        close += ok
+        tail = dsp.rms_db(y[-dsp.SR // 4:]) - dsp.rms_db(y)
+        r.add(f'đuôi tắt gọn khi dài {d:.0f} giây', tail, -30, -14, 0, 'dB')
+    r.add('khớp thời lượng yêu cầu', off, 0, 5, 200, 'ms')
+    r.add('có câu kết ở cả hai độ dài', close, 2, 2, 0)
+    r.add('stem cộng lại đúng bản phối', dsp.db(np.abs(sum(st.values()) - y).max() + 1e-9), -100, -60, -20, 'dB')
+    r.add('có đủ bè', len(st), 4, 2, 0)
+    lead, rest = st['hát'], sum(v for k, v in st.items() if k != 'hát')
+    on = np.abs(lead).max(1) > .01
+    r.add('giai điệu nổi hơn phần đệm', dsp.lufs(lead[on]) - dsp.lufs(rest[on]), 2, -3, -12, 'LU')
+    e = np.abs(np.fft.rfft(dsp.mono(x))) ** 2
+    f = np.fft.rfftfreq(len(x), 1 / dsp.SR)
+    r.add('không ù trầm', 10 * np.log10(e[(f > 25) & (f < 120)].sum() / e[(f > 120) & (f < 4000)].sum()), -8, 2, 12, 'dB')
+    r.add('không chói', 10 * np.log10(e[f > 5000].sum() / e[(f > 120) & (f < 4000)].sum() + 1e-9), -22, -10, 2, 'dB')
+    h = heard(id)
+    r.add('máy nghe nhận đúng không khí', h['hang'], 1, 5, 15, 'hạng')
+    r.add('máy chấm chất lượng thu và phối', h['chat_luong'], 7.8, 6.5, 4.5)
+    r.add('máy chấm độ dễ nghe', h['de_nghe'], 7.5, 6., 4.)
+    return r.done()
+
+
+RUN = {'MUS': mus, 'SFX': sfx, 'CHR': chr_, 'BG': bg, 'CAM': cam, 'EXP': exp_, 'PRP': prp, 'MOT': mot}
 
 
 def machine(id):

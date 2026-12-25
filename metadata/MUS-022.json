@@ -1,0 +1,26 @@
+{
+ "id": "MUS-022",
+ "name": "Ảnh Cũ Ngả Màu",
+ "group": "hồi tưởng",
+ "source": "assets/music/mus_hoituong.py",
+ "source_sha256": "aa1523a9ec0581451ee87a1bc13951b3b3a4baa53df7696a57a626e07855113c",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
+ "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
+ "tags": [
+  "hồi tưởng",
+  "hộp nhạc",
+  "piano"
+ ],
+ "use": "Lật ảnh cũ, chuyển vào hồi tưởng",
+ "hear": "nostalgic old music box with piano, childhood memories, dreamy waltz",
+ "mood": "hồi tưởng",
+ "key": "La giáng trưởng",
+ "bpm": 82,
+ "meter": 3,
+ "stems": [
+  "hát: musicbox",
+  "đệm: piano",
+  "nền: choir",
+  "bụi: bui"
+ ]
+}

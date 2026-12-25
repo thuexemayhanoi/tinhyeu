@@ -385,7 +385,15 @@ def make_sfx(id):
     return [p, ogg(y, OUT / f'{id}.ogg')]
 
 
-MAKE = {'SFX': make_sfx, 'CHR': make_chr, 'BG': make_bg, 'CAM': make_cam, 'EXP': make_exp, 'PRP': make_prp, 'MOT': make_mot}
+def make_mus(id):
+    from engine.audio import dsp, music
+    a = get(id)
+    x, st, _, _ = music.perform(a.body())
+    p = panel(x, OUT / f'{id}.jpg', f'{id}  {a.name}', f"{a.group}  ·  {a.extra['key']}, {a.extra['bpm']} nhịp/phút, {a.extra['meter']}/4  ·  {a.use}", h=430 + 18 * len(st), rows=list(st.items()), top=9000)
+    return [p, ogg(x, OUT / f'{id}.ogg', '48k')]
+
+
+MAKE = {'MUS': make_mus, 'SFX': make_sfx, 'CHR': make_chr, 'BG': make_bg, 'CAM': make_cam, 'EXP': make_exp, 'PRP': make_prp, 'MOT': make_mot}
 
 
 def make(id):
