@@ -1,0 +1,38 @@
+{
+ "id": "SFX-036",
+ "name": "Quán cà phê",
+ "group": "âm nền",
+ "source": "assets/sfx/sfx_nen.py",
+ "source_sha256": "e77f47880acc600f171843c3d8dfee43cf4cd9f118065f245da004931997a6e8",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Tổng hợp thủ tục; lớp người nói dùng câu bâng quơ tự viết đọc bằng VieNeu-TTS v3 Turbo (Apache-2.0), đã trộn tới mức không rõ chữ",
+ "tags": [
+  "quán",
+  "người"
+ ],
+ "use": "Trong quán: tiếng nói chuyện lẫn vào nhau, cốc tách",
+ "level": -35,
+ "loop": true,
+ "hit": 0.0,
+ "hear": "cafe ambience, people chatting and cups clinking",
+ "demo": [
+  0
+ ],
+ "files": [
+  "assets/sfx/src/ron_ran.flac"
+ ],
+ "preview": [
+  "previews/SFX-036.jpg",
+  "previews/SFX-036.ogg"
+ ],
+ "qa": {
+  "diem_may": 9.82,
+  "diem_xem": 8.5,
+  "diem_cuoi": 8.5,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "chỗ nối vòng lẫn vào nền = 0.8325 lần",
+  "ghi_chu": "Lớp người nói rõ dải tiếng nói, cốc tách rải rác"
+ }
+}

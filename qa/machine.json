@@ -7449,5 +7449,2600 @@
    }
   ],
   "khoa": "6adba7e70f653687.825ebec2492f.65d45fd7"
+ },
+ "SFX-001": {
+  "id": "SFX-001",
+  "diem_may": 7.5,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -3.9576,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0001,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 9.93
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -112.7298,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": 0.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.4847,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 3.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 7.5
+   }
+  ],
+  "khoa": "457ca9b5d674e122.bf93cf2dac9e.872c825fc395.3a99b183"
+ },
+ "SFX-002": {
+  "id": "SFX-002",
+  "diem_may": 9.91,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -3.123,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0002,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 9.91
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -104.8422,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": 0.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.0807,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 1.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "979fd6860bd31333.1d208c297106.893c7e5c777f.3a99b183"
+ },
+ "SFX-003": {
+  "id": "SFX-003",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -1.9064,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -106.2613,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": -0.7797,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.0109,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 1.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "ffca458380d51815.72f535b54df4.86b09cf73404.3a99b183"
+ },
+ "SFX-004": {
+  "id": "SFX-004",
+  "diem_may": 8.75,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -3.3679,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0001,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 9.94
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -100.9496,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": 0.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.6017,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 9.99
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 2.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 8.75
+   }
+  ],
+  "khoa": "71d193a895f42195.38e8abef350e.ea2819f89c39.3a99b183"
+ },
+ "SFX-005": {
+  "id": "SFX-005",
+  "diem_may": 8.66,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -3.2875,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -107.452,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": -7.827,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 8.66
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.0173,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 2.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 8.75
+   }
+  ],
+  "khoa": "f5b28a81b35b9c68.fa59371bd79a.a4d8c4530cec.3a99b183"
+ },
+ "SFX-006": {
+  "id": "SFX-006",
+  "diem_may": 7.5,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -3.6574,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -111.4103,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": 0.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.0194,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 3.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 7.5
+   }
+  ],
+  "khoa": "56c996ef387353b4.37d80a30eb87.dee2dee33c2f.3a99b183"
+ },
+ "SFX-007": {
+  "id": "SFX-007",
+  "diem_may": 8.75,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -2.9,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -104.7126,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": 0.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.068,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 2.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 8.75
+   }
+  ],
+  "khoa": "133d24e69147d6d3.8ed3b03c87ac.16da3e9a5484.3a99b183"
+ },
+ "SFX-008": {
+  "id": "SFX-008",
+  "diem_may": 7.84,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -3.383,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -104.2646,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": 0.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.9332,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 7.84
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 1.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "d492707df49a4532.2401eeff8172.a50a2da9d7d2.3a99b183"
+ },
+ "SFX-009": {
+  "id": "SFX-009",
+  "diem_may": 9.96,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -5.8259,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0001,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 9.96
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -106.7093,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": -3.1272,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 9.96
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 1.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "b761f348ab6f89c4.79d5f9cecc0c.8ab82f5a5ac7.3a99b183"
+ },
+ "SFX-010": {
+  "id": "SFX-010",
+  "diem_may": 7.5,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -2.8759,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 9.98
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -109.8037,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": -1.9071,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.0231,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 3.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 7.5
+   }
+  ],
+  "khoa": "08f9191772d741c5.7c6b72422725.da26f956292b.3a99b183"
+ },
+ "SFX-011": {
+  "id": "SFX-011",
+  "diem_may": 9.98,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -5.8171,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 9.98
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -107.5455,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": 0.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 1.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "63bd177a7f4f9265.3f026e454845.5ecc28d52f49.3a99b183"
+ },
+ "SFX-012": {
+  "id": "SFX-012",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -13.4935,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -103.0967,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": -0.0083,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 1.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "864680dccbb490bb.50cb66c1c1cd.d7baf47e19d9.3a99b183"
+ },
+ "SFX-013": {
+  "id": "SFX-013",
+  "diem_may": 9.88,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -2.679,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -100.6401,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": -3.4311,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 9.88
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.0096,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 1.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "a040448ae04ac658.feb23cab3492.9de0f823a1d2.3a99b183"
+ },
+ "SFX-014": {
+  "id": "SFX-014",
+  "diem_may": 7.5,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -6.8101,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -106.1077,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": -3.9797,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 9.73
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.0005,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 3.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 7.5
+   }
+  ],
+  "khoa": "b0170536a0af2457.3132ec4b1d74.481f8aef28ee.3a99b183"
+ },
+ "SFX-015": {
+  "id": "SFX-015",
+  "diem_may": 8.75,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -2.3871,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -107.3649,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": -6.6684,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 8.98
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.0326,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 2.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 8.75
+   }
+  ],
+  "khoa": "b29502011cc336ad.0922dd8e2b7c.760cd2146192.3a99b183"
+ },
+ "SFX-016": {
+  "id": "SFX-016",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -2.8011,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -114.567,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": 0.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.0224,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 1.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "4d36eef5159b895d.39f0f1ec96f0.4efff8621530.3a99b183"
+ },
+ "SFX-017": {
+  "id": "SFX-017",
+  "diem_may": 9.98,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -2.9781,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 9.98
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -107.1504,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": 0.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.2061,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 1.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "0da3de15bf143b24.4db1e0b2ec1d.4317229536ba.3a99b183"
+ },
+ "SFX-018": {
+  "id": "SFX-018",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -4.5103,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -109.4684,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": -0.1203,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.1682,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 1.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "c6d816580b87b10b.85be5c5da995.85da5866fb5e.3a99b183"
+ },
+ "SFX-019": {
+  "id": "SFX-019",
+  "diem_may": 8.75,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -2.6767,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -109.2825,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": -3.9074,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 9.75
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.0334,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 2.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 8.75
+   }
+  ],
+  "khoa": "a6df83284cd58d56.d85946d491f0.750f83caf78d.3a99b183"
+ },
+ "SFX-020": {
+  "id": "SFX-020",
+  "diem_may": 7.5,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -12.0653,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -111.2234,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": -0.8933,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.0461,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 3.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 7.5
+   }
+  ],
+  "khoa": "20ffa26ec3180d0e.183906055f8a.3849fcda3ea1.3a99b183"
+ },
+ "SFX-021": {
+  "id": "SFX-021",
+  "diem_may": 8.35,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -2.7972,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 9.98
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -109.1098,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": 0.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.8534,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 8.35
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 2.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 8.75
+   }
+  ],
+  "khoa": "96021a1ff758d3ed.beae9e31453b.5907ddba955c.3a99b183"
+ },
+ "SFX-022": {
+  "id": "SFX-022",
+  "diem_may": 8.75,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -6.3076,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -107.464,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": 0.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.1157,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 2.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 8.75
+   }
+  ],
+  "khoa": "35440a2ec601b94c.9214fad556cb.8614400514df.3a99b183"
+ },
+ "SFX-023": {
+  "id": "SFX-023",
+  "diem_may": 9.94,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -3.075,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0001,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 9.94
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -102.0178,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": 0.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.1555,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 1.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "74dab5a77c83d5d4.33d7c3065e24.e9264bdb0057.3a99b183"
+ },
+ "SFX-024": {
+  "id": "SFX-024",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -10.5077,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -110.1406,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": -1.881,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.1929,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 1.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "4420981f830a34c5.1f2e78544c55.18749843d16b.3a99b183"
+ },
+ "SFX-025": {
+  "id": "SFX-025",
+  "diem_may": 8.75,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -5.0967,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0001,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 9.96
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -105.8869,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": 0.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.5945,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 2.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 8.75
+   }
+  ],
+  "khoa": "f0a61beb9239bc0f.8de81a0b6a40.db603881c5ef.3a99b183"
+ },
+ "SFX-026": {
+  "id": "SFX-026",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -5.7582,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -115.4892,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": 0.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.0381,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 1.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "1e066c310ca29b65.430d5a37883a.ef743b4ba053.3a99b183"
+ },
+ "SFX-027": {
+  "id": "SFX-027",
+  "diem_may": 8.5,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -7.0902,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -101.6878,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": 0.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.8317,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 8.5
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 1.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "d800a8619b02e60a.93d85e08462d.dcc6eac6dec8.3a99b183"
+ },
+ "SFX-028": {
+  "id": "SFX-028",
+  "diem_may": 7.84,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -8.7229,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -109.1004,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": 0.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.9322,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 7.84
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 1.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "3700aa6985733f1c.d7852fcbfa9f.a7ad15e18242.3a99b183"
+ },
+ "SFX-029": {
+  "id": "SFX-029",
+  "diem_may": 7.5,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -8.0058,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -111.7098,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": 0.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.0151,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 3.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 7.5
+   }
+  ],
+  "khoa": "e1f3a05e1a499ac4.25d1951c3c0d.d6a3c069eadb.3a99b183"
+ },
+ "SFX-030": {
+  "id": "SFX-030",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -2.4823,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -115.4744,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": 0.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.3138,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 1.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "efc2d64f1a0b2d86.c29408b53625.e09fb42a699b.3a99b183"
+ },
+ "SFX-031": {
+  "id": "SFX-031",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -11.0061,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -113.3056,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": -0.6134,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.2357,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 1.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "c38c5c773802a73b.a31773bd813f.0df4ac7066f1.3a99b183"
+ },
+ "SFX-032": {
+  "id": "SFX-032",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -9.6198,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "mở đầu không bị cụt",
+    "gia_tri": -180.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt hẳn",
+    "gia_tri": -105.6297,
+    "nguong": -38,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "mốc va chạm có năng lượng thật",
+    "gia_tri": 0.0,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "các lần phát khác nhau",
+    "gia_tri": 0.3493,
+    "nguong": 0.985,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 1.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "060236bf88962766.bcd44b98ecdf.f95313e7eb1b.3a99b183"
+ },
+ "SFX-033": {
+  "id": "SFX-033",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -2.2184,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "đủ dài để không nghe lặp",
+    "gia_tri": 16.0,
+    "nguong": 12,
+    "don_vi": "s",
+    "diem": 10.0
+   },
+   {
+    "do": "chỗ nối vòng lẫn vào nền",
+    "gia_tri": 0.5884,
+    "nguong": 1.25,
+    "don_vi": "lần",
+    "diem": 10.0
+   },
+   {
+    "do": "không lách tách ở chỗ nối",
+    "gia_tri": 0.4041,
+    "nguong": 1.2,
+    "don_vi": "lần",
+    "diem": 10.0
+   },
+   {
+    "do": "nền đều, không nhấp nhô quá",
+    "gia_tri": 1.2734,
+    "nguong": 9,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "hai kênh có bề rộng",
+    "gia_tri": 0.3565,
+    "nguong": 0.97,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 1.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "c6f1168e40d5929c.be3351865f88.27d87066d1ac.3a99b183"
+ },
+ "SFX-034": {
+  "id": "SFX-034",
+  "diem_may": 7.5,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -6.3842,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "đủ dài để không nghe lặp",
+    "gia_tri": 16.0,
+    "nguong": 12,
+    "don_vi": "s",
+    "diem": 10.0
+   },
+   {
+    "do": "chỗ nối vòng lẫn vào nền",
+    "gia_tri": 0.5856,
+    "nguong": 1.25,
+    "don_vi": "lần",
+    "diem": 10.0
+   },
+   {
+    "do": "không lách tách ở chỗ nối",
+    "gia_tri": 0.3419,
+    "nguong": 1.2,
+    "don_vi": "lần",
+    "diem": 10.0
+   },
+   {
+    "do": "nền đều, không nhấp nhô quá",
+    "gia_tri": 2.5332,
+    "nguong": 9,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "hai kênh có bề rộng",
+    "gia_tri": 0.2764,
+    "nguong": 0.97,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 3.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 7.5
+   }
+  ],
+  "khoa": "229e48627b6f0306.08bd366b476b.94da6aa53ab0.3a99b183"
+ },
+ "SFX-035": {
+  "id": "SFX-035",
+  "diem_may": 8.74,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -11.5212,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "đủ dài để không nghe lặp",
+    "gia_tri": 16.0,
+    "nguong": 12,
+    "don_vi": "s",
+    "diem": 10.0
+   },
+   {
+    "do": "chỗ nối vòng lẫn vào nền",
+    "gia_tri": 0.7792,
+    "nguong": 1.25,
+    "don_vi": "lần",
+    "diem": 10.0
+   },
+   {
+    "do": "không lách tách ở chỗ nối",
+    "gia_tri": 0.1655,
+    "nguong": 1.2,
+    "don_vi": "lần",
+    "diem": 10.0
+   },
+   {
+    "do": "nền đều, không nhấp nhô quá",
+    "gia_tri": 6.0144,
+    "nguong": 9,
+    "don_vi": "dB",
+    "diem": 8.74
+   },
+   {
+    "do": "hai kênh có bề rộng",
+    "gia_tri": 0.537,
+    "nguong": 0.97,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 1.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "eee54e1cc2797edf.2fda01672222.f0ab5e4a275b.3a99b183"
+ },
+ "SFX-036": {
+  "id": "SFX-036",
+  "diem_may": 9.82,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -4.4534,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "đủ dài để không nghe lặp",
+    "gia_tri": 16.0,
+    "nguong": 12,
+    "don_vi": "s",
+    "diem": 10.0
+   },
+   {
+    "do": "chỗ nối vòng lẫn vào nền",
+    "gia_tri": 0.8325,
+    "nguong": 1.25,
+    "don_vi": "lần",
+    "diem": 9.82
+   },
+   {
+    "do": "không lách tách ở chỗ nối",
+    "gia_tri": 0.2519,
+    "nguong": 1.2,
+    "don_vi": "lần",
+    "diem": 10.0
+   },
+   {
+    "do": "nền đều, không nhấp nhô quá",
+    "gia_tri": 1.7642,
+    "nguong": 9,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "hai kênh có bề rộng",
+    "gia_tri": 0.2915,
+    "nguong": 0.97,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 1.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "3b9805c14444596d.7ecde6123367.8094a0cf2937.3a99b183"
+ },
+ "SFX-037": {
+  "id": "SFX-037",
+  "diem_may": 7.57,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -7.5644,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "đủ dài để không nghe lặp",
+    "gia_tri": 22.0,
+    "nguong": 12,
+    "don_vi": "s",
+    "diem": 10.0
+   },
+   {
+    "do": "chỗ nối vòng lẫn vào nền",
+    "gia_tri": 1.2381,
+    "nguong": 1.25,
+    "don_vi": "lần",
+    "diem": 7.57
+   },
+   {
+    "do": "không lách tách ở chỗ nối",
+    "gia_tri": 0.2202,
+    "nguong": 1.2,
+    "don_vi": "lần",
+    "diem": 10.0
+   },
+   {
+    "do": "nền đều, không nhấp nhô quá",
+    "gia_tri": 8.103,
+    "nguong": 9,
+    "don_vi": "dB",
+    "diem": 7.87
+   },
+   {
+    "do": "hai kênh có bề rộng",
+    "gia_tri": 0.8821,
+    "nguong": 0.97,
+    "don_vi": "",
+    "diem": 8.31
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 1.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "266153d5353827e8.b9fc15e157b6.e8b759d47e5a.3a99b183"
+ },
+ "SFX-038": {
+  "id": "SFX-038",
+  "diem_may": 9.7,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -9.2866,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "đủ dài để không nghe lặp",
+    "gia_tri": 16.0,
+    "nguong": 12,
+    "don_vi": "s",
+    "diem": 10.0
+   },
+   {
+    "do": "chỗ nối vòng lẫn vào nền",
+    "gia_tri": 0.5124,
+    "nguong": 1.25,
+    "don_vi": "lần",
+    "diem": 10.0
+   },
+   {
+    "do": "không lách tách ở chỗ nối",
+    "gia_tri": 0.6722,
+    "nguong": 1.2,
+    "don_vi": "lần",
+    "diem": 9.7
+   },
+   {
+    "do": "nền đều, không nhấp nhô quá",
+    "gia_tri": 1.1235,
+    "nguong": 9,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "hai kênh có bề rộng",
+    "gia_tri": 0.4347,
+    "nguong": 0.97,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 1.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "5778085fcbcb1aaa.55dc5e21e736.f796b4f54197.3a99b183"
+ },
+ "SFX-039": {
+  "id": "SFX-039",
+  "diem_may": 7.5,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -5.8175,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "đủ dài để không nghe lặp",
+    "gia_tri": 16.0,
+    "nguong": 12,
+    "don_vi": "s",
+    "diem": 10.0
+   },
+   {
+    "do": "chỗ nối vòng lẫn vào nền",
+    "gia_tri": 0.5354,
+    "nguong": 1.25,
+    "don_vi": "lần",
+    "diem": 10.0
+   },
+   {
+    "do": "không lách tách ở chỗ nối",
+    "gia_tri": 0.0985,
+    "nguong": 1.2,
+    "don_vi": "lần",
+    "diem": 10.0
+   },
+   {
+    "do": "nền đều, không nhấp nhô quá",
+    "gia_tri": 6.7877,
+    "nguong": 9,
+    "don_vi": "dB",
+    "diem": 8.42
+   },
+   {
+    "do": "hai kênh có bề rộng",
+    "gia_tri": 0.1525,
+    "nguong": 0.97,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 3.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 7.5
+   }
+  ],
+  "khoa": "75a6f0911a95676c.690b859c431d.b5f164cc3df9.3a99b183"
+ },
+ "SFX-040": {
+  "id": "SFX-040",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -7.7353,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "không lệch DC",
+    "gia_tri": 0.0,
+    "nguong": 0.005,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đúng mức trong phim",
+    "gia_tri": 0.0,
+    "nguong": 0.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "đủ dài để không nghe lặp",
+    "gia_tri": 16.0,
+    "nguong": 12,
+    "don_vi": "s",
+    "diem": 10.0
+   },
+   {
+    "do": "chỗ nối vòng lẫn vào nền",
+    "gia_tri": 0.4957,
+    "nguong": 1.25,
+    "don_vi": "lần",
+    "diem": 10.0
+   },
+   {
+    "do": "không lách tách ở chỗ nối",
+    "gia_tri": 0.1975,
+    "nguong": 1.2,
+    "don_vi": "lần",
+    "diem": 10.0
+   },
+   {
+    "do": "nền đều, không nhấp nhô quá",
+    "gia_tri": 1.0893,
+    "nguong": 9,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "hai kênh có bề rộng",
+    "gia_tri": 0.063,
+    "nguong": 0.97,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng loại tiếng",
+    "gia_tri": 1.0,
+    "nguong": 3,
+    "don_vi": "hạng",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "c67892a62aed7ea2.3175f1da7cca.cfbecd7186e2.3a99b183"
  }
 }

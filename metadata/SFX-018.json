@@ -1,0 +1,35 @@
+{
+ "id": "SFX-018",
+ "name": "Nhấp cà phê",
+ "group": "tiếng rời",
+ "source": "assets/sfx/sfx_quan_xa.py",
+ "source_sha256": "0b003d8c6df8937efb0c3e7e2d1737effe661aa04eff68bf2994bd17d0af3ddd",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Tổng hợp thủ tục bằng numpy/scipy trong repo này; không dùng mẫu thu âm",
+ "tags": [
+  "quán",
+  "cà phê"
+ ],
+ "use": "Nhấp một ngụm rồi khẽ thở ra",
+ "level": -31,
+ "loop": false,
+ "hit": 0.45,
+ "hear": "sipping a hot drink, slurp",
+ "demo": [
+  0
+ ],
+ "preview": [
+  "previews/SFX-018.jpg",
+  "previews/SFX-018.ogg"
+ ],
+ "qa": {
+  "diem_may": 10.0,
+  "diem_xem": 8.25,
+  "diem_cuoi": 8.25,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "bản nghe thử không vỡ tiếng = -4.5103 dBTP",
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch"
+ }
+}

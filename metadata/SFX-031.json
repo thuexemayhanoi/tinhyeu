@@ -1,0 +1,35 @@
+{
+ "id": "SFX-031",
+ "name": "Xe máy đi qua",
+ "group": "tiếng rời",
+ "source": "assets/sfx/sfx_quan_xa.py",
+ "source_sha256": "0b003d8c6df8937efb0c3e7e2d1737effe661aa04eff68bf2994bd17d0af3ddd",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Tổng hợp thủ tục bằng numpy/scipy trong repo này; không dùng mẫu thu âm",
+ "tags": [
+  "xe máy",
+  "đường phố"
+ ],
+ "use": "Xe máy chạy ngang đường phố",
+ "level": -28,
+ "loop": false,
+ "hit": 1.9,
+ "hear": "a small motorcycle passing by",
+ "demo": [
+  0
+ ],
+ "preview": [
+  "previews/SFX-031.jpg",
+  "previews/SFX-031.ogg"
+ ],
+ "qa": {
+  "diem_may": 10.0,
+  "diem_xem": 8.5,
+  "diem_cuoi": 8.5,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "bản nghe thử không vỡ tiếng = -11.0061 dBTP",
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch"
+ }
+}

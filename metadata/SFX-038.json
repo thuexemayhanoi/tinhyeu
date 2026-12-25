@@ -1,0 +1,36 @@
+{
+ "id": "SFX-038",
+ "name": "Dế đêm",
+ "group": "âm nền",
+ "source": "assets/sfx/sfx_nen.py",
+ "source_sha256": "e77f47880acc600f171843c3d8dfee43cf4cd9f118065f245da004931997a6e8",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Tổng hợp thủ tục bằng numpy/scipy trong repo này; không dùng mẫu thu âm",
+ "tags": [
+  "đêm",
+  "dế"
+ ],
+ "use": "Sân thượng, đồi sao, công viên khuya",
+ "level": -38,
+ "loop": true,
+ "hit": 0.0,
+ "hear": "crickets chirping at night",
+ "demo": [
+  0
+ ],
+ "files": [],
+ "preview": [
+  "previews/SFX-038.jpg",
+  "previews/SFX-038.ogg"
+ ],
+ "qa": {
+  "diem_may": 9.7,
+  "diem_xem": 8.5,
+  "diem_cuoi": 8.5,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "không lách tách ở chỗ nối = 0.6722 lần",
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch"
+ }
+}

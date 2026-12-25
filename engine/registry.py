@@ -96,6 +96,8 @@ def fingerprint(id, extra=''):
     for f in sorted((ROOT / 'engine').rglob('*.py')):
         if ('audio' in f.parts) == audio or f.name == 'registry.py' and False:
             h.update(f.read_bytes())
+    for f in a.extra.get('files', ()):
+        h.update((ROOT / f).read_bytes())
     for f in sorted(a.path.parent.glob('kit*.py')):
         h.update(f.read_bytes())
     return h.hexdigest()[:16]

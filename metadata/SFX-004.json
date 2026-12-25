@@ -1,0 +1,41 @@
+{
+ "id": "SFX-004",
+ "name": "Bước chạy",
+ "group": "tiếng rời",
+ "source": "assets/sfx/sfx_buoc_co_the.py",
+ "source_sha256": "f5fb9bb61ad346f24b732e16b15a2fd756ff9b0899e92dbdf22753b80c103c3a",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Tổng hợp thủ tục bằng numpy/scipy trong repo này; không dùng mẫu thu âm",
+ "tags": [
+  "bước",
+  "chạy"
+ ],
+ "use": "Chạy tới, chạy theo; phát mỗi lần chân chạm đất",
+ "level": -28,
+ "loop": false,
+ "hit": 0.008,
+ "hear": "person running footsteps",
+ "demo": [
+  0,
+  0.29,
+  0.58,
+  0.87,
+  1.16,
+  1.45,
+  1.74
+ ],
+ "preview": [
+  "previews/SFX-004.jpg",
+  "previews/SFX-004.ogg"
+ ],
+ "qa": {
+  "diem_may": 8.75,
+  "diem_xem": 8.38,
+  "diem_cuoi": 8.38,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "máy nghe nhận đúng loại tiếng = 2.0 hạng",
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch"
+ }
+}

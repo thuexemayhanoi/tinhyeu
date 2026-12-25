@@ -1,5 +1,6 @@
 """Dựng preview thật của từng tài sản bằng chính engine: JPG nhiều khung + MP4 ngắn (hình), OGG (tiếng)."""
 import math
+import subprocess
 from pathlib import Path
 
 import numpy as np
@@ -301,7 +302,90 @@ def make_cam(id):
     return [OUT / f'{id}.jpg', clip(sc, id, crf=28, scale=.38)]
 
 
-MAKE = {'CHR': make_chr, 'BG': make_bg, 'CAM': make_cam, 'EXP': make_exp, 'PRP': make_prp, 'MOT': make_mot}
+def ogg(x, path, rate='64k'):
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', '48000', '-ac', '2', '-i', '-', '-c:a', 'libopus', '-b:a', rate, '-map_metadata', '-1', '-fflags', '+bitexact', str(path)],
+                   input=np.asarray(x, np.float32).tobytes(), check=True)
+    return path
+
+
+def panel(x, path, title, sub, marks=(), w=960, h=430, rows=None, top=12000):
+    """Ảnh kiểm âm: sóng, phổ mel, mốc va chạm. rows: [(nhãn, mảng)] để vẽ thêm từng bè."""
+    from engine.audio import dsp
+    m = dsp.mono(np.asarray(x, float))
+    n, dur = len(m), len(m) / dsp.SR
+    s = skia.Surface(w, h)
+    c = s.getCanvas()
+    c.clear(0xfffff6ee)
+    g = Pen(c)
+    g.text(title, 18, 32, 22, '#3a2f45')
+    g.text(sub, 18, 54, 13, '#8a7a90', 'thuong')
+    X = lambda t: 18 + (w - 36) * t / dur
+    y0, hh = 112, 42
+    g.rect(18, y0 - hh, w - 36, 2 * hh, '#ffffff', r=8)
+    k = w - 36
+    seg = np.array_split(np.abs(m), k)
+    pk = np.array([a.max() if len(a) else 0 for a in seg]) / (np.abs(m).max() + 1e-9)
+    for i, v in enumerate(pk):
+        g.rect(18 + i, y0 - hh * .95 * v, 1, max(1, 2 * hh * .95 * v), '#e8607f')
+    N, hop = 2048, max(256, n // k)
+    f = np.arange(0, max(1, n - N), hop)
+    P = np.abs(np.fft.rfft(np.pad(m, (0, N))[f[:, None] + np.arange(N)] * np.hanning(N), axis=1)) ** 2
+    fr = np.fft.rfftfreq(N, 1 / dsp.SR)
+    y1, hs = 168, h - 168 - 30 - (18 * len(rows) if rows else 0)
+    ed = np.geomspace(50, top, hs + 1)
+    M = np.stack([P[:, max(0, np.searchsorted(fr, a) - 1):np.searchsorted(fr, b) + 1].mean(1) for a, b in zip(ed, ed[1:])], 1)
+    D = 10 * np.log10(M + 1e-12)
+    D = np.clip((D - D.max() + 72) / 72, 0, 1)
+    lut = np.array([[255, 255, 255], [255, 225, 214], [244, 130, 140], [150, 62, 128], [46, 24, 78]], float)
+    u = D.T[::-1] * 4
+    lo = np.minimum(u.astype(int), 3)
+    rgb = lut[lo] + (lut[lo + 1] - lut[lo]) * (u - lo)[..., None]
+    im = np.dstack([rgb, np.full(rgb.shape[:2], 255.)]).astype(np.uint8)
+    c.drawImageRect(skia.Image.fromarray(np.ascontiguousarray(im), skia.kRGBA_8888_ColorType), skia.Rect.MakeXYWH(18, y1, w - 36, hs), skia.SamplingOptions(skia.FilterMode.kLinear))
+    for hz, name in ((100, '100'), (1000, '1k'), (5000, '5k')):
+        y = y1 + hs * (1 - np.log(hz / 50) / np.log(top / 50))
+        g.text(name, w - 48, y + 4, 11, '#6b5a7a', 'thuong')
+    for t in marks:
+        g.rect(X(t) - .75, y0 - hh - 4, 1.5, 2 * hh + 8, '#2f8f8a')
+    step = next(q for q in (.1, .25, .5, 1, 2, 5, 10, 20) if dur / q <= 12)
+    for j in range(int(dur / step) + 1):
+        g.text(f'{j * step:g}s', X(j * step), y1 + hs + 16, 11, '#8a7a90', 'thuong')
+    for j, (name, a) in enumerate(rows or ()):
+        y = y1 + hs + 30 + 18 * j
+        b = np.array([np.sqrt(np.mean(q ** 2)) if len(q) else 0 for q in np.array_split(dsp.mono(np.asarray(a, float)), k // 3)])
+        for i, v in enumerate(b / (b.max() + 1e-9)):
+            g.rect(18 + 3 * i, y + 13 - 13 * v ** .6, 3, max(.5, 13 * v ** .6), '#8fb8a8')
+        g.text(name, 22, y + 11, 11, '#3a2f45')
+    return _save(s, path.stem)
+
+
+def sfx_demo(id):
+    """Bản nghe thử: tiếng rời phát theo các mốc `demo` với biến thể khác nhau; âm nền phát 4 giây cuối rồi 4 giây đầu để nghe chỗ nối."""
+    from engine.audio import dsp, sound
+    a = get(id)
+    if a.extra['loop']:
+        x = sound.loop(id)
+        k = 4 * dsp.SR
+        return np.concatenate([x[-k:], x[:k]]), [4.]
+    L = [sound.sfx(id, j) for j in range(len(a.extra['demo']))]
+    n = max(int(t * dsp.SR) + len(x) for t, x in zip(a.extra['demo'], L))
+    out = np.zeros((n + 4800, 2))
+    for t, x in zip(a.extra['demo'], L):
+        dsp.add(out, x, int(t * dsp.SR))
+    return out, [t + a.extra['hit'] for t in a.extra['demo']]
+
+
+def make_sfx(id):
+    from engine.audio import dsp, foley
+    a = get(id)
+    x, marks = sfx_demo(id)
+    y = x * min(dsp.undb(-18 - foley.loud(x)), .7 / np.abs(x).max())                # nghe thử để to hơn mức dùng thật trong phim
+    what = 'âm nền lặp, vạch xanh là chỗ nối vòng' if a.extra['loop'] else 'vạch xanh là mốc va chạm'
+    p = panel(x, OUT / f'{id}.jpg', f'{id}  {a.name}', f"{a.use}  ·  mức trong phim {a.extra['level']} LUFS  ·  {what}", marks)
+    return [p, ogg(y, OUT / f'{id}.ogg')]
+
+
+MAKE = {'SFX': make_sfx, 'CHR': make_chr, 'BG': make_bg, 'CAM': make_cam, 'EXP': make_exp, 'PRP': make_prp, 'MOT': make_mot}
 
 
 def make(id):

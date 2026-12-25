@@ -1,0 +1,37 @@
+{
+ "id": "SFX-025",
+ "name": "Tim nổi",
+ "group": "tiếng rời",
+ "source": "assets/sfx/sfx_quan_xa.py",
+ "source_sha256": "0b003d8c6df8937efb0c3e7e2d1737effe661aa04eff68bf2994bd17d0af3ddd",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Tổng hợp thủ tục bằng numpy/scipy trong repo này; không dùng mẫu thu âm",
+ "tags": [
+  "tim",
+  "dễ thương"
+ ],
+ "use": "Một trái tim bật lên cạnh đầu nhân vật",
+ "level": -28,
+ "loop": false,
+ "hit": 0.005,
+ "hear": "cute cartoon pop with a bell ding",
+ "demo": [
+  0,
+  0.55,
+  1.1
+ ],
+ "preview": [
+  "previews/SFX-025.jpg",
+  "previews/SFX-025.ogg"
+ ],
+ "qa": {
+  "diem_may": 8.75,
+  "diem_xem": 8.5,
+  "diem_cuoi": 8.5,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "máy nghe nhận đúng loại tiếng = 2.0 hạng",
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch"
+ }
+}

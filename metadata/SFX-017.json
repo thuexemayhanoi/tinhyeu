@@ -1,0 +1,36 @@
+{
+ "id": "SFX-017",
+ "name": "Đặt cốc xuống",
+ "group": "tiếng rời",
+ "source": "assets/sfx/sfx_quan_xa.py",
+ "source_sha256": "0b003d8c6df8937efb0c3e7e2d1737effe661aa04eff68bf2994bd17d0af3ddd",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Tổng hợp thủ tục bằng numpy/scipy trong repo này; không dùng mẫu thu âm",
+ "tags": [
+  "quán",
+  "cà phê"
+ ],
+ "use": "Đặt tách lên đĩa, lên bàn",
+ "level": -29,
+ "loop": false,
+ "hit": 0.004,
+ "hear": "putting a ceramic cup down on a saucer",
+ "demo": [
+  0,
+  0.9
+ ],
+ "preview": [
+  "previews/SFX-017.jpg",
+  "previews/SFX-017.ogg"
+ ],
+ "qa": {
+  "diem_may": 9.98,
+  "diem_xem": 8.5,
+  "diem_cuoi": 8.5,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "không lệch DC = 0.0",
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch"
+ }
+}

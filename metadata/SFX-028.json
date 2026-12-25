@@ -1,0 +1,35 @@
+{
+ "id": "SFX-028",
+ "name": "Nhún nhảy lên",
+ "group": "tiếng rời",
+ "source": "assets/sfx/sfx_buoc_co_the.py",
+ "source_sha256": "f5fb9bb61ad346f24b732e16b15a2fd756ff9b0899e92dbdf22753b80c103c3a",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Tổng hợp thủ tục bằng numpy/scipy trong repo này; không dùng mẫu thu âm",
+ "tags": [
+  "hài",
+  "vui"
+ ],
+ "use": "Rời đất khi nhảy cẫng, bật dậy",
+ "level": -27,
+ "loop": false,
+ "hit": 0.03,
+ "hear": "cartoon jump sound effect, spring boing",
+ "demo": [
+  0
+ ],
+ "preview": [
+  "previews/SFX-028.jpg",
+  "previews/SFX-028.ogg"
+ ],
+ "qa": {
+  "diem_may": 7.84,
+  "diem_xem": 8.5,
+  "diem_cuoi": 7.84,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "các lần phát khác nhau = 0.9322",
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch"
+ }
+}

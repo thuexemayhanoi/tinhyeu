@@ -1,0 +1,38 @@
+{
+ "id": "SFX-008",
+ "name": "Nhịp tim",
+ "group": "tiếng rời",
+ "source": "assets/sfx/sfx_buoc_co_the.py",
+ "source_sha256": "f5fb9bb61ad346f24b732e16b15a2fd756ff9b0899e92dbdf22753b80c103c3a",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Tổng hợp thủ tục bằng numpy/scipy trong repo này; không dùng mẫu thu âm",
+ "tags": [
+  "tim",
+  "hồi hộp"
+ ],
+ "use": "Hồi hộp, chạm tay lần đầu; mỗi lần gọi là một nhịp thình thịch",
+ "level": -25,
+ "loop": false,
+ "hit": 0.02,
+ "hear": "heartbeat",
+ "demo": [
+  0,
+  0.84,
+  1.68,
+  2.52
+ ],
+ "preview": [
+  "previews/SFX-008.jpg",
+  "previews/SFX-008.ogg"
+ ],
+ "qa": {
+  "diem_may": 7.84,
+  "diem_xem": 8.62,
+  "diem_cuoi": 7.84,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "các lần phát khác nhau = 0.9332",
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch"
+ }
+}

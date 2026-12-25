@@ -1,0 +1,482 @@
+{
+ "SFX-001": {
+  "ogg": "872c825fc395b473",
+  "hang": 3,
+  "tren": 35,
+  "khop": 0.137,
+  "nghe_ra": [
+   "heartbeat (0.26)",
+   "distant fireworks explosion and crackle (0.22)",
+   "a loud foot stomp on the floor (0.23)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-002": {
+  "ogg": "893c7e5c777f45d2",
+  "hang": 1,
+  "tren": 35,
+  "khop": 0.229,
+  "nghe_ra": [
+   "a loud foot stomp on the floor (0.47)",
+   "person running footsteps (0.34)",
+   "footsteps on a wooden floor (0.24)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-003": {
+  "ogg": "86b09cf73404b4ad",
+  "hang": 1,
+  "tren": 35,
+  "khop": 0.249,
+  "nghe_ra": [
+   "footsteps on a concrete sidewalk (0.28)",
+   "person running footsteps (0.29)",
+   "footsteps walking on grass and dry leaves (0.25)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-004": {
+  "ogg": "ea2819f89c39e74a",
+  "hang": 2,
+  "tren": 35,
+  "khop": 0.217,
+  "nghe_ra": [
+   "a loud foot stomp on the floor (0.34)",
+   "heartbeat (0.32)",
+   "person running footsteps (0.22)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-005": {
+  "ogg": "a4d8c4530cec42a7",
+  "hang": 2,
+  "tren": 39,
+  "khop": 0.164,
+  "nghe_ra": [
+   "fast whoosh transition (0.28)",
+   "clothes rustling, fabric movement (0.16)",
+   "distant fireworks explosion and crackle (0.11)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-006": {
+  "ogg": "dee2dee33c2f2d67",
+  "hang": 3,
+  "tren": 39,
+  "khop": 0.217,
+  "nghe_ra": [
+   "fast whoosh transition (0.36)",
+   "opening an umbrella (0.29)",
+   "clothes rustling, fabric movement (0.22)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-007": {
+  "ogg": "16da3e9a548456c2",
+  "hang": 2,
+  "tren": 39,
+  "khop": 0.348,
+  "nghe_ra": [
+   "fast whoosh transition (0.55)",
+   "a soft kiss, lips smack (0.35)",
+   "cartoon jump sound effect, spring boing (0.31)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-008": {
+  "ogg": "a50a2da9d7d2898d",
+  "hang": 1,
+  "tren": 39,
+  "khop": 0.52,
+  "nghe_ra": [
+   "heartbeat (0.52)",
+   "cartoon pop, bubble pop (0.33)",
+   "a loud foot stomp on the floor (0.25)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-009": {
+  "ogg": "8ab82f5a5ac7d74d",
+  "hang": 1,
+  "tren": 38,
+  "khop": 0.448,
+  "nghe_ra": [
+   "phone message notification chime (0.45)",
+   "phone ringing, marimba ringtone (0.44)",
+   "cute cartoon pop with a bell ding (0.40)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-010": {
+  "ogg": "da26f956292bb757",
+  "hang": 3,
+  "tren": 39,
+  "khop": 0.275,
+  "nghe_ra": [
+   "cartoon jump sound effect, spring boing (0.38)",
+   "cartoon pop, bubble pop (0.39)",
+   "typing on a smartphone keyboard, tapping clicks (0.28)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-011": {
+  "ogg": "5ecc28d52f49806f",
+  "hang": 1,
+  "tren": 38,
+  "khop": 0.528,
+  "nghe_ra": [
+   "phone ringing, marimba ringtone (0.53)",
+   "phone message notification chime (0.40)",
+   "cute cartoon pop with a bell ding (0.39)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-012": {
+  "ogg": "d7baf47e19d92a0e",
+  "hang": 1,
+  "tren": 39,
+  "khop": 0.461,
+  "nghe_ra": [
+   "phone busy tone beeping, call ended (0.46)",
+   "large train station hall ambience, crowd and echo (0.19)",
+   "phone message notification chime (0.18)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-013": {
+  "ogg": "9de0f823a1d266e5",
+  "hang": 1,
+  "tren": 37,
+  "khop": 0.177,
+  "nghe_ra": [
+   "unfolding paper, paper crinkling (0.18)",
+   "opening an umbrella (0.20)",
+   "footsteps walking on grass and dry leaves (0.08)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-014": {
+  "ogg": "481f8aef28ee47f8",
+  "hang": 3,
+  "tren": 37,
+  "khop": 0.162,
+  "nghe_ra": [
+   "fast whoosh transition (0.28)",
+   "large train station hall ambience, crowd and echo (0.18)",
+   "writing with a pencil on paper (0.16)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-015": {
+  "ogg": "760cd21461925c20",
+  "hang": 2,
+  "tren": 37,
+  "khop": 0.245,
+  "nghe_ra": [
+   "opening an umbrella (0.35)",
+   "unfolding paper, paper crinkling (0.28)",
+   "opening a cardboard gift box (0.25)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-016": {
+  "ogg": "4efff86215308d52",
+  "hang": 1,
+  "tren": 39,
+  "khop": 0.354,
+  "nghe_ra": [
+   "opening an umbrella (0.35)",
+   "opening a cardboard gift box (0.22)",
+   "magical sparkle chime, twinkling bells (0.08)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-017": {
+  "ogg": "4317229536baba06",
+  "hang": 1,
+  "tren": 38,
+  "khop": 0.401,
+  "nghe_ra": [
+   "putting a ceramic cup down on a saucer (0.40)",
+   "cartoon jump sound effect, spring boing (0.46)",
+   "cute cartoon pop with a bell ding (0.43)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-018": {
+  "ogg": "85da5866fb5e972f",
+  "hang": 1,
+  "tren": 39,
+  "khop": 0.3,
+  "nghe_ra": [
+   "sipping a hot drink, slurp (0.30)",
+   "cartoon pop, bubble pop (0.32)",
+   "an angry huff, short burst of air through the nose (0.18)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-019": {
+  "ogg": "750f83caf78d7b25",
+  "hang": 2,
+  "tren": 38,
+  "khop": 0.334,
+  "nghe_ra": [
+   "putting a ceramic cup down on a saucer (0.37)",
+   "cute cartoon pop with a bell ding (0.40)",
+   "stirring a cup with a spoon, clinking (0.33)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-020": {
+  "ogg": "3849fcda3ea1ed5b",
+  "hang": 3,
+  "tren": 39,
+  "khop": 0.295,
+  "nghe_ra": [
+   "bicycle bell ringing (0.35)",
+   "phone message notification chime (0.40)",
+   "small shop door bell ringing, jingle (0.30)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-021": {
+  "ogg": "5907ddba955cafb6",
+  "hang": 2,
+  "tren": 35,
+  "khop": 0.211,
+  "nghe_ra": [
+   "heartbeat (0.42)",
+   "a loud foot stomp on the floor (0.21)",
+   "crickets chirping at night (0.12)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-022": {
+  "ogg": "8614400514dfaee7",
+  "hang": 2,
+  "tren": 39,
+  "khop": 0.143,
+  "nghe_ra": [
+   "fast whoosh transition (0.21)",
+   "an angry huff, short burst of air through the nose (0.14)",
+   "person running footsteps (0.15)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-023": {
+  "ogg": "e9264bdb00574274",
+  "hang": 1,
+  "tren": 38,
+  "khop": 0.706,
+  "nghe_ra": [
+   "cartoon pop, bubble pop (0.71)",
+   "cartoon jump sound effect, spring boing (0.45)",
+   "cute cartoon pop with a bell ding (0.37)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-024": {
+  "ogg": "18749843d16bdd78",
+  "hang": 1,
+  "tren": 39,
+  "khop": 0.507,
+  "nghe_ra": [
+   "magical sparkle chime, twinkling bells (0.51)",
+   "phone message notification chime (0.50)",
+   "phone ringing, marimba ringtone (0.45)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-025": {
+  "ogg": "db603881c5ef67c5",
+  "hang": 2,
+  "tren": 38,
+  "khop": 0.364,
+  "nghe_ra": [
+   "cartoon pop, bubble pop (0.48)",
+   "cartoon jump sound effect, spring boing (0.39)",
+   "cute cartoon pop with a bell ding (0.36)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-026": {
+  "ogg": "ef743b4ba053cf90",
+  "hang": 1,
+  "tren": 39,
+  "khop": 0.671,
+  "nghe_ra": [
+   "fast whoosh transition (0.67)",
+   "cartoon pop, bubble pop (0.26)",
+   "reversed cymbal swell riser, dreamy (0.17)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-027": {
+  "ogg": "dcc6eac6dec8ba8d",
+  "hang": 1,
+  "tren": 39,
+  "khop": 0.569,
+  "nghe_ra": [
+   "reversed cymbal swell riser, dreamy (0.57)",
+   "phone message notification chime (0.33)",
+   "phone ringing, marimba ringtone (0.32)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-028": {
+  "ogg": "a7ad15e1824244f0",
+  "hang": 1,
+  "tren": 39,
+  "khop": 0.564,
+  "nghe_ra": [
+   "cartoon jump sound effect, spring boing (0.56)",
+   "cartoon pop, bubble pop (0.41)",
+   "fast whoosh transition (0.35)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-029": {
+  "ogg": "d6a3c069eadbe025",
+  "hang": 3,
+  "tren": 39,
+  "khop": 0.22,
+  "nghe_ra": [
+   "fast whoosh transition (0.32)",
+   "a loud foot stomp on the floor (0.24)",
+   "blowing out birthday candles, a short breath blow (0.22)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-030": {
+  "ogg": "e09fb42a699b2d49",
+  "hang": 1,
+  "tren": 39,
+  "khop": 0.348,
+  "nghe_ra": [
+   "distant fireworks explosion and crackle (0.35)",
+   "a loud foot stomp on the floor (0.27)",
+   "opening an umbrella (0.20)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-031": {
+  "ogg": "0df4ac7066f18386",
+  "hang": 1,
+  "tren": 39,
+  "khop": 0.304,
+  "nghe_ra": [
+   "a small motorcycle passing by (0.30)",
+   "reversed cymbal swell riser, dreamy (0.26)",
+   "fast whoosh transition (0.28)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-032": {
+  "ogg": "f95313e7eb1b410c",
+  "hang": 1,
+  "tren": 39,
+  "khop": 0.441,
+  "nghe_ra": [
+   "bicycle bell ringing (0.44)",
+   "small shop door bell ringing, jingle (0.36)",
+   "phone message notification chime (0.40)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-033": {
+  "ogg": "27d87066d1acb301",
+  "hang": 1,
+  "tren": 39,
+  "khop": 0.265,
+  "nghe_ra": [
+   "rain falling (0.27)",
+   "clothes rustling, fabric movement (0.16)",
+   "person running footsteps (0.15)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-034": {
+  "ogg": "94da6aa53ab016ca",
+  "hang": 3,
+  "tren": 39,
+  "khop": 0.169,
+  "nghe_ra": [
+   "ocean waves on a beach (0.37)",
+   "wind blowing through leaves (0.23)",
+   "quiet city street at night, distant traffic (0.17)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-035": {
+  "ogg": "f0ab5e4a275b8fad",
+  "hang": 1,
+  "tren": 39,
+  "khop": 0.121,
+  "nghe_ra": [
+   "birds chirping in a park (0.12)",
+   "cartoon jump sound effect, spring boing (0.21)",
+   "crickets chirping at night (0.09)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-036": {
+  "ogg": "8094a0cf29377ce2",
+  "hang": 1,
+  "tren": 38,
+  "khop": 0.513,
+  "nghe_ra": [
+   "cafe ambience, people chatting and cups clinking (0.51)",
+   "stirring a cup with a spoon, clinking (0.31)",
+   "putting a ceramic cup down on a saucer (0.23)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-037": {
+  "ogg": "e8b759d47e5ae313",
+  "hang": 1,
+  "tren": 39,
+  "khop": 0.343,
+  "nghe_ra": [
+   "ocean waves on a beach (0.34)",
+   "reversed cymbal swell riser, dreamy (0.21)",
+   "magical sparkle chime, twinkling bells (0.20)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-038": {
+  "ogg": "f796b4f541970b60",
+  "hang": 1,
+  "tren": 39,
+  "khop": 0.314,
+  "nghe_ra": [
+   "crickets chirping at night (0.31)",
+   "quiet city street at night, distant traffic (0.22)",
+   "clothes rustling, fabric movement (0.17)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-039": {
+  "ogg": "b5f164cc3df9f60c",
+  "hang": 3,
+  "tren": 39,
+  "khop": 0.126,
+  "nghe_ra": [
+   "distant fireworks explosion and crackle (0.21)",
+   "ocean waves on a beach (0.19)",
+   "wind blowing through leaves (0.13)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ },
+ "SFX-040": {
+  "ogg": "cfbecd7186e215c6",
+  "hang": 1,
+  "tren": 38,
+  "khop": 0.229,
+  "nghe_ra": [
+   "cafe ambience, people chatting and cups clinking (0.19)",
+   "large train station hall ambience, crowd and echo (0.23)",
+   "distant fireworks explosion and crackle (0.14)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused"
+ }
+}

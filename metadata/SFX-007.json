@@ -1,0 +1,37 @@
+{
+ "id": "SFX-007",
+ "name": "Nụ hôn nhẹ",
+ "group": "tiếng rời",
+ "source": "assets/sfx/sfx_buoc_co_the.py",
+ "source_sha256": "f5fb9bb61ad346f24b732e16b15a2fd756ff9b0899e92dbdf22753b80c103c3a",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Tổng hợp thủ tục bằng numpy/scipy trong repo này; không dùng mẫu thu âm",
+ "tags": [
+  "hôn",
+  "môi"
+ ],
+ "use": "Hôn trán, hôn má; mốc đúng lúc môi rời ra",
+ "level": -29,
+ "loop": false,
+ "hit": 0.107,
+ "hear": "a soft kiss, lips smack",
+ "demo": [
+  0,
+  0.9,
+  1.8
+ ],
+ "preview": [
+  "previews/SFX-007.jpg",
+  "previews/SFX-007.ogg"
+ ],
+ "qa": {
+  "diem_may": 8.75,
+  "diem_xem": 8.38,
+  "diem_cuoi": 8.38,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "máy nghe nhận đúng loại tiếng = 2.0 hạng",
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "SFX-011",
+ "name": "Chuông gọi video",
+ "group": "tiếng rời",
+ "source": "assets/sfx/sfx_dien_thoai_giay.py",
+ "source_sha256": "43e6e46bd135687e590e9227d2da61d5eda0f8e58b9b402b3f00bf6b1348cdfd",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Tổng hợp thủ tục bằng numpy/scipy trong repo này; không dùng mẫu thu âm",
+ "tags": [
+  "điện thoại",
+  "gọi video",
+  "âm hiệu"
+ ],
+ "use": "Chuông đổ khi gọi video; một câu 2,4 giây, gọi lại để đổ tiếp",
+ "level": -25,
+ "loop": false,
+ "hit": 0.004,
+ "hear": "phone ringing, marimba ringtone",
+ "demo": [
+  0,
+  2.4
+ ],
+ "preview": [
+  "previews/SFX-011.jpg",
+  "previews/SFX-011.ogg"
+ ],
+ "qa": {
+  "diem_may": 9.98,
+  "diem_xem": 8.62,
+  "diem_cuoi": 8.62,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "không lệch DC = 0.0",
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "SFX-009",
+ "name": "Chuông tin nhắn",
+ "group": "tiếng rời",
+ "source": "assets/sfx/sfx_dien_thoai_giay.py",
+ "source_sha256": "43e6e46bd135687e590e9227d2da61d5eda0f8e58b9b402b3f00bf6b1348cdfd",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Tổng hợp thủ tục bằng numpy/scipy trong repo này; không dùng mẫu thu âm",
+ "tags": [
+  "điện thoại",
+  "nhắn tin",
+  "âm hiệu"
+ ],
+ "use": "Có tin nhắn mới từ người thương",
+ "level": -26,
+ "loop": false,
+ "hit": 0.004,
+ "hear": "phone message notification chime",
+ "demo": [
+  0
+ ],
+ "preview": [
+  "previews/SFX-009.jpg",
+  "previews/SFX-009.ogg"
+ ],
+ "qa": {
+  "diem_may": 9.96,
+  "diem_xem": 8.75,
+  "diem_cuoi": 8.75,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "không lệch DC = 0.0001",
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch"
+ }
+}

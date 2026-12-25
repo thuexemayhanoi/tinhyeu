@@ -1,0 +1,39 @@
+{
+ "id": "SFX-040",
+ "name": "Sảnh ga",
+ "group": "âm nền",
+ "source": "assets/sfx/sfx_nen.py",
+ "source_sha256": "e77f47880acc600f171843c3d8dfee43cf4cd9f118065f245da004931997a6e8",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Tổng hợp thủ tục; lớp người nói dùng câu bâng quơ tự viết đọc bằng VieNeu-TTS v3 Turbo (Apache-2.0), đã trộn tới mức không rõ chữ",
+ "tags": [
+  "ga",
+  "chia xa",
+  "người"
+ ],
+ "use": "Nhà ga, sân bay: tiếng vọng rộng, bước chân, loa báo xa",
+ "level": -35,
+ "loop": true,
+ "hit": 0.0,
+ "hear": "large train station hall ambience, crowd and echo",
+ "demo": [
+  0
+ ],
+ "files": [
+  "assets/sfx/src/ron_ran.flac"
+ ],
+ "preview": [
+  "previews/SFX-040.jpg",
+  "previews/SFX-040.ogg"
+ ],
+ "qa": {
+  "diem_may": 10.0,
+  "diem_xem": 8.5,
+  "diem_cuoi": 8.5,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "bản nghe thử không vỡ tiếng = -7.7353 dBTP",
+  "ghi_chu": "Giọng người vang rộng, tiếng loa ở xa"
+ }
+}

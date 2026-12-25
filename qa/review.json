@@ -1706,5 +1706,565 @@
   "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAD0klEQVR4nFWVS49UVRSFv3XqdBX0G7pbQERsGgSNzzhBiWJCVBITExOd+BOM8U+Y+AOcOHGmMc6NDowaJ5r4VlA0xBYJSLpp+v2qqltnLwe3SvGMTu5eZ+2119l3H11tIKlIAr/xVUpJgMPl3KutoSyBo9ft5N96a4e2itrNkYdBaQAkkqQkAZKk/DCILk26oNuAdRzo7zIImkATI6WkBETCkiQEJkkZQABGllQzKmogEpYlZVTjkPsaERaWlPoBuc/I4INSkpJwKDlJDEiSstC13wFGHwcpKQxYKSStjLdqWSID72xEibJzcNZK8p0lImJdSeKHvU+p70BGzDzb6XQ6q3/PImns7E676lYX25K4a0YgDEqDoklR+9gXnJKovr3MwMskblv/91iffvneBghqw+lGL3qxOwRS6oZL2CUFfH9memVSBqMMXP94fHfill4ESdW7Gol2jDSSGH55pzNIkWHrgecu/nHsCIt3gzQ3tbUcU5Mr82j7wVZ3rb53SDB/+t7Y3Zx+4QpI8myj10uHkhKe2dlZtQGbDAvnm+f/OvVMbskSM/fFWu/U2H6j0emR9dkaBhk6w71Hp49kEiANe2JM+0sLQXO3OmAMmIzAev1fg4YiPaJGJAHj7z92zBibmgYtHqqbSGpEY2dfkhK4uVHZYdt2BvCf32w+WTemclSrnak9IPAQFg7ACUAfzH3/Y/9CUlx4aH3BEti+EVEzkoDty+PLszf6ItPKzNLYZADY3nL0cyeg+9n0T931jX41eeKnaqd0AFNWGGhMAPcvHr3085s1Se/08sTw0uebYHupBPwHrG5uHN594uwigNvzV0dvnny62NiTOG5jvGPz7MTMhcYNsK2Lr+zjF3WM7dkTm7YddiTMysS1mO5dfgTA28d/vXakNT8WdsSDMRQR4QgnoPFSNXp9bn9f45nhw8t7T2BjXx3NdWJHgtRdW//y8PJeG9tla/NKR0sJHNGIetXAyZ8/vPvYdrmvB7Y3354+V22udrGjPmrVxfjo+ulTa88+f3AnwF7ad/7K6bm7FhyWLMH2dwJlmPomr6/cyh+diGTHws1P51vt3esNdxfzWroO3cWF4ioT3Yfe0uFPhg88VbId+uLr5qV2UTiKurlAHo/iko0feG0NGicDO+RcVYBlF0YOlES1FY7IKO85XkwaaiVs6j/etiPS2LW5PXik1MDmWFUgNVqJwfQ02A5PrbabNI4UIjLk1LTraWJb/VnpcIQaGyOiQCkZUmoMMkbIqN8wEaXTbbeP1oFsDeaQsR1S9N+PKGnPPVXG4BL/ADSbXTuzGzwQAAAAAElFTkSuQmCC",
   "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
   "ngay": "2026-12-25"
+ },
+ "SFX-001": {
+  "tieu_chi": {
+   "đúng âm": 7.5,
+   "sạch": 8.0,
+   "khớp hành động": 8.5,
+   "tái sử dụng": 8.5
+  },
+  "diem": 8.0,
+  "ghi_chu": "Gót rồi mũi rõ trên sóng; máy nghe còn lẫn với nhịp tim",
+  "anh_sha": "bf93cf2dac9ef5c6",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAD20lEQVR4nI2VS29bNxCFzwznviVZkVwnbo0mRV2km2TXTf94F9l0210Q1ECL5tXUcRzFtnSl++LlY7pw3DqLADkbcjAfDzlDgKQBXyZpTquB1BzUY56ml7PFZ8Hxn7xZvqFFt3p0hvUPP38OpEFBAKAEXC5vZZQ+Ba/OKXF5AKkvHJWD02k/fnVlAgnJ/m3H6+WqpMYLEKPc2H3iKf0EADDkAIzNYG4CoC/+54J4CQaAihJgCQZAECUAUW6dmPtxAIAGIwCsLQDEpgOAzm5vbW1/OXw4JTx/nRzPSJ8cf7cE8OT+/hHh/MT8VBKuuyJ4/vLk4b1Z9zufHN+PZ++ePro7GV6+Sh8fVd0z/uf7B4UABKG/zu49SIDflnyUov31x6MMtH76YDkFnnk8FgAgwOE0dKqq73VU1abuVVWvhl5VdeVavdEoOWcAUCEBgOtemQwAkMqtsiV1CADgAACeAgBzHXwcAACR7KdX+jmpaEyIgRAME9QZYkBtogKoNYY/go7jrrUA2s1uAGLd9AD0sm0i4DeN/c+S3aruFNjU20HhzzedAmG13ThgWF02eo0NELeyd8qM1r2EIh0uhlmVin2rNGdpLyqapAYAxkLGjeUq5O98lk5LWztqysz1K5nHolv36aQsBMDMiW+vvNnXrk053W/Wo2yYx8anVyk36yLLWZgBQHyXsIfWgxZtOYwj5Xli6668ytO2j+12mgoDAJN2fTuoj73d7oZhHJudH531XdNR0jR1F0MEAI71pkVCUlXJfJG4JJ3OEh00TaoqWKDMmQlQiHVplRl+k2PSD812KLuu9Bu4YQjNWr+OMQBAXbHw+9Om9SI7K1IcjJeamliZTbpgrtqVjUSqmINttzyc8lC7g+Nl2vypxwu4bjvsLRT1mdxb+NDaCEBCuDx81RYfJq+r06NTPn9xtb+8aOis+LCo5f15M/2mmi4rgaCtT+6OaXZJb+d73TZ/6xP0MdodTXZb/nvv23d35y1PIe6PabXF4rzj7f52PN3bhvEgvKiq9nC1eTnz5cpKURYAK2VJnOTZpNqvKh1Ech+0mFPmqw5pGu6wOE4AoTt5lZORvDCTmb0rk6Kau7nslWU1XVKVhEmSGQIkdVE5oBgECXHGzrGLiZAGZ0Bb01NuclYw0F/0rkPwSfBRex/sLkQbLHYxahgCe2fwBqwaHI0+ah/Yw48g740d3ShRg4rhwgWm++BImuQalZz3nI2Sq2TJKH7UwvhgSiJPhgFaf4BJYXYMERNbEsOUbJg4MaEjg0yMZMRKteYAfL0EgLYCbl7o7QwANkV2Pacv/T7+Be+hOT0ES34TAAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-002": {
+  "tieu_chi": {
+   "đúng âm": 8.5,
+   "sạch": 8.5,
+   "khớp hành động": 8.5,
+   "tái sử dụng": 8.5
+  },
+  "diem": 8.5,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "1d208c297106c9bb",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAADUElEQVR4nI2US28cNxCEvyY5M9xdPSz5ARhI7MDHXPwD/N/zK3KKgACRJcXe1Wp2NcN5cIbsHMYOAtsC0pdiFRvVzTpQBv5fufZmMwynrhrkrBneydON8aNv9XT7otn/UsfLiycb5cej9TtrFz6tmIsxr+NlM2tluou6SGKTff0jR01GkoNY/uv2racc18th8D/GfgVActktwldUlw2AWvmvriYwATCnpXGmB6CbFx6Xa0zf1ArQbrMCPKZHBajHh4W3nQI4fksf1sD+6v1rBD5fB+sRdtvjByfw95+rX53guOofsqrqx4ecVVVv8uecVfWqbXJW1b/qMWfV6E58IQCb82X5EzkVgHNvAVifmWXHFYvgFo5lyWW1yBRfdGe+vuoL8g3aBbOxYVQACUs+eRwywNQvSOgyIC78/tPbAvgj/Pwa4GOjby6BXZB3Z8D+1r25gMmMx7sJoH5YcgufmgagvbvtAJqbuwbA5a6aAcbDi2V0H14BaDdHgLafOxis0TQmAIkpA+xMMgokclagdNEpESOJOQOTNRlAEmMGUrIoYIZClTOMlE4UaEaNAAaPAr6ccgSCCWMEjLYiAM/8EvHedyYBB7x3APLMO8BwfiYCNNEMCpyfvNg44NRazUCzEjMDRnZtPQG3vRiAPl1PUeE27epR4Xl10wyqmLHEZaCksAJs+9lngVRMDoGHfv3SyxGjw322QNyFQYH4+KgO6O/SaQkM97ugPMMkv7m0QCN2lYG+3W1jAlP2gyr0hy5nBTPdt4dOwYWmTkAlYTyO8HJ2xAzqYugmcBTDvV05unlfrkvI0RsVaIf4yZaW9eYwToAxsd0VCrHdbQ+AsWl7G6Dr+jgrzHWujzOY+TF29wbKchwBpr10OBjD4a5JYJq2rhMYkZSOExTTFBLg7dztJ8ih2W0DcOzbPoPDFeWFAamKSwu4FN1GwIh2/Qw6TF2cFaMyx0rA2GQmwCk6BXBqvE1gTza+Stc4NMwzoJJHAciZPkFh1puVQHEx+EvzdnLZN1YFrJWpAmRdlhRQVrLyHty6XLkCpG7yyjvHdqoKbx0PKW6k8hyD+KKoaAYtK1uqM2eeYf+K0/GcoXlO5Q3xsaIyJ8RQIheW4fDyqT/8+/oHydX4VjvVHV4AAAAASUVORK5CYII=",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-003": {
+  "tieu_chi": {
+   "đúng âm": 8.5,
+   "sạch": 8.5,
+   "khớp hành động": 8.0,
+   "tái sử dụng": 8.5
+  },
+  "diem": 8.38,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "72f535b54df4df8d",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAADt0lEQVR4nI2USYslVRCFv7j35s3MN9Xrqqar21a0RRBdKLhzL/p//FH+ANeCIG5EBQfaecChtYd6Va+r3su8eadwUSJ0q+jZHOJwOMGJRUjg/8Htfp2HaeHaIE1cxpqO/b8Y4y/drq7uX73YvPD9DTldmJv/bJQ/V6s8Ij82Am5/d5GTbbKUw7M20Mc+ak1tLU+avyVmnIoKEP1faY9nSrChAyC08ihfygRvgOKMBQdgcg+A0eaSbXEAog5Qw8OhAtQYEkDJFwDkOEWAOu4KgNNv4rNXehi+7dbXG5g+WNYjA5uvV8cz4PTLRT4GXPl098MrT8PJx/GZVzu484XbvHwAn3/mX5gLvPvrU34GTqav9JmZE4Yf57NDK4RP+ltLgbOfDpZHArvv/PGhkCSmYeUB3eeFA+pYVgB119UO0DO7EkhOZ2oBxLrL8nJ5FuN8AZDOyWWZRL2s7RMAVf7kxKVOAqq7+I7F+ppw516eXb8Kd3/T7sYh/HQm7nkHd+4X+2KLuAdvhVsvveG4/c5w87Xrwu23643Xrwkfvd/M3zyED98LTzy3IDnGNJ5mR3nQnzzIDacbK1sVwlbiBJxc7CQALp6XXWsBNx10AnFe+ysCU61Zq9E4QSnJGtvYplMY4hiHBBpDs6vQi7lSK1S6TmvEmHi+DyPU1MSaIKdQcoKzUPenCZLr2lBXmFxbvUhgpJqUoWlsQGHIOW4ThPPt7l4Ep40aI2DMtFx6aGIeLzJYl7wRcN61vYBxqvTA5EwNCbIxvVNYGtFBQSvtWMCIlr0DYq0n2wLOWnUWNJl27UBrN/pWcVUnpw40VEGh00oWiLZOVWHKIzGHuTFlrp0DMc51LdjiRiswVu0WDnLbNJ1ZY1R3oypYM9qZh0F1nADJU2kFhimVeQNGqq7TBKU6rxmi5kWnkDL1fIDuovFjAhOdbreDgidMe9ibmRkzFO8aSeDnOm0jmJKuS9mDz8tmAopouz8D9e38XoU402YzgItLXfcLobjZ2jcQbb9eesiLKQWL1N7gFZxamamF0eqQJqCJJWQIjXTZwCDe5wpG4vzw2IFI1zkLbTV+MYeaNS0jiEmd6xRjjFs6gV5sr4D3q3njwBtXpQK2lBB/xqAiZPBZcpig7Q/JGfqm89lA08j5MD2NEeuSVFDVOA6K7XwJCfqmmU0W5s7WXEFON843vWezd9UftJwFoVsYc3+i87OG35PQrr3KQ+3YmlV+eMSuHOg4Y1cO2BwRwprzFeH8Gpu1/euH/yf+APgzCztH1p2FAAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-004": {
+  "tieu_chi": {
+   "đúng âm": 8.0,
+   "sạch": 8.5,
+   "khớp hành động": 8.5,
+   "tái sử dụng": 8.5
+  },
+  "diem": 8.38,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "38e8abef350e9efe",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAADo0lEQVR4nI2USW9cVRCFv7rv3e7Xg52EQUhBEUJIgNgg8Q/4zSzZsOEXRApIJKDENk7c6XY/v/FOVSyMM2wCtSidozo6Vfcsrsz8v6r7882cTpwr69P6g8J41vTjwxef6ssfP/+QUO5WW7+qMXk7eRcDcrxyTYrLpHX0tkSjnXbx4QHTVdzef9exVKaVujuP7N7A9zzreQOQPDA3d2ha3VGNDQClthrIUgOlBsIWiCd3NLrbLMzNADoCDADT+427x7phn810nw12yYxezeiCGuNsBjuz2xvtp2++raZfz79f8tv5Dxv5/fKr+3L2+LtHMvz85SOJv1x9vUKoeTYU1ekvVdUnqmrPVNWeFlV7llU1vFA1M4v1yRpwWwEeCLAQoHHASQWw/Tcj5wGqNcDmTVsB3ObS3OVYJQBNgEuAT8DiDb2dgLrFWEAtgjECflaoQgSfAkg1KIA4e569n68O3lftpXg/vyze6+veezcea++HS/Xee3HWT5CH3rB4nWHeRwhtBxZ6g3l/u9vZnKGMwdCb0eCYEpQQjdQNBnMswIzTMcJsJmgWg6UAhQgiBsyqQMSVyil10YyIKswUuCnOKJMplosCpziVSumsgrBbmjLkyoghZ5I2YEOtBuBCERhbzDQEhbZURsq1WJ7N4GZZ3Qp1I9CXKlsYNxiHdVE6tzQ0rAR7qVYAXKQW6rytXZ7qSujWC0erC2TqamBonAPDpRAjY2/Jwt4HbFYxhrhMVgafKFd1KdDijNWCPpoTP9ROOI5ZsEhNPxZB3FzXcJ9aU8I0OSkyu8aIZQmT4cxN1OA3KwFwxWSOvqlQE8tRB+mHNOo8xmkuIZer4dAXoNZxlGaYumod5HB/64Zwde/EpzBImbrFvap9tSiyBVdNT85sin/scjiePb8IdnF+5db5mGTuHj/dpSpOrgC1OBMrXd/FodpV1VSJNCXuhnEVXH/85GR+udy4U6FmOp4MwQ3TIc5DO8r1rumGgf2D09K11ebBeutlCbjyOnc5TZIXVvTjFf1+OobD8XDRJXP3HEMbZ2eGK4fD3326GXdBs5/FVMdW4/X4aswljbG07eXVZC+oc7+rpnS9Z8+gh65kPWyLhutq1Jvx8FGeet22n32RnNFJMe3TTI5jMHOdOHM3ll0O2UnWm1wAuT7Ict2GhV/IYSX19qKhWR+yrVbl2vum+fOUZrXCpLUGju6UOdyDttoyNg5enyxJ0ylcr5eM3r/9w/+r/gFa5qBNTtfrUgAAAABJRU5ErkJggg==",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-005": {
+  "tieu_chi": {
+   "đúng âm": 8.0,
+   "sạch": 8.5,
+   "khớp hành động": 8.0,
+   "tái sử dụng": 8.5
+  },
+  "diem": 8.25,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "fa59371bd79a0a29",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAD6UlEQVR4nI2US28dRRCFT79meu7clx/CCgEhYIVY8xP4v2yQIsGKDbsgEBAiJSQkJrF9fe37mOnp6e6qYhEncVgEzqaOVEdfqWpRKuL/yXanbRzuXn7Qt93H7w2m575L+tHp9FH93qC6Gc1isrvdEPUvYlxNdtYY7luRecfZszRJONdMH+l3iWRAhqAhGkjVG9q7TBWzv7GsEf3bzljfzpHV2t74ZGHsK44ooBh1CyoakBvgNQBgCwCpAFyAkQEwAEDL2alwEcrbF0Uk/fQriaRvHoqc/ZzW355Kn34YBIDN9+7oP+nOhi9eDl/un99Xx43s/h6OJt+p8Ncqfv1jfr79aqosxosVMzHT/gFxT0/uM3O595jl/AGF71dc6JfMLAmpl1fitUgQ6URECosEEsksIiwikl6vDKgpAKAFAAMACrA3FYBlzq+jGfTGA5xvH5ytUDYshlFKY6oceQbIzk4V7xseXJtUrJyG0uPTTe670u/Pn/UW3eM/xlzG35+yO3u4vfrtiV5vHq3IOWXLC+uuRPZ8uZvP0/qi+1yjvAif1Rfnh/uL8MVav8RsAth0uZxdZ3uF893JSbi+GHZa53UOi/Xl1fZsOa7M2txFNDZ32/aKJxtsdpscttfjTtVxSx1vVpvtNcJGVq5DaixdHR2OaQwSdv0wdF3s0Ked2ufYd/vB9kGH0NM8W5VDv6Uh0jjGnEOKQ81pqHoOYV9610Ud+0gGloYUC8VAqcRCUlKvFAdPlHSJY47IQxwZsAoZmRIUC5WSB+ZMrGKk0nesmAIXRAI0oEomxTTkTJRzYagxGKakLEUpkbQiEejUjaPNIydTRAQ0xn2xOludh31BzlnnrtJbaAUyqUgeUukVFamN4nEsMNr6mKNUTFKwhKVsTPSl6sNoE5UsjkmLLboMxSmpNiqXAYA2PO7HbENliwaxj3sucFICpUzBkWmcagugoSppkm6gmykJlUac9cb5ApcHtbvyk8I9ATZ762eqedm6WeP8tBSjfG3z1c4fL31TK5FqIiTQzptldpOpOeRN8dV8MVkqbhZ+uVSTxhzUB3VtSwS0P/xQNbie+Vgy1XZRadXyosRe8mQ+ae1Je1CVDrAUx8EHSbby88o2RpUCx9STNgbaSHKN2BrQkpLx7kj09KipG62mvuaaauvrORc9s6LhTxbPoI1VsG1VqYOmqRpnp3NfWTtZ1s1cc2VnTldzbz6BrhYTv2iqw4ltm6qZTXUzm00Wi0/rpZu6Q3ds2/bYKUDtt5VBsSJS6tqEoCaGpdet25eaRjcLKrm61qK24oEhz4G+BbA+ArCbA2V7BATngB4t3v7w/9Q/vMy+ZG6GZz0AAAAASUVORK5CYII=",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-006": {
+  "tieu_chi": {
+   "đúng âm": 7.5,
+   "sạch": 8.5,
+   "khớp hành động": 8.0,
+   "tái sử dụng": 8.0
+  },
+  "diem": 8.0,
+  "ghi_chu": "Vải cọ dày nhất quanh mốc áp người; máy nghe xếp thứ ba",
+  "anh_sha": "37d80a30eb87eccf",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAADtklEQVR4nI2UOY9dVRCEq/ucu7x9xsMigwWSwREiw4EDB4iEv0yCkEEEFiQESBiEsI3t8Sxv5i333nNP9+kmsIEBS4aK+muVSuoKmhIAGOO/FPe/z5JOq+rizcPXG/Pjdr/55Jv3ni0/f62REuD0yvrVVezOzdqilVXTvVGT7eAimLca3n41EdBoDMAs/pX270xK0l7BdBX+JGOgRJY5ADgIAEIEoPGlMbwYLlcEZ38KAFifvLwC8OO/My0BWGcAnO+72+MnX903B/zXR6cXD798+NROAECO7389FHt4rwCxO/958uAHWPXdjQXk+/kR7U6/eOP68WcE//Z5R7uj6z+Ot45iXN64hRt3+F64DYLfnbe8Gz/l5X5OwF083N5mrMP7UIwP3N19v3F3997d/cRfqncTd3+k7jnSWwCA2ZVWrl1pLwJYBQDRglzxmACA/YPQCmCx9I2pYOR5IECdYH3LsTQAQlKdIXRlESj2P93JmxPa8EfzGuVpPUH65d362uYmgPR8t/uQlr/tPz6UmM+kXz+L6+ayalBOm0XcPmum1elNAN1pd3FA8Xj3wSGinku/vqSLercE9HxBdHExn1eXALA/77aXWK73QwpR+7Hbb7gbdgJY8qjdtsO0LwE+9pfbTdinfcqTaGNOQ+YcewGsQ9Zx7DkPeQLPfU6quct5oRFJshUfJkUBU01Z01ibFQCjqORQ0PeO6GaQAu/JARcxlqI2pgJ4KUVTQO8CRKh6Vs9hEIBEJJt4UikAxNSUkoo42DqRKqsUHwHzQp5LNkQAGDMQ3YoWgEvxPuvoYgFATkMoZqUfCPAuD9lLMW+2iMhWYQoJyIDnCj2GmtUj4CI5mYgkW5WIQbooxKYMkLKw0xB5DABM2M2CIwEMc9UZOY8jMBYoR6igEsDHMFhXrGRXsPuax95k4AhQsKZHq6y6B6BOFaO2qhNE16RclUqMAEK/Dy6ebBidSIxl5oPGisDV2K2U26YZg6P1XLfS1LlFIhBR4EQccqfgUJ5IG6Uj7xzFQp8gGsEG2KYapC+lmBi4iAxxit0YewfFpB2KaS4CUE/ZUh6kBAYjstUHNaxiwDmgFAtkkgFim9UsYQV5AkYVY3Mwq7muAXD0JnjT1MEAasJBMw2zVaR3EHlezXk6ncXplMBV1UzDZEarRQXwItfLozJp55MI2pxOmlLljhZVHcoZMXlqvB2nE8aZQ2tqOp3MI228xdlh6GbA+RG2S+jmCNsl0rjCZoXO5yXNcDl58XH/h/4ACc+W2+nD0IIAAAAASUVORK5CYII=",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-007": {
+  "tieu_chi": {
+   "đúng âm": 8.0,
+   "sạch": 8.5,
+   "khớp hành động": 8.5,
+   "tái sử dụng": 8.5
+  },
+  "diem": 8.38,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "8ed3b03c87ac772d",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAACpElEQVR4nI2VyW4TQRCG/6ruWZyxHSfOvkAi4IR4Cd6WB+COOCGExIELRFGQwSjOHsdLt3tmujg4ZHosFKVvn6r6/6umqzRk8bSjx/3MmlaWN8xG9Gii+52O167NrNl/++yxRJpbuxhShIpCi4p2oImpyLWSJaPyommLtTuXzDLTaS8qCgElEwAUzP/kFjQ1lE0BqDkqwKZ1zzmXmrXoWoBVXYo0AAgDo4Wyx3Wc3N+H3Na+uZSnUuOzOeri/JveCszcJ95QVSMy+LqVEKDh/JHzXh6On/wMSMR/Fy8iToPatacjbNSaoS5oXiOyhWaW/ova58hrAV/He/ZMcjytBWZH9czBhQAgJnp3paLgnLw3IeqPPxBFEWm4i6mnqn5vDIXPnF+2vWeAZTSmSREEbsZ+7Cs21246hQX7k1n/Knib6UnZGwZVDkbmMhcHth+Ki3NTBY6+mNPbKtF//nN+NvRt8G2xquJgso6b9uKySjT9NmwuADdeuKkNatze08mKekB61SmFCWDu3ZzfBJNFPc1B1/GkN7qa5ACb0d7BWrAdp358e105zAadNIuVgBtvSCWVFXb24+VVfsDo9e7KzpYegtPDle1uMAetzYPDzWpOVHf55XZGHbBa3t3fDBTXGo31VrVF3NTLGQFgUs2WD14iS9bbLliGRnclBgCWMrM+CCRbG44rJu4mc2lEjdq6Cqucaw6+EABMvsOq6hLsU+KAyzQCA2CkiorA2lvrZmXFRRyhBMCUlBLOn0dJwT2hElAQMCjStbVLW3EcVJ1ESjF+gQkxEGTquJUGNwkJK+A5mFXkEXipho6DpkFNrQQAGXExlRFQKkBKLYYj4lIBngEU8IoYKNi5lOnKigytiBkKIjDJtRUZWxE3VBGPROSOnvr7+AvJHUc/sOSSWgAAAABJRU5ErkJggg==",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-008": {
+  "tieu_chi": {
+   "đúng âm": 8.5,
+   "sạch": 8.5,
+   "khớp hành động": 9.0,
+   "tái sử dụng": 8.5
+  },
+  "diem": 8.62,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "2401eeff817244f1",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAACl0lEQVR4nI2Vy28iRxCHv24ax2Yx62WztrTSKocccsjZ//8l10ixFCknG4uw5mUGmBfD9KNy6AZHYmVRl/lU9auq7uqeGdVwnply8qGpP9me3HXeF7b/Xpbl1+839v72XaFqRAF116BOgvI/l2leem3Xu65T0kG3Fz8F6xjk/kvW8coo8/OxIl6roCGgVNCiwGl9KPdWU1Wqe+Dm8tio7h3IYQC8CRfGmegLhqBTzoD2AoD9hQkaRG8aVik544glsky1La8AOsykWkTfq2UUIo5EjQUAP5dyCRh5uKtH9wpg9fevk9vPADz+3vvnty5A+TCsR/fK8PwcHrdBRET+cuEhkvwRwp8Rpy/hKQ/SmotrNRjEfsMO39I4vin5GrHTVx+vAcq9pCpSyNEWIj7SrhURkdYob48zPRJXFnzE+Ahqf3rEPzIxbwfzrll9lgw4U9icK2zPFQ7QgJwGTl2a48AIEE5QBBFAy5vQ/QiDJxyEh1e7OaLskITe4hyC9kKehFsoEuZIQrujbdiiW0fpom/j2cRdyBrZJOEGW3ODbi1FEmaBLG03E5mn1mvZrwDtdizTcjZ78pgjUxtSjt/CXkBXJUUVhUuYpZu2tTL3SejtWEA7K0WKNjVZRMn8obhbeLsBdKjYbqPw1R2iFEjKCYVxFaD3UyS9mUVOMUmraGSVpjZtea5B+6d2N491mkdfzWJOPpZ1/ALIYuGzjaDdctvO9gDsXurdS9xC/r0tZrF1PnXr5RgdZlO9jvPx45VapeJPOat4LcrR3q5/Qeum7KWbYuqq72NrXTb9tC+VuysPKsuGlbs1vgMTPVx1vygI+rF/M73+DNBMPl0th33UVi4B5ncA1QcAW38EyAcAdegDvlHn/j7+A0s4xKVmVDEaAAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-009": {
+  "tieu_chi": {
+   "đúng âm": 8.5,
+   "sạch": 8.5,
+   "khớp hành động": 9.0,
+   "tái sử dụng": 9.0
+  },
+  "diem": 8.75,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "79d5f9cecc0c4a66",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAACdUlEQVR4nI2Uz24URxDGv/rXvbOzjrGNcbIRSaRckDjympx5gZyTCzwIQkCkXKIQJ1FkNvbi3dmZ6emuHGwQ4Nk1pb5069dff1XdXdTiy0JXp3XbfN3qZD1b1PMdYP/nZNXWLy9m+/Gf6Q6QWsAJwOLoo1Wnm4rtolC2Tcy69qHu08G5ZZIs34woAl5kUPhgH9RuaGpbA0BhAaDbLWaFEIDf5rPtEAA496cA8PL5O99NavPL8f17Rxd/vL4/vzur9IO1zz3S7z8DEC+AaDiuDqvaojJdc/Q+KVWuf/ju3sFPl3d/nB9Un+l8NEv0lg8APPv2YdhpMdHFPgCcHsfduSR6NwFG7+zTKBwBIN2CAaRkQF7v2y1gYgBIf73tyy0kwwHAZLfJFjoMkVevBg8q13Ue29JXOiwnAScxZyV3chpX/iopmUg6m4bpoCzCTMQguimrUivz5u92Gqtgk6CszqNfYfmi5lLPDycWxIyZtxxOGzD/+vjoxKaVxRCCqqqKytUwUQEAH7R5U+2tAw/GbGomaqp2hYoICwMAlrWePrHIJZiWYWAikgIiImYVISK+MnIn0eLfvXj29NGDyswYo3kAQFI7sbDSUEejnBm87YY0Lye04X6pPq0pcxe2kOxYJlDOl951lLvcd+PPg71pExM3K2e0Tk5lXFKhVV67Yy+xOVfJtrQLzudDKt7856viCUVYxjAHYy2xcG5Fmq6wi9BYy3gDFUiIQhSt65iRUcZK+X3iqIX3dMY8mxUqA5DHmxA1m8DlUiWSDyIgcgYcBCALgMIACoGTmNhhX6voxpmpWbl7d+7u5czdfdG7+2Zz3XG/IP4HFKv+ZTdggU8AAAAASUVORK5CYII=",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-010": {
+  "tieu_chi": {
+   "đúng âm": 7.5,
+   "sạch": 8.5,
+   "khớp hành động": 8.0,
+   "tái sử dụng": 8.0
+  },
+  "diem": 8.0,
+  "ghi_chu": "Tám phím không đều nhịp; máy nghe lẫn với tiếng pop",
+  "anh_sha": "7c6b72422725f0bf",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAD/0lEQVR4nI2VWW9bZRCG3/mWs9jHzuLESWhICqJICMRP4WcjbrhqaYFCQxJnqescb2f9lhkuWooKqtS5nHn0aJaLoQ6fFqaaDTtkJHpT+H13+HHQXWfwtnSwcdThh4+C1AlBqMsAb+Ht+4LQf4zN7VC8ZYKQziumtFPFKu21Fjr50AgIeSsgVgCzeW/70Gm6IQANCCkCNACgy95hQv/g0bBBMFHDWafVOyOZqJ1F1I5TZ6MGIAoAowci0AHBAwAjwgMRCBD0AAAlIlGiIEoES/QCABKEBVFYJEiUtz1e71a+OjHXh+U47L6WPgUt++3ozTSZTxa8M/98wUQwKFla3jJX3NbM7YZZZCMNb5lb7iuuZMsi4gwIijRBk2KCsm+H1KQIigCy0AQABoBGCiggBywDgIaBAQyQAEjfLnyT/f9oLvk39S7LKgGa0AIP7Wrjw2YpAPq4loVgLauyX2MtAEgFsX/WC6su6rtZFW5fwVo7cwv1K+zT8PLW/2X+IGstqShQioBapMjdQyQATX/vVxGZSZlLjgQAShlU3VKkp6Rs7GTBAnhyapqCVSmoUQHooMK6r6q64b5cBGpXuouABfnZstvW+bo9isYxHBSxxIp8vK9SEygtbzYM95p6bkNd1ty+mG1XPcYw9ez8bonPJqa/3JXJfDrOFUZqe5dGhPJV0lVttRpmBKOsPRnNNdb1gW89XWZ8Yldo/Zv54OCoHx/+eKkZAEz9VF/izc7Xqv4t3wvP3LEA4me42iueb9fB7O+/vNkfEUz+5dEksSej4fg0fzQuDr6fWOzYxePN2f7B9Avs1HuPzkdKYLLz3dNCT/PR1Jrd4nQ4yIBsWp7NjsfTU272/OTocID10KTDZLrTFyYbHdylyZkbKiDkdjgqjC2iHW9TWMKuN97by0cNeLHu2yxr2kDAplx2UVPPWxVehyqyAkzXVVd0dTaYPyy0Ca/6x91UbVe3X822zX17Pciu7i++7Y4JJrx88vDgZuPrrNWr05k8/64pwi/3P5VPn1QvykVz/ax+/o1LYeqf45yXh8fz4Sqr+sugtS7a32e4Ir5obnh7f3Gb7IxSGLdcxNg1vUagzm9s3UaQU53r2lA3Yo3U9dIBSpseg8KHod2lHR4qQxGqSAcD6ykZpIMcxnQRUCykfeDUU1COogRJQQ4ciVQM5AOYKREoBhIiMSAiiqRUtFBKIEQJJCEIEewVDCWCVJPoxNqUtbIMUKIynTKszpXWZEXOvbGJN8YmwViT2MQmNgpUlqQqcTZVlqxNEweA1hvtxefJMo/EiYO1hd56r3ym2rQnFdJ2YApFBqMMdTeB29NhtafrIbA2YzxM4WUfmzGwGOR+s0ef+j7+BvqlXirmuQ5DAAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-011": {
+  "tieu_chi": {
+   "đúng âm": 8.5,
+   "sạch": 8.5,
+   "khớp hành động": 9.0,
+   "tái sử dụng": 8.5
+  },
+  "diem": 8.62,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "3f026e454845b877",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEUUlEQVR4nI1Vy24UVxA9997q7nm2bYYZjwdjY7DFK+GRIAgJWWTBIhKrSJGirPmrKFI+IRJiQYgiBETkIYGBcQhgbNmGMR6b8Yzn0T3d91ZlgRScoETUquqcU6ekqkWpGO8W1Huej/ObU3FgqT9a/B9hspZBZeteIWjOrY1c+m+higHWADfCEABD7yJF7RK2N7QlnfpKnJ84NnvaQYyMNdomxrCteW8cLVmjRIkDjBIFJP7fbm88VTv/7yFAnAEAZ3ZBTjORgCJSCSntyBERCQmB+mQswWhyRKR1n9PONprYavGw1UcLANqIojaa6Gxip9tDEwB0vMAPH8py3Hh+lx88lidWgPYzrj+UxWRxdcHNP5UnTgDCTytLsrd7I1tPnq9QbePnUxrRjZnV4cTOLbeYTq351Re/HYdH+GL8Pt5vffrHJ8VqPTP18qwCcl+b9f7h1c/qe2r+aq42+xFUinVOt1/Jimyu86DTkaaISEN2hi1ZlO66tPo9WReRBC0R66QnHIvjRFIRkZ5YcdIWScQJSyoiidrJvH3XYfDWblkNlahd4D/YXYWQ8qyGTj0Hw4B2BgBrVmwsWWVYsXEGSDXAAgzhGAyBAIADi2AIthBmMABoIE0TaAwtmBkJADDYDSGIXnc4IIZmgTLYcCaB4wQKACKxbLDljIV1QzggAUHFzo2HZksyThn0MgrQcFFnesxsiy9WI8qpMNWDjvEKWqGU00l3zSoFoNnWQdmkUipoG62kRgHQ2aLSjPmtAbSyFVqOBBgrGh1JvdlLlYrL3mJfALKu1cgfPVpa2N5bzsXhTBZAkrSXKTxYfrQ9Op4byKGcAqi7E8xR8LQ4UhzdbAT51igBG9vhsTRojIZhsbfE4WbBF1ABzVd3Pvw1XeUz+RnKvyiPKoTZduv6ud87zfjMyEEU50ulTl6tPOvfPHw2OXG73pk98PJMb84ANxN9dfa8vPfLo/WjB5Y+HswSUormy19OVq+U9hW8je9Gggcnj0+qwcL4V6UD18JKAf1v87mnR45PgcoXdp7duTjg+51McLmy77EIsL8ULd262OXHTb94OTz0jQhAG/W5+MRka3xSCnteXr908vSIQmP51ODYVL/admayce3zIyfGtNPZSf9IqMR5lTl6UAt/vPIKyO73joVGnFeay85Xxm5/vyUgqcvEDFiQXE2r1bA67QP056OJCWGo9Ac3sXekctBXoOieTiadctS5i8P7XK2aAYbziCpWp2ZwV+bKdmI8C1D2NCZIJ2KzH9iq0c5oIHNKamQS2OA0V7R2WgvIO6cSpSHwLwx3oJUA8M76AwAsdN5sstKC1ZpGpmgUG4bOjRjFxACUHxothqGzo6+TaZAm8kg8Nh6xr8UXAQyMJ0IwHpFvhZQAqsvKKUqC1HlIOd8PPI3YGYaf+NZqShDEvi9Ks/hZr50zGfh+PtFFvysSIM1mh2QCP/LyuUHBxyard30ffwExwVlnkCtywwAAAABJRU5ErkJggg==",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-012": {
+  "tieu_chi": {
+   "đúng âm": 8.5,
+   "sạch": 8.5,
+   "khớp hành động": 9.0,
+   "tái sử dụng": 8.5
+  },
+  "diem": 8.62,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "50cb66c1c1cd9deb",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAADEElEQVR4nI2VMW9dRRSEvzm79/o9O7bjQCIBUVKkogIqmjTAL6FE4h/Q0UPLD6Ch5CdAEYk/AJRBJCgiilGc5+d33713z1DYThMnylSrs3NmR3Oksxp4O9TTx3tDdHU56ozDozcQx0cL4uDBh0/vPfEnbyBqsMDbxdkiLmvWVYrrZ7RFzjdPPPdle22jsUTmnSsUaQVagbF/qXaFZt0OsnQdGAbLN15jsdXhR9DRl8DPL0Bf9/Drw8Bf3IazM4vlHoDrDHgGmACPPfx3DKyBP38BPr0PQCTAZHC7YDsv2yaAi4nU8+uVLojPC2wBTl/IZwDrlRG1VoB+/7Ln+j4sAPb3YQ9g/xqIqQZAFVAAekEAdII+LBbnUdXaYy0BFjPQA3e6wNeBjz7GLwNfdQIHYC4OVyG1vWqwr8JV3VsRp9c99QrCgA3gS+e+KFzYBhioNJQqkClDESSYCGiWoQLjsmY7z9DZLAjhlsLRQzY5MgIOpuoRR7GVA8j0MCWiGFqGm8kAajtt4Z2lmU8ig4Xxejbe21G2dVFTXwBqW2FN7yiHtTJ81JlVKqVDe94UUodGULdPMP0dtH5cxfhuD/8IOLxV/PxfUN5UwdTuyBhbPgpoiVn0QFG6LcIaMwsne7UNboUmT0PNbBZ5NiM0R86DUlMGXJ9qf0/ycczK27vWYOODu4leJJF3K16nLagPvwPKDyX/+Kmzxq9uMH5fgdvfZHvwm2D49r0K1MPPhZ/Oit37e+HTZSYf3jXa0OLgs1AeR2YBnWzDfv5B8qgetSniqM2/3yzLOh1k/HUrGtPesgsmrbfNJa8lq1yMuVMq9ZjauVZp4/DQ9Qt1TMFsR1fV7e64V6nRod0dlU30pWuNOSsBVC09l1AtJdFOb4lFZ0oW1bHvcy9qCUxVdagoKG5dqS1KLoRipziiU4+jwN/vawgjVXvSuJBdcUspXNCoVpt3BExV4UBIpViEhZQOIShK0Z/vQG0CcBZoIZiqLtZjK+AsVlNAxrixvTm2fbqxfbq2vbY9PrO9PTPermyv9Lbfx//warKTFDLKmwAAAABJRU5ErkJggg==",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-013": {
+  "tieu_chi": {
+   "đúng âm": 8.5,
+   "sạch": 8.5,
+   "khớp hành động": 8.0,
+   "tái sử dụng": 8.0
+  },
+  "diem": 8.25,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "feb23cab34923e71",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAADmUlEQVR4nI1VuXIcRwx9APqYmd3ZJZe6ynKV7SqXSw6c+tud+CucOHEiy9ZhknvN0dMXHJCiFLBUQtJ46IcHNAI0BXydmeHNKsjo/er6++aLxPh3A5r56Aa8+hKRPpa+vRzXd57So8Tb90IwUiRoPy3f/MeqrvqrRxQrZ7UAMvNHucc0KQiQYR6t91mwGDaAQpK9w/JwlSyi/ZTDd+dyDx+mGlN5iAIADAofVAp6ISz11lZHIORpXgulyAoDAgAaz9Ofiw/if3gW38X9hbxomfDXh+NTckPp17sVGwCGFotJOdMaQK6HJ9UApDotvsNxCwWDACRDhFW617foRQCAqGkzw/GnHu9ddw/bh95FgE+PBigwUCB4zD6bYzXhzZIrUHzbX+e62M5v29X0ellsWu07k3rp1huAzPj721N7CHj+/Oc/TuOh2f7wS/n15rd/xi5cvt1083b76scdIZny/nyKY2KMh7gcbl/GYQrx+O9+3808loJoT9cAYArNx6HWoe/SMhyn8dh8+EkHIFc9JXfy9rwDEMSkc9trVFdrOSyuq5e+j5ly8LbKDe2K42FWii1Ll+YQ46VdYuMklCle1/2cOFZS31RTi7XABoxYxZZ4HSmZOtK6MEKpNWqaSeaMmKalAGCd1oaaVhFniklzw9YVx2lcQk4xh22/JAXArIPnWDX4vt01XeSJ36Vq222/KRuqJkYzAQDzqmanyaymYZwbpkxxH2ldpPU2eIT9wExQMCTNyc+Gm60JTbHFou1Zuu0UqWHbm2KuGEcw7GYZ/W5beSe2+Ma33/rWSZ2W7gpPn1a39lBcgLk5C51Ciq7whvPCLotbtV77MgDqqd21DIA1iQtR9UoubM1uzfAcmZOb68JL7iQIEQDWGYGoTMdwO+U6L709lxRGD7bDLPmdS9OsAFiaufSKwulGS5cP4/lW92PN6W3wm1ptaApVAJxnyjrZXa/Cz4hlKtXeiBf/chw8mYv1ZTAAwGo2LrYBcCeO1l5kHN4vyHnExXPWzQZDdxYAzBUilKUqMs+170jlcqvVR+OqLlquJ05QsHR2g/bCizPqoLLu7UZl417YnJvupGKVCl7DQDoOrrG2idU0KKEmM51XRv3MjhUrJgK+Swx/6dY7yrWqspWxVmXO0kwwW00upOIcAaDzASWTgoSL5GRKC8cS5ixqq4KFrF0RMh31bscfaAsAZf8EADDPOwDAuLrbgXv62u/jfzZKEwW4GeOoAAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-014": {
+  "tieu_chi": {
+   "đúng âm": 7.5,
+   "sạch": 8.5,
+   "khớp hành động": 8.0,
+   "tái sử dụng": 8.0
+  },
+  "diem": 8.0,
+  "ghi_chu": "Từng nét bút tách nhau; máy nghe xếp thứ ba",
+  "anh_sha": "3132ec4b1d7480b0",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEEElEQVR4nI1VS49UZRA99b3uc7pnpmfAySCIETfqQqMLicEYXBniQv6AC3+Y/gJ3LowuDLIwBqMSAUHkMQIzTNPd0/f27fs9y8XwCAsSalV16tRJ1dkU9Xi5UO1/VW+CrvaGnDXH1YuJbidH701XPRhn3faLidQzPcnHef2s8Qx+rNiPIeCl6UVM+Z0shEEfK9vnwdjN4jlFILJMgoIKCnDmqdrzmtT7/AVbPUeMSkjFSSbxBJDAYZGCtoaceTwlYDG5FkMfWiA2/VUABzsR8Hcf4vIuZu7JMem7T/682Up9U3xaPbzw5oXqNf/jw/NH0s9/l1/8dv389ydPH26g7MMr18Kl9bTLm2//cy+4XwbjO/jhM3vZL/5o2l/3ZqdyEKBU/sa7+fUPQQ/oA/NWe/Kns+ur79z/vOaPrhTv31g9PXl9EwTAwzU8vxWtjz1ztP42MzePInO8P+arU555ZmZmRy4UYHpqBdNTX5wJCl4f4p56n72Mj0m1t9b3eLDMXNoe7UzybngiXPfViexGl45M3dGDsL0hAZDa/fq9izh199gOnfv44u/Df0991X/TbH+59e1tPnOpOfNXe+5sDsCrOJ1OMJvPx7qjdg/NzDcH80EfmsbvTxbjZt6mKAGI6OGcDYvgOhu8jy713i7CtOudi8FZ60OX0ENw6BJxIpH8bssuhP05ET3qPRJSjJTS/S7BQQHeqd41Qcz3+8Au3HPLGMaSQ5pb1y3T7J6q1cALuAWCT5R4Nk7OCj9Nim17ALtcUPTCHjRTD0CBQZJS8orYRhtixyGx9VYhFyI6QugjAIG4dIo5RcEmKpFEWLLMpEghWJZepHZhAEBIAR2l8RRiG5SUEC2JpWslhHAijzorCwGG4KpOUgVSanWklZTZWkksdR2V4Ky3leeUDA4gKEjNTlU6aMiSENVGwbouc6NrPVhlvTKsJVYhhJqvys2BrAblVu/8+ugkyfL48dLrolZGh9Ho1aMKgMJW0RihrckKmW/ioBjO1k0oJ1pnSgeM/ArZGoDSa11RbeyXcU17HdKwnsVUboVYFMnlxcr+ysL3CYCigl3BNY7ZYcrrqRFCD0NwcqDTIFvh7VAGeUiswxYKmem1QudkVjTkYF7mVudrG5NOyKyuWAJQopqtaFFKA5mlsnplbST1cOhhMlPQqG5FHX0CIFhEa0VIvvCOSkW614tayCrWi4khL0FKHRouJXHyhCIliskQI43qoZZF7lWhpSBI4C4ERKFyUlJ7GaThkOdCZ5KYXGlEPWC2VjBOQKiQU1XXJrJknREZIStLIiXNK6R09JYSA6B5FyFpoYXS3EuvtXBBSZ0aAw6afCyMUhSk4jwH0A8yYFZnwHK5DvCyLIBJXQAd5YCbj+hl38f/7MtadUTVuBUAAAAASUVORK5CYII=",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-015": {
+  "tieu_chi": {
+   "đúng âm": 8.0,
+   "sạch": 8.5,
+   "khớp hành động": 8.0,
+   "tái sử dụng": 8.0
+  },
+  "diem": 8.12,
+  "ghi_chu": "Ba pha: tuột nơ, bật nắp, giấy xào xạc",
+  "anh_sha": "0922dd8e2b7c54c4",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAADmUlEQVR4nI1VTY8cNRQs288f/TWT3WTDgkS4I0VC4sIhvx+JE+KAhBQIgkTJ7DKTna/udtvt9zj0AgJWUSz5Ui6VnqrKtor4uEXnN01Uo1l3RS4/SEyvA+Y5z4jPvvkQUUVAAJWEq78wUQ8p9gdhHX13Fgk9rfaGFbH69EFFgMVAZvu32gOaBAPARAfQf89iAACwBlBIEwDo/7EAmAVMBEA05nu4gPkfkix74jQDBQDJy4t1BZFD7t5bPz5dppPNtaih4hO9o6cxPVag+duLy+e2z7++iqXV/uugAGD8/sXr61/y/IN/Oz8JF8qRSm9XncFQ99wetUvdveLdBXBYy4m2tLbjWmWVjAYw1GAt+LcrY4VMrGYnCpmg72GNBwKxMAAUAOIMAJIfsIfvwQyAiQ8mECA3PTIp/qxZOH2XbS7YpVmccqtW0fzSX19J3/74yvZBuRedAYD021fbqy3l79SWbdV++TzTtKl8p8fqj/f1wWp3mA0ATDe8Wx9Xw03aswvVU0DnzfbQs8TUWhP8ZJa50o6303EurnadaUIYQeV2aK9dNutIjTe2WvIdTsNdvGuJtNEcSDJROqbLczh1m1uJwabtdQCAfLvr+9OumpWczKE1q0xymu929f7CsUWb9b2XKe2H/VyiuOCICQBlxaWHM83Kagq2WTqIaYwxzusyjZYrawHiAXoeW2UvREw1FL73Opee89QIn56gPgq0Tv487/ZI59ynYZrKQixTPJwP4WxtCo3LgIZP3q3iWfYTp8F4AwBQrp5D1ZGl1So0rjmAWGw8TE2UzLXN9p5oWMJm2HB/yflEFT3KZMQ2a5+qqmnHyhe9lEna1nj3hYix1utJA1q7qbx5Y26Jfd5PbJcrZGbN29TvY+EctQOgCWKftDecbCbnymaJUPSdWjcnUkBYrSQDpEZH3PxsMITSW3caVwAw93emu/3p8t0n5XxuLlig0zDttDnXvumQndr3AgDVza5kMb5W8FPnGdDwxyoPj3TiqfpcRb+8JsPKz4GurjpF4t8fFKCReZ8Vz5wKYmG12JOnmCDDxJFSiuci0FphZNGsoDlry0vNdFAVW8AaFQSZf4dWKOTgmEwZmL1ZFKmya1vXRlsmBV2eQRujqke1N96BNZQspSBnq8c+WA7G1saLgjpuxDcYPZIuWpSrjQYQ7wLcNLnsOZPS1ArJ0wBgag3QNwCwewxgugZQbS8BHFcApqg+9vv4E6CG+veT31IjAAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-016": {
+  "tieu_chi": {
+   "đúng âm": 8.5,
+   "sạch": 8.5,
+   "khớp hành động": 8.5,
+   "tái sử dụng": 8.0
+  },
+  "diem": 8.38,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "39f0f1ec96f0c24d",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAC6ElEQVR4nI2V3Y7cRBCFT1WX2/bMbNjNkiChSAgu4D4X8Bg8BS+NQIKAFrSbzczYbrv/i4tEyF5NlPim3dWfTnWfqlaTx+d9Mv299za+jPvdJ8D4V4dxNvTjJ0BaQADwePt+rvQxxfBPtxukaAK4BjaIr+SiolcCEO3/ah/RJG8A311Ot4oXYQHMxWSbuDIAVPhyCawAlg//XBV5jONJn0BBa5rqODl9v0IP2sY3D+ebn7A9xLF3+vbLu5leM4MgFBrUd7cTrp6ASVBPz71x1wQlJCGC2XMnT01pANNTDyWAAAgAEOzlYwNoP4xSE1DTZWgVr1JOz07eo373xMtzOwfdDSV+bTo1IIl/fP/r3b+ov/QoZgXeX/9+LC9+c6ef91+VxiQhF8NpplCU8hp01h3b2bnR2agKcNacnE8ZCRvPryXPy1JCzUlVPbjxVUaAp1g3e3SqoiiZAmpFBOeCtGgiV3RD3t+nfjklhBxrwTOw2QXmpLZAdZ37xoQxnhpthlS1AlxmzRr1/JjKpjhUMxssRMolKyAe3qD6vmHOa/Bu0qsjwtQa1QSAm1BMgfAcal1LvvohDxgh8xy1rQrWWpYkpVx3tLHHpDCGXnLTGV3qGULgQJI9AXVdmtLviA6nbskmJnNILLU31tXd3vDm/rXNY2OLcbo4UAWYbJznMkDGZdNDNnVp0om5EeUMMNyxLizlT6e8dpwslfmUJp/SOBeATRe0uurG87SpjL57OLQ00eHRV58BLjdXHGc8sz029pA7R16KOUo4UwMwT0MI8PBWZS1Z7VQWbcbonRgGBIP2qalzLo27WoMpDeUBi13MbqoK1gTpbFfVbfuRyErrtbUqJeINhKxVaQ5d9NVuuqLpns+yF+1QrXyTBPurfdfrgUnAK07kxbfHm57NTWe+MAA5Z/BgwZ21tQWASgQlOEy7EJGl5ZZEINl2mA/90PTeWbg9Rj6EdIC73Q238MNLfXuNgQ/0uc/Hf0u4wrQqzKdCAAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-017": {
+  "tieu_chi": {
+   "đúng âm": 8.5,
+   "sạch": 8.5,
+   "khớp hành động": 8.5,
+   "tái sử dụng": 8.5
+  },
+  "diem": 8.5,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "4db1e0b2ec1d7cd8",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAACwElEQVR4nI1VTW8bNxSc9/jIJbW7sizZamsnDpBceuyp/6N/tuixQI49NocgAYomTtHErmMp+haXfD0oH6uVEIQ3Dmdn5w2GIK3xbUvmb8o1cRxm/99o8DXi9trju2fVa54k+8tXiLT7dbQA7kY7TOkY8e7WZLXNcKaNywhbzbHI6QEfKip91Ni6z2pHNGnaO2ppFfb3SaIcJS7r/b3yfHmUOOkCHF+8yqqHxOfvVbV1IPg9/PTYEUjRnmDzlH8e+x1CAIRempNT0g4N+ONiVOAzDYhSjAuA0M1jeNn1WBVHh+l3AZF4lBg6cBY3Ccc0p86EdsIk8bn/0dsD4r/l/ZOhfHEeGYsUcRik0mqR9jzmwaDPqtyZ+25RDiUxaAevjWz/HMaxZ7EE0yKuVvfNRe2ERIiAbaDZq8HIGO4W67cxPywc86deRvnwa+/xefDe2UJa5je31/+cD7zUltgwAJHLs8tBEGuZ2qJvZ73YbAptkt/hkgw3TSPQ/fKfDf0P4+CcsR8/Z9OvTkKwttPflKNvFMR5lxZETUWiB3epR772hTW0O5mWvJ7OaZaYOpm/+2syvVlmYAcPIA1pM5SUyVB7mpSq7VXghlnBBEBM3mwmzgSTmVs+N+vZ+O3AsXOilgDI/M3sfR37l1pq3SIu19dcvCvrqmSuGYA0L85Pbhzcsh6n+KVF6VrdWeLN6r6uN0KA5Jm/0V65mpeTqjXP+u9mPjHzk4JP54+CAaS8OuVRH54vXDtL9+BhGNWm5O+H3hkA4voJ0oj29ntur7KwEU91YAYUDMYqZUVhcruSzJS2KhqMEgGvwZoqVesK4dwuBa1Ll4231ioYeATRptzGTFVq9i43x2BpmwvLGQwA9GFilQ2TscqciQBoEtxGS8RGyKgwAYmm6gHgtgoA5lQCiPdjAFiUALDcnAJoFvStz8f/w6ASdwtdSbwAAAAASUVORK5CYII=",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-018": {
+  "tieu_chi": {
+   "đúng âm": 8.5,
+   "sạch": 8.5,
+   "khớp hành động": 8.0,
+   "tái sử dụng": 8.0
+  },
+  "diem": 8.25,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "85be5c5da995cbbb",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAADc0lEQVR4nI2VS48URxCEI7Oyqh81r2UGizVgCyT75ov//9FH8wd8QH6wsCzgnZ2Z7uquV/qwYi2bBZGnUin0hSIrpKIJXzdyeuUnTM35oT08+6Iw/tUiHMvL09mbLwppUgKUpnZq7y6V7iGOFx6FUFbBpLyMaT1EW9rwsP+EWEnBAIDM/JH2KVNg787J0D2et1OEBVBSZAZFZ/gzQhUAkySUsYuzpVhXgOK+MKj5qrh0javFXJ01P7W4wOP/5gAAyb/p7x8asy+TRFbi6XnzwgwLz9AQVETEMAChKPUKJh/rTZPQGvpB8AHb//OQKFpEKVVDk4N4RXd/mCQAHBgQowK2n90PTf8uJH5ehiqaU+astRBDWbW/89Y5k5KBEQJI8nwVT6yh2pyFUH9cfLTIxyPIOCdLCyQpp6tTk5mOzViKiD3oHVFLFKvGVACQWtI8kKF8qnbWOkHvCpFqqaSjKDAZ1sitUXc42jqYeUIOc8wAgDJej/NpSGMBIoRyDSkWW960M3Syh6ExRg0DVJlSCwiUVknCq9eXNPTHJtYg1ZQYHiy8b4xjdGnsiea2AICksN9zKGEIZZTVhHHMqSgsGvatSdbBdQRAMEWZpZgUlmk61oWbTWlAEOjhEFv0fWc6AOI2r9clbg7JT+uy4e2T3apNO8fGpJzStExHtS0phBNd4lHYH53nrf+gjzbDdfNAW60KLI1g13nCjWfqvznrwf7bFU/mQLYa//b9KSOjzFNJUXNJwAYyXL+7eHLDFzYkXPUUH+v08uHQuCbTToqdh3G9awiQfPny1XzYvnUmuxz7UfXdLz+f//GQux7Qqds6drdPSC2ndJ2YyVX2NR/q+btfvyu8EWO8qZSoAwBBKWs6z0UXpRfa1kXwj19g//Tp63VnnwmnHSwBELe93IRzxATbsIu+o7xc9JtHcbPpubETBc8AIP3ap+DsQpP3Zubl8Xnodw+2brmsvt2WPrVkAEAK2bPaad9kXob1YP3G3fgz5o4Xdu2yFSYBFJwTu4a0556MaVrr0BjrTGAYaYiYSAD8CQYsW6Mi2qlI6zp4hesVbdtZkLkt/PcQs2htaObqagud7aJr2sroS7LqazZ3dafjHClJiRYEFGErvFdnVAwLgYoQgMoqVRYA8vsdA+V6B0DNygEYOgDYLxsAf29BX/t9/AM4cc1zcgKDNgAAAABJRU5ErkJggg==",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-019": {
+  "tieu_chi": {
+   "đúng âm": 8.0,
+   "sạch": 8.5,
+   "khớp hành động": 8.5,
+   "tái sử dụng": 8.0
+  },
+  "diem": 8.25,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "d85946d491f06571",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAD2klEQVR4nI2VS29URxCFT/Xr9n3MjD22BwYIIUQhEokUIeXH5J8mu6wjEUURIGUBIQZsbDy253Hv3Ed3V2XhQAiKEEeqVVV9daSzKOrwaTL1q7JDunZO+Zw+NkjHv3qE2Gy+efSD/+hgByFAmuqDhnzAp/OFCy5Gv3UmjGsR31O1zHqtheYfEBlKkgbraCDRvqP9l0ld8O+fYvX/FpNRygAAtgWSBpoSANBdbQf7zrICAwhAD2xxVQBaAAw0/yIVzhLL68DPm/SmC3LYNdsuyWnYyEWMi7oRkSuP2x/tZ1/8lH/5UN2TZ9e//WW9e/+38f0nb8bf/+7G/HjvwViBAIPhiJlPEv8R+DBFecxDG5j/5I5XKT0PPTOLiAwYahFJIkuRWkQWIiIiSxFhkZW81aBAABTggAJAfmU9B0DAe3FRF93HknsrNl0ciobF9K5YjFN1WpGJXJ7sDJPLIg1sRlcJkLk4NfdWQ5s9Pbj7bB6+fnh7Ujbt3Se3Ng8O9wYTLr+7Oh+M7ReT5kj2s2V9ymE+2iR+0eWmW/V13+m1LIxTAKBCLcYIy8W6kYbcq1VyivWwSJrWNCsVZUqADiYe48ZwHOVcr/qlf71pgvzFZ0faHK8XhT7bbjbWGBpyIyldGpc6ipeJYr2eLgu73mjdLde63S7r5zIqJ24clJ+Ky3wss6SiNeY2Sh+hZllyNwhDcJW1SgFQwlrlyjIMbmtnTgnZ2LhVk5Myo/ncuTLLFQCzemovDl/pk8Mpft4bvz652fDL7Pyvop49GqXmmTtMO5ODAjD5nfog10e7+nJ7y8bxncweuNPRbdjZV3Vb3NrObk58BoFSxM7nZWb2did2umuxsyvjXc/7e4WfTk02K5RTWMFQCetkUnTD5GxaFdpXhqI40d5UQY9cr70i7ARDeb5/5qW82KmU85W9XpWzyfTltVQ5vY+8nFf+KhmMc09lZSuVqV0DZ1QqvdUjSnqeKM9yigwABoVKsrf1eXDkeMtZMfgEgYuJ/ODa1ih2ClDYssKWMWiNRiB1T61YIRm0N0hq4MQMQKGJ9bChtqbL2PBG4tBGG1ODjTRpWKtmK0kAKKQ+GvScpAWtbbC9QceG2ixQC7TJxH+I4yGxb0Pe9mRkyBJHSy0Z7lRJPErcIQIChSQdA0NAUCZxil3qEJlDImJ00oUA4AUU9TbRoBGcKAWJJkowYIC5Zww2MivC51CI1qN3lpxnykRZqxQZ4kzFwWgxHpoIAK0HrTlAByPJiVlnpFmZTifNNkkwWkMZghgxHpDNDFi7HLBUAY21iBczIKQKaLuxAPSp7+NvfXJLTCyLBa8AAAAASUVORK5CYII=",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-020": {
+  "tieu_chi": {
+   "đúng âm": 7.5,
+   "sạch": 8.5,
+   "khớp hành động": 8.5,
+   "tái sử dụng": 8.0
+  },
+  "diem": 8.0,
+  "ghi_chu": "Chuông lắc thưa dần rồi cửa khép; gần với chuông xe đạp",
+  "anh_sha": "183906055f8a0766",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAC/klEQVR4nI1Vy24cNxCs6ua8dna1K0uWYluxE8QIDPgWIKd8dW75hAC5+hIEAQIrRmBbkr167M4MyW4fRo9NNoZFgAAxLFaTVUUOO9yvhcu/23510Idaz3fWi+bzwOG4tpPJq4/TvVNe/fTdZ4HsABMAp3tY3/I5txm703Wo++B9faZnRkwGt1hZPpItxkzBSDuUt2xbnPww/Z862y2HsxN9rNAvgT3YL5PnX/V4ERuXrWm7+xTQ97/VFn+V/OPvR/z28LQpKuN1gfM5eL0z/vHzzRrNRPH0DRfP37fNZC2zyeR4Pi0BAggBgM7j+sj0hz8fy9M6FhulyxZ0EEAMmLcvd2P5xNS/AYByc48tRz4A/KvinvCLCkWe1/fS0dhlz80l2VcmWQuSMvriBP0W6KF7n4b95QNdHix3VzLjsmjgXjJ7KTKUN0LGYJdD3DlDcTHt4xAGWRusyqBHK3VDghDmOc6ePMBsXs8KzuxDplgSTz2gKREkgE5DfId1ePUovP365OBdc1h06lKaexUtoqt0FGhogsUhp4eHqVoU+820tX/aiikWKXVZyqVOKSLCnRiURS7aJnRzayzU+L4uk8YqsZhQ1mQhvPbwYeR+s6sXrU9yoaggFCE5KwGPhmszglQaBQ5DhhDwUUaSAIpabywMFE2qSmGACF2IO0OXibUSgEMQWCgEpNHvnLgOQxIaACwhcKGDJIhN3OhwhAEAFggIsCBjjrfSkXKa6jiUjcntsHkvq5gcAIJHi4MP6gbbouze7sxiFUqOQMvZ1A3Z3fGvA/XH+mKQBUtALPbeSXQzzxn2nyciXb1eXV0YgOCaIFmyAXBz+CZl98YL1/WiBkKwYMx0BUGYijvgGLs+2p+2812BQwCx7HCDw9z8BgcA0D3VetIKXkNcINkBpxFOOB23l0W0lkmlxDOIq1EIcSGIG6c5ZkswFQmjGSszaKyYQbFU0iBApsBIXK5rhiBkUompLP2jQU8EcrVyrtx9deHerdxLmbYyEHYSed/fxyejNnasvSsypwAAAABJRU5ErkJggg==",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-021": {
+  "tieu_chi": {
+   "đúng âm": 8.0,
+   "sạch": 8.5,
+   "khớp hành động": 8.5,
+   "tái sử dụng": 8.5
+  },
+  "diem": 8.38,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "beae9e31453b84a2",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAACoklEQVR4nI2Vu3PUOhjFjz7LXnt3yWOSUMHN3BkKqvv3346CjoKagoGBAAnJZr1e23o/KLxry8NjUKWfv6Mj6Xz2mCn83eDdl5Vmub1q/DX7o9DclKFw717Ix8v1n4RMITLAFOnD+Atvrm4zvfY2P9ktTFirsNKqdIW+qn5yjMzmgOMH28HtZ0/WLFOUMyNVjlPPI5+t+x1F6mNaamfb9cmcxIcQYjyqvz7GCfC+m4jj9f3FeUGH04v//1utSxyu8v3V9fkyBxjA8f4uhBBCHMbbPqU3aiSDu5iOhxltp6mhebDljNJ2cWZntRnFiQLNmgyaUTZFx7jP0oxbni7crca2WXIu9Xg0KXUi2cvPhJt+JpTHvRXIipCUGuGSlj429kAGZFuZ1LpdSrqWZqATkK+FnjzDXms/KlmnjD+eMQrhJpNN86DMuK5ud/ZIFL3DtFnBspyNbzcLEXQgYuUiiVkHa6bXzKjucLkIcp2ZLBA8Jz5ixk6roTsNKGYm0Fh6cJ3DSJI7RgQAZyDiFyXGUxbl03U2ChchX+THMwYZa6GP7fGy0N1IgldSuiEgsvtPuh7TWsmP6hgy0LMPqrXDMs5u1pTnJz4DANybk6y4QDbk4B7OFWMrngHgmexvL7cVH4Qqys2ZpmIxkK9vl+KSKgZw1X5aU2XyobRny/3VP8YVDADa4qu6eKaqggPc3m2vThfdv0sGAL1kZ/z5ZlkN9G15+vKJ8mtEELQSm7pXQ0u9E7v9TXMkqdv6W6scPoOY4rpu9CGSaINo7rpuEMae7HbTG4NrkDUUdW/FEJCRLmpp2uHz88IzpZVUANj2PgfnnC8J8NnHmLNQ5UVJAPBFFhnleVZxRNbEEoAQlwDqVQFg82QBaMoBCH0OYHtGAPvb38cP8je+VBoZocEAAAAASUVORK5CYII=",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-022": {
+  "tieu_chi": {
+   "đúng âm": 8.0,
+   "sạch": 8.5,
+   "khớp hành động": 8.5,
+   "tái sử dụng": 8.5
+  },
+  "diem": 8.38,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "9214fad556cb32f9",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAADZUlEQVR4nI2VS48dNRCFT5XLbfe77829M5mJ8kKCFX+I38gvYMMSCWXHAhYIRYQAmgx53EdPP9wus8gQJoGM4p3lT8fHruMyjfi0Icfn5TSeje6NP+dbwfk3r/vlJc2XX90K0ohEQDQAEt1YeG8CQMaLlDJKi58oro5KbtbutdHkF3P6gSKCINFbAVV5p/a+psCMXt+5Mx+zGIVNCFenTPQx5NqyYP7uSjZtuy1uJwVPf2T61XB9Xj1oMwHoB3u3Ni+fPmjd21Ncg8svQIoR4yWelPXnZzme7Irtvdc/SXe+aUt37Ulo/uNrYsnk5H595hgAnhWtRX95T661CAACzfj+yGdV09hbLQaa7cH0649ey7/gyHP2Ybn+Z6jMv48KEFNmfJaJNeF5dNamnWGXGRHzdjOS3TevEhmIqfN2XXabbv9t8E23/OzKrmp8W+WOAASZL97AmcxYSlhcKJvhcqqXOF24ZmjGZmGTEQBI2I8ILrAbQwilO9yZ4jxYexh5cgPDHHNlYDSih6vMTJwHZ1nVHgae5ipEp4rRGbMoCMCcs84aRtVhTimGcNWP/aAhaTRQzONEvCQADVjnJViQYj700zwPPVWZiGFxbGqbmI0CABjidF4mgSZlBadFvQUbWGTROJ+JXBc7TKBFds0CFORTn0r1Lk+FnJgWK+euiyZpWZgzP80eJg5Xwm4bS7vFTmxxx7mVdwwgQdhzjpi7qJwjYiR0lHf5sWu5WpVOLAPArpSoWS/18eRVTVPbaqzytebFqgm2ODG5XINdEOrN4pLpyeiC/uFnLjvt/cZd2XWdZ0mM/Sfh1EUWlbwZQoUOfzbeF7Be2k2RyPl3uZJwOOYaqxf1luK+HXYvdt5bJ/rAiIk3wiyCw7HOdxR0uoP+i6E0m1eVW/NUBipu5FRSXYw5TqfVsosni72b1dWROza1WnMzz2K9dlrE7aBf7s1j55x604r1KUm6GXGRes+SqTMwtD47llYLr2oM9GbzSBDKdZ242rdnqdx2ftP1zGQFeK9bPjsXW4dtXJrYnBwfxfiI6wpJ/vN0HwYpHx+yTqdNcf+i3qVsISJmTh+SoONxzIwCJMnGmCerTEhESCCkxIAyoMTR312XtFp1fe3LmTPaz0DfpzS8SWnqUwp/pZQuQJ/6ffwNaamNzEYXFdoAAAAASUVORK5CYII=",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-023": {
+  "tieu_chi": {
+   "đúng âm": 8.5,
+   "sạch": 8.5,
+   "khớp hành động": 9.0,
+   "tái sử dụng": 9.0
+  },
+  "diem": 8.75,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "33d7c3065e24805f",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAC3UlEQVR4nI2Uy48bRRDGv6qu7nnaXj92N5ssilg2IOCKxJUzZ8QfyoUrFy4gJECBILKHrAPhFZG1du2xe2a6OIw9bgsp0Kf+zdf1VXV3TdMa/2/I3S/FZjNbj9swff1C/zwNi+Rx6aevX0hd6qDmX5LSgePq99R4W4vPGy/1ycvEh8K3xWadNm5znEWODbOCGlFqTGMB73q32JMWeeQffBrROoJW7lK3R1+V0cKb86hgXl1FUvMkrv8HjYDxxYuguvv0zc+hn+Pqq3YPguqzDx7k3NVdNZ+/dzk2202EL6u3c6MgACKYfFIC6CTOP52BdEvy8UW3YQC10EeDqJAPj/sg4P23ohplEN+ciSW8G4NkIURo6wjyCAJHpwjoAcXXT0I2wpWNqRru5zXHFlhsYvs/Y4nj04ceULunNRix5g5aMCIPRrzpgyjUbT8dgsO63qvLKgJsfGTC4ebVPrL2z5Z1r2p143uJ8ZPx+7AXy7rtKzt6vPF9Av67WvveZPm9rOtmJ87/aHfZFbL6+vrhG/eGCQOAnz955+LkvBADQK+uf7s8v5clDlgUrL+eTkeZ6fI9n8/enE5zNgAQfryeDDJJBMAReDlKSwfqDre4O5UjG7gBALIyKDJG1zXSnGa3q9mQywTAPAzl2eSkGZUMtE8vMz8/HodBBkCSu+8uuU26trmdXPvxYpQKAOhfF98+Mt45KAEyOB2fB+HCAkD56PjsrOHCMgA8uD+6b0gHlgCIyWdpIbkQABRNNjFjcl1PnZSTvHSukyQ5c8piO8rMVFkzMgBAkzMLQ6kYAGAVZ5NMOo8kSCEu2TapY5e4zDEABcOKscn2HB2XIbHbKMrZsXTSHGyyzJhdn9tkyJZ2/0qa5mSZAOAh2GUTpt2v7MpBxrR9KCgvZkw7jZaNgSEKYACrulAm1lYA4FUqKoRgACg3KkLQ2xtV1bQywqTVQlVVbSqWUL9UVd294f89/gEeYxQfpA5W9QAAAABJRU5ErkJggg==",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-024": {
+  "tieu_chi": {
+   "đúng âm": 8.5,
+   "sạch": 8.5,
+   "khớp hành động": 9.0,
+   "tái sử dụng": 9.0
+  },
+  "diem": 8.75,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "1f2e78544c550a88",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAC00lEQVR4nI1Vy24cNxCsavYMZ2d2JXkjxQ4cwwHsQw75AR98yC2fmXxEAJ/zAwmQSwwYRmIHSCJDr9U+5kF257BaeLWSF64LQbJQXd1skmzxedD53003fH06GcqT/cT+fWX/yq/T2fP9RLaAE23krWXnLlEXZ2Z1R2GqMSQczPLJechU6vEdRSB5gaRAEtnI7WrysnGXezZ2kBV2VRwCQzfGPqpr/uX6y28t/2FfPbt4uIfJsx/pD16+khZPZt8/ONxSpW/FGPjhJwD1cj0tHz8aHbnWBR0gQGzIqiKCxy9e2YLfnf0w5o3Ux4EbxbO354+e9cXr/PSL5cGnLQ68nFzLxGl9tScTYOCs8r11uYFJNMKW2VP2fUQqMpfWCP/y4zqQ5P3yA7uVQAzLUcxl+LSHQbtUp/y+RN+kqgEJp5NwgFvn3wa271YfqicT/Kez62kVNQYvCg+eKeIknQJgNuL8/ADJQv7ZvzmsVEVFGUiKFwI1ETgEGHj65iTnq9Ep5LipTCLJEEm4hHW6BAgM2kzs0n9btUdxFmsrxxgHjGJH5mqUPTCIgAA0vf3zzXg6PqpDKlDlDojaFbEIThdI2JyGLq6Op2FaRUUdGyEKKUjeyAA3XeHQi9cPq2a+smbkxaJvrK7SooixtwABIQIncNXwn99HHuM4lSFGiRRQbpdwU/BiNEkSVNWrUsrbAbchrMcSQqFBfX1XgXu7Q5HNs+fAvuhDZhA3qN1tDXVvk6AdyriykTnKoUQXwh2TgnLohQuv+oFtEpq5uxl8x4Fg5eouAZk9xQbRngHI3MlHfeE2FIctuEgFPCQEDLp+Zj7CIW6py4m5QzbQ3bP06+Dbsd9BPJYenMFFFG4GIBOA37L4FALJAs+lBA05m5sYg5KyY5LzHk6TAEkqRB8BF8IdApgASAo4JEvd1LKMsWg9iMx7chjcsbp094vs7hfJvev4ud/H/74EY2fZ0IE5AAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-025": {
+  "tieu_chi": {
+   "đúng âm": 8.0,
+   "sạch": 8.5,
+   "khớp hành động": 9.0,
+   "tái sử dụng": 9.0
+  },
+  "diem": 8.5,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "8de81a0b6a40f446",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAADG0lEQVR4nI1U224jRRA9VV09V4/jXOyQOLDaZYnEA4IV4m0/ml9ASAjEShAhxEqIjQRZK0oIsR17PJ5LFw9zM3kJ/VRnqurUqe6qoQz/78jqKt5uRrw3O38iMP8rcH+//jEsnwikprTSfz4/ggAkvSOzZVVDHhUlhovy9JZVPecfPmJUgpISoISSuaV7zCmbwQ4ymd1BadTblaxDD11ypmaHaB14vWjevl1uO1i+v1r3gZdXvQfi3lyOXpuGtPphs//qEzTot99ffHwCqtUK5nNefHokBACrG17Pvnw5qCPz+T9vX01jEAARfDDd+wKkIADV83Ty1UGrOZ68fJ40roLeFVNfOvk3e0nf90/jE9PaBWal9me72gF6XfR2LgPn+tZIi517jHeQo0wddwWgwM5FVnCtEBXKQu40IlW78zabkFtUMPLlg3Yu692WfWC+XnS6GHdB0lebX496etzJiGsrA2OkFTrKZDJLi47lkIrGlUOQpeVxaLhmXarf60BW3J+GwgQMC8bFMhLTJGp1fdMH6sV17xJ8vlonVf3UUD76+nZ8sB8LA3CfFct9J/VUiF7Q/YtxMgg8AsrLn50IlbkBgOwi+uN+PBwEHgOi35w9iyqUDgC2ehKdJ6EwA0D6/cE0dqgcoJC5Jh+eBVF9sVe/PJxDqBaib7J4Oo1CD8Ai5vf+frlpF+Du24lN227cd/mhS+ukEdgN2TOU1+s9KxESKKsAQH8dIRAtMgUAiY9H6dp3kTUAFqcTpNkmRAhAs5Nx+hCVsbEAJAqyYy/kgAFgcFYkw2pfDADQR8n6KPSi2sV2IEmYCxEAxBPPDKWi+oXHiQzColk8plVQWta6g0BJ1XINaLgKSsvt9NjEciVaz24QJ2yAZpCTJCC1rkbs4EojVJNYKkCmlgESqkrDpAAUTMZ57Jpq1sIoNVkIyHmkRgH8CTbwEqpaRmNjpnYeffWGcHAAnkE866tpfhsQ37fCLWNMIbh1UZqKGEANAN04Y0Tb1VuSZQgR4Fi5kECI8htV1e02DiwVc1XVLNdk4OOeoJovtfuHP3n+BQxRa9pG0y+ZAAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-026": {
+  "tieu_chi": {
+   "đúng âm": 8.5,
+   "sạch": 8.5,
+   "khớp hành động": 9.0,
+   "tái sử dụng": 9.0
+  },
+  "diem": 8.75,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "430d5a37883a0d62",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAADX0lEQVR4nI2Vy25bNxCGZ8gheS46siQ3bgoUCfoGfYIu+v7rtpuiRRK0kR1bOjo3Xme6sOTUaQ2EKxLz4cP84BBED1+3aPzQhvzq/iZOuyO8wZfB+L7i9z/+efwjvL3T2/WLIHoAAFaC4+p5RZ7byR/mdVDBSRlZGp+kG9TmoFlc0d9+YRRRAJAJWAEzPdmeOQn0eacBQvN0+nIVUnTZ83jfwUux5TM273/9+NPuSr3gxGgEgJf9x98nn9ume1tdXzl1qT5xCeck893+r1MSAFYAoN1q162qutaaAC+B6NEI3N/+9jCG3Xbzg9tU/2oUn4zRnLvND7/8/XPb4v/H+QwCSDi8fvGuE3r1+RTcSxwwIQAIszCXorNChYig/mNGQgM5x5yXZWBpTG2N1qSR8DmcCKDEOC/TvMQZTU1105GyOiPpZyyBpDic+mGZw6hb6vywOL1yWhetFV0CeE1QYhhux96fYp+u7No0k7PL2jjSmsScyVhjKP3t3X7uh9PSQ12tm7W1XV11dVeRNs7iU4/h/u7jcN+f/DzztJpdXzXBdYftbJu6FbSXHtkP95+G8ZBGyVglRT2INzerh6LnTboylzEkPp5GLmMeuUiZ6olcUUJ50cYm+MabyxwqrDSyJ2N1TtFxAwWQdGYJ2vDBMwsAgICSvIzeuSaFStvQFA2FnfOlmMUr65kBAKAHlZdjoyX3vBbadVKX5GM48egeEmuoz6E3oFTahEFW1qE/HYt0zlhBHbehdnIMwdNlcpUpeXWrxtKX6yjLvuqmUH6I+zbK1kax2eA59Qzl6EYLVuEU9TVk6mRwOnZwOrarvjo/BgXzh+x8mVKAWUyb5dM8+yEM/jBU2U45e3k0Fgyfqu3eIPLk3MALyeuCpjG77Ft06yyPStLqZi5hyDNpSiPrQnxXczI7bJpXU+lfn98uqd07Wz5oXbKwAWuutZrXbXRzK7nS23iqNAIIKGw8cQymq8BdddV337ed2a3WVaVcXszallIA4B0QOFbFSAUqW2XVDa25aYuryJKKJkMFAgBvE4m4SNepaBM3fquO1ZshskPbaIYAB0fwmBpnHgsnBMmiBRUgMRMWo4ARLRtSgAgilGQD8nAN8NAZGLEF7zeQ+x3A/pWCATQsYQPphF/7ffwDgIbz2XpwhUAAAAAASUVORK5CYII=",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-027": {
+  "tieu_chi": {
+   "đúng âm": 8.5,
+   "sạch": 8.5,
+   "khớp hành động": 9.0,
+   "tái sử dụng": 8.5
+  },
+  "diem": 8.62,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "93d85e08462d2fdd",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAADQklEQVR4nI2Vy25cRRCG/+qu7jOXjGNnQmKZOAgFFmyQWPEQbHlf3gDYIBQJJEiciCSOPbdzTt+qigXJgMNYSq/68um/1KYp4eMW7y7meVzw0bV063vDw/mtYHk+0W79Ytlffep/tSff3AZSMjICYGQEu773wbvRe8XhdagWS1RqneSYpMaTTbOu6aJ3hQF5/E4RABoYgJlDYwBAiXu1d5qU/Admw+xQRGHHNzO1cnQINHfzrC9/qIdbM2AADLC6jpsfL8oXtm8KYL+loeXrld/1tfZvuSnw4Ik+WvgWzBkBBANAYCpM9j6wG356uv7+MbC/2mtWKuFGlNVv5w8PRfwfCFktD4KsH7bsDtZWJsBUzURb0ybSTrtDIDEFya21MfXDOPZjSt+dHLYGWtGayrhLwzr3Y7114JKzlDJmVSWxVvriHQiw/0wbyTPauB2KtDrkrE7IhhQDmZmDEQH/4GXKyKu3pRZR6UtJNaWS0pxEo5F3Bt/IkfmjypCxL7Ul630v4071zUXoArnoWNnYWII3cmBIayByvScWDkLn58HYeSIHEO1zsil8rj1YtuKrt/XTjix23rMHa4yhwrPrwLb9601wsvI8ZCfjan32tQOLc3D4t7eB8vD7q6pD8RsrsV4OOj93nxxzZgTn70iMMSrfHeZM4W54u05lZle0Df24Pb0fll10E5kwBQrBmMDHlcEn/fJ098uMzqx/Ob3MJ18u5jFqALEX3ruzvnoh4Y9kV4/H/Pz1q12dHN/pOhCISJ0RDGQEsOX+RWktpmdD4kd36ibI5rj3FDwAok7hCB5g+/Pn14M0znEjcVL04ts+bF1jV6I36VoLoh0A9l9JuW68E6UtVcXn9xd9dc5rI1+8KnyzFgFH7G0yo3lrTGI6dVMxWtdSEhVnCjMiM8DBw0qOxn4rIdwtOsu+m0oZvRGJmGuNDAYHFE9EMomCjFmlRVUTa84XIjNVUzI8g4Mz52IppeNoIlYnNYsxIoqSB4icJ3wGZ35KxFVFZjkMWyQgFYWykKhX8s6bAaARg2VvYt5SUGe6zJ4bm6/sQDBjiCdrXGyOFOZjPcLlouvnsMszZO7qsMTmCHn9AFdLlwb62O/jb/ZUGNuZjLEbAAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-028": {
+  "tieu_chi": {
+   "đúng âm": 8.5,
+   "sạch": 8.5,
+   "khớp hành động": 8.5,
+   "tái sử dụng": 8.5
+  },
+  "diem": 8.5,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "d7852fcbfa9f184b",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAC6UlEQVR4nI2UzY4bRRSFz711q/rH3f4ZT0+I4iFhg1gRRQix5Q14Qh4HHoAFCISEGKKMksEz8dhud3d11WUxtmfIGJOzrP506tyfLmrwcZLV60Fbj/uThbSnw2Ng91caL8/f5nM6u/j2CEgNlKAErIr9odIBcH4F17H4jNtI+aarrk0gITl97AgE4yUa9Mw7u8ee1OimPBJtpyD04+ZVFdocBjgQbR9bwu9+MXNXJ8OJtYX9b1K6ZWivXXMRYe0oPZdJkjreW9/fIWtFbBoAaHFDvxIkS6R0LjepsdWeFCk4SpbUNhiXVvlMJkIgQD+w9OJG/uyF/Xs6nBjjGI/v3Fnyl/XLYewSOlIyAFBDXXIcAQBEav/HaSsVuuudHsr1QF4AIKiCAMaRoALEGPsIApSMkcNoYwQafB+jQhlgY5wcAruMOtp0fdNRxxxiVpDLDw7cS+zrGzRr73tpQ+bScZUbZn5ESlxdv1vU5Gsltl5Lt6IsGvD2B9lvsGjz52qOjTedKWTt1kuqC2OEmYkpuH1x0r3RtqfQEre5pTGMoCGTqgBGkWwtFRLe/cKhpdyEbhPKelyylUSIiIm0jlvHxUDe/1E1l7fpepDNBq5KnpaJwGxrCd1uWmMvevXzENPJ6ZIHWXwdfoCzbA1bEsOsX0939Yv94jxki/jbsnsvbjYpn44KDDgMWDiaebbvk+j8p3W7cMPxZ191peRSnTUTcghWhJTcfR/ffD98Pv48xUzI88mT9YnLkhBMakEEuW+8DL4Zfpq3cVxd5M+qspxklqPh9I54MCE5++6W20/aTT1Mp4mTRKPAbJ0ebh3b6bO6uyTYTMnHOlIk58z26x5UsE3AfOMnRbCFbqyCDaBR/w1egMU3uRCNDUBgRAOvGsIHu/McrEwxH+QjcUZcysIhMJvto/IgI9VtCOglDQFCzKRMjEgEKEhJQQCCUfFUAOE2AfD2CYDr0iqWkgNrLaBNMwb69ejuxf0Y/QPsAi0/v+PJXgAAAABJRU5ErkJggg==",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-029": {
+  "tieu_chi": {
+   "đúng âm": 7.5,
+   "sạch": 8.5,
+   "khớp hành động": 8.0,
+   "tái sử dụng": 8.0
+  },
+  "diem": 8.0,
+  "ghi_chu": "Hai hơi liền; máy nghe lẫn với tiếng vút",
+  "anh_sha": "25d1951c3c0d86d4",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAADlElEQVR4nI2VS28dRRCFT1V3z8yd+7KdOJYSoywQkRIhofwBFvxiNuyQWLBB7GCVwMaQp2Pj6/uYmZ7urioWN3IIsqLUsnXq6z6nSmqK+Lzyu5fTsT8car1ff1LI6cXZqz+q53/+uPo0kaISfXRidKvQx0uBn63rpPNel10K0gzH7W3E95RU3dBuZVJ0sb79so9KPPt37Yky8JH6eu4MoA9w88BP/G28Pm1mPnyw9dvi4Ybd3YzZjRmcX/H3TjyTv/voidtLy7MhiDV3zxdffzndt/vyHICgAGP34uzpkgDg1Q4C7HYYzn//4qslAO/9N78i+DgJVXXy1QPs3/rol26adHr6evn0xAEEZI/lA/9dN9wLDfONF35857Rnm5vezJVSeNMujf4XXj8h2H+DyBR5rD4jR/V2tmFv6gnM1XQWAADxTNkJebWqquuWAfL287OqLQi+TMLh/ccnAICLH+KEsy2TLg+PF08CkL1uulI4Nazq6u79Go/9mCnXXe8dNXWpAXiTkV2kTOaaXPS9xV4saN9qMU2JgOiYBIKcSBgjtNh+MpRRhJLZWFQVSGDAIJ4y++LMkPZEIyUFFfYIKoYFGGIink0ipFARAQCunCLEXCU4YTEAHrAsVA0Tk65arZN3APJuDB3nOtdxkrQoA16v1qGV0UJSikowACi9pHaYyBitml9lBeBRybQtOeTaFvOmBQNAhs6woNrS1MQLYPDStDM0wQeh5aym2gPAhCuZCUIpjXdz77CeeqYgbXaMA1wvfR1oP9kpHBV/lHl6aDXjIDO1s3bR2ERWzm1r3a+ab7Yl56wbqslVRABYh/X8uneOilV3upLMANDBxE/TfGK7DfVCCsCz0MsZ78YFr9OEtJfaA+myo9iTyHC04uPLaQWwyCr1q9Hldzpex3+2WxFgfLvbXJith10uu5dUDGC9yOMQzncr7kQ22/NUDNByWbvx7S6nvzrGm54AT6tx7Q8PLvl0t2W6Ck3bKJXZOq4qF7rdfH0k/SgOXhR6DZKw6hWQhikHRq+7lIlnZXPQre8PMDAwOG+Zhtwh5u0smBisY6pMnctiKcZEf4MJ5ucDiroRY4klRgiSRFPPPErJ6mLBQzD7iTsWZ1ybJKN1N7CatQXaaIhSsk4dDKDudXZuYEYYAgVfVb4y7i6KMasXY+eqqm4MtLYG2OYj4PwEyKt7QDcFcDmvkfslEMclsFnQ534f/wILvhsKYxUyTgAAAABJRU5ErkJggg==",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-030": {
+  "tieu_chi": {
+   "đúng âm": 8.5,
+   "sạch": 8.5,
+   "khớp hành động": 8.5,
+   "tái sử dụng": 8.0
+  },
+  "diem": 8.38,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "c29408b536250a9e",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAADCklEQVR4nI2Vy47kNBSG/3N8iSt16ZqaHjTQSIAQS9Y8wTwCj8uCHSt2CAmxQE1r1PQtdenEsWP7zKK6qlPNaDTe+Nj+8/nP8XFCPT6v6ceraXxcpvPtMq7oU8L4r5PrH/+ibB9+dp8QUg8UhryAvRwD2l/bonQctLxqqlimMU9D75INbyb/IwJAZkoa0R5pL5kaCgCggN7SKWTcsmZ9iNNutZ9THxEKP8fpct/vzeSXLwPIUxh+0z8YiWVjjGyNkj34YFUnDynFc6Xb9tc/v2KKf3z7HX5frd5ULjkAJARAU9x7JMHVL+++JMniZ4xIop9c7ZGDPrAJ7qcLgBiDAiqUkXsAGA35631fv1zYg/rjTKg+kpZDKxROT6AIFzAghWm8IprMIU4aZYj99NFaUTHWlkiOuR/080NRkSS/5Z0ruWozQ6vRIY08twUSgu9DGULxPheScljrx8IhSkYqwm2RHYLkAUdhxGjrvueSMkowpShfIkOVQ7EthiNRgF1fcm5T0/rOtKUbYir5UAh7opSh23KfjBY34ZmVWsgbMkme61cDZbi7vJm8ehsaM4cJQ3A586RlkEimg1Ij/H2rV987q97/V9NEXPW64hwXvNCae8X0ZEznm/mF0ZoJ0hgqlc39xPnOzJ3TitQTbzNlvriYT6wioLvz6ySzrulo8X7XQ4TMweESmo7JD+3OOmfDw7ya3pa3yfL4sEd5RLeepxAem0qZOzOtDQkx1FPBjoSp3Sw3+fGmsVPe1qYSzIwtTIaJToStp00t+Xpz7rd35/5KlXYy02aYGLAaCyl3tPKLnHb1LGH9xT+z6WDauqhY00n1VF3rg28RfLPmq9IViljHnqBITrZWgrIhDZTQIzH7s14rBVKKRMbEVDJTopBKyUJpGGIKYYCknORyTIw+hDjE9dbZ+17W2bQJYKeDgL45uQrrs8kD7LbRZ23b1rGuguSknJ/rDJBnYP8Fa26tYqghK4ueDbEeLFgrKAYnHcUBaBYGS2cUgPvXADpjANycAWidAuSePvf38QG2/6FKD8mcvQAAAABJRU5ErkJggg==",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-031": {
+  "tieu_chi": {
+   "đúng âm": 8.5,
+   "sạch": 8.5,
+   "khớp hành động": 8.5,
+   "tái sử dụng": 8.5
+  },
+  "diem": 8.5,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "a31773bd813fcae6",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAADQklEQVR4nI2VTW9dRQyGX3s8cz7uvUkU2lAW6RqxYM0P4L8jIfEHECBR6Fdokyb33HPmzIxtFtCq6Y2qemfrmdev7cVQxpeFTH9vine7+ezZhZx8BqQXv/Qe+hdvvr17cfnj58D3rfe7ZXhfdHoAvLnmGkvtaczVd7d8fiNFYkuPjxUNSlISYCYf5I5EKYd7uc8DP2RRheUjyuuft3551uPIpMvHye1v8rPV33c/4DQeDVMEZocWlunN/GyPZhz0cjq52J0MKejAiQgAVZqXt38sV+5aHA7AGCAHeZDApesu6GLYnSBSEQDNUfP14dcrXpxi+25//s1ul4TBBPL/FMtHbvJz/6mVJ199z+Ono98H4fbqJjzZHk0CVMr333pJD9wPMFofrB+FC93r4w7Q8bqBeu8u5tXNA4dA9Cks/zMO9aqqtYQQYwjEIQAftHMQAKoKV2+l6F0p3PWp64WEiQlMTADKQCVqbc3MWlnmZZ3IeRyHYeiEiIkZQZiAKnCtzarOrR6W6dCKhV1bxpL6iETE7OSBAAEcWrWwLjUf9os7qw1uqY5uHJ1MwQQISIyc+c70sD9oLj6EVih2yQdJQsLMBEC81Nk0yuN2tnvJh73FtDnrzh6lSGozmXiIsQugfLi+rrkKW+0bp3dGNJzsF0AKu/X6CCcpnOtG7PbqrR90mKovTQWy2ujauhRTS1XcsYaxf6zidZ00l6lkzbXGqSLG0dGlTW6OjrjjlBpBfDnUnLM7bmzhO19tOLC5WYySg7vnSMviEM9YylpcyScrKIWq3Nlu9pZqTGiy0coRYCzv8pJztQXJuK2KRIWyS9cGPV/XfZkcCogRcZytSSvBapk9KLo1hZkx4h9Kmzdjt81PIfXVy+d1aqi62rz6ZCzxvIQYYqpxSaLcb8535OKqTiRE6q4MeJDYb7shiXjYsIOsLrOS8Lg91ahcshVXVLMgQFe7EFpA0C18temvp2Lrkj3XmHMueaVirlAycwcRBQSKqesvISBCCCaxiUVjNQ9ppGE7hmQi0XZyujl9GoymQ22oTG7upmxwYoZHBojIXYhDSJ3SrffA66+BwwaYacCKDri6AO5OgNm2yNQBr+lLv49/AfXIEpdK9W3vAAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-032": {
+  "tieu_chi": {
+   "đúng âm": 8.5,
+   "sạch": 8.5,
+   "khớp hành động": 8.5,
+   "tái sử dụng": 8.0
+  },
+  "diem": 8.38,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "bcd44b98ecdf3fde",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAC1klEQVR4nI2UzW8jRRDF36uung9/Z212N1kQ2t0gob0gISEO/MXc+A+4c4NEAhbEajdBiKA4NrHj8Ux3Fwc7WsueAHXq6Xn61XtVo2GF/1e6uOzWd48rLbJpZ5j9i7C+KOymPJ/1unfhqw8fFvK+9fUYt/3N0dgmvJ7BV67pB6ttsF6cTGGprHujNmKjjA4IIve4FqauS8LBAXAPGwSiYno0fZo2oqB1Zmy1aBIW3/xw/t0tADSvVz+nK9y2p7789k9QBp+/QvP72U3p4vHbz15lW+h7dsOLrzenD+Kai+3tqPc06/f7CoAwEIAqP/nF0R1/+Qx89+NMB6vnr7/4CLQN0e6pDW+ufytezF8UANKb529ezofrvMViw3kYzsbboEniQzNq+HfRvrK9SuqXTCoqAOrGN2LOfAuWWp2VdP5xV5SX10Xo3HXSZChOhNht1Gh9VZqnr3JkV7PusrfqxEypzind7la1eNaNLE+6AE76gz/GVW99PHj/fuu/cro47wUtQkfK9NN0+NfE8uV6AlU4b5KRAgpQl5x9P1777pMOgDNp7iZxODs+wnbiOyvU6uIyFnI6yc1+XQ5vLtKwTrUKISIEKEIKAV2/9eI6TzpBMb1aLDrVIhwVeUYRBQGxrUstPy3EipdD9Tx9NJ77VMbTUe4PBqn0ZZJh6T3QqXVk6DW+0H2ZQSRzpUsQAAJfeeecHq50DgGVPlcBoIT3NEAOhCMIvW0DAvTeDNuHvRKASCkZADoAQsJahQSEFgGYmYFEii1CZTJRWQscCUAMKQQefmhiMAQTkgApiCRjTC1EakrRYAAsRWOiMcWD4GriIJYSjIAlqoSQ8n2dQWAiFNt0o6NQJMb93O8gYiYiSDGBpFNAYM2+x48hRIJTIhlgZGbOORwQAS4rIcQlcayCC1ki1LCzbjMBYBpcAQC3MrA8D8seACzCyAAsuwCwWj0Cdv7h/1X/AIz0L10LA8ZNAAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-033": {
+  "tieu_chi": {
+   "đúng âm": 8.5,
+   "sạch": 8.5,
+   "khớp hành động": 8.5,
+   "tái sử dụng": 8.5
+  },
+  "diem": 8.5,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "be3351865f883e88",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAADMUlEQVR4nI1UTY9cRQyscrvfm53dJIgviXCAG7+E382ZGweExDlRDiCxye7MvnndtovDEmkJkYIPbttdclkuybzg/5mfXl+P7YuHz/aXnwCOVwf9Vb98f/4EkB+lFgEIfNrx8ubKIruGxxE19Pw8P3+4HKaPPtfji391FDH7YxpmAIA0AkD4EyDtQ+KAf1hCusmVTSD1fiTJIc4OEZAMAOTIyi1X0uoA3D2bbUwueVoN2OKZZlwxqPDTb8u4fv31fd3cf7u1bd0xsxY/Xx1PV0OLB63Wt+0Hv/0Z6ON3wOpXiNA/e+EjMWUFEN/w/tUyljcv7+r67rut3V8/tH3qaPfHm/NhqyuPWmq5tZccudaDmRnhwMMxGYGjzgsW7HWlmQcmNTm0QMBTFSY6xGxPVML04vzPzh6felorH38ClhQoQqAedXhUm+8DfOVvfzL4IMtiEaKliYLKSYCwJMHQjz5vyXbpBcilMgiWgJqnRUNTNTEVniejXVzh2cHoO014nMASrQUaUZlep0U2+kXLuIm2HYcpKculgGpVU1ZWVZ6hWB7W4SMunHUOA4oCJpiLCMBsVhknIBZmWY3cyzIiACTYTIUozEKU54WDmyMcbBbIalmV8qY0ECXazku5hrBdrk+WtQYvvTh6JpBMGGSoLs2UkU3RpLJuqAZClQWhGWcRSqVNmquq2uw9o3xfpJKmBYQBMcMWz4SyvDgRSBVnNpRHiTBYwpKtVagHHOk2LNZRktUY7TJWKGk1HDQlAe7t3BIGk2WZJSa1ufYpxZ7iSo2wantji6KhNVsPAPMIrjJqx9o6MEUXPJFglplocNViDTrKV7NlVUVH826Fat5D61Juu3moLSO9SI9xo7FkQ/S01ndQ2RuHLKVohXewTSOGLZG5N6WNHNn7iufaYxBWDbVnWHWvMcS5z5opetU+qvKCcJ6qXBVolX3Ad2VlcVuxk6VS7X3PTRq1mCEiRUgbyoQki1aVl4zmmcHgKAedsGZeMtmKtgA2F1zQZFpnClc0OYd4+wfI4uMdkQkskwARpjIZ0gB+yXc6AOdrAHfP37t3L4AYR+C89H8+3378hn/E/gZB4mwc7QuJDAAAAABJRU5ErkJggg==",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-034": {
+  "tieu_chi": {
+   "đúng âm": 7.5,
+   "sạch": 8.0,
+   "khớp hành động": 8.5,
+   "tái sử dụng": 8.5
+  },
+  "diem": 8.0,
+  "ghi_chu": "Ù xe xa, hai tiếng còi nhỏ; máy nghe lẫn với sóng và gió",
+  "anh_sha": "08bd366b476b04e0",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAADW0lEQVR4nI1Vy24dRRA91V3dM+Nr+zpBdhLxECs2gBQ+gyVfyj/wASwREkJCCkQJCY6vc2emH/VgcW3FwShKLVqqU6dOVZ1NU8HHBe//3LR2ssjx+fRhYns2+vOnvwl9+fSDRCoAnOD0HnxILdxRnC89law6lYzIBXI669lbTRIttrQ5u6NomiQSNEIjFBEAoIEAQPgdMf53IAT8DrsZrxwiOTkAbbq/CBZA5jfNPfnajzwR4Ox1+OuTNePq79fL/PUDS8fpdX2Sappn1uHFVcm++SqMkZ7/dP7rxfzJ9RtRgGgYPF/pgxjF9lCuQYhyOt99T7//eM8yB93DfuCTb578/Nnu8dXLUgkpTEc0vuyPOUjfhZ7fUqeYto+uz6gRX562EJZXb/bX3z6saeLr/pBbLmu0/M/rNsrpF8hOLd3O67Y8ICegez6Y1ZNLnRAI6FTCvX2E7ntrfH/vu3bj9i5iSveZ/xOdXQ59fivgd9N3G7AJ4OSgA+F9xgF0UDliq/CbutNtDeQEPwg7kWMe2ZuDoMHdHMFDVHIQkQEOODSAKCRnW6OTiffejDKHGEydESFQJ2stDikmbNhrtO61yNINcRgjiyo2hGJQ772mPI0cz1hKd51l6bO2RHmkoYlvCkyakPZWeZymIX7K8hZ9bXUtrTePxyWt3mUdh7X1XNOyD15bn7ix1/DHSaylNG1tsGML0si8yc5CLLVZEA9CYLRQt5fd2wIK3XuAtCCpdttPHUszjiFLMtZ92HEzaTZbCFk01xWb2mhWa8OaFsppjabc9/zLd6nvm3ijJEPoUJoBX99cxHlhMyq8XZx1LZ+LzGS1avepglcbdU/um8Zrb2HeFqukrM8QdiQ1q7tDWm5LOXEEqC5DFSdcn1iNndvluCSOi1BJHaGup82KScg96CzCwvt+4eKMdfE6T/FV7sOwK9bXsO4Zptu6gHren2S/MjNGOVo7RMilZoIYeNfPTVVlFiLTF0dcnYSlm5vlxkitwozFWNVg0gIlXaPWPvkA1hJhhdUbqcZmpDm4wPvaFamW7SiNhuKsNZH1Yq2qy6kZiZgYxLuqumgN2sJYjS5fBrgFuFnwAI9OUD5AIPMAoRDtEe18BOYNgOvT22e3BaQdAXNON8Ur+tjv419M5HP383vtdgAAAABJRU5ErkJggg==",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-035": {
+  "tieu_chi": {
+   "đúng âm": 8.5,
+   "sạch": 8.5,
+   "khớp hành động": 8.5,
+   "tái sử dụng": 8.5
+  },
+  "diem": 8.5,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "2fda0167222252a0",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAD0UlEQVR4nI1VTW8cVRCs7tdvZnZ27d3Yju0gsBAKQREghQMX7khckPi5uXHggLigADlBQoKcZEnib+/szLzXr5sDQcKWQKljdVWrui5NA94Osno2Td3esOmrRbc5/R9hOmz8ZfszTf985/jOZ/8tpAGAk59sA3a2BQBwAgAHXRGevaRKQwbn3Qv1Wm22VqpcLQDvXtloIHICxhpIFQCgMAGAyhVhuBamsJLgOorwG3JUmxryBKfDjGsn+ifr33CBe4kAHpq8n/LRPaxfbdfhEtV2zi2gHgFjmPjL80ef8n551tVT+Wm4+2r5eHfv6aHVnx+/XuxPD4+2F4dxjzZo+f1yiLwoZxmxPcdW8g6zvgDMxSuYEhcA39B4MT79hGe4P1b3yq/d1xeP/9jfHp9a+8XyaHenPTy5OX8RbqFQiu4M4GEJ72U9/hiHR1txa4DMzARwZ8AJiVJ8c3/x2r1EHGtLM6dr9WQa+BrlpHS9W8D4X1YCCkCQAHO9YnYIAgHuNpIFP724Hahcon2OateJ4EOeAXBn6p1SANkjspt1mQQ+Pd7cSCc+m6+0aTiDWT34RGw1rBcsxkUY+XC/ag7YV2f1WaVrBpVuwoUwRslHTepB/kTTbPs7+/LW0esnSZ/gVizUTWi53Fm0KXQ3xLS7H+v3228T3a7v+OrB8vePDn6kdv0gnfLWXnnxfKs/OVh8KPrbL9F5lT84bw/yi4b6Ybet7w5V8PV6Z7PopsR4k7TQ8ocwzT6mwiCQUXtKbS3rtTKJe3YEqHv+SgyhR2+umaNpRf0O3IfcO4cMSoCLJysuTmNMpp7VVLCuKTEV7T0TCdSMuDdnmPhqoqZJzWodwSMNFChpNnKtx6AW2LRkF6dSzEpXWc85ajCigjFRzq2CeoYnUWUXrBZ9hMbk5CZxdK7VRthoufhQZRM342zivpKiYynsiJqGeXJOshrdexD3Rja20FzYPPs4WnGUPGpGopItp8Hd+5LV+8LlEgwGyDBScjfJWYIoknUhuNDcSilM4jJ0zhBp0RSKVYwt68RLHaStG2JUEaXEmkqkKCKNulRal6EJPNi8rysPnlObN4aKGmemWOpLF66kljzXsWp9iJXPQyO1UVvJTMQtbZ5PRtMbJGgpxktPkStjtKXlCSPVVUETqErrpmurMqQgNM/1JJRumtrUltqaOIVaqgerwTGQzKfkvQYJG1lkkWl6snvajMHnWIwBI19aFQEO1Tw4whhpVRzkKEGDsZFFBIMZKdjh5ETGMJ9I8QbopgAuNgFc1ADO54CmFuiq+GZ4Rm/7Pv4ColpvllUP8aIAAAAASUVORK5CYII=",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-036": {
+  "tieu_chi": {
+   "đúng âm": 8.5,
+   "sạch": 8.5,
+   "khớp hành động": 8.5,
+   "tái sử dụng": 8.5
+  },
+  "diem": 8.5,
+  "ghi_chu": "Lớp người nói rõ dải tiếng nói, cốc tách rải rác",
+  "anh_sha": "7ecde61233678ba7",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAD10lEQVR4nI1VSW4cRxCMzMqq7pnhLBRpGqAACYZ9M+CDBV988hP8U3/DL7DhgwRoobhr1u6uriXTB5HUwYChPFQGMgKBrKhDUcTXlRw+zFJ65lKDw9nk/4TpfWtvX/15PB+3v/2fkCIAI8DGFkZP88/Q8DSReK++91zVQ3Q8u3emHrCS5zn7Cn35xTEFq1Ldo0sKAIDKBABFnoTuP+sUPLJQfgBVWJ42egT2RdhPHwk2Q+lHaNLca9yZAYAaFFDADMAIy5Dr1zXc5ld/jWfr7iXWi+bZrKPrVbz46e1uNb9wdL6+//Vy9z29/gNSrY1wFc7MiBvXK7iGBCIFGTAd9Xe6vFO61p//iafb3Xe4Ow3Pwra9WcWPP15sj48uhM43N7/c7s9oDFAlB2VVV/IUQIbQw/366eeIqgoBzAAYzPD+ITQ8PAkBgABOKT4m9aUqnrJ9yu0xUNOHDgCOP3cA3WdXBTE5JhERwEBSxYkICViE4EwJZOwjk2jOFiqycRGdRKmOOJdRAnVoyhAMNrGhIbYyplKhWvvSawS0WsykalmBPkdmoxDBLJy9sg/VM2OmiYr2MjjABXDbehSt/aC0eRMn7nD+EUGj+E9Lv1R3MDeMz69q4wZfJn19PsQfZLizSL3bDvM6TmWofnDTbS1Strd1Ht4tcHZf/DC8YBpLv2um+a6rfU55bBMO+242GXV92IXzpi6HOPixiuaobk99vOfUNfuzdzJx9zr6aznaXSRnw993PKPrLOPllfGYbrgbpvN+W69ednxtd/6WbIj91Yu+y9dN01dJ+5milnExIIzUxhCGIfTLHg5N5noobeVEBCmfVH3c7nfTTTnSHdnVpNOuHq1v/Cdxu8LLy+2Sb7PkflqRYi1JsC9yOD5Q9Lmvlj6tJaY6v6hpBzbhUVdD2AyexvVM7iSnfpaTvOdhmFHBLvQ8X22lMDVah1vb92HK7tC7moUzjWkSb+53Pd28iTrEoXNSbdyrvyoquad23GcUduu2tbKMpGkyCynt1k2R9M7C/mSSeBu7zRnTZnKyyRhrb83BkSWiye6OL4o4NyvjnmP3zLK/aFrOH6UrRX37oc60Hbsetd0OVVxoptnzcWkWdtZlTnnS8N57C6dcnZNhpcNSA0tYiBytitPZcbs4uXVdXQZqq/jxtOQa9DCf3h4xnLgThXxz4EX5tmEc+5nOmZcprjaTQjpJbTN3zQxe+EQH3wLt2E6Lm6a5q+yCyFzMXFlt29ycFgXTdm9GZCAjM6LKAMBqbGSkUmFgGBaCoxboZgB2i8djuwRKmgJd8A/khr72+/gXVpd0tqQms3MAAAAASUVORK5CYII=",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-037": {
+  "tieu_chi": {
+   "đúng âm": 8.5,
+   "sạch": 8.5,
+   "khớp hành động": 8.5,
+   "tái sử dụng": 8.5
+  },
+  "diem": 8.5,
+  "ghi_chu": "Sóng dâng, vỡ rồi rút; chỗ nối rơi vào lúc lặng",
+  "anh_sha": "b9fc15e157b62b5d",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAADVklEQVR4nI2VuY4cRwyGfx5V3dMze1iCBdiZ7dTv/xbOlNqBZciXpJ3Zne7pLhZJB5IArdYQxIAAyQ88A9KKrxM9/7Fv87cxnuOHL4Pt1ZjSX7749/bLIK0IBvD2+Xs7CUCCnoJv/xKUGtnyerZnyzqatmLDdPM0I9AV6MwAAGfCB9dnoCDAj3wdn1OAKxxNhT/tKv8HTF1enqgcDt+8GFw+CSwVYAbgAiAAvfvFQYlab/k7LfurkUf4r6//Lia3047DrQbb/LPCgQRaO+N3AMI8jf1NAsCrTyr8pKgNHGV3+xzflzLtK9hw+vN1NXk2TezdS/K23ND9bzPJzXR1JflxHkNBU0oi4P05Ep02zqb10SkM5cnUppko6I939gQDQuHuvXciMDGEiYhgPQkMJgIBBBBprPPptK5EyqqqpQ5F8zQ3Fq2qKiBhIuw0znfH07wRK1cuWquMQ7ybe6oOXEUBJWUqam/u78+XlViLcdFWq/dYzkFlM90kkSwkca39uF2WHgggiMKTpLcHW/VSrSqFZ3CB/ai5nY9bNxmcQgOCvnFnIIQ5qfuihGCCRrOhsTLBlfrAAYrFjla0D5ob5n0rruRqd/fR2ticVOArhTTZ2zhChkDjlWZtUci0P8w+CWlRl5RSC2nm8QjoYZ1KtNhutppn0v5mFS9+CLLqgwQ5MQ8H2zBj9WBMwegltb8jjcth3XeBbYhUQ79vtgxA3s6dk8e7ce7qW2iWpabUzGa7zogm1GmLom+1lAzrW6SiY4nC42h52V3qBpW2mvVuWFnTsTLrFtBoMTTs/FSsXIpubDHEuj040EYyINDykq7R2rpv01bN1bpAPDZetk5z5RaUhqE3aq7ZOreM4VTJw9rOS9gEY6OFr3xrAmt1HaDSwKtcOJR7I3Unieg9Zs+6cUtJ657d1KGG60tFxxboFc32bWuLt1EsDrM0q7CZFObaeeDk8MsIK4DZGlbtotE3egDc2xZMEc6NuDBcYwjSEk6sUVJJHcnUggQMJRRnGRM+SUVhQdE6pEhRJR5YiYhZcwg5XMpuuijtSHcTR9C0DqEo7CKy7FYsI9HdPwCHMEeyBIdQIpERlJJJRJGEwHM65QjMewD31x/V6QbobQLmWj4Ej/S17+M/9+MosoBAko8AAAAASUVORK5CYII=",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-038": {
+  "tieu_chi": {
+   "đúng âm": 8.5,
+   "sạch": 8.5,
+   "khớp hành động": 8.5,
+   "tái sử dụng": 8.5
+  },
+  "diem": 8.5,
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch",
+  "anh_sha": "55dc5e21e736e7ac",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAADgElEQVR4nI2Vy24cNxBFbz3Y09OjkWTDeThvA1lkk03+Iqv8RX40m3yEDcSxF4IsaZ7d0ySLVVlIDiIHSHwXBHjqskhUkSDN+Djp8e2qHC/03bdP/8dY3vTx9ofbV1c//7eRZgBBj9j9NPCI6uk6hjGJV728XZitT0iW17WkcHyhjzKGpSDTJkDpAABOBACN6Z9GebStM2BQfKjGJAcRQTDiQJVvcxSOEA55kBJVZlYf//juWmfv9+vJY/jzxXT9PLevCtHFpl9tL3f99fDum7vv6fXvE41Ja2rDVNtF7SbrZBrmgdZXyzRfHrrD+fhk84vaGwAnANgBuAaACTRjwjtMwBbAETscdPnjJm0WaR7my30pz+bheFqmcX1a8ZM3/bD/bNPfPt1/cv2UZrx6seETZBwmQf/yRbn7fIovi/PZsV9My2O/0Zuv988pd8czwIPRTmel2w7JACUE0UPDnGpCpZn/1T6jx7UFAFf4YxIAf8gAQL0CoAAIAUIAFKAgxANFUABJ23Rv4kBQUBD8/eko/r5KWGvbUgMjQC6NyDmoSUijCL5f7QTOS7377diZIMgXx9Xh7LAsjG5/Pq2ny9158dVmffPp1Zevf6Wrl/uzcZH7LA4T996NyZI6oy2a9a0B9fzwk7Kc85o6WZApnAOuBhBRA0R7SJAPsSb1mRFNTTJXDjTAHOAWTSQrcUSjQoAKuQtZZUU0h5qEB5mSeKiBEI1IW1Pbda6tAVAn9gDIWQwEBwHSiIyEoPXQtCxLkCdvLTFV4UZBRMZsvmjBAY+i+aapH5sts1CLzoAyeNQFioAs3WldxqxRNQ51ARMeyYYiY07EM7nM0bqTynZBJddYZlOfKItzC3SHk0oaSRyM3IVlbWxcx4SWTW3W2lir86g6qReUZZWwKpI9vAxulRqRhu375qtCw6lmkpshJOO04LzeRXPF5JGUyBUjj9odOhxLh5i5tEgowYVCKuXoc7Iq7hpZ83mmVslrSV5UK9zdmpsXKkhpFm7RNEzISxMyKY7KxpUzdZWKlMpCc9TETZQ5Mmq4BVeixhLZK7ExmxVuLGaYLRsxcbCQuC24S0gLhngnzuotRAMtdTAE1DtojwasWHJHSwtYR1XJwMqNJUnULoG2NwA7AtooCIj710IRFBwgZ6cAPaNd9MC4ArA/fz/sLgArAzB26SG4pY/9Pv4Cnl5MnO/FH9oAAAAASUVORK5CYII=",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-039": {
+  "tieu_chi": {
+   "đúng âm": 7.5,
+   "sạch": 8.5,
+   "khớp hành động": 8.5,
+   "tái sử dụng": 8.5
+  },
+  "diem": 8.0,
+  "ghi_chu": "Gió dồn từng cơn, có tiếng lá; máy nghe lẫn với sóng",
+  "anh_sha": "690b859c431d2023",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAADcUlEQVR4nI2VS48cNRSFz33YVdXdM0kgUkIECCRYIfHXWSL+Bns2PJIo5DGT6e4q2/fBYhIIiRTFCy+++8k6Ondh2vBpR49/7vvx4XovX337cbH/MedT/fXiZvm4SFsSkLQub0ASACToffHls3mTqd19OZldbj71cdHbFJkP63svIgPEAPrtxJkAIMDviQIg/gcN+kFEVxaEtwMh8TZXQoFMBhI0yi1Tu25Xl3999YDa8ZB7U6AxkLEpXuzyfN9wa9LvP29Dg+/O25n3PxyKXG27S6Grx/HkSOj73YPlm4uFT/TbT+8mZsjgnDOHU76BLPc/W77X+Yv1OLfp0XK+qhc/LoWPx/1O6eZxPn7JdPp892j3pRacaeu27p48usRoO68uwAAKsrG8XmJcDBUAGNQL0vr+3SoGyr8rgt1WNWjj/+DbHkk+6DF0expJyZoO4gKW4aV4YuX0pGQoS10k9cUv3esoCxph2tGsx3E4tMi/2VpSVr/k/Z2vp6L2vKf2esiVqbZc5OitDffnYhtn1ujacn9xqb6N9A1b9uBQcNmGcE9vpTWiAZOJlr4eFKNnWCvRKcTgGMPSPbr0QezW51bMWipNxs6SJORMk1Q1hoYJFQdStDAR78AYHAVgiiRDR8+wdNVEgLJ4jqCwTprMXEaRrAmQUClg0aEsTClUXOoyF6SSpHmGqaUU4QwmiiypYCF3mwW9n4PVr3It2S9tBNAn3xIwKz22c8t0OUjW7fr8nfZnOSTKWkbDvt3jlcjm5XQ6nU+jK/FpOhx35yk1jtxKDmPDQI5MBM039Lq1ttUzxdz6vLY6lDSqrAjQuXShaiERE3vbkoz6PiJX6clKDgtQ1E0rJInJE8Oz5k0gedTa6xQwjRIkWBRsSK/eAIE6e1F2gFmybksyE7NWyZYymRQ2KGGcuck6s4gprVMNpDAPYy8sYwhCrbBbyOwTcRuuVYLWDVaGZuFWyDH5qWKM4jOTQc6k2bsMr6EoZske0bqNYaSdgAGmZKAV7rDhbplMdSRnDozh2XsYh3is6TkgFtGjBwLwnsZMFMzu6uEEQuFO6RZT90R6YWii8cRMREWShRjiM81KWUV4VuEi9VDLIhVahF49SyCIE0EsSQhGguEIZGpCXFPpHl3nDJz2AF5fvr2u7wDWd8CpljfDK/rU7+MfIPVPtDuBJrIAAAAASUVORK5CYII=",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "SFX-040": {
+  "tieu_chi": {
+   "đúng âm": 8.5,
+   "sạch": 8.5,
+   "khớp hành động": 8.5,
+   "tái sử dụng": 8.5
+  },
+  "diem": 8.5,
+  "ghi_chu": "Giọng người vang rộng, tiếng loa ở xa",
+  "anh_sha": "3175f1da7cca5b1c",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAADyklEQVR4nI2Vy45cVQxFt3187q1XU50HSRigREIwQEhMED/AD/Cp/AdTxAQhBQIRpLur69Z9nZdtJgkIIaF44Mle2rb3xJTwfiXTb3vcPm2xO8r/g+XVJl38p+vbb579L0gJAJxw9+jfghMAOOgdeLqNzaIZE2pf+XgW9b4FL7a1tGnUXvztWKOGhqDy1qV0AAAjAoD2dnVa/3tDs+7dZIIxAEBZ1zmgEHFtQS1RSQEL8bjw7CU3vZQVwOoyfF8/qWN+eH2ze/Tqwa8Pz/mL6eVH+x/7T/94sbzWbjjk9vE6fkU/f+fcZScgysIWKwllMSdiDgmsIGeybwUOS4ADpcBQ4dWhgLsBgAIOAyAI2vWpBmnbzSmWvmCPy8YKR4oyQCqTCVXI4cv2abr4g8OdPP7z+Mvjc/r88tuzww+bz14/n2+bDFcJz/L4gCZpO2/RqbI091i9q8sRC2+WXrXDtLWOPTMl/m+OkH9ydHICYIKEuEY2OIGpdOqduZF6bBRKNOIiUO+F7vzhqw/D0s9b9P7m2VSfDK2TsT2+3/WnRwt3d9uQ8nOxlI+XI806NzFKafK6upcFSyZaWzOddJMnFzQjK9Cag/ctAalUt64pKvdr9obS5VyIrWpR9doctZjORb1kTw3Vloxa1EsGZZXphrp8o2G5NNwnfpNwv1y2Uko7H9pNIuVFa25FMOYwLkH7ESE3m7xQHnI/RPNzP2a0iGUElH1Xk+ZFGGtLmupMtUZeoV1CXnMqnme1bJJfzqw5cZf365wCakjT5Zoz5v7UtVvmmdbbq/PX0m7jMFSVHcK8oibaWS0n2pfal7qyo14vcaLKSks1UZxnqvAp2hx0bTSaZDWQzXunEEwklIyxqnW26noJ095chy7R/VEk3oUwytWwq3mVNqUNZYVBVi7bsp0iIVGnlac6U+CUIpU3xOk+VH+06afBeeh5O44017ae+HxaZakHzyqXs5NQPS3HNdxI/R2Zzoc5vNbtoJy59i109xouud+UJqAcZ/hWrbiPXrXsaDUsIlC0VmC+pJEg+TZQsfQ0ZWeUdF1PV7tZNjHLzW7e3uwpBY3MJu512l3kvDh7jWHFlWepefVDTX22IXANBeRMnbiFmA3YkjGpw6kFeIhyYIm9iJOiSgjGtDHdWEXkxqTCHqWHmGhgDS1YRAemymBXRBSnTgMRapbGblZUEBsbFc8QM2Ilp8DKGoyoK2jRK2WzYBq4QYoT0f2fBMCJvUYLjQgOZ5gTgRzsbsGBJzT4Bpj3AC4fvGvDEWhlB8xdfCue6X3fx19DKtWzP31J8QAAAABJRU5ErkJggg==",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
  }
 }

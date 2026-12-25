@@ -1,0 +1,35 @@
+{
+ "id": "SFX-032",
+ "name": "Chuông xe đạp",
+ "group": "tiếng rời",
+ "source": "assets/sfx/sfx_quan_xa.py",
+ "source_sha256": "0b003d8c6df8937efb0c3e7e2d1737effe661aa04eff68bf2994bd17d0af3ddd",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Tổng hợp thủ tục bằng numpy/scipy trong repo này; không dùng mẫu thu âm",
+ "tags": [
+  "xe đạp",
+  "đường phố"
+ ],
+ "use": "Kính coong, hẹn hò đạp xe",
+ "level": -27,
+ "loop": false,
+ "hit": 0.004,
+ "hear": "bicycle bell ringing",
+ "demo": [
+  0
+ ],
+ "preview": [
+  "previews/SFX-032.jpg",
+  "previews/SFX-032.ogg"
+ ],
+ "qa": {
+  "diem_may": 10.0,
+  "diem_xem": 8.38,
+  "diem_cuoi": 8.38,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "bản nghe thử không vỡ tiếng = -9.6198 dBTP",
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch"
+ }
+}

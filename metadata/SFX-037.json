@@ -1,0 +1,35 @@
+{
+ "id": "SFX-037",
+ "name": "Sóng biển",
+ "group": "âm nền",
+ "source": "assets/sfx/sfx_nen.py",
+ "source_sha256": "e77f47880acc600f171843c3d8dfee43cf4cd9f118065f245da004931997a6e8",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Tổng hợp thủ tục bằng numpy/scipy trong repo này; không dùng mẫu thu âm",
+ "tags": [
+  "biển"
+ ],
+ "use": "Bãi biển hoàng hôn",
+ "level": -33,
+ "loop": true,
+ "hit": 0.0,
+ "hear": "ocean waves on a beach",
+ "demo": [
+  0
+ ],
+ "files": [],
+ "preview": [
+  "previews/SFX-037.jpg",
+  "previews/SFX-037.ogg"
+ ],
+ "qa": {
+  "diem_may": 7.57,
+  "diem_xem": 8.5,
+  "diem_cuoi": 7.57,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "chỗ nối vòng lẫn vào nền = 1.2381 lần",
+  "ghi_chu": "Sóng dâng, vỡ rồi rút; chỗ nối rơi vào lúc lặng"
+ }
+}

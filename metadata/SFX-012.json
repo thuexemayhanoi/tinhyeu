@@ -1,0 +1,36 @@
+{
+ "id": "SFX-012",
+ "name": "Cúp máy tút tút",
+ "group": "tiếng rời",
+ "source": "assets/sfx/sfx_dien_thoai_giay.py",
+ "source_sha256": "43e6e46bd135687e590e9227d2da61d5eda0f8e58b9b402b3f00bf6b1348cdfd",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Tổng hợp thủ tục bằng numpy/scipy trong repo này; không dùng mẫu thu âm",
+ "tags": [
+  "điện thoại",
+  "buồn",
+  "âm hiệu"
+ ],
+ "use": "Đầu dây bên kia tắt máy",
+ "level": -27,
+ "loop": false,
+ "hit": 0.012,
+ "hear": "phone busy tone beeping, call ended",
+ "demo": [
+  0
+ ],
+ "preview": [
+  "previews/SFX-012.jpg",
+  "previews/SFX-012.ogg"
+ ],
+ "qa": {
+  "diem_may": 10.0,
+  "diem_xem": 8.62,
+  "diem_cuoi": 8.62,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "bản nghe thử không vỡ tiếng = -13.4935 dBTP",
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "SFX-023",
+ "name": "Chọc má",
+ "group": "tiếng rời",
+ "source": "assets/sfx/sfx_buoc_co_the.py",
+ "source_sha256": "f5fb9bb61ad346f24b732e16b15a2fd756ff9b0899e92dbdf22753b80c103c3a",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Tổng hợp thủ tục bằng numpy/scipy trong repo này; không dùng mẫu thu âm",
+ "tags": [
+  "hài",
+  "dễ thương"
+ ],
+ "use": "Ngón tay chạm má, móc ngoéo, cử chỉ nghịch ngợm",
+ "level": -26,
+ "loop": false,
+ "hit": 0.004,
+ "hear": "cartoon pop, bubble pop",
+ "demo": [
+  0,
+  0.5,
+  1.0
+ ],
+ "preview": [
+  "previews/SFX-023.jpg",
+  "previews/SFX-023.ogg"
+ ],
+ "qa": {
+  "diem_may": 9.94,
+  "diem_xem": 8.75,
+  "diem_cuoi": 8.75,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "không lệch DC = 0.0001",
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch"
+ }
+}

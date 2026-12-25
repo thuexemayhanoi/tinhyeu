@@ -1,0 +1,35 @@
+{
+ "id": "SFX-014",
+ "name": "Bút viết trên giấy",
+ "group": "tiếng rời",
+ "source": "assets/sfx/sfx_dien_thoai_giay.py",
+ "source_sha256": "43e6e46bd135687e590e9227d2da61d5eda0f8e58b9b402b3f00bf6b1348cdfd",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Tổng hợp thủ tục bằng numpy/scipy trong repo này; không dùng mẫu thu âm",
+ "tags": [
+  "giấy",
+  "thư"
+ ],
+ "use": "Viết thư tay, ghi nhật ký; một dòng chữ ngắn",
+ "level": -35,
+ "loop": false,
+ "hit": 0.05,
+ "hear": "writing with a pencil on paper",
+ "demo": [
+  0
+ ],
+ "preview": [
+  "previews/SFX-014.jpg",
+  "previews/SFX-014.ogg"
+ ],
+ "qa": {
+  "diem_may": 7.5,
+  "diem_xem": 8.0,
+  "diem_cuoi": 7.5,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "máy nghe nhận đúng loại tiếng = 3.0 hạng",
+  "ghi_chu": "Từng nét bút tách nhau; máy nghe xếp thứ ba"
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "id": "SFX-033",
+ "name": "Mưa rơi",
+ "group": "âm nền",
+ "source": "assets/sfx/sfx_nen.py",
+ "source_sha256": "e77f47880acc600f171843c3d8dfee43cf4cd9f118065f245da004931997a6e8",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Tổng hợp thủ tục bằng numpy/scipy trong repo này; không dùng mẫu thu âm",
+ "tags": [
+  "mưa"
+ ],
+ "use": "Cảnh mưa, che chung ô, chờ dưới mái hiên",
+ "level": -33,
+ "loop": true,
+ "hit": 0.0,
+ "hear": "rain falling",
+ "demo": [
+  0
+ ],
+ "files": [],
+ "preview": [
+  "previews/SFX-033.jpg",
+  "previews/SFX-033.ogg"
+ ],
+ "qa": {
+  "diem_may": 10.0,
+  "diem_xem": 8.5,
+  "diem_cuoi": 8.5,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "bản nghe thử không vỡ tiếng = -2.2184 dBTP",
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch"
+ }
+}

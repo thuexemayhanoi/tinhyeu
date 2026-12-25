@@ -13,7 +13,7 @@ import skia
 from engine import render, rig
 from engine.body import Actor, Light
 from engine.draw import Pen, clamp
-from engine.registry import ROOT, get, ids
+from engine.registry import ROOT, get, ids, sha
 from engine.stage import H, TALL, W, Cam, Role
 from pipeline import previews as P
 
@@ -385,7 +385,67 @@ def cam(id):
     return r.done()
 
 
-RUN = {'CHR': chr_, 'BG': bg, 'CAM': cam, 'EXP': exp_, 'PRP': prp, 'MOT': mot}
+def decode(path, sr=48000):
+    r = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(path), '-f', 'f32le', '-ac', '2', '-ar', str(sr), '-'], capture_output=True)
+    if r.returncode or r.stderr:
+        raise ValueError(f'không giải mã được {path}: {r.stderr[:120]!r}')
+    return np.frombuffer(r.stdout, np.float32).reshape(-1, 2).astype(float)
+
+
+def heard(id):
+    """Kết quả máy nghe độc lập (pipeline/listen.py) gắn với đúng file ogg đang có; file đổi thì phải nghe lại."""
+    p = ROOT / 'qa/listen.json'
+    r = json.loads(p.read_text('utf-8')).get(id) if p.exists() else None
+    if not r or r['ogg'] != sha(ROOT / f'previews/{id}.ogg')[:16]:
+        raise ValueError('chưa có kết quả máy nghe cho file ogg hiện tại, chạy pipeline/listen.py')
+    return r
+
+
+def sfx(id):
+    from engine.audio import dsp, foley, sound
+    r, e = Report(id), get(id).extra
+    x = np.asarray(sound.loop(id) if e['loop'] else sound.sfx(id), float)
+    o = decode(ROOT / f'previews/{id}.ogg')
+    r.add('bản nghe thử không vỡ tiếng', dsp.true_peak(o), -1.5, -1., 0., 'dBTP')
+    r.add('không lệch DC', abs(x.mean()) / np.abs(x).max(), 0, .005, .05)
+    if e['loop']:
+        r.add('đúng mức trong phim', abs(dsp.lufs(x) - e['level']), 0, .5, 3, 'LU')
+        r.add('đủ dài để không nghe lặp', len(x) / dsp.SR, 16, 12, 5, 's')
+        # chỗ nối: đổi mức và đổi phổ ở mép vòng so với mọi chỗ khác trong cùng bản
+        m, k = dsp.mono(np.concatenate([x, x])), dsp.SR // 10
+        spec = np.array([10 * np.log10(np.abs(np.fft.rfft(m[a:a + k] * np.hanning(k))[5:1200:1]) ** 2 + 1e-9) for a in range(0, 2 * len(x) - k, k // 2)])
+        spec = np.stack([spec[:, a:b].mean(1) for a, b in ((0, 30), (30, 120), (120, 400), (400, 1195))], 1)
+        jump = np.abs(np.diff(spec, axis=0)).mean(1)
+        mid = len(x) // (k // 2)
+        r.add('chỗ nối vòng lẫn vào nền', jump[mid - 3:mid + 2].max() / np.percentile(jump, 98), .8, 1.25, 3, 'lần')
+        step = np.abs(np.diff(m))
+        r.add('không lách tách ở chỗ nối', step[len(x) - 20:len(x) + 20].max() / (np.percentile(step, 99.9) + 1e-9), .6, 1.2, 4, 'lần')
+        w = np.array([dsp.rms_db(m[a:a + dsp.SR]) for a in range(0, len(x), dsp.SR // 2)])
+        r.add('nền đều, không nhấp nhô quá', w.max() - np.median(w), 3, 9, 18, 'dB')
+        a, b = x[:, 0], x[:, 1]
+        r.add('hai kênh có bề rộng', np.corrcoef(a, b)[0, 1], .7, .97, 1.0001)
+    else:
+        r.add('đúng mức trong phim', abs(foley.loud(x) - e['level']), 0, .5, 3, 'LU')
+        m = np.max(np.abs(x), axis=1)
+        r.add('mở đầu không bị cụt', dsp.db(m[:24].max() / m.max()), -30, -12, 0, 'dB')
+        r.add('đuôi tắt hẳn', dsp.db(m[-240:].max() / m.max()), -55, -38, -15, 'dB')
+        # mốc va chạm: chỗ năng lượng dâng nhanh nhất gần mốc khai báo
+        k = 240
+        env = np.convolve(m ** 2, np.ones(k) / k, 'same')
+        at = int(e['hit'] * dsp.SR)
+        near = env[max(0, at - 2400):at + 2400].max()
+        r.add('mốc va chạm có năng lượng thật', 10 * np.log10(near / env.max() + 1e-9), -3, -12, -30, 'dB')
+        y = [np.asarray(sound.sfx(id, j), float) for j in range(3)]
+        n = min(map(len, y))
+        c = max(abs(np.corrcoef(dsp.mono(p[:n]), dsp.mono(q[:n]))[0, 1]) for p, q in ((y[0], y[1]), (y[1], y[2])))
+        if 'âm hiệu' not in get(id).tags:
+            r.add('các lần phát khác nhau', c, .6, .985, 1.0001)
+    h = heard(id)
+    r.add('máy nghe nhận đúng loại tiếng', h['hang'], 1, 3, 12, 'hạng')
+    return r.done()
+
+
+RUN = {'SFX': sfx, 'CHR': chr_, 'BG': bg, 'CAM': cam, 'EXP': exp_, 'PRP': prp, 'MOT': mot}
 
 
 def machine(id):

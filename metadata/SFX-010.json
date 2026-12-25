@@ -1,0 +1,36 @@
+{
+ "id": "SFX-010",
+ "name": "Gõ phím điện thoại",
+ "group": "tiếng rời",
+ "source": "assets/sfx/sfx_dien_thoai_giay.py",
+ "source_sha256": "43e6e46bd135687e590e9227d2da61d5eda0f8e58b9b402b3f00bf6b1348cdfd",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Tổng hợp thủ tục bằng numpy/scipy trong repo này; không dùng mẫu thu âm",
+ "tags": [
+  "điện thoại",
+  "nhắn tin"
+ ],
+ "use": "Nhắn tin; một lần gọi là một cụm tám phím",
+ "level": -34,
+ "loop": false,
+ "hit": 0.004,
+ "hear": "typing on a smartphone keyboard, tapping clicks",
+ "demo": [
+  0,
+  1.35
+ ],
+ "preview": [
+  "previews/SFX-010.jpg",
+  "previews/SFX-010.ogg"
+ ],
+ "qa": {
+  "diem_may": 7.5,
+  "diem_xem": 8.0,
+  "diem_cuoi": 7.5,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "máy nghe nhận đúng loại tiếng = 3.0 hạng",
+  "ghi_chu": "Tám phím không đều nhịp; máy nghe lẫn với tiếng pop"
+ }
+}

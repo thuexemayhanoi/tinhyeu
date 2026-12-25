@@ -1,0 +1,36 @@
+{
+ "id": "SFX-015",
+ "name": "Mở hộp quà",
+ "group": "tiếng rời",
+ "source": "assets/sfx/sfx_dien_thoai_giay.py",
+ "source_sha256": "43e6e46bd135687e590e9227d2da61d5eda0f8e58b9b402b3f00bf6b1348cdfd",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Tổng hợp thủ tục bằng numpy/scipy trong repo này; không dùng mẫu thu âm",
+ "tags": [
+  "quà",
+  "giấy"
+ ],
+ "use": "Rút nơ rồi nhấc nắp hộp",
+ "level": -28,
+ "loop": false,
+ "hit": 0.503,
+ "hear": "opening a cardboard gift box",
+ "demo": [
+  0,
+  2.0
+ ],
+ "preview": [
+  "previews/SFX-015.jpg",
+  "previews/SFX-015.ogg"
+ ],
+ "qa": {
+  "diem_may": 8.75,
+  "diem_xem": 8.12,
+  "diem_cuoi": 8.12,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "máy nghe nhận đúng loại tiếng = 2.0 hạng",
+  "ghi_chu": "Ba pha: tuột nơ, bật nắp, giấy xào xạc"
+ }
+}

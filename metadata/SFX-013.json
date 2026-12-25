@@ -1,0 +1,35 @@
+{
+ "id": "SFX-013",
+ "name": "Mở thư giấy",
+ "group": "tiếng rời",
+ "source": "assets/sfx/sfx_dien_thoai_giay.py",
+ "source_sha256": "43e6e46bd135687e590e9227d2da61d5eda0f8e58b9b402b3f00bf6b1348cdfd",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Tổng hợp thủ tục bằng numpy/scipy trong repo này; không dùng mẫu thu âm",
+ "tags": [
+  "giấy",
+  "thư"
+ ],
+ "use": "Mở phong bì, giở lá thư",
+ "level": -30,
+ "loop": false,
+ "hit": 0.14,
+ "hear": "unfolding paper, paper crinkling",
+ "demo": [
+  0
+ ],
+ "preview": [
+  "previews/SFX-013.jpg",
+  "previews/SFX-013.ogg"
+ ],
+ "qa": {
+  "diem_may": 9.88,
+  "diem_xem": 8.25,
+  "diem_cuoi": 8.25,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "mốc va chạm có năng lượng thật = -3.4311 dB",
+  "ghi_chu": "Phổ và sóng đúng dạng tiếng; mốc va chạm trùng vạch"
+ }
+}
