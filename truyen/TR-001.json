@@ -1,0 +1,14 @@
+{"tr":"TR-001","ten":"Anh pha cà phê viết sai tên tôi suốt 3 tháng",
+"mo":"Ba tháng liền|anh ấy viết sai tên tôi",
+"nhac":[["MUS-003",0,4],["MUS-006",4,7]],
+"canh":[
+{"bg":"BG-002","a":"760< m1 e21 p7r n=B","b":"330> m1 e2 e9@2.2 n=A","may":"rong","noi":[["A","Cà phê của bạn Máy ơi!"]]},
+{"bg":"BG-002","b":"300> m1 m13@3.4 e9 e16@3.4 n=820,820","may":"rong","vat_x":770,"vat_y":620,"ke":"Hôm thì Máy, hôm thì Mấy, có hôm còn thế này...","vat":["coc",[[0.6,"Máy"],[1.9,"Mấy"],[3.2,"Mày"]]],"giay":5.2},
+{"bg":"BG-002","a":"760< m1 m10@2.6 e9 e5@2.6 n=B","b":"320> m13 m12@2.5 e16 e15@2.5 n=A","may":"gan","noi":[["B","Em tên là Mây! Mờ ây Mây!"],["A","Dạ, mai anh nhớ."]]},
+{"bg":"BG-002","b":"250> ng m24 e1 e2@1.6 e5@3","do":["banA"],"may":"rong","ke":"Mai anh vẫn viết sai. Nhưng ly nào cũng vẽ thêm một trái tim."},
+{"bg":"BG-002","b":"300> m1 m21@2.9 e7 e8@1.4 e5@2.8 n=820,820 fsparkle@2.8-9","may":"rong","vat_x":770,"vat_y":620,"ke":"Rồi một sáng, anh viết đúng.","vat":["coc",[[1.2,"Mây"]]],"giay":4.6},
+{"bg":"BG-002","a":"760< m10 e5 e22@2.8 n=B","b":"330> m1 m11@3.6 e9 e4@3.6 n=A","may":"gan","noi":[["B","Sao nay viết đúng rồi?"],["A","Sợ sai nữa, em đổi quán mất."]]},
+{"bg":"BG-009","a":"380> m29 e5 e3@3","b":"700< m29 e5 e2@3","may":"rong"}],
+"chot":"Viết sai trăm lần, chỉ để được gọi đúng em một lần.",
+"bai":"Bạn Máy, bạn Mấy, rồi một hôm đẹp trời thành luôn bạn Mày. Có ai uống cà phê mà bị viết sai tên tới mức muốn khởi nghĩa như Mây không?\n\nBa tháng trời, anh pha cà phê tên Đậu chưa viết đúng lấy một lần. Mây giậm chân, Mây đánh vần từng chữ, anh gãi đầu dạ dạ rồi hôm sau vẫn sai. Chỉ có điều lạ: ly nào cũng kèm một trái tim nhỏ.\n\nTới sáng nọ, trên ly hiện đúng một chữ Mây. Hỏi sao tự nhiên viết đúng, anh thú thật là sợ sai thêm lần nữa thì cô đổi quán.\n\nHóa ra có người nhớ tên mình từ ngày đầu, chỉ giả vờ quên để được nghe mình cằn nhằn thêm chút.\n\nTên bạn hay bị viết sai thành gì? Kể nghe cho vui nào.\n\nPhim hoạt hình ngắn, bật tiếng để nghe nhạc nhé.",
+"the":["#quancaphe","#tinhyeungotngao","#thathinh","#phimhoathinhngan","#BuoiXinh"]}

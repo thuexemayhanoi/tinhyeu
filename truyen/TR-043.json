@@ -1,0 +1,14 @@
+{"tr":"TR-043","ten":"Đêm anh không gọi, chuông cửa nhà tôi lại reo",
+"mo":"Đêm nay anh không gọi|nhưng chuông cửa lại reo",
+"nhac":[["MUS-008",0,4],["MUS-029",4,7]],
+"canh":[
+{"bg":"BG-005","b":"540> m17 e7 e10@2","may":"rong","giay":3.4},
+{"bg":"BG-006","a":"540> m19 e20","may":"rong","ke":"Anh làm ca đêm ở Hàn Quốc. Đêm nào cũng gọi về lúc 3 giờ sáng.","noi":[["A","Oáp... Ngủ ngon nhé em."]]},
+{"bg":"BG-005","b":"560> m15 e10 e11@2.2","may":"lui B","ke":"Đêm nay, quá 3 giờ rồi mà điện thoại vẫn im."},
+{"bg":"BG-005","b":"540> m17 e10 e11@3","may":"rong","chat":[{"from":0,"to":9,"name":"Đậu","y":250,"type":[[0.1,"Anh ngủ quên rồi hả?"]],"sent":1.6}],"sfx":[[0.2,"SFX-010",-2],[1.6,"SFX-009",-2]],"giay":3.6},
+{"bg":"BG-005","b":"540> m1 e11 e8@0.9 n=down n=cam@0.9 fshock@0.9-9","may":"giat B","ke":"Kính coong! Giờ này còn ai bấm chuông?","sfx":[[0.5,"SFX-020",7]]},
+{"bg":"BG-004","a":"330> m9 e3 n=B","b":"800< m1 e8 e23@1.4 n=A","do":[["PRP-018",90]],"may":"rong","noi":[["A","Hết ca đêm rồi. Anh về đây."]]},
+{"bg":"BG-004","a":"330> m30 e3","b":"760< m30 e23","do":[["PRP-018",90]],"may":"rong"}],
+"chot":"Ngủ ngon nhé, lần này anh chúc tận nơi.",
+"bai":"3 giờ sáng, điện thoại im ru. Người yêu xa nào từng trải qua cảnh này chắc hiểu Mây đang nghĩ gì.\n\nĐậu làm ca đêm tận Hàn Quốc. Đêm nào tan ca anh cũng gọi về, ngáp một cái thật dài rồi chúc ngủ ngon. Mây thức chỉ để nghe đúng tiếng ngáp ấy.\n\nVậy mà đêm nay không có cuộc gọi nào. Tin nhắn gửi đi cũng chẳng thấy trả lời. Đang ôm gối lo đủ chuyện thì chuông cửa reo, và người đứng dưới dãy đèn lồng cùng chiếc vali kia trông quen lắm.\n\nYêu xa có những đêm dài như vậy, để rồi một lần mở cửa là đủ bù hết.\n\nNgười ấy của bạn đang ở cách bạn bao nhiêu cây số? Nhắn cho họ một câu ngủ ngon đi.\n\nPhim hoạt hình ngắn, không lời thoại.",
+"the":["#yeuxa","#ngungonnhe","#gaplainguoiyeu","#phimhoathinhngan","#BuoiXinh"]}

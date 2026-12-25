@@ -1,0 +1,14 @@
+{"tr":"TR-082","ten":"Cả hai đều giả vờ chạy chậm vì yêu thầm nhau",
+"mo":"Sáng nào tôi cũng|giả vờ chạy chậm",
+"nhac":[["MUS-012",0,5],["MUS-005",5,7]],
+"canh":[
+{"bg":"BG-001","a":"420> m3*.5 e2","b":"120> m3*.5 e19 fsweat@0-9","may":"theo","giay":3.4},
+{"bg":"BG-001","b":"-250> m3*.8 e21","may":"theo","ke":"Thật ra tôi chạy nhanh lắm. Nhưng nhanh quá thì bỏ xa anh mất."},
+{"bg":"BG-001","a":"790> m5 e9 e2@1.4 n=B","b":"300> m14 e19 e21@3.4 fsweat@0-3 n=A","may":"rong","noi":[["B","Chờ em với, mệt quá!"],["A","Từ từ thôi em."]]},
+{"bg":"BG-018","a":"560> m2 e2","b":"230> m2 e2","may":"theo","ke":"Một năm sau, hai đứa vẫn chạy chậm nhất công viên."},
+{"bg":"BG-001","a":"360> ng m1 e10 e5@1.2 n=B","b":"740< ng m1 e1 e8@3.6 n=A fshock@3.6-9","do":["ghe"],"may":"rong","noi":[["A","Anh thú nhận nhé. Anh chạy chậm là vì em."]],"giay":4.8},
+{"bg":"BG-001","a":"330> m1 m21@2.6 e8 e3@2.6 n=B","b":"760< m10 m11@2.6 e5 e4@2.6 n=A","may":"rong","noi":[["B","Ơ, em cũng vậy mà!"]],"giay":4.4},
+{"bg":"BG-020","a":"420> m28 e3","b":"650> m28 e2","may":"theo"}],
+"chot":"Chậm lại một chút, để được cùng em lâu hơn.",
+"bai":"Mây chạy bộ rất giỏi. Bí mật này cô giấu suốt một năm.\n\nVì sáng nào trong công viên cũng có Đậu, mà Đậu thì chạy chậm rề. Thế là Mây tập thở dốc, tập kêu mệt, tập tụt lại phía sau vài bước để được nghe câu từ từ thôi em.\n\nMột năm trôi qua, hai đứa vẫn giữ kỷ lục chậm nhất công viên. Cho tới hôm ngồi nghỉ trên ghế gỗ, Đậu gãi đầu thú nhận: anh cũng chạy chậm, vì em.\n\nYêu thầm nhiều khi buồn cười vậy đó. Người này cố chờ người kia, rồi cả hai cùng về đích trễ, mà chẳng ai thấy tiếc.\n\nTrong nhóm bạn của bạn có cặp nào đang giả vờ như thế này không? Gửi cho họ xem thử nhé.\n\nPhim hoạt hình ngắn, chỉ có nhạc và chữ.",
+"the":["#yeutham","#chaybo","#truyentinhyeu","#BuoiXinh"]}
