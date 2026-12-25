@@ -3,39 +3,41 @@
  "name": "Dưới Giàn Hoa Giấy",
  "group": "ngọt ngào",
  "source": "assets/music/mus_ngotngao.py",
- "source_sha256": "c341942221058d9c525c77313204c7cc33b6a71afe22bfc0510276186a58d43e",
+ "source_sha256": "f4d6fc16f5134baea8c565e6ce6089ee2db208fba2562d13ebd74a24d49f39ad",
  "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
  "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
  "tags": [
   "ngọt ngào",
-  "bossa nova",
-  "clarinet"
+  "đàn hạc",
+  "clarinet",
+  "duyên"
  ],
  "use": "Dạo phố, hẹn hò buổi chiều, không khí dịu và duyên",
- "hear": "soft bossa nova with nylon guitar and clarinet, relaxed romantic",
+ "hear": [
+  "gentle romantic harp music, harp and clarinet",
+  "gentle romantic music for harp and clarinet with soft bass, warm and graceful"
+ ],
  "mood": "ngọt ngào",
  "key": "La trưởng",
- "bpm": 122,
+ "bpm": 96,
  "meter": 4,
  "stems": [
   "hát: clarinet",
-  "đệm: guitar",
-  "trầm: bass",
-  "trống: kit_choi",
-  "nền: vibes"
+  "đệm: harp",
+  "trầm: bass"
  ],
  "preview": [
   "previews/MUS-005.jpg",
   "previews/MUS-005.ogg"
  ],
  "qa": {
-  "diem_may": 6.75,
-  "diem_xem": "",
-  "diem_cuoi": "",
-  "trang_thai": "CHƯA ĐẠT",
-  "cach_xem": "",
+  "diem_may": 7.69,
+  "diem_xem": 8.0,
+  "diem_cuoi": 7.69,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
   "nghe_thuc_te": "CHƯA",
-  "phep_do_thap_nhat": "máy nghe nhận đúng không khí = 6.0 hạng",
-  "ghi_chu": ""
+  "phep_do_thap_nhat": "giai điệu nổi hơn phần đệm = -2.6254 LU",
+  "ghi_chu": "Đàn hạc đệm liên tục, clarinet hát dài hơi; clarinet chỉ nhỉnh hơn phần đệm chút ít"
  }
 }

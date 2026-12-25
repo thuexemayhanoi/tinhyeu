@@ -13,14 +13,14 @@ mus('MUS-007', 'Cửa Sổ Mưa', 'nhớ nhung', 'Một mình bên cửa sổ, t
     end=S(3, 'Am7 B7 Em', 'C5:1 E5:1 A5:2 | F#5:1 D#5:1 B4:2 | E5:4', dyn=.52))
 
 mus('MUS-008', 'Tin Nhắn Lúc Nửa Đêm', 'nhớ nhung', 'Nằm nhắn tin, chờ hồi âm, đèn phòng tối', ('sad late night lofi hip hop music, vibraphone and electric piano', 'sad lofi hip hop beat, late night, mellow electric piano'),
-    key='La thứ', bpm=70, tags=('lofi', 'đêm'), swing=.8, high=-4.,
-    voices={'hát': ('vibes', 1, .1, -10), 'đệm': ('epiano', 0, -.15, -14), 'trầm': ('fbass', -1, 0, -40), 'trống': ('kit_phong', -5, 0, -19), 'bụi': ('bui', -19, 0, -60)},
-    base={'đệm': 'late4', 'trầm': 'blofi', 'trống': 'lofi2', 'bụi': 'suốt'},
+    key='La thứ', bpm=62, tags=('lofi', 'đêm'), swing=.8, high=-4.,
+    voices={'hát': ('vibes', 6, .1, -8), 'đệm': ('epiano', 0, -.15, -14), 'trầm': ('fbass', -1, 0, -40), 'trống': ('kit_phong', 2, 0, -18), 'bụi': ('bui', -19, 0, -60)},
+    base={'đệm': 'late4', 'trầm': 'blofi', 'trống': 'lofi', 'bụi': 'suốt'},
     intro=S(2, 'Am7 E7', bỏ='trống trầm', dyn=.55),
     body=[S(8, 'Am7 Dm7 G Cmaj7 Fmaj7 Dm7 E7 Am7', 'E5:.5 r:.5 E5:.5 G5:.5 E5:2 | F5:.5 r:.5 D5:.5 F5:.5 A5:2 | B5:1 A5:.5 G5:.5 D5:2 | E5:2 r:1 G4:.5 B4:.5 | '
             'C5:1 E5:1 A5:1.5 G5:.5 | F5:1 D5:1 A4:2 | B4:1 D5:1 E5:1 G#4:1 | A4:3 r:1', dyn=.64),
           S(8, 'Fmaj7 G Em7 Am7 Fmaj7 G Am7 Am7', 'A5:1.5 G5:.5 E5:1 C5:1 | B4:1 D5:1 G5:2 | E5:.5 G5:.5 B5:1 G5:2 | C6:1 B5:.5 A5:.5 E5:2 | C5:.5 E5:.5 A5:1 C6:2 | '
-            'B5:1.5 A5:.5 G5:1 D5:1 | E5:1 C5:1 A4:2 | r:4', trống='lofi', dyn=.72)],
+            'B5:1.5 A5:.5 G5:1 D5:1 | E5:1 C5:1 A4:2 | r:4', dyn=.72)],
     end=S(3, 'Dm7 E7 Am7', 'F5:1 A5:1 D5:2 | B4:1 E5:1 G#4:2 | A4:4', bỏ='trống', dyn=.55))
 
 mus('MUS-009', 'Sân Ga Chiều', 'nhớ nhung', 'Tiễn nhau ở ga, sân bay, nhìn theo tàu', ('sorrowful waltz music, cello and harp', 'slow sorrowful cello waltz with harp and strings'),

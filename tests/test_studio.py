@@ -153,3 +153,13 @@ def test_doc_thoai_va_khop_mieng():
     assert m['cer'] <= .15 and not m['issues']
     q = lipsync.score(lipsync.track(wav, m['text']), wav)
     assert q['closed_in_silence'] > .9 and q['corr_open_energy'] > .4
+
+
+def test_matrix_chi_dung_ma_co_that():
+    import csv
+    import re
+    rows = list(csv.DictReader(open(ROOT / 'matrix/MASTER_MATRIX.csv', encoding='utf-8-sig')))
+    assert len(rows) == 10 and len({r['tieu_de'] for r in rows}) == 10
+    used = {i for r in rows for v in r.values() for i in re.findall(r'\b(?:%s)-\d{3}\b' % '|'.join(GROUPS), v or '')}
+    assert used <= set(ALL)
+    assert all(r['trang_thai'] == 'CHỜ LỆNH SẢN XUẤT' and not r['mp4'] for r in rows)

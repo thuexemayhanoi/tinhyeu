@@ -3,7 +3,7 @@
  "name": "Tin Nhắn Lúc Nửa Đêm",
  "group": "nhớ nhung",
  "source": "assets/music/mus_nhonhung.py",
- "source_sha256": "9d66d023f089958a0f319e5f61f051b1a9dfbbb263f02e566080a1ac29893dae",
+ "source_sha256": "f87e3ab6df526ff4f9573325aff2bc5521b7fcb856546be7f8a579f3980b8667",
  "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
  "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
  "tags": [
@@ -12,10 +12,13 @@
   "đêm"
  ],
  "use": "Nằm nhắn tin, chờ hồi âm, đèn phòng tối",
- "hear": "sad lofi hip hop beat, late night, mellow electric piano",
+ "hear": [
+  "sad late night lofi hip hop music, vibraphone and electric piano",
+  "sad lofi hip hop beat, late night, mellow electric piano"
+ ],
  "mood": "nhớ nhung",
  "key": "La thứ",
- "bpm": 70,
+ "bpm": 62,
  "meter": 4,
  "stems": [
   "hát: vibes",
@@ -29,13 +32,13 @@
   "previews/MUS-008.ogg"
  ],
  "qa": {
-  "diem_may": 8.02,
-  "diem_xem": "",
-  "diem_cuoi": "",
-  "trang_thai": "CHỜ XEM",
-  "cach_xem": "",
+  "diem_may": 7.5,
+  "diem_xem": 8.12,
+  "diem_cuoi": 7.5,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
   "nghe_thuc_te": "CHƯA",
-  "phep_do_thap_nhat": "nhịp bị co giãn nhiều nhất = 0.258 quãng tám",
-  "ghi_chu": ""
+  "phep_do_thap_nhat": "máy nghe nhận đúng không khí = 5.0 hạng",
+  "ghi_chu": "Sau khi bù mức, giai điệu vibraphone hiện đều cả quãng cao; trống lofi rút ở câu kết"
  }
 }

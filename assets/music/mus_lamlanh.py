@@ -1,15 +1,15 @@
 """Năm bản làm lành: xin lỗi, nắm tay lại, ấm áp trở lại."""
 from .kit import S, mus
 
-mus('MUS-026', 'Xin Lỗi Nhé', 'làm lành', 'Lời xin lỗi, bắt đầu ngập ngừng rồi mở lòng', ('hopeful emotional music, piano and strings', 'hopeful emotional piano with rising strings, heartfelt apology'),
-    key='Mi giáng trưởng', bpm=74, tags=('piano', 'dây', 'hy vọng'),
-    voices={'hát': ('piano', 2, .06, -12), 'đệm': ('piano', -4, -.12, -14), 'nền': ('strings', -4, .1, -9), 'đối': ('horn', -8, -.15, -9)},
+mus('MUS-026', 'Xin Lỗi Nhé', 'làm lành', 'Lời xin lỗi, bắt đầu ngập ngừng rồi mở lòng', ('hopeful choir music, soft choir and piano', 'hopeful gentle choir humming with piano, forgiveness and warmth'),
+    key='Mi giáng trưởng', bpm=78, tags=('piano', 'hợp xướng', 'hy vọng'),
+    voices={'hát': ('piano', 3, .06, -14), 'đệm': ('piano', -3, -.12, -14), 'nền': ('choir', 3, .1, -9)},
     base={'đệm': 'arp4', 'nền': 'hold'}, registers={'đệm': (41, 59)},
     intro=S(2, 'Cm Ab', bỏ='nền', dyn=.48),
     body=[S(8, 'Cm Ab Eb Bb Cm Ab Eb Bb', 'Eb5:1 D5:.5 Eb5:.5 G5:2 | C5:1 Eb5:1 Ab5:2 | G5:1 F5:.5 Eb5:.5 Bb4:2 | D5:1 F5:1 Bb5:2 | Eb5:1 G5:1 C6:1 Bb5:1 | Ab5:1.5 G5:.5 Eb5:2 | '
-            'G5:1 Eb5:1 F5:1 G5:1 | F5:3 r:1', bỏ='nền', dyn=.6),
+            'G5:1 Eb5:1 F5:1 G5:1 | F5:3 r:1', dyn=.6),
           S(8, 'Ab Bb Gm Cm Ab Bb Eb Eb', 'C6:1.5 Bb5:.5 Ab5:1 Eb5:1 | D5:1 F5:1 Bb5:2 | Bb5:1 G5:.5 Bb5:.5 D6:2 | Eb6:1.5 D6:.5 C6:2 | C6:1 Ab5:1 Eb5:1 Ab5:1 | Bb5:1 F5:1 D5:1 F5:1 | '
-            'G5:1.5 F5:.5 Eb5:2 | r:4', đối='Ab3:2 C4:2 | Bb3:4 | G3:2 D4:2 | Eb4:4 | C4:4 | D4:2 Bb3:2 | G3:4 | r:4', dyn=.84)],
+            'G5:1.5 F5:.5 Eb5:2 | r:4', dyn=.84)],
     end=S(3, 'Ab Bb Eb', 'C5:1 Eb5:1 Ab5:2 | F5:1 D5:1 Bb4:2 | Eb5:4', dyn=.58))
 
 mus('MUS-027', 'Nắm Tay Về Nhà', 'làm lành', 'Làm lành rồi cùng đi về, bước chậm bên nhau', ('warm heartwarming folk music, violin and acoustic guitar', 'warm heartwarming acoustic guitar with violin and light drums'),

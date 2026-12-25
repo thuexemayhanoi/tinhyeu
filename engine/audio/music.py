@@ -70,14 +70,14 @@ DRUMS = {
 KITS = {'kit_nhac': 48, 'kit': 0, 'kit_phong': 8, 'kit_jazz': 32, 'kit_choi': 40}
 GM = {'piano': 0, 'epiano': 4, 'celesta': 8, 'glock': 9, 'musicbox': 10, 'vibes': 11, 'marimba': 12, 'reed': 20, 'accordion': 21, 'harmonica': 22, 'guitar': 24, 'steel': 25,
       'jazzgtr': 26, 'bass': 32, 'fbass': 33, 'violin': 40, 'cello': 42, 'contra': 43, 'pizz': 45, 'harp': 46, 'strings': 49, 'choir': 52, 'horn': 60, 'oboe': 68, 'bassoon': 70,
-      'clarinet': 71, 'flute': 73, 'panflute': 75, 'shakuhachi': 77, 'whistle': 78, 'calliope': 82, 'warm': 89, 'koto': 107}
-BOWED = {'reed', 'accordion', 'harmonica', 'violin', 'cello', 'contra', 'strings', 'choir', 'horn', 'oboe', 'bassoon', 'clarinet', 'flute', 'panflute', 'shakuhachi', 'whistle', 'calliope', 'warm'}
+      'clarinet': 71, 'flute': 73, 'panflute': 75, 'shakuhachi': 77, 'whistle': 78, 'square': 80, 'warm': 89, 'koto': 107}
+BOWED = {'reed', 'accordion', 'harmonica', 'violin', 'cello', 'contra', 'strings', 'choir', 'horn', 'oboe', 'bassoon', 'clarinet', 'flute', 'panflute', 'shakuhachi', 'whistle', 'square', 'warm'}
 STILL = {'reed', 'accordion', 'warm'}                   # không nắn hơi từng nốt
 TONE = {'piano': [('hp', 45), ('high', 3200, -6, .7)], 'epiano': [('hp', 60), ('high', 3500, -5, .7)], 'strings': [('hp', 90), ('high', 5000, -4, .7)], 'reed': [('hp', 70), ('high', 2200, -8, .7)],
         'accordion': [('hp', 120), ('high', 3000, -6, .7)], 'harmonica': [('hp', 200), ('high', 4000, -5, .7)], 'marimba': [('high', 3000, -4, .7)], 'cello': [('hp', 50), ('high', 4500, -3, .7)],
         'celesta': [('high', 4000, -5, .7)], 'musicbox': [('high', 5000, -4, .7)], 'glock': [('high', 5000, -5, .7)], 'violin': [('hp', 160), ('high', 4500, -6, .7)],
         'clarinet': [('high', 4500, -4, .7)], 'oboe': [('high', 4000, -4, .7)], 'flute': [('hp', 180), ('high', 6000, -3, .7)], 'steel': [('hp', 70), ('peak', 250, -2, 1.), ('high', 6000, -2, .7)],
-        'whistle': [('hp', 300), ('high', 4000, -4, .7)], 'calliope': [('hp', 200), ('high', 3500, -7, .7)], 'warm': [('hp', 90), ('high', 3500, -5, .7)], 'horn': [('high', 3000, -3, .7)]}
+        'whistle': [('hp', 300), ('high', 4000, -4, .7)], 'square': [('hp', 200), ('high', 2600, -10, .7)], 'warm': [('hp', 90), ('high', 3500, -5, .7)], 'horn': [('high', 3000, -3, .7)]}
 
 
 # ── đọc bản nhạc ─────────────────────────────────────────────
@@ -167,9 +167,10 @@ def plan(p, dur):
     if dur is None:
         return [p['intro'], *body, p['end']], 1., True, ring
     cut = [half(b, p['meter']) if b['bars'] >= 8 else b for b in body]
+    opens = [([p['intro']], 0), ([], .08)] + ([([half(p['intro'], p['meter'])], .05)] if p['intro']['bars'] % 2 == 0 else [])
     for low, high in ((.84, 1.18), (.72, 1.36)):    # cue lỡ cỡ thì cho co giãn nhiều hơn một chút
         best = None
-        for intro in (True, False):
+        for intro, dear in opens:
             for k in range(0, 200):
                 for tail in (False, True):          # câu giữa cuối cùng chơi đủ hay chỉ nửa đầu
                     if tail and not k:
@@ -177,12 +178,12 @@ def plan(p, dur):
                     mid = [body[i % len(body)] for i in range(k)]
                     if tail:
                         mid[-1] = cut[(k - 1) % len(body)]
-                    seq = ([p['intro']] if intro else []) + mid + [p['end']]
+                    seq = intro + mid + [p['end']]
                     t = sum(map(size, seq))
                     for f in (1., 1.5, .7):         # nốt cuối ngân dài hay ngắn hơn cho đỡ phải co nhịp
                         w = f * min(ring, .18 * dur)
                         r = (dur - w) / t
-                        cost = abs(np.log(r)) + (0 if intro else .08) + (.25 if k == 0 else 0) + (.06 if tail else 0) + (0 if f == 1 else .05)
+                        cost = abs(np.log(r)) + dear + (.25 if k == 0 else 0) + (.06 if tail else 0) + (0 if f == 1 else .05)
                         if low <= r <= high and (best is None or cost < best[0]):
                             best = (cost, seq, r, w)
                 if t > dur * 2:
@@ -296,7 +297,9 @@ def chains(notes, hold):
     """Gộp nốt luyến `~` vào dây đang ngân. -> [(t, hết, [(t, cao độ)], lực, cờ)]"""
     out = []
     for t, d, m, v, flag in notes:
-        if '~' in flag and out:
+        if '~' in flag and out and t - out[-1][0] > .28 * hold:      # dây đã gần tắt: gảy lại ở nốt cũ rồi uốn sang nốt mới
+            out.append([t, t + max(d, hold), [(t, out[-1][2][-1][1]), (t + .06, m)], v, flag])
+        elif '~' in flag and out:
             out[-1][2].append((t, m))
             out[-1][1] = t + max(d, hold * .6)
         else:
@@ -325,7 +328,7 @@ def string(rng, n, mid, vel, *, part, t60, bright, inh, pos, harm=False):
 
 def plucked(notes, n, rng, kind):
     """cam: đàn cầm. bau: đàn một dây. go: đàn thùng gỗ dây mềm."""
-    cfg = {'cam': dict(part=26, t60=5.2, bright=2300, inh=1.4e-4, pos=.13), 'bau': dict(part=9, t60=4.6, bright=1500, inh=0, pos=.38),
+    cfg = {'cam': dict(part=26, t60=5.2, bright=2300, inh=1.4e-4, pos=.13), 'bau': dict(part=9, t60=11., bright=1500, inh=0, pos=.38),
            'go': dict(part=22, t60=3.2, bright=2700, inh=2.4e-4, pos=.21)}[kind]
     vib = {'cam': (.13, 4.6, .35), 'bau': (.34, 5.1, .30), 'go': (.03, 5, .5)}[kind]
     slide = {'cam': .20, 'bau': .26, 'go': .10}[kind]
@@ -501,6 +504,9 @@ def sampled(notes, n, rng, kind):
     for i, run in enumerate(runs):
         c, (t, d, m, v, _) = i % 8, run[0]      # mỗi câu một kênh, để đuôi ngân câu trước không bị uốn theo
         end = run[-1][0] + (run[-1][1] + .05 if bow else max(run[-1][1], .3) * 1.02)
+        if kind in LIFT:
+            up = sum(u for lo, hi, u in LIFT[kind] if lo <= m <= hi) - 9
+            ev.append((t, bytes([0xB0 | c, 7, round(100 * 10 ** (up / 40))])))
         ev += [(t, bytes([0xE0 | c, 0, 64])), (t + .001, bytes([0x90 | c, int(m), int(np.clip(28 + 78 * v, 12, 118))])), (end, bytes([0x80 | c, int(m), 40]))]
         for old, (q, _, x, _, _) in zip(run, run[1:]):
             for j in range(13):
@@ -515,6 +521,9 @@ def sampled(notes, n, rng, kind):
                     ev.append((q + j / (k - 1) * w, bytes([0xB0 | c, 11, int(np.clip(127 * e * (.75 + .3 * u), 1, 127))])))
     x = synth(ev, n)
     return dsp.eq(x, TONE[kind]) if kind in TONE else x
+
+
+LIFT = {'vibes': ((64, 66, 4.), (79, 85, 9.), (86, 108, 7.))}      # quãng mẫu thu bị nhỏ trong bộ tiếng: (từ, đến, bù dB)
 
 
 PLAYERS = {**{k: plucked for k in ('cam', 'bau', 'go')}, 'tieu': breath, 'nen': pad, 'hoi': pad, 'bui': dust, **{k: drums for k in KITS}, **{k: sampled for k in GM}}

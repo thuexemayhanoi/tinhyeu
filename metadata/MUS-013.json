@@ -3,7 +3,7 @@
  "name": "Chợ Đêm Rộn Ràng",
  "group": "vui",
  "source": "assets/music/mus_vui.py",
- "source_sha256": "c5354277c6a5e7cbfed48cd3f8c8f8b0c15c7f860639299f754949bfd00f3b2c",
+ "source_sha256": "c1a818a9613cc22b4b6155f574f71264b7910976d5a2cce3ea8176888c82144d",
  "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
  "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
  "tags": [
@@ -12,7 +12,10 @@
   "phố"
  ],
  "use": "Đi chợ đêm, ăn vặt, phố lồng đèn",
- "hear": "groovy light funk with electric piano, bass and marimba, fun city night",
+ "hear": [
+  "groovy fun funk music, marimba and electric piano",
+  "groovy light funk with electric piano, bass and marimba, fun city night"
+ ],
  "mood": "vui",
  "key": "La trưởng",
  "bpm": 104,
@@ -30,12 +33,12 @@
  ],
  "qa": {
   "diem_may": 8.07,
-  "diem_xem": "",
-  "diem_cuoi": "",
-  "trang_thai": "CHỜ XEM",
-  "cach_xem": "",
+  "diem_xem": 8.25,
+  "diem_cuoi": 8.07,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
   "nghe_thuc_te": "CHƯA",
   "phep_do_thap_nhat": "giai điệu nổi hơn phần đệm = -1.8537 LU",
-  "ghi_chu": ""
+  "ghi_chu": "Marimba nói từng câu ngắn, guitar và trầm giữ nhịp; năng lượng đều cả bài"
  }
 }

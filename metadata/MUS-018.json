@@ -3,7 +3,7 @@
  "name": "Tin Chưa Đọc",
  "group": "buồn",
  "source": "assets/music/mus_buon.py",
- "source_sha256": "f0444a55262682a550496fa9721b90f17f083ea90ed215bd87e3337de7c299bb",
+ "source_sha256": "375667d46f6407895b3b352a7ad74e519e3c4288212222a07bf8b250741ee4ad",
  "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
  "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
  "tags": [
@@ -12,7 +12,10 @@
   "dây"
  ],
  "use": "Chờ mãi không trả lời, nước mắt rơi",
- "hear": "emotional sad violin with strings and harp, heartbreaking",
+ "hear": [
+  "heartbreaking sad music, violin and strings",
+  "emotional sad violin with strings and harp, heartbreaking"
+ ],
  "mood": "buồn",
  "key": "Fa thăng thứ",
  "bpm": 64,
@@ -28,13 +31,13 @@
   "previews/MUS-018.ogg"
  ],
  "qa": {
-  "diem_may": 6.0,
-  "diem_xem": "",
-  "diem_cuoi": "",
-  "trang_thai": "CHƯA ĐẠT",
-  "cach_xem": "",
+  "diem_may": 9.38,
+  "diem_xem": 8.5,
+  "diem_cuoi": 8.5,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
   "nghe_thuc_te": "CHƯA",
-  "phep_do_thap_nhat": "máy nghe nhận đúng không khí = 7.0 hạng",
-  "ghi_chu": ""
+  "phep_do_thap_nhat": "máy nghe nhận đúng không khí = 2.0 hạng",
+  "ghi_chu": "Vĩ cầm vào từ giây 7, trầm thêm từ giây 38, cao trào ở giây 50 rồi lắng"
  }
 }

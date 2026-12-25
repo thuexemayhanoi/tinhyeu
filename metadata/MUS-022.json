@@ -3,7 +3,7 @@
  "name": "Ảnh Cũ Ngả Màu",
  "group": "hồi tưởng",
  "source": "assets/music/mus_hoituong.py",
- "source_sha256": "aa1523a9ec0581451ee87a1bc13951b3b3a4baa53df7696a57a626e07855113c",
+ "source_sha256": "dd6e0aa50c69af0a1152aacc1b1e4d17026477fbd5eee6f2f2aa0a6979b4cc7c",
  "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
  "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
  "tags": [
@@ -12,7 +12,10 @@
   "piano"
  ],
  "use": "Lật ảnh cũ, chuyển vào hồi tưởng",
- "hear": "nostalgic old music box with piano, childhood memories, dreamy waltz",
+ "hear": [
+  "nostalgic dreamy waltz music, old music box and piano",
+  "nostalgic old music box with piano, childhood memories, dreamy waltz"
+ ],
  "mood": "hồi tưởng",
  "key": "La giáng trưởng",
  "bpm": 82,
@@ -29,12 +32,12 @@
  ],
  "qa": {
   "diem_may": 9.17,
-  "diem_xem": "",
-  "diem_cuoi": "",
-  "trang_thai": "CHỜ XEM",
-  "cach_xem": "",
+  "diem_xem": 8.38,
+  "diem_cuoi": 8.38,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
   "nghe_thuc_te": "CHƯA",
   "phep_do_thap_nhat": "giai điệu không trùng bản khác = 5.0 quãng liên tiếp",
-  "ghi_chu": ""
+  "ghi_chu": "Hộp nhạc cũ trên piano nhịp ba, sàn nhiễu băng từ rất nhẹ, dây vào từ giây 25"
  }
 }

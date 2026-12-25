@@ -1,0 +1,76 @@
+{
+ "id": "VOX-002",
+ "name": "Mây",
+ "group": "nữ",
+ "source": "assets/voices/vox_nu.py",
+ "source_sha256": "f35c663a8d9ec6667b7f449d48d0e40a7a0764512410721041f52347ecb6234c",
+ "license": "Giọng có sẵn trong VieNeu-TTS v3 Turbo (Apache-2.0, dùng thương mại được); hồ sơ chỉnh giọng © chủ dự án",
+ "origin": "Tổng hợp offline bằng VieNeu-TTS v3 Turbo, giọng dựng sẵn «Trúc Ly»; không nhân bản giọng ai. Nhà phát triển model không công bố nguồn thu của từng giọng nên không tự kiểm chứng được. Phát hành phim phải gắn nhãn âm thanh AI (Luật 134/2025/QH15).",
+ "tags": [
+  "miền Bắc",
+  "trẻ",
+  "trong"
+ ],
+ "use": "Giọng chính của Mây (CHR-002): lém lỉnh, trong, hay dỗi",
+ "region": "miền Bắc",
+ "lines": [
+  [
+   "thường",
+   "Hôm nay anh đến muộn mười lăm phút rồi đấy nhé."
+  ],
+  [
+   "ngọt",
+   "Em cũng nhớ anh, ngày nào cũng nhớ."
+  ],
+  [
+   "dỗi",
+   "Thôi, em không nói chuyện với anh nữa đâu."
+  ],
+  [
+   "vui",
+   "A, anh mua kem cho em thật à, thích quá đi!"
+  ],
+  [
+   "khẽ",
+   "Anh ơi, ngồi lại với em thêm một lúc nữa nhé."
+  ],
+  [
+   "buồn",
+   "Em chờ tin nhắn của anh cả buổi tối hôm qua."
+  ],
+  [
+   "giận",
+   "Anh lúc nào cũng bận, bận, bận!"
+  ]
+ ],
+ "profile": {
+  "voice": "Trúc Ly",
+  "speed": 1.0,
+  "pitch": 0.2,
+  "formant": 0.0,
+  "breath": 0.02,
+  "eq": [
+   [
+    "high",
+    7500,
+    1.0,
+    0.7
+   ]
+  ],
+  "temperature": 0.75
+ },
+ "preview": [
+  "previews/VOX-002.jpg",
+  "previews/VOX-002.ogg"
+ ],
+ "qa": {
+  "diem_may": 7.79,
+  "diem_xem": 8.25,
+  "diem_cuoi": 7.79,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "sai lệch khi máy chép lại, câu tệ nhất = 0.136",
+  "ghi_chu": "Giọng cao, sáng; câu \"bận, bận, bận\" máy chép thừa một chữ \"bận\"; dỗi và vui khác nhau rõ về nhịp"
+ }
+}

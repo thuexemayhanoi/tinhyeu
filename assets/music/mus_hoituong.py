@@ -31,11 +31,11 @@ mus('MUS-024', 'Cuộn Băng Cát-xét', 'hồi tưởng', 'Hồi ức mờ nhò
           S(8, 'Cm7 F Bbmaj7 Gm7 Cm7 F Bbmaj7 Bbmaj7', 'Eb5:1 G5:1 Bb5:2 | A5:1 C5:1 F5:2 | D5:1 F5:1 Bb5:1 A5:1 | G5:2 D5:2 | C5:.5 Eb5:.5 G5:1 C6:2 | C6:1 A5:1 F5:1 Eb5:1 | D5:4 | r:4', dyn=.76)],
     end=S(3, 'Ebmaj7 F Bbmaj7', 'G5:1 D5:1 Bb4:2 | A4:1 C5:1 F5:2 | D5:4', dyn=.55))
 
-mus('MUS-025', 'Lời Ru Trong Phố', 'hồi tưởng', 'Ký ức tuổi thơ, chuyện kể của người lớn, làng cũ', ('nostalgic vietnamese folk music, monochord and harp', 'vietnamese traditional monochord lullaby with harp, tender and nostalgic'),
-    key='Fa ngũ cung', bpm=60, tags=('đàn bầu', 'ru'),
-    voices={'hát': ('bau', 3, 0, -10), 'đệm': ('harp', -2, -.2, -12), 'nền': ('nen', -10, 0, -10), 'đối': ('tieu', -8, .25, -8)},
-    base={'đệm': 'roll4', 'nền': 'hold'}, registers={'đệm': (41, 60)},
-    intro=S(2, 'F Dm', bỏ='nền', dyn=.52),
+mus('MUS-025', 'Lời Ru Trong Phố', 'hồi tưởng', 'Ký ức tuổi thơ, chuyện kể của người lớn, làng cũ', ('nostalgic vietnamese folk music, monochord and zither', 'vietnamese traditional monochord lullaby with zither and bamboo flute, tender and nostalgic'),
+    key='Fa ngũ cung', bpm=60, tags=('đàn bầu', 'đàn tranh', 'ru'),
+    voices={'hát': ('bau', 3, 0, -10), 'đệm': ('koto', -1, -.2, -10), 'đối': ('tieu', -2, .25, -8)},
+    base={'đệm': 'roll4'}, registers={'đệm': (41, 60)},
+    intro=S(2, 'F Dm', dyn=.52),
     body=[S(8, 'F Dm Bb C F Gm7 Csus4 F', 'C5:1 F5:1 G5:1 A5:1~ | A5:2v F5:1~ D5:1~ | D5:1 F5:1~ D5:2v | C5:4v | A4:1 C5:1~ F5:1 A5:1~ | G5:1.5 F5:.5~ D5:2v | C5:1 D5:1~ F5:1 G5:1~ | F5:4v', dyn=.66),
           S(8, 'Dm Am Bb F Dm Am Csus4 F', 'A5:1 C6:1~ D6:2v | C6:2 A5:2~ | F5:1 G5:1~ D5:2v | C5:3v r:1 | D5:1 F5:1~ A5:2v | C6:1.5 A5:.5~ C5:2 | G5:1 F5:.5~ G5:.5~ C5:2 | F5:4v',
             đối='D5:4 | C5:4 | D5:4 | r:1 A5:1 G5:1 F5:1 | D5:4 | C5:4 | r:2 C5:1 D5:1 | F5:4', dyn=.78)],

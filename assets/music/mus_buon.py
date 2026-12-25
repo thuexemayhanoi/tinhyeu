@@ -33,20 +33,20 @@ mus('MUS-019', 'Khoảng Lặng', 'buồn', 'Hai người im lặng sau cãi vã
             đối='C3:4 | D3:4 | Eb3:3 G3:1 | A3:2 F3:2 | Eb3:2 C3:2 | D3:4 | G2:4 | G2:4', dyn=.72)],
     end=S(2, 'Eb Gm', 'G4:2 Bb4:2 | D5:4', đối='Eb3:4 | G2:4', dyn=.48))
 
-mus('MUS-020', 'Mình Dừng Ở Đây', 'buồn', 'Chia tay, quay lưng đi hai ngả', ('dramatic sad ballad music, oboe and piano with drums', 'dramatic sad breakup ballad with oboe, piano, strings and slow drums'),
+mus('MUS-020', 'Mình Dừng Ở Đây', 'buồn', 'Chia tay, quay lưng đi hai ngả', ('dramatic sad ballad music, oboe and piano with drums', 'dramatic sad breakup ballad with oboe, piano and slow drums'),
     key='Fa thứ', bpm=72, tags=('ballad', 'chia tay'),
-    voices={'hát': ('oboe', 1, .08, -11), 'đệm': ('piano', -1, -.12, -15), 'trầm': ('fbass', -4, 0, -40), 'nền': ('strings', -5, .1, -10), 'trống': ('kit_phong', -6, 0, -15)},
-    base={'đệm': 'pick8', 'trầm': 'b13', 'nền': 'hold', 'trống': 'ballad'}, registers={'đệm': (41, 60)},
-    intro=S(2, 'Fm Db', bỏ='trầm nền trống', dyn=.52),
+    voices={'hát': ('oboe', 7, .08, -13), 'đệm': ('piano', 1, -.1, -12), 'trầm': ('fbass', -4, 0, -40), 'trống': ('kit_phong', -2, 0, -13)},
+    base={'đệm': 'pulse4', 'trầm': 'b13', 'trống': 'ballad'}, registers={'đệm': (41, 60)},
+    intro=S(2, 'Fm Db', bỏ='trầm trống', dyn=.52),
     body=[S(8, 'Fm Db Ab Eb Fm Db Bbm C7', 'C5:1 F5:1 Ab5:1.5 G5:.5 | F5:3 Db5:1 | C5:1 Eb5:1 Ab5:1 C6:1 | Bb5:2.5 G5:1.5 | Ab5:1 G5:.5 F5:.5 C5:2 | Db5:1 F5:1 Ab5:2 | '
-            'Bb5:1 Ab5:.5 F5:.5 Db5:2 | C5:2 E5:2', bỏ='trống nền', dyn=.64),
+            'Bb5:1 Ab5:.5 F5:.5 Db5:2 | C5:2 E5:2', bỏ='trống', dyn=.64),
           S(8, 'Db Eb Cm7 Fm Db Eb Fm Fm', 'F5:.5 Ab5:.5 Db6:1 C6:1 Ab5:1 | Bb5:1.5 G5:.5 Eb5:2 | Eb5:.5 G5:.5 C6:1 Bb5:1 G5:1 | Ab5:3 r:1 | Db6:1.5 C6:.5 Ab5:1 F5:1 | '
             'G5:1 Bb5:1 Eb6:2 | C6:1.5 Ab5:.5 F5:2 | r:4', dyn=.84)],
     end=S(3, 'Bbm C7 Fm', 'Db5:1 F5:1 Bb5:2 | G5:1 E5:1 C5:2 | F5:4', bỏ='trống', dyn=.55))
 
 mus('MUS-021', 'Mưa Không Ô', 'buồn', 'Đi bộ dưới mưa một mình, hối hận', ('moody sad lofi music, acoustic guitar', 'sad acoustic guitar lofi, slow and moody'),
-    key='Đô thăng thứ', bpm=68, tags=('guitar', 'lofi', 'mưa'), swing=.6, high=-3.,
-    voices={'hát': ('steel', 2, .1, -11), 'đệm': ('guitar', -2, -.2, -15), 'trầm': ('fbass', -2, 0, -40), 'nền': ('warm', -9, 0, -12), 'trống': ('kit_phong', -7, 0, -16), 'bụi': ('bui', -21, 0, -60)},
+    key='Đô thăng thứ', bpm=62, tags=('guitar', 'lofi', 'mưa'), swing=.6, high=-3.,
+    voices={'hát': ('steel', 3, .1, -11), 'đệm': ('steel', -2, -.2, -15), 'trầm': ('fbass', -2, 0, -40), 'nền': ('cello', -5, 0, -10), 'trống': ('kit_phong', -7, 0, -16), 'bụi': ('bui', -21, 0, -60)},
     base={'đệm': 'pick8', 'trầm': 'blofi', 'nền': 'hold', 'trống': 'lofi2', 'bụi': 'suốt'}, registers={'đệm': (40, 59)},
     intro=S(2, 'C#m7 A', bỏ='trầm trống nền', dyn=.52),
     body=[S(8, 'C#m7 A E B C#m7 A E B', 'G#4:.5 C#5:.5 E5:1 D#5:1 B4:1 | C#5:3 r:1 | B4:.5 E5:.5 G#5:1 F#5:1 E5:1 | F#5:2 D#5:2 | G#5:1.5 E5:.5 C#5:2 | '

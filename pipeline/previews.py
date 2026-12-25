@@ -402,7 +402,8 @@ def make_mus(id):
     a = get(id)
     x, st, _, _ = music.perform(a.body())
     p = panel(x, OUT / f'{id}.jpg', f'{id}  {a.name}', f"{a.group}  ·  {a.extra['key']}, {a.extra['bpm']} nhịp/phút, {a.extra['meter']}/4  ·  {a.use}", h=430 + 18 * len(st), rows=list(st.items()), top=9000)
-    return [p, ogg(x, OUT / f'{id}.ogg', '48k')]
+    y = dsp.limiter(x, -3.)[0]                                         # chừa chỗ cho đỉnh vọt khi nén 48 kbps
+    return [p, ogg(y, OUT / f'{id}.ogg', '48k')]
 
 
 def vox_demo(id):

@@ -1,0 +1,76 @@
+{
+ "id": "VOX-003",
+ "name": "Khoai",
+ "group": "nam",
+ "source": "assets/voices/vox_nam.py",
+ "source_sha256": "ff16937c6645bc931f21c654a40edd616f0a920d438f9c9007ad4608811d943f",
+ "license": "Giọng có sẵn trong VieNeu-TTS v3 Turbo (Apache-2.0, dùng thương mại được); hồ sơ chỉnh giọng © chủ dự án",
+ "origin": "Tổng hợp offline bằng VieNeu-TTS v3 Turbo, giọng dựng sẵn «Thái Sơn»; không nhân bản giọng ai. Nhà phát triển model không công bố nguồn thu của từng giọng nên không tự kiểm chứng được. Phát hành phim phải gắn nhãn âm thanh AI (Luật 134/2025/QH15).",
+ "tags": [
+  "miền Nam",
+  "tươi",
+  "vui tính"
+ ],
+ "use": "Bạn thân lém lỉnh của Đậu, người yêu miền Nam trong chuyện yêu xa",
+ "region": "miền Nam",
+ "lines": [
+  [
+   "thường",
+   "Chiều nay em rảnh không, anh qua chở em đi uống cà phê nha."
+  ],
+  [
+   "ngọt",
+   "Anh thương em nhất trên đời luôn đó."
+  ],
+  [
+   "vui",
+   "Trời đất ơi, hôm nay em xinh quá trời!"
+  ],
+  [
+   "khẽ",
+   "Em ngủ ngon nha, mơ thấy anh nghe chưa."
+  ],
+  [
+   "buồn",
+   "Mình xa nhau lâu quá rồi, anh nhớ em ghê."
+  ],
+  [
+   "dỗi",
+   "Thôi, em đi với người ta đi, anh không thèm."
+  ],
+  [
+   "gọi",
+   "Em ơi, đợi anh chút xíu!"
+  ]
+ ],
+ "profile": {
+  "voice": "Thái Sơn",
+  "speed": 1.03,
+  "pitch": 0.4,
+  "formant": 0.0,
+  "breath": 0.0,
+  "eq": [
+   [
+    "peak",
+    2800,
+    1.2,
+    0.9
+   ]
+  ],
+  "temperature": 0.75
+ },
+ "preview": [
+  "previews/VOX-003.jpg",
+  "previews/VOX-003.ogg"
+ ],
+ "qa": {
+  "diem_may": 8.54,
+  "diem_xem": 8.12,
+  "diem_cuoi": 8.12,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "sai lệch khi máy chép lại, câu tệ nhất = 0.1",
+  "ghi_chu": "Giọng Nam, máy chép lệch vài chữ đầu câu do phương ngữ (chiều/tiều, mình/tình); nhịp nhanh, tươi"
+ }
+}

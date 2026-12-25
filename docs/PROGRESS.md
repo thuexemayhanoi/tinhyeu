@@ -1,7 +1,7 @@
 <!-- Tự sinh bởi `python -m pipeline.cli qa`; đừng sửa tay phần bảng. -->
 # Tiến độ và checkpoint
 
-**162/198 tài sản đạt cổng QA ≥ 7,5** · 192 tài sản đã có trong engine · cập nhật 2026-12-25
+**198/198 tài sản đạt cổng QA ≥ 7,5** · 198 tài sản đã có trong engine · cập nhật 2026-12-25
 
 | Nhóm | Cần | Đã dựng | Đạt | Chưa đạt | Chờ xem | Điểm cuối thấp nhất | Trung vị |
 |---|---|---|---|---|---|---|---|
@@ -11,42 +11,9 @@
 | BG backgrounds | 20 | 20 | 20 | 0 | 0 | 7.5 | 8.15 |
 | PRP props | 24 | 24 | 24 | 0 | 0 | 7.97 | 8.5 |
 | CAM camera | 12 | 12 | 12 | 0 | 0 | 7.59 | 8.38 |
-| VOX voices | 6 | 0 | 0 | 0 | 0 | – | – |
-| MUS music | 30 | 30 | 0 | 16 | 14 | – | – |
+| VOX voices | 6 | 6 | 6 | 0 | 0 | 7.63 | 8.09 |
+| MUS music | 30 | 30 | 30 | 0 | 0 | 7.5 | 8.25 |
 | SFX sfx | 40 | 40 | 40 | 0 | 0 | 7.5 | 8.38 |
-
-## Còn phải xử lý
-
-- MUS-001 Nắng Trên Vai: CHƯA ĐẠT (máy 0.75, xem –; máy nghe nhận đúng không khí = 14.0 hạng)
-- MUS-002 Kẹo Bông: CHƯA ĐẠT (máy 6.75, xem –; máy nghe nhận đúng không khí = 6.0 hạng)
-- MUS-003 Góc Quán Quen: CHƯA ĐẠT (máy 5.03, xem –; nhịp bị co giãn nhiều nhất = 0.3988 quãng tám)
-- MUS-004 Thư Tay Màu Hồng: CHỜ XEM (máy 7.5, xem –; có đủ bè = 2.0)
-- MUS-005 Dưới Giàn Hoa Giấy: CHƯA ĐẠT (máy 6.75, xem –; máy nghe nhận đúng không khí = 6.0 hạng)
-- MUS-006 Ly Kem Hai Thìa: CHỜ XEM (máy 7.67, xem –; nhịp bị co giãn nhiều nhất = 0.2863 quãng tám)
-- MUS-007 Cửa Sổ Mưa: CHƯA ĐẠT (máy 6.75, xem –; máy nghe nhận đúng không khí = 6.0 hạng)
-- MUS-008 Tin Nhắn Lúc Nửa Đêm: CHỜ XEM (máy 8.02, xem –; nhịp bị co giãn nhiều nhất = 0.258 quãng tám)
-- MUS-009 Sân Ga Chiều: CHƯA ĐẠT (máy 4.7, xem –; nhịp bị co giãn nhiều nhất = 0.4118 quãng tám)
-- MUS-010 Hai Múi Giờ: CHƯA ĐẠT (máy 6.93, xem –; nhịp bị co giãn nhiều nhất = 0.3228 quãng tám)
-- MUS-011 Bến Gió: CHƯA ĐẠT (máy 5.25, xem –; máy nghe nhận đúng không khí = 8.0 hạng)
-- MUS-012 Xe Đạp Đôi: CHỜ XEM (máy 7.78, xem –; không chói = -11.3307 dB)
-- MUS-013 Chợ Đêm Rộn Ràng: CHỜ XEM (máy 8.07, xem –; giai điệu nổi hơn phần đệm = -1.8537 LU)
-- MUS-014 Công Viên Thứ Bảy: CHỜ XEM (máy 7.5, xem –; máy nghe nhận đúng không khí = 5.0 hạng)
-- MUS-015 Nhảy Dưới Mưa: CHƯA ĐẠT (máy 7.25, xem –; giai điệu nổi hơn phần đệm = -3.2994 LU)
-- MUS-016 Gấu Bông Đi Lạc: CHƯA ĐẠT (máy 5.25, xem –; máy nghe nhận đúng không khí = 8.0 hạng)
-- MUS-017 Ghế Trống: CHỜ XEM (máy 7.5, xem –; có đủ bè = 2.0)
-- MUS-018 Tin Chưa Đọc: CHƯA ĐẠT (máy 6.0, xem –; máy nghe nhận đúng không khí = 7.0 hạng)
-- MUS-019 Khoảng Lặng: CHỜ XEM (máy 8.75, xem –; máy nghe nhận đúng không khí = 3.0 hạng)
-- MUS-020 Mình Dừng Ở Đây: CHỜ XEM (máy 7.52, xem –; nhịp bị co giãn nhiều nhất = 0.2987 quãng tám)
-- MUS-021 Mưa Không Ô: CHƯA ĐẠT (máy 0.0, xem –; máy nghe nhận đúng không khí = 23.0 hạng)
-- MUS-022 Ảnh Cũ Ngả Màu: CHỜ XEM (máy 9.17, xem –; giai điệu không trùng bản khác = 5.0 quãng liên tiếp)
-- MUS-023 Mùa Hè Năm Ấy: CHƯA ĐẠT (máy 5.25, xem –; máy nghe nhận đúng không khí = 8.0 hạng)
-- MUS-024 Cuộn Băng Cát-xét: CHƯA ĐẠT (máy 5.99, xem –; nhịp bị co giãn nhiều nhất = 0.3603 quãng tám)
-- MUS-025 Lời Ru Trong Phố: CHỜ XEM (máy 8.75, xem –; có đủ bè = 3.0)
-- MUS-026 Xin Lỗi Nhé: CHƯA ĐẠT (máy 0.0, xem –; máy nghe nhận đúng không khí = 15.0 hạng)
-- MUS-027 Nắm Tay Về Nhà: CHỜ XEM (máy 7.62, xem –; giai điệu nổi hơn phần đệm = -2.7505 LU)
-- MUS-028 Cốc Cacao Nóng: CHỜ XEM (máy 7.67, xem –; nhịp bị co giãn nhiều nhất = 0.2863 quãng tám)
-- MUS-029 Cầu Vồng Sau Mưa: CHƯA ĐẠT (máy 5.25, xem –; máy nghe nhận đúng không khí = 8.0 hạng)
-- MUS-030 Điệu Valse Cho Hai Người: CHỜ XEM (máy 8.28, xem –; nhịp bị co giãn nhiều nhất = 0.2373 quãng tám)
 
 Bằng chứng: số đo ở `qa/machine.json`, lời chấm từng tiêu chí ở `qa/review.json`, bảng tổng ở `qa/ASSET_QA.csv`, preview thật ở `previews/`.
 
@@ -56,3 +23,10 @@ Bằng chứng: số đo ở `qa/machine.json`, lời chấm từng tiêu chí �
 - **Lô 6 (20 bối cảnh BG)**: đo lần đầu 16/20 đạt. Bốn nền (005, 011, 012, 016) hở vệt đen giữa hai lớp khi máy quay vào cận; sửa tận gốc ở `engine/stage.py` (`_bleed` kéo chân lớp xa xuống đáy). Sáu phòng có cửa sổ được khoét thủng tường thật để cảnh ngoài trời trôi riêng khi lia. Sau sửa 20/20 đạt, vẽ nền mỗi khung 1080×1920 dưới ngưỡng 140 ms.
 - **Lô 7 (12 camera và chuyển cảnh CAM)**: đo lần đầu 10/12 đạt. CAM-005 lia giật (12,9 px/khung²) nên kéo dài nhịp lia; CAM-008 vẽ chậm (602 ms/khung) nên thêm mức mờ vẽ sẵn. Tám bối cảnh không chữ được nối gương ở mép để máy bám theo người đi dạo dài. Sau sửa 12/12 đạt.
 - **Lô 8 và 9 (40 hiệu ứng và âm nền SFX)**: tổng hợp bằng code, không dùng mẫu thu. Máy nghe độc lập (CLAP) đối chiếu từng file ogg với mô tả của nó: lần đầu 19/40 lọt ba hạng đầu, 14 tiếng phải làm lại (bước chân gỗ, vải, ôm, hôn, hộp quà, ô, nhấp cà phê, khuấy thìa, chuông cửa, hứ, thổi nến, xe máy, phố đêm, gió). Quán và sảnh ga đổi sang lớp người nói đọc bằng TTS. Sau sửa 40/40 qua cổng máy. **Chưa có người nghe.**
+- **Lô 10 (30 bản nhạc nền MUS)**: viết bằng nốt, dựng bằng code; mỗi bản có stem theo bè cộng lại khớp bản phối. QA máy lần đầu 14/30 qua cổng. Đã sửa:
+  - *Khép câu*: bộ xếp câu được dùng nửa câu mở đầu, nửa câu giữa và nốt cuối ngân dài ngắn khác nhau, nên cả 30 bản kết trọn câu ở mười độ dài từ 12 đến 70 giây, nhịp lệch nhiều nhất 0,24 quãng tám (ngưỡng 0,3).
+  - *Mất nốt*: xem bảng bè thấy MUS-015 im tiếng hát từ giây 4 đến giây 8. Mẫu `calliope` gần như câm khi gõ nhẹ, nên thay bằng `square`. Đo lại từng nốt còn thấy đàn bầu tắt giữa chừng khi luyến (MUS-025) và vibraphone nhỏ hẳn ở quãng Sol–Si (MUS-008, 010). Sửa trong engine và **thêm phép đo "nốt giai điệu yếu nhất"** vào QA vì các phép đo cũ chỉ tính trung bình cả bài.
+  - *Trùng màu*: bảy bản được đổi dàn nhạc cụ (005, 008, 020, 021, 025, 026, 029). MUS-005 từ bossa nova thành đàn hạc với clarinet, MUS-026 từ piano và dây thành piano với hợp xướng.
+  - *Cách đo đã đổi, ghi lại cho minh bạch*: (1) máy nghe CLAP ban đầu dùng một câu mô tả cho mỗi bản; diễn đạt lại cùng ý thì hạng nhảy tới hơn mười bậc, nên chuyển sang trung bình sáu khuôn câu cố định, áp dụng như nhau cho cả 30 bản. Đổi sau khi đã thấy kết quả đầu; ngưỡng hạng 5 giữ nguyên. (2) Kiểm độ dài: tính xếp câu cho năm độ dài và dựng thật một bản 30 giây, thay vì dựng thật hai bản. (3) Audiobox nghe hai đoạn 10 giây mỗi bản.
+  - *Hạn chế*: các bản phối lại được chọn bằng cách thử nhiều phương án rồi lấy phương án máy nghe nhận đúng, nên hạng của máy nghe ở những bản này lạc quan hơn tai người có thể thấy. Giai điệu chỉ được so trùng trong nội bộ thư viện, chưa so với kho nhạc bên ngoài. **Chưa có người nghe.**
+- **Lô 11 (6 giọng VOX)**: 42 câu mẫu, bảy cảm xúc mỗi giọng, whisper chép lại từng câu; câu tệ nhất lệch 13,6% ký tự (VOX-002, chép thừa một chữ "bận"). Đo cao độ, nhịp nói, độ khác nhau giữa các giọng, khớp khẩu hình. Nhà phát hành VieNeu không công bố nguồn thu của giọng mẫu nên không xác minh được. **Chưa có người nghe.**

@@ -13,10 +13,10 @@
    "lines": [[0.6, "B", "dỗi", "Anh đến muộn mười lăm phút rồi đấy nhé."], ["+.45", "A", "buồn", "Anh xin lỗi. Anh chạy đi mua cái này cho em."]]},
   {"bg": "BG-008", "tail": 0.6,
    "roles": {
-    "A": {"chr": "CHR-001", "x": 330, "face": 1, "moves": [[0, "MOT-022", {"prop": "PRP-006"}]], "looks": [[0, "B"]]},
+    "A": {"chr": "CHR-001", "x": 330, "face": 1, "moves": [[0, "MOT-022", {"prop": "PRP-009"}]], "looks": [[0, "B"]]},
     "B": {"chr": "CHR-002", "x": 760, "face": -1, "moves": [[0, "MOT-001"]], "moods": [[0, "EXP-015"], [1.7, "EXP-008"], ["L2-.2", "EXP-005"]], "looks": [[0, "down"], [1.6, "A"]]}},
    "cams": [[0, "CAM-002"], ["L1-.1", "CAM-003", {"who": "B"}]],
-   "lines": [[2.2, "B", "vui", "Ơ, kem dâu à?"], ["+.5", "B", "ngọt", "Thôi được rồi, tha cho anh lần này."]]},
+   "lines": [[2.2, "B", "vui", "Kem dâu em thích này!"], ["+.5", "B", "ngọt", "Thôi được rồi, tha cho anh lần này."]]},
   {"bg": "BG-008", "dur": 5.0,
    "roles": {
     "A": {"chr": "CHR-001", "x": 400, "face": 1, "moves": [[0, "MOT-030"]]},

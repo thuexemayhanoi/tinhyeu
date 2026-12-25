@@ -1,0 +1,82 @@
+{
+ "id": "VOX-006",
+ "name": "Chị Thơ",
+ "group": "nữ",
+ "source": "assets/voices/vox_nu.py",
+ "source_sha256": "f35c663a8d9ec6667b7f449d48d0e40a7a0764512410721041f52347ecb6234c",
+ "license": "Giọng có sẵn trong VieNeu-TTS v3 Turbo (Apache-2.0, dùng thương mại được); hồ sơ chỉnh giọng © chủ dự án",
+ "origin": "Tổng hợp offline bằng VieNeu-TTS v3 Turbo, giọng dựng sẵn «Ngọc Huyền»; không nhân bản giọng ai. Nhà phát triển model không công bố nguồn thu của từng giọng nên không tự kiểm chứng được. Phát hành phim phải gắn nhãn âm thanh AI (Luật 134/2025/QH15).",
+ "tags": [
+  "miền Bắc",
+  "dịu",
+  "kể chuyện"
+ ],
+ "use": "Lời dẫn nữ dịu dàng, đọc thư, tâm sự; cũng dùng cho người chị, người mẹ trẻ",
+ "region": "miền Bắc",
+ "lines": [
+  [
+   "thường",
+   "Gửi anh, người em thương, khi anh đọc lá thư này trời đã sang thu."
+  ],
+  [
+   "ngọt",
+   "Có một người, chỉ cười thôi cũng làm em quên hết mệt."
+  ],
+  [
+   "khẽ",
+   "Hai đứa ngồi đó, chẳng nói gì, mà thấy đủ đầy."
+  ],
+  [
+   "buồn",
+   "Cô gập lá thư lại, và không gửi nó đi nữa."
+  ],
+  [
+   "vui",
+   "Thế rồi, cánh cửa mở ra, và anh đứng ngay đó!"
+  ],
+  [
+   "giận",
+   "Đừng bắt người mình yêu phải đoán mãi như thế."
+  ],
+  [
+   "thở dài",
+   "Hóa ra, nhớ một người lại mệt đến vậy."
+  ]
+ ],
+ "profile": {
+  "voice": "Ngọc Huyền",
+  "speed": 0.93,
+  "pitch": -0.2,
+  "formant": 0.0,
+  "breath": 0.05,
+  "eq": [
+   [
+    "low",
+    200,
+    1.0,
+    0.7
+   ],
+   [
+    "high",
+    6500,
+    0.6,
+    0.7
+   ]
+  ],
+  "temperature": 0.75
+ },
+ "preview": [
+  "previews/VOX-006.jpg",
+  "previews/VOX-006.ogg"
+ ],
+ "qa": {
+  "diem_may": 8.4,
+  "diem_xem": 8.38,
+  "diem_cuoi": 8.38,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "sai lệch khi máy chép lại, câu tệ nhất = 0.107",
+  "ghi_chu": "Dịu, chậm; hai chữ đầu câu bị chép lệch (gửi/người, hóa/phải); hợp đọc thư"
+ }
+}

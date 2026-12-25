@@ -3,7 +3,7 @@
  "name": "Cốc Cacao Nóng",
  "group": "làm lành",
  "source": "assets/music/mus_lamlanh.py",
- "source_sha256": "7b1fd685a38072195f963c213d6e5d76002d2d05a9c13a4c9a52db08f4da9005",
+ "source_sha256": "7072dc79f79424614ace0418f9ad3c8e454de3aa561a5a6f77af82fe9d1cb9cd",
  "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
  "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
  "tags": [
@@ -12,7 +12,10 @@
   "ấm"
  ],
  "use": "Pha đồ uống làm hòa, ngồi cạnh nhau trong bếp",
- "hear": "warm cozy lofi beat with nylon guitar and soft electric piano, soothing",
+ "hear": [
+  "warm soothing lofi hip hop music, nylon guitar and electric piano",
+  "warm cozy lofi beat with nylon guitar and soft electric piano, soothing"
+ ],
  "mood": "làm lành",
  "key": "Rê giáng trưởng",
  "bpm": 80,
@@ -30,13 +33,13 @@
   "previews/MUS-028.ogg"
  ],
  "qa": {
-  "diem_may": 7.67,
-  "diem_xem": "",
-  "diem_cuoi": "",
-  "trang_thai": "CHỜ XEM",
-  "cach_xem": "",
+  "diem_may": 7.5,
+  "diem_xem": 8.12,
+  "diem_cuoi": 7.5,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
   "nghe_thuc_te": "CHƯA",
-  "phep_do_thap_nhat": "nhịp bị co giãn nhiều nhất = 0.2863 quãng tám",
-  "ghi_chu": ""
+  "phep_do_thap_nhat": "máy nghe nhận đúng không khí = 5.0 hạng",
+  "ghi_chu": "Lofi ấm, nền vào lại từ giây 31, trống rút trước câu kết; gần màu với MUS-003"
  }
 }

@@ -1,0 +1,82 @@
+{
+ "id": "VOX-001",
+ "name": "Đậu",
+ "group": "nam",
+ "source": "assets/voices/vox_nam.py",
+ "source_sha256": "ff16937c6645bc931f21c654a40edd616f0a920d438f9c9007ad4608811d943f",
+ "license": "Giọng có sẵn trong VieNeu-TTS v3 Turbo (Apache-2.0, dùng thương mại được); hồ sơ chỉnh giọng © chủ dự án",
+ "origin": "Tổng hợp offline bằng VieNeu-TTS v3 Turbo, giọng dựng sẵn «Quốc Tuấn»; không nhân bản giọng ai. Nhà phát triển model không công bố nguồn thu của từng giọng nên không tự kiểm chứng được. Phát hành phim phải gắn nhãn âm thanh AI (Luật 134/2025/QH15).",
+ "tags": [
+  "miền Bắc",
+  "trẻ",
+  "ấm"
+ ],
+ "use": "Giọng chính của Đậu (CHR-001): trai trẻ hiền, ấm, hơi vụng",
+ "region": "miền Bắc",
+ "lines": [
+  [
+   "thường",
+   "Em ăn sáng chưa, anh mua bánh mì cho em này."
+  ],
+  [
+   "ngọt",
+   "Anh nhớ em, nhớ nhiều lắm luôn ấy."
+  ],
+  [
+   "khẽ",
+   "Cho anh nắm tay em một chút nhé."
+  ],
+  [
+   "vui",
+   "Trời ơi, em nhận lời đi chơi với anh thật à!"
+  ],
+  [
+   "buồn",
+   "Anh xin lỗi, anh không nên để em phải chờ."
+  ],
+  [
+   "giận",
+   "Sao em không nói với anh ngay từ đầu?"
+  ],
+  [
+   "gọi",
+   "Mây ơi, chờ anh với!"
+  ]
+ ],
+ "profile": {
+  "voice": "Quốc Tuấn",
+  "speed": 0.98,
+  "pitch": 0.0,
+  "formant": 0.0,
+  "breath": 0.03,
+  "eq": [
+   [
+    "low",
+    180,
+    1.0,
+    0.7
+   ],
+   [
+    "high",
+    7000,
+    0.8,
+    0.7
+   ]
+  ],
+  "temperature": 0.75
+ },
+ "preview": [
+  "previews/VOX-001.jpg",
+  "previews/VOX-001.ogg"
+ ],
+ "qa": {
+  "diem_may": 8.09,
+  "diem_xem": 8.5,
+  "diem_cuoi": 8.09,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "khác giọng gần nhất = 0.6409 độ giống",
+  "ghi_chu": "Máy chép đúng cả bảy câu, chỉ lệch dấu tên \"Mây\"; đường cao độ lên xuống rõ giữa câu vui, buồn, giận; nền im giữa các câu"
+ }
+}

@@ -3,7 +3,7 @@
  "name": "Mình Dừng Ở Đây",
  "group": "buồn",
  "source": "assets/music/mus_buon.py",
- "source_sha256": "f0444a55262682a550496fa9721b90f17f083ea90ed215bd87e3337de7c299bb",
+ "source_sha256": "375667d46f6407895b3b352a7ad74e519e3c4288212222a07bf8b250741ee4ad",
  "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
  "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
  "tags": [
@@ -12,7 +12,10 @@
   "chia tay"
  ],
  "use": "Chia tay, quay lưng đi hai ngả",
- "hear": "dramatic sad breakup ballad with oboe, piano, strings and slow drums",
+ "hear": [
+  "dramatic sad ballad music, oboe and piano with drums",
+  "dramatic sad breakup ballad with oboe, piano and slow drums"
+ ],
  "mood": "buồn",
  "key": "Fa thứ",
  "bpm": 72,
@@ -21,7 +24,6 @@
   "hát: oboe",
   "đệm: piano",
   "trầm: fbass",
-  "nền: strings",
   "trống: kit_phong"
  ],
  "preview": [
@@ -29,13 +31,13 @@
   "previews/MUS-020.ogg"
  ],
  "qa": {
-  "diem_may": 7.52,
-  "diem_xem": "",
-  "diem_cuoi": "",
-  "trang_thai": "CHỜ XEM",
-  "cach_xem": "",
+  "diem_may": 8.75,
+  "diem_xem": 8.38,
+  "diem_cuoi": 8.38,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
   "nghe_thuc_te": "CHƯA",
-  "phep_do_thap_nhat": "nhịp bị co giãn nhiều nhất = 0.2987 quãng tám",
-  "ghi_chu": ""
+  "phep_do_thap_nhat": "có đủ bè = 3.0",
+  "ghi_chu": "Oboe rõ nét, trống chỉ vào ở nửa sau rồi rút; đỉnh trống nhô cao so với phần còn lại"
  }
 }

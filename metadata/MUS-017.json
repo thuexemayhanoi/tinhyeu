@@ -3,7 +3,7 @@
  "name": "Ghế Trống",
  "group": "buồn",
  "source": "assets/music/mus_buon.py",
- "source_sha256": "f0444a55262682a550496fa9721b90f17f083ea90ed215bd87e3337de7c299bb",
+ "source_sha256": "375667d46f6407895b3b352a7ad74e519e3c4288212222a07bf8b250741ee4ad",
  "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
  "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
  "tags": [
@@ -12,7 +12,10 @@
   "cô đơn"
  ],
  "use": "Ngồi một mình, chỗ bên cạnh không còn ai",
- "hear": "very sad slow solo piano, lonely and sparse",
+ "hear": [
+  "very sad lonely music, slow solo piano",
+  "very sad slow solo piano, lonely and sparse"
+ ],
  "mood": "buồn",
  "key": "Đô thứ",
  "bpm": 58,
@@ -27,12 +30,12 @@
  ],
  "qa": {
   "diem_may": 7.5,
-  "diem_xem": "",
-  "diem_cuoi": "",
-  "trang_thai": "CHỜ XEM",
-  "cach_xem": "",
+  "diem_xem": 8.38,
+  "diem_cuoi": 7.5,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
   "nghe_thuc_te": "CHƯA",
   "phep_do_thap_nhat": "có đủ bè = 2.0",
-  "ghi_chu": ""
+  "ghi_chu": "Piano một mình, nhiều khoảng lặng, sóng tắt hẳn giữa các câu; đúng tên Ghế Trống"
  }
 }

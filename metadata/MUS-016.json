@@ -3,7 +3,7 @@
  "name": "Gấu Bông Đi Lạc",
  "group": "vui",
  "source": "assets/music/mus_vui.py",
- "source_sha256": "c5354277c6a5e7cbfed48cd3f8c8f8b0c15c7f860639299f754949bfd00f3b2c",
+ "source_sha256": "c1a818a9613cc22b4b6155f574f71264b7910976d5a2cce3ea8176888c82144d",
  "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
  "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
  "tags": [
@@ -12,7 +12,10 @@
   "pizzicato"
  ],
  "use": "Tình huống dở khóc dở cười, dỗi yêu, rón rén",
- "hear": "playful comedic pizzicato strings and bassoon, sneaky funny cartoon music",
+ "hear": [
+  "funny sneaky cartoon music, bassoon and pizzicato strings",
+  "playful comedic pizzicato strings and bassoon, sneaky funny cartoon music"
+ ],
  "mood": "vui",
  "key": "Đô trưởng",
  "bpm": 106,
@@ -29,13 +32,13 @@
   "previews/MUS-016.ogg"
  ],
  "qa": {
-  "diem_may": 5.25,
-  "diem_xem": "",
-  "diem_cuoi": "",
-  "trang_thai": "CHƯA ĐẠT",
-  "cach_xem": "",
+  "diem_may": 8.64,
+  "diem_xem": 8.38,
+  "diem_cuoi": 8.38,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
   "nghe_thuc_te": "CHƯA",
-  "phep_do_thap_nhat": "máy nghe nhận đúng không khí = 8.0 hạng",
-  "ghi_chu": ""
+  "phep_do_thap_nhat": "giai điệu nổi hơn phần đệm = -0.7167 LU",
+  "ghi_chu": "Bassoon và pizzicato chừa khoảng trống rõ, sóng nhấp nhô kiểu rón rén"
  }
 }

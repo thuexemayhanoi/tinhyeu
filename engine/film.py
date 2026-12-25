@@ -48,6 +48,10 @@ def wrap(text, size, width):
 
 def subtitle(g, text, k=1., y=1610, size=50):
     L = wrap(text, size, 860)
+    for w in range(840, 200, -20):                                     # chia dòng cho đều, không để rơi một chữ xuống dòng cuối
+        if len(M := wrap(text, size, w)) > len(L):
+            break
+        L = M
     f = skia.Font(face('chu'), float(size))
     w = max(f.measureText(s) for s in L) + 56
     h = len(L) * size * 1.34 + 26
@@ -99,7 +103,9 @@ class Shot:
                 if a - .05 <= t < b + .25:
                     subtitle(g, text, min(1., (t - a + .05) / .12, (b + .25 - t) / .15))
             if label and t < 3:
-                g.text(NHAN, 40, 74, 26, '#ffffff', 'thuong', a=.8 * min(1., (3 - t) / .4))
+                k = min(1., (3 - t) / .4)
+                g.rect(36, 130, 330, 52, '#2a2136', r=26, a=.55 * k)
+                g.text(NHAN, 201, 166, 27, '#fffaf4', 'thuong', align='center', a=k)
         self.scene = Scene(spec['bg'], self.dur, roles, cams=cams, items=[tuple(q) for q in spec.get('items', ())], extra=over)
         self.marks = marks
 

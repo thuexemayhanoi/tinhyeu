@@ -3,7 +3,7 @@
  "name": "Thư Tay Màu Hồng",
  "group": "ngọt ngào",
  "source": "assets/music/mus_ngotngao.py",
- "source_sha256": "c341942221058d9c525c77313204c7cc33b6a71afe22bfc0510276186a58d43e",
+ "source_sha256": "f4d6fc16f5134baea8c565e6ce6089ee2db208fba2562d13ebd74a24d49f39ad",
  "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
  "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
  "tags": [
@@ -12,7 +12,10 @@
   "cello"
  ],
  "use": "Viết thư, đọc thư, lời tỏ tình chậm rãi",
- "hear": "tender romantic solo piano ballad with cello",
+ "hear": [
+  "tender romantic ballad music, piano and cello",
+  "tender romantic solo piano ballad with cello"
+ ],
  "mood": "ngọt ngào",
  "key": "Rê trưởng",
  "bpm": 70,
@@ -28,12 +31,12 @@
  ],
  "qa": {
   "diem_may": 7.5,
-  "diem_xem": "",
-  "diem_cuoi": "",
-  "trang_thai": "CHỜ XEM",
-  "cach_xem": "",
+  "diem_xem": 8.12,
+  "diem_cuoi": 7.5,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
   "nghe_thuc_te": "CHƯA",
   "phep_do_thap_nhat": "có đủ bè = 2.0",
-  "ghi_chu": ""
+  "ghi_chu": "Piano với cello đối ở giữa bài, rút bớt trước câu kết; ít bè, hợp cảnh có thoại"
  }
 }

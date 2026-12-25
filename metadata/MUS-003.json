@@ -3,7 +3,7 @@
  "name": "Góc Quán Quen",
  "group": "ngọt ngào",
  "source": "assets/music/mus_ngotngao.py",
- "source_sha256": "c341942221058d9c525c77313204c7cc33b6a71afe22bfc0510276186a58d43e",
+ "source_sha256": "f4d6fc16f5134baea8c565e6ce6089ee2db208fba2562d13ebd74a24d49f39ad",
  "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
  "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
  "tags": [
@@ -12,7 +12,10 @@
   "quán cà phê"
  ],
  "use": "Hẹn hò quán cà phê, trò chuyện nhẹ",
- "hear": "chill lofi hip hop beat with electric piano and jazz guitar, cozy cafe",
+ "hear": [
+  "cozy lofi hip hop music, jazz guitar and electric piano",
+  "chill lofi hip hop beat with electric piano and jazz guitar, cozy cafe"
+ ],
  "mood": "ngọt ngào",
  "key": "Fa trưởng",
  "bpm": 74,
@@ -29,13 +32,13 @@
   "previews/MUS-003.ogg"
  ],
  "qa": {
-  "diem_may": 5.03,
-  "diem_xem": "",
-  "diem_cuoi": "",
-  "trang_thai": "CHƯA ĐẠT",
-  "cach_xem": "",
+  "diem_may": 8.53,
+  "diem_xem": 8.38,
+  "diem_cuoi": 8.38,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
   "nghe_thuc_te": "CHƯA",
-  "phep_do_thap_nhat": "nhịp bị co giãn nhiều nhất = 0.3988 quãng tám",
-  "ghi_chu": ""
+  "phep_do_thap_nhat": "giai điệu nổi hơn phần đệm = -0.9483 LU",
+  "ghi_chu": "Đủ năm bè, trầm và trống nhẹ, sàn đĩa than nằm rất thấp; guitar chừa khoảng nghỉ để lời thoại vào"
  }
 }

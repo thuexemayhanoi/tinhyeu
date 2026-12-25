@@ -1371,6 +1371,426 @@
   "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
   "ngay": "2026-12-25"
  },
+ "MUS-001": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.5,
+   "giai điệu và hòa âm": 8.5,
+   "phối và cân bằng": 8.5,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.5,
+  "ghi_chu": "Sáo vào sau đoạn guitar dạo đầu, dây chỉ thêm ở nửa sau nên bài có mở dần; đuôi tắt gọn",
+  "anh_sha": "c69b9c69f8d3ce8f",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEI0lEQVR4nIVUS28cZRCs/h4zOzM7+/LaXscmTrCdgBxFOQHizE/nDEZCIEBJ7BhvvPZ6n7Mz38z3aA4J5KEo9KXr0F3qKnU3GQCAl/ifUJPnIl9kzXDBbf7qc4XZlohkXF0/nCTrzzFSUXFShtgolsIjQDrtoSyC8vn78whynpW0URAklJeBNTvJSsmg6ANG8ykZQbyfAMArod7COkYQXgLBK5NVilzLZCAwAQArcJChEbDLvjl/4Pur3nlm6o2b6jBsR+XXRRU3qkegqzO3fXetk6U0ssrbBe9OTa2NdgwiiaMx2IQfjoTSfdv3RSv1pKVPc2n7JaAa6UHQcegXIYC7saNGMzEzY9kz4wPTL9Nx21auXCk3iqQ5NFUSRAuWGv1WjNVgCgLgIDdZLcnrMsW/Flky9IFdb4IJTOD/ysCs6JPrwB93e0WSCcwAQPBETGC8pSKAGCACggIzU/DSE8vgJVgEz9ITMZgESyYWrOY5NQTAWenAupaSSRjfxI0MkI0WLAkgbmur2AcKtZFO+HSplIC+41Wn0JDUtIKNElG0HPWguIIIr6OkVA2v0sQuB/PA83lmMlRp06kaKjeF7kLZgoSZwcYuL69jrUTZqHGEYtYSxT1MUwtL3jAUzzhE6UVseN7JixLUcpWw5SC/G6Yzl7pCunaIA4SdjG8nzzs7NiZxluzp7v6FG5fFz7fJq8maLnQ73Z1MFxVUlfr0zv55eKMXw9Gv/aLupb+Nbs1Oc5nLOuzfTdHXqBMWNFstbvLBZX0na/+opi/j8tiV3eaW6XZjq4Gz9aRxDGVfmWP7l3vMRlxNFz2aDqdhHeaRjeY+wXiZrcf4ZY9YFXOeXKtvz0Ivnsf3n8tX+9flJi1eR3Wc33RePJ4FXnSJoeRSva754vTv8rK059u/P746fF7eBq7nqczLR0uO6iqaeClg4m29Hrfszpa6mqXpy6Pz73d7W63iOEkhL5/kNUZTSVDZ09XTn7KnUW8x2vhny27YX2D2RTxNqD9YHf96cHZy11ufaq9wEPbM6Xbr5GXXPNsX2b3uN7fdPX11+sd3s8G+6IxGw+sHhzdbSu63+52DKKYD3TnJdkKS2ubknujcX/Uz6nXSo0FUdHNtVWs7Sw47UkcRP+hlQiLSaGv/cPBkGFkl9F5b7OXEoDU0ABtiAK5JAVibAqj9O9y4FOrNySgPACICAEkAEPl3WAlA+fkO/NzHxoj+XEpy2TJuqFBsIyGhB0urghsCVK4zMmuIEIRuiAlgkJeBmSWETxoGoZULVfx4P7FBCSdD5dvau6iR1sE3MkSSfB5sAz0CVHb4BBvVQNSqkZFVrJyzGo4CRS5y2pBEnABUWck1mAIAAgVQEKt0njKSacfHgqiOORGC1uODj57CC2+kF4GUJUgIvWk1/V39Dwf/SxbYWImUAAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-002": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.5,
+   "giai điệu và hòa âm": 8.5,
+   "phối và cân bằng": 8.0,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.38,
+  "ghi_chu": "Giai điệu hộp nhạc nổi thành đường riêng trên phổ, dây vào từ giây 19; pizzicato đều hơi máy",
+  "anh_sha": "9307e6fa38a32f11",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAD5UlEQVR4nI2USW9cVRBGv6o7vdejO+0kbYdgBcQkkQUSm6z42/wFJAQoUkQWCQgccGwntrvfdN+dioVjAhGKuMuqo++qTklFHv/v6dPnPG/2TNOvvng/OF2zHVfHi3Tx/kRqB6kbpRNnpaRkQe3NqCCcTK3/mUgJYpFNUIpUMCJBkS6sCMH9K9Gr//qoMISE3hay5jf5QpIVpDAl4tCuPJluDyhU1HV7NIUhA5XobYl2rGbdwI0v5xvbfRb0oMo+CIj053k75dYcK2ptDNNQLfoz4VCUSeED7zzLxziag7VaqTlrfaWo1MHPxsme6gScuIpYqForuSVLK4mCEYKMKqfIUjja2g96G/TLjeseZPacVwAQKZi3oxKJEGWi3C5SMd0CEICuQU83EgRvdQjd6Ll2JKLpevrChSiTCpqlQJgLEUhA4Dcer8GkKBejEwhcIFSYCgGEwlAAUG7WmZRkymJy4ZSz2k0xwllCzoqFcTF/A9LglabERQS7LVft5WBcuGt9HWzOztyKGgVc0Ow2F7u7oSnDxtkr17re5KtFc+WmYlWcLRlaMlBkYmXe/XLg78eTocZV1n2tLjBj83usNoOeM7jEEMcgJZa9e09XSU0WyVRzzhGWodPGzZVmANSOYlKuX/IiJyPFRfWyqc2TdHvr+ECM4Wj79V1VNLJQQr44qT6cl4SzWzkdt2vVP5lO/HocD6+miQx7q3MLznL869e/PX44/e51fngku+mz9Xa2Tqc/vr7nq9Pp1s5mkc6Ps6XkcqIfXn31/Ev7mB6ctXT752r9Yunc/Keqf4SDT+qo4y44FWvxOLr97TeN1Xe6c9394dxFs+TQfP5sfxur0UGn8zBV7VIGovZROa3321K3y8lJqusoueZ96Xw/AhpFJcklZkaRLEiRFCeKCzMRB2YTazqcctbhKbnGzrbW9Gm5i+suz7vgUtjthJowK53bxo8soMOYRe0MNS7vmBrtelFDUQFuhFDL0iBBBDqPQzLDjrwv45UOjQ+jDkEPYRRJDsn2Wb3yl2tdwqgxRgooI5Fn8owACYpKAYmUkXPGJmpzZ5iaag8dUV9ZW09aXbWwM1Wl4nRW6Ke00gJqYIChBtDOgAALtBOGtHPAswW2SyD3c60AwACAA6AFgCOA3E25BqAq6Hx5B9AhKPEuhnlvJm1W0c8Gdv6g40BsARhodpFRYqcSUuKthFKCilx04OxbysRWAWA6+f6+0sFiNBIMD0ZHUhF6JJPEqKQQatqvwXr26dE7t7HpMufLCcnMhbnzpDwpgIbevQOmETyKowF80zKGdb44fAc0zaTrus3qbKTD6d9X5i/ze0qioDKfXwAAAABJRU5ErkJggg==",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-003": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.5,
+   "giai điệu và hòa âm": 8.0,
+   "phối và cân bằng": 8.5,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.38,
+  "ghi_chu": "Đủ năm bè, trầm và trống nhẹ, sàn đĩa than nằm rất thấp; guitar chừa khoảng nghỉ để lời thoại vào",
+  "anh_sha": "76e84bc0c5b3e890",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEAUlEQVR4nI2US29cxxGFT1X37fual4aPISkypiwZRhAY3njhRZC9/3cA/4HAsA3EiSV5JHLImcv7mPvo7iovImdjwNbZHeBDLc7BKRrwcbL3P3LZXj2shinT/OUfgLNrSvMyumYu3v3BRWpambWSDTY6SDSIVjWW+e/BvqMsanQeCYlGFoNo2P4eHA0AQFhYScQCgKgRFo7Ewh+4yGSMYZZAnfE6NgaG2Xf0i9ZhCDIZY5iMMUS9O5ZP8Q7Hx893ZZWlcvtgq/urN2k8/+l2DK/C2Q+z9Yw8/fuf3ckjDSSaTyrMmvdJSIJXhjCJ0XQw66uvmSpz2LyNW27aF/usnis+fe/qp2c7pfXr69F/6q++W56fZp6mBBAJId1dNa7rL30qaNvND7fVssutXwBBHOBpTAAAwQYbOcYUAIImo4vGs4m/5eTpo7tmVoEQIARWZSgJAGESAhSGobDkLQYRBSkERBADQAAV8z8eCUOoHJzVEFSFSMSAVAxAEUrBRgKpEBhKYmERVaMYnWLCEAE4Rng7CcQgMAUDZU29VQhiEB1JjZiA4BRTX4whP5pESECIVgEbJXAcWESLEJsUI0swXpus69eTNLmTmKBPYSff5sdJzYNmKdBYR4PZUds3C24GSaQtQ1NcAtzf3w8PD817P2W7p/eeXh9/uU+Cr559P/5HQo3jvk0wNLBMBzOGtyv/ZuTx3s+mWZhed6+mbzf7cWveVOnZj0nZ/MXbaV+bQ1/dndj24GpjurfhfE/vdpttVuWnlh49HxMG7PG77aZbdnn1btid1qt2G6ehKX4+hGZT6bZy7y4fUZPCxp+62X19t4iHdNf1Xofj/t4XtV881Pu1Dlk11euuFLBxZZORSe38yRdRBrRYjWbpal0kmeaVJmHMrwk8//qvp58sL8ebkLxKr/pnN+lpeqEvJrcsn/PfgrtdlJT+nWEX/+j6b9fv1ov2C5nvi8Ke83YZaL7Jq4Wz6+d0+fM3DSuYs9XGreV6erm0F/r5S7dq1+Far8vx1H8Sbwrz2c2rr9wdLDF45c6Q354Yd2Zvjif7IuicZ2HeY4WUyy9dxhfeErFeWDc886fLsvDLy/OJV8ibYlHMZ3ZKy/KFsySgGg5AtQLQcQ7g8QTAU5EA4zQHsDsD0OPjNzPd3UB2stzyRbYdMsoWTzE8XBwnFJo3tND8qPOUQU+7tJxMz3ws23ldcCwG1yUyle2sziAzn/SUOMf0+P2SlJQ0fJjwb07p/864DXOa3N5aM/X+MLbh2E81gvS9VGPl6z4eJPDBRwtQ998bN5IMubfBYCy8E41io1EKSMD2w4ek4xNsLyZQMEyiSWAhJYrEqqSQJFflHGynf83/PJvna/wKnk5nXqBPIjwAAAAASUVORK5CYII=",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-004": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.0,
+   "giai điệu và hòa âm": 8.0,
+   "phối và cân bằng": 8.0,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.12,
+  "ghi_chu": "Piano với cello đối ở giữa bài, rút bớt trước câu kết; ít bè, hợp cảnh có thoại",
+  "anh_sha": "450650315dd76ab7",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEDElEQVR4nI1VS28k5Q61/fmrV3d1+pEQkhkyAQRCCCQ2iP+/YIEECyR0L0iXC4LJZCb9SHd1V9X3tFkMSDwlvLLsIx/pyMdGB/8ueP0ztY+X25p1e7k+e9f8E5AKAJ+YcN/Dlr7N/zgRh6R2JI4EiCIGISEpln+lzludj4p2pNJkzUgCkOxfgejo74gUAPD3BWGyv3aE0us0G5DsK18DAgKoEgBEBgAQlf00VD1jhb7eF6lyh9mO58mUjbhhzgDAcezbTSq/ugB08/VT2t38t3x+c3eCWNtJaiez6ofrqzkDvvhmaB+Fn1sjcrZdwbh6gUN7UiBBI2Tm9cNkdfOOwcBCPtH/r6LtTT4z+/OX9f31+qE8tLMCFm2O26sJQsRgAQA0cKj6koyK6QuS6JtDXQqShRQrBIjo+W/lSax/0C3hv14KYlQBzK8lsxlJRUww2ZvCZEQCIQKMrAKQhMZSVQFAciHiSk846oSzpQS+LGhklgiqKYbIKRqMmmLMrvaqA4YiFVY1Sy4VOI8EJxQ3WAHxc9Gc5RR2UwmSS29oomPRUBM5dkBO1RFoaDqBfjbq3g7b6mAqMLmZ2VeryA2wuoDiJXAsBhkQKTt3LI7mdOKmAg3Y5FOolkDZOzjgkMHsx8NJ+rULU1cZSe3c9QdfpuOQMwKwCmqVzh+ZeTdrYYp0io2TMhzBtuRBpkNk9ESJF3W0Ywub6mLvKnxjPjN7QCTbHfdb5Fl3MakLBabN0vYd0u7ygK7nw/JxAN5+//SDjVM99Pfv5V3x0FxEhrw5kZZfPtnsx9V0kM8/iEd3fBK/89TV1BY/TO7mq6RA4eft4rHTmTvg5PzHu/5ZcWfx7fWh6GEFZu1WKzM+3GdghFf/u3KfM63y7v4q7Ox9/L5/MOXXHdKzZHv2lTHRJDbHYLrdXH7Cbi6viHx4ni/DmkxRHjdRh4+GPI6QgMZ++nEoJ1fL5dR84umthVdf305+6urZhxBWF+Vnvfe1AMltYZbvxnV0Ux87drs36k9jtXx2ua/c9UW8cXGY3n5sgXI9bDKfm+b4ct3dPf9Pd3253PU4f/8MH1x/unEne1ZVL4EksPUwnz0rTMEGY12/2VSSZ8WTppDUNiWeQdBrYDTz821Vzhd71sliMTxdFul8sr8tbTjH6r3VRX0rZAGwE6REiSmpbyJpmgikTAwQkNRgLBRUG2VCCxZSCRZSWQJ0DFAMBQMAlADBFAA6KODgawDQsVEBAoRsohWKRpSMAKLCUBMAcN5bOA31i5ZTQmPRnXX1sU5goloO9WzDx3JRosHtF0+byFGCb3y7PeNUHEtvoK8dk1a5AojM7QJw2LV/snpGAt1PhSMhi/nN/hL+/AheuDKIbAjUZE635es7+wssJl3oHk7y2gAAAABJRU5ErkJggg==",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-005": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.0,
+   "giai điệu và hòa âm": 8.0,
+   "phối và cân bằng": 7.5,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.0,
+  "ghi_chu": "Đàn hạc đệm liên tục, clarinet hát dài hơi; clarinet chỉ nhỉnh hơn phần đệm chút ít",
+  "anh_sha": "940adffc5af10709",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAELElEQVR4nI1TTW8cVRDs7tfvzc7Mzn7v2hs7dmI7gSgRBHECROCCxB/lX0ScOHADoQSJSISQGJx4Y3tndne+3kdzMITkYCl1KqlLVVJ1N9bwfuDFC8qOb1aNKAO0+KRzlZAMQJPZhVqt/F/OL650xNKJtkEFAMSAQiJCIIReq3ej/ZkMakdoKVLWsaMAZJGx6SfvOtZ0ZZrg/zww6TccEEGEACAABbI2dQwiiABgGUKD2kVSUynrYb2hWSsO6JXs/DzcP063ZR26hgH49Hix+8QcnSw3ToKuyAQ8+M2oM9o+YeWo2y2qvvlmCPj7Q5ud43DTeACgAADYKwQAlL/sLwDJF/cUFvhqfA47xXlb+rJXtFlip8870WNz58fR1km8n75eTXv7ZLHVEpQgCDQUIrE2FRAv1MRnON5ExjnFgGCx4SvrcW+NHL73UZCWtxpGAQBACIgiCICCl8Xbf/cib9QCIP8hXI4EoAK+1IgXAY/sbOQ1BfC1Yd9qAQUswcUCLCIAiH5DuvLxOlppjlZet1G8abo1BmNaI53EsthAgPi6AF3x/LRKm5u+jcqFGWzKotVZoYQXB1vAECxbwXjTxGX61A8K/WRc11D3xsfdjbTrXqnXkwQA17lrNet8EeLO+e4jbdRMV8m65Og1J3k6yNO8VxxtWVzV4oskgArng9q0cDE2vlnFOPX5WsFoZWZnQNuK8HzllTdrOJ9AsdgjpdAF3FT6xQRcxr2WL9pRv6cVHj9Vu8/JFk761ebVBxM+OU5M/MeWZM/Gi0EHxmW+ubu1J/jih3W4GNcm8ousSMnlk1ZHZ8lilhR5f6mjultl8Vd7iL9+93Ket/OSXZMPqN30l90bp5XgOvUI7NXWs4zjGw922b2cnLlwKq1vRyeG9MtZ+ajuR3ne5v3O0iqr/kzSyQrIZe0d6Q8gzdJqnnVHh3U2HY5Om05/H9Y42bH+0IxUByjN8u61YnhUdmZqeeiaeXe5Pc/2sgHQ0fXpEm+vqrtoNJDVX3/oPp5HPdo8uKamn/G9veGM70x2p9H2Lfl8p/52BwcHI2Q/uGf6XyYP7/8ddm4/nlyXwX2bX0STKLYzdfzp6PuDj37q3FylzKNIX9fYHVRZSt04Go2w09/KS5emPd43ateoXpKOAkeHRt9imo6TkXLTscyyjdKWd8utC8NHRPs1z8Y9FXAlChuDZUesAUscnIEmktqQJbZgpIpDm6IwggJQAAyOKARFjQKXADA5UMERBKVqEMCyiQEAbLCdGsWJBtQ1hUolhea2wyY00o4Q2C81AMDZAtINaAuC0M8FAIYXKHj5lxKGiptf5p0aMqtDrpyAUwqqoHAtoYjSxqWqloSNQlwts0BCEiiI8uwDiyjvCbgV02oSIUEg5ubpXmgSVWmHWDMKsidH3kZcItouEDasxgT/ALwJPDBehzgcAAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-006": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.5,
+   "giai điệu và hòa âm": 8.5,
+   "phối và cân bằng": 8.0,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.38,
+  "ghi_chu": "Nhịp nảy đều, bè đối điểm xuyết sáu lần; trống dừng trước câu kết",
+  "anh_sha": "ff3fb3c033fe0b22",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEIUlEQVR4nI2UW28cRRCFT/VlemZnd+29eO11bCeERA4JPPAX+Ac88ZcRPEEIIQji2InvXu96PTM7M91dxUMchBQUpZ6O6nwqqaqkQzU+r8zFnyq/2nev1pvu2fjZJ8DuDrlUFeudQXjQfmIi3RbcLdh5wFCUpNXkNZn8Y3BVUholWk9GRVBUEJDWH4PNh54Qq6jvpFDUDAUIvXejIQ0IMRWUsLR5UBBdpCsNz21GLtooMQXYeLBayGX6dlRbWW1WWqUzcNWSpstOOh2FIsjDDkCHP0VUy0hM0MxWIplWMQmgGEAXpZLh90bRkqO6qi86x4M6DavNRlR+akJoSOnr1GxutQuJzybkqbUAq4BFYoR8t9GKTeEKUohV5jK2njkHPDX2buuog/bJnYzaaxYrxOq96+k/v/5wiv9/IRmhKPAaHF0MVgFRvNFAECshgSZRCt5IIESwBNHwkckQS9SBGQGKwUJgrcrEcGRiIkiMgQgtKyZP3gohVIqiRERrDQwX0K00LVTG0kbjOqEKnSYpY8AQwUhGjc2cN5BQi659J5awTTVUReBYFRQkDwtrA6qoNQGmfUedIg66K980nAzmsx670ARt+03gso0u10UytjASYtPSz0U/Rrt1VORKK16kPV803Valg6S+qMc5A6Z+k6zNFhv9cj6IP073VsHVL/Lt+XH69KSVd+qeiQeP3DdtquxGsuB4uzjbfCPT2wt/9hLfPvv76On2SX/ZmL0Jn2y8TmwPJt62re+fT8qzyXyi23NkL8xgWp6lZ8edtGdbTP2DIIDJv2K1dKvZtKm7+wfLld/bXpaEudGbTZved3R4sbWfAnRzCDO7qR9esM+WcRJv8+x3u43V8sum9p3ZWtPpLux32tP8F/bL63t/2OFMubXDydbt24G78Jvmr2G3Llyvyefj5ofMK5XatdPpy2l2UJ6o80z+uq7iaWUOnm+tvb66Wq16zfL5YwMoTvNkO/Ubv43nT4bcvymP9k60QHz/143L/ckgu/zisYPAqFz5NfVIm8lt147c4f2OtkPN403Sg1EXVncnvUydj4xZJ3/GQ73jdgwym/dH5bBvK+vcjttLvTLT9TxVW57qCH7N3lz2aktBz8ZJEbp1yFrXqJg3xsYN58aItESCogss1lEmFrMRQrGOW5fgaoym7WHeM7wYgj47H9vzXZze+P5lmq4fYbeokBauit5R641Nnrwr9OrrFKDyakDMERGACcaT5RiSIIAEoxMSZm0MlGmOKxAiMUGUCIHABCYAIFEEEaWmGiYxu7SQKl0qMbZ2ZFZGtwA1LuoGCamofaYBQ0ODEXD9CPXNJq7yDChMObzLgqKa/BsAgwgAypO4wAlHiG3TKhViKNFJfM8pKl/tdgphtBpKgiWKrFkFzSqIEcOUdABA/QOQvln69Rtr9gAAAABJRU5ErkJggg==",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-007": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.5,
+   "giai điệu và hòa âm": 8.5,
+   "phối và cân bằng": 8.5,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.5,
+  "ghi_chu": "Cello vào từ giây 36 đẩy cao trào rồi rút, hai câu cuối thưa dần; đúng dáng nhớ nhung",
+  "anh_sha": "5005164ba6e20ad9",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAENklEQVR4nH2UyY5cxxVE42beHN5QM3sgm+120xBJaOBCn+Af8Jf6L7y3AG1swTIgTurqrq7qV2/Ol4MWJGWDNhi7uDiIC8QiaMAHTQpfFG9/FrPd9S2r19cvvwgWG6FluS/TU/fFRGpaZI0KIjE8UZCIEskry58nEgefRTEJgg0pEVRKIor/TRzk/3uUQCkR6PdDYMEAELwiR5y8BkWvmsDlg1T9CkhAlEBiINHoWh3t0XIci2QOE+7fnz374fKGX7rSyzGTAGj7j1xv08P5m83WSG1rzHaHMe8kT7YnUnR5+tMVnT1RzOtMD3GazxZtJo0imo+jt702IRulFnq+mC3lOvfkFDD5TkIfLUdXJFUH++5+c/3jWYUX3ozklQEmcgoAUpAIkCkoIAU5eJk30MMcAFISwETDp8oS/Xc7oAT8p56UmASQkAgUKQkgiUAUIBCklyTwkQ9MBPLw7KWXkQIARzQloXrtpAEAz0IgcnQSk+jyXo2KevLMoxidFr4qqiIwBTnk0hxmHBuDKdRyP29IQYxsazX0sGbn931pEO1DEKv1xP0ho0ZUtvLTaLzqFsfa7uUgZ7v6UBYmc5u7SRYKTJ3wTjfNzWrgaVi44+x457mWQ+Wa0Bq2ZYje5eCpSrLSTd/OKjYur9sY9C3TyN4fko15v9uLuFlAQEUnWHWlsmNOjcucrwuTWzMKm1nFXgvGNEEIyWV0Zj28y1ZNfGyGNVw96yqRKohx6ld3ZdLUg+7+Hjkcjidpva2TshjszZObnnQY528zfS7K+e2yPX+VC99Yvt/M7d1drx/LhVytZpWiX7tirE9OzCja7HDHKwv65a9KjJNp864q3KNBDkrWMHWx24xtESwWGFbO/eWPHI+LKonev98UZtgRJxvaYryZxV8sP1jiWo9Dwx4sm8WiEfVlKA/RNk9b928Ou+z1RRZoq+4Lfpz9NPUvMojp6vLi9NX8eX49hm/02VtQ9v7GXp18d/W9qOnNP2/io+zZn5+C4zaZvWzeDreie92+K+If2vNURvNQNeuLOHvgR/96/ub+WeKxdWfvtsvMHe+S3MgFz4uLH2067pcsRDVdqXXhqp8vzhlitdE4WVttJpxpyk4GqPmyxjIXjJTW/ExQOgXrJ6ezU9osL2fTMH9UrNTmIJ+eZY073zzJ9LT+0/LF/mJDoBoKcNDACAMMQgOt0kCTSeBYCuA4B8ASADgBYABQAJABgCUAGX2yHA6n6NNgfNZTtL2Oeojl601c3xadWSu0cvgAShMQO/i+VYE8tWn0VJkmGhpCpzQP5FxuhKDt376i0Xa60xOyPnNCRlmt9jbANMUoiqCPi+FsKbn8+vqzbdztrQ1WdLwYbaq/tR+HtHfyw06kKJIAEtyxREhDGbzX0uc6AVFIOv5wPoqJnXVBO+sEInf5KONkJulZulz6SXfX5W9IyDmRfvk61wAAAABJRU5ErkJggg==",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-008": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.0,
+   "giai điệu và hòa âm": 8.0,
+   "phối và cân bằng": 8.0,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.12,
+  "ghi_chu": "Sau khi bù mức, giai điệu vibraphone hiện đều cả quãng cao; trống lofi rút ở câu kết",
+  "anh_sha": "442ea6cbc8be2a7b",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAD+0lEQVR4nI2USY9cRRCEI7Oq3trrTM++WgzYnMwBgeDKmTs/mF+AhEAWiwFr7Jme6fX126oqk4MtLpYt4vwppYhQBrV4q2jwUdn7F1zeX7VVdzReLotm9uxD4OCc0nS/GtVFPSY7yD50kbYbHXQIgPM2hEwDDIT23gcbr1BWgWGKCoJCxaTvg50BlAQsLCxgQCmCxEYiMf9ZjJYM0LsgJmpMggybNLg+Zo3pKfFFMAaAEsRCQWtZlXUcL/YWabs4aOO2WLt7W/DgdXLkR5tBNSXYNy+Wg/u+GtWxrJLekQwbdBycdz7rJZ0sRz66q6+ZWueTl+HuaOFnbw7vhuX6fOu35bycZ5yndXm9PHoYNWfsqXdAZ/tIKjDqp1UWzE7yxofEaB5Ty0A08NQ5IJoAE623EVY4Gq/Gp544JsHQW9ee2vcS+0CFbBQRpIAYYSGAIARAWZVAYFIweaudIICEKLhIyqpE0UApMpSV1JIg7ROLIPBKkSmIkBgFIRhAxagaJVUA1sJCIgmgQsFEIxyJRFVVVUwkAQwppPAWCgnMgVkEEBEiQTRBgyWIAsIKBWyUCMQggBc1PvNOoiSxJ+8ziBg1HpQAVsI2OpaWxTvmrtE8cGu8Jl3aMRGztj7jIazfiatoXds06yubkulWacz+HL86+2P/OENSmSRp8m1m61s//GerWSqGNrvxoJ21v52/mgf+ezh87Sd2PmBT+BNv/Zt6tGuZFmFyd9pXfx2m2/bHK6yKh4uHZS1Dt2hHDQALX/VBH00R7h9CVx3+dAJDtxqKzcvRsrm7VNs+Nk++hW1ftNNNm3C1Lv0D0rlreuqppbXvV9TisZ5tTTmPzLbM2I55V6nnCe9sUtr9aBzvJYctFdM0ach3xwxOjr784amVm5kb+Rv72eD5J6uri7P0i5vN8Ors8/JZ9yT//vnQwY6/c8Pk8teT6d3otNCLtE8uy3GzH+hiyH2XS3FdnPx+qWC3NzLd9Kbtz6clPwlPa5lRvXeziyfZdtKM4tXsm9J/dQcGMw3MHrLpIWQsoDIiy0myKElZyjgrVc7oGJYIeowuzTYHLsnN8OTITyjj9sDtJ9PSn3JK9lMIaIMEWE0AWU+BTe6Ahxmw4xyYHwBdLID5Af7/z/R3F1jxdrJMB7ezikxzqvN+tN6/LZtJ3x2NtlRbmQG0echS0QDt8s4JKXKPnkLIu6RLWItoPGlhmRa/jAlKCgAQBghQAAj23d4pmM8NJ+762riN4DFsZKm9tzU3sa5lFSoNve24dz4l0O7lRdJw8IkHmdhPqtQnIRTLwa4QyauS3m0q1QtxNSKpGmEh9jYk3kVlJYomuFiwcO7Ydj+PP57LI4DhNf4F/XRMom3JegUAAAAASUVORK5CYII=",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-009": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.5,
+   "giai điệu và hòa âm": 8.5,
+   "phối và cân bằng": 8.5,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.5,
+  "ghi_chu": "Cello hát trên đàn hạc nhịp ba, dây dâng ở giữa, sóng nở rồi khép",
+  "anh_sha": "22048130e57856d0",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEEklEQVR4nI1UWW8cRRCuqj5mpmdm13t613Yc4xwI5YUInvKfET8C8RAkHhAgBCiSN4kTx2vvMTtHz/TFg4MhDoooldRd3dVfVX1Sf6jh/xlfvqJ8OdS5LcO9yScSSQK0oJb2mlVXn0LEukPRcMsDeuYpIJADkPhxaVfZpOPWUhxk5YM03AcG0ceImm424UOQOyF4TuI/W9opFtD8c2f4LYL3qxGrUoDgLjJ9dtDtTn/7mgN4KwEAcF1Kq2X4mVy1HCSbY7VJz7fKFehD1M2fFLVfPzyaosHFD9I2MZ47sgEAudCRBvLhhrxhadGp2TPFsBUAAO5adM0fD9XFqWjE5Z9D86pX16eLZ0eus6sTjmCwu204BAJPAAAOw/lYmHg5vZ3dYPv3OB+avXNsUd/yduO3LAR8H90s73kM2kEAIofCgEHZaRDEyiF3znU9AjD8/QMfHFrynMhxRw461D1tHWoE4xAbzgECANgOwLUpb0NkZBO4tsIXrG0IW1/GLAnAAwAEgCoyFTgCxxq9CoAdGBmVRqINRUxSGR58AA/mIrJwTRIgq6IL45gOLok387RCXYHMM+DOE3a82ypudvtU+Wgjm2pyHQRA7VsLW2uLRKfAXXDOS7PfYOMbntelmhb9NzLhbzcD7qOtDBwCAXABdSSqSNmazfn8Tc6kwAzTV/WpfLl8QJ+viw1a2zKsmyrZCflisFe+ABya5DIqXkzGJvspnuR7YdFhf55OE4bLX1m09YevF/LptTdvd93j+98OkO08FsluNM43apnnX50GbouznlX+6pL9ksxW4YQXP8p3k93FdD2TTKUv+3Uf90BHeP7NmttNHhVpp9fz1odWKreWqmRlIhKUqygS7Iunh3z1/Mnrq5Nl9egygfy8Vv3ELiM0ZxRX7VLNmsFVqbInAfl41h3PN58tmpmuxwOdruxwr5Dt6VrZSTpU7e5eOxiNp8DD0xVKKb7cbavRuO6ffJf1r2Z10zu6gvQ4Hv2O6mF4fJx47k/8EF1+sDjQ1/Fs25+FodLDaTxT79QY9/mbeL+c98lzub/a2yaT0eqReh7BARvrdFgMpysIUTqJ+0WejQb95O2Ey14vbvNh3lPqxHXzatAMWTYWtJP5eJSGqDfII0kHhjORJSy6bxXje3ovhfvF4UpI4dTIPoiFGWQzFhEAYIUeDeOhSdBaQR0hq2NELb1DCR1DamP0nlNwnAWBFAgZcMIgCBgjyyUPRB45GYTQAtZtciNX6DtBiAEhOI9l3FFS9f/1C91GAIB97Zh1SIEQwPjIWQDAcJhdGGqOFADD5fePnZFgWUMusVUOJLWmTidoRIsDoM4KdSgAq11yVyVaQ4Yzy6jIBPdkGQJx7svsrposhAECTyFsGCdrIpyk8BfD6yISrUhCgQAAAABJRU5ErkJggg==",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-010": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.0,
+   "giai điệu và hòa âm": 8.0,
+   "phối và cân bằng": 8.0,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.12,
+  "ghi_chu": "Nền synth liền, giai điệu vibraphone rõ sau khi bù mức; tiếng gõ đều như kim đồng hồ",
+  "anh_sha": "27574e7d2ad95b24",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEB0lEQVR4nI2Uy49UZRDFT9VX3330vf1ieoABGgaNgHHtypC4UP8H/0537t2YuDFEovJQGcCZ6Znpx+3b936vcgEKxIRQq6rKL5Wck9ShDh9WcvIbV5uxObq+unHzfSCdn1DeDpeFd1em7wU3a62brMtCBg2mszYFSoVnKrN3wZ1XEBDVmqDQKCAlKMiYd8H+3RkAlJSCKEBvdlHIAIAm8tLnpKysne1TXzSm28/03zNJNEU+lWV0HDaXncn7g/PiYbXc1u3s6aU7NB3QYliKAb38DtElReJESpyQRelIAZCCWG25ZDv/ylDXBbzgVeps3+65nN18UT+oVq7w4xf1bRqPiifjUT0K5CygiJGd7TNONkrqEfx2sKyWV2vIa0GeevufssSvFZrAPksKeaPaU/fKj7cMe6vHG4uEhbRBb1gBCiyJYzJegmiwPvcyJAAEL6oKhjGkpKzEYBAbEzkJi0mMREpoM4mUhA0RlIMlZqUoUQRgCsZAIjSxFdAuAIQYYJJKECVEhMy1pbOpVIZNATwQL2HnCi8+JbK7zNvEeYu0U+ei3dUSi854E2gIUefUF60JBg5dTGLd4GzguuliGkIMaqxPMQDCkfueExx361rb3JO2vflrb6mbblUOu1zWWVcAohvaMZ8GFBdH99bdgdlsq1/LuBzTc8i11rhrx2avXZeiO80eX9+4zWg7fZKPTi+ubY7SevBsf3FjNWSftFvQxcHNSKffp3PflOFqOM7FpP1t9K6vN7ExeRzD2GzjSvvJN1HSH8X4uSb7c16e+Vr/tFPSkwsbs9Cv24HJ7OSITvD5SNbx/ASjJsq2QXbKskO81HAWyE+2671gxrRcVqSQfNeZzsUMzm6VBl1bmjDK116yWJWexbee2mfnY8mzrBsUW7o4mG+Kl+Nf5nd+8hdX98fFj1hW0wGsu1Pr9Aqk/lbdD/XJ4Ex6HvajJN1hdd884P6j8lM8HsLmT6bNZ6Mg9rbqo+rp/v2+rcePZl927ov5sVuW9PW06S+QCg48qY/3BJJwq3w4OVysh7PfZx8/i6os49FIgXwyRDa6dX1vOvICBd3gu5cvlSSDuwczU61spfeGV1wJuVewqW5OZnkCrZEBWFcGwNkeAN+OATRSAFjMAPjtBAB9cD664zk2PW/tuAlV1PFqulTHS5+5QVvvD9D4vi4EoO3LifWq3COQwMYkiTciHQrXlQULgjM2Z5b+uCMo/v+wjdFmqwQoqJqBM3t4mI0ibx373MV1nzlaOd+ks2bROs+aO2NrgqgeBVaLKrRpWXDBqTZ19LyrDSlTHNjMmVUN2pxlSIiEaKAAK6dEiSKrGiLCq4CsMuHz+eDvEFWCBC9kgzgSl/XGROlYZf46kP4B7SNEl4mnd0cAAAAASUVORK5CYII=",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-011": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.5,
+   "giai điệu và hòa âm": 8.5,
+   "phối và cân bằng": 8.5,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.5,
+  "ghi_chu": "Đường tiêu liền hơi thấy rõ trên phổ, có uốn cao độ; đàn cầm chỉ đáp ở khoảng nghỉ",
+  "anh_sha": "c94b852392c8b71c",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEL0lEQVR4nIWVSW9cVRCFT93pjd3tHjy1h8RRSBQICsOCJWLLgl/Jb2CNkJAQCzYgCIlQRBzH7sTubvv16/fenYqFzZAIKXd3dT5V3aqrU0UtACAKvOOo2R+ih4uN+mD/HWAxFsZ4I+kdEWlVI6sVIQhWtDYisO40M9B/ExSkyOsQWHkBmQQCsaRAMrwdsZX/m4lBUfC/7wlKqBvBKyabIApGjGrZDH1aD6y5YVlFttrqGriUrC/Vjs2b2TIkx3ozO7GfVnRbtTGFBB3/3Lts7TrGiMGMBLHxjhBQcoOoAvbGzxn5l6mSo5waJ0N0MdWSEmRNHUVkzR04iWEwXLLIykCdDtKrFlQlLp8nwyZ3i6uu/6ff7b3oPl4km9IHA3Jk9d91SSanwQRElleu59KmCOpGddQS8X9/5ebCIAb+EZgVSYD5uqcRBGIC33BgYgEwIIMiIrgABqA8C6ZIYGYmyQyiqCmCSUfFTnJoQUwcW1JBOhkR2QtF7A2FSJEirXsqRNjoYxAR3JKJPnofRKwp184VIkh4Ao2d8rUKsnXwkexS58oKUbMXIemqUI+ll7FjIwHlQ7Ta1qaD69nGJuuiWvUCTjNV2rJi3ZJ31kQof5U02byJtSvdHKYMtnw1z+yOT16Hs155hcE5izJCxSZ0rurkdux5Xw1Xy+TVJB4f/rDeuz/PzYlMs1CL1WFKZ78nM7k3O87q4eLiHvtpOf8pG537CWJ48jk4K549UL1RSsffGTt6sf7k2+L86PRy3H92Ozsmwu3X5RPae7nNdy/uPA74aqq8cbPly97XH/G9uJO5p9NFOch/e1ClYltXW49H9cNvCpVIqPB6nFVb+3d161R151KPUmf1iLrFNibjfmaT73cm2lmobgm5axu4pqWOqsIlQVoHRavYXNWr5uhRfoHMstjYxGLkKMHwKL2FrfH7WUlaZ9Ncxm4+OsobVEkWU6jVyPy6fvT00XGxMbzz4/2u2Z9f3prKSbE+4c8mJw+jdd3e5jYp7u+a5FD27j2h84MPwmzQP3mvPNDd9tMvzseTs/HiQ76UB6lXxdZQpumu0L3+jHWIo3R0aJpxXYeRatW0v8igEjEbC12QyoUkGg/HJpphrvf1gEQqNpXwPFAjxakWO1Ayk6mRUsTCTFOb7ki1EVSuUeTGpDJVU+01EYMqaGBVArzqAY00wHIDsCEDrkoBrkugNlpJAEgAUAJACwAFACUAZAQgBZAIqLDYwhIhhshZ2ybEIsouXYZCcEMFh6FZCK9HoHVVYukAADLwtUEZFGWMMgqmazuOlVj/cr7wiXOwWAsX4KUg50KMDbxnSNIIWV9AJQWvklfFOsQqfz5oc4Cv0kqSTc4mVig7WpvWucOEVnODt2apNW0a1j1YmNZcrwuZqebZdH1LvwGeTuZH4XQi4/nhojq4WSx/AdQDPhPy+dnKAAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-012": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.5,
+   "giai điệu và hòa âm": 8.5,
+   "phối và cân bằng": 8.0,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.38,
+  "ghi_chu": "Glockenspiel rồi huýt sáo nối nhau, trống vỗ tay đều; phần cao hơi dày",
+  "anh_sha": "5d1a2edfda9eb799",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEGUlEQVR4nI2UyY4dRRBFb+RY0xt7tg3YQkYg/AMs+QS+ljV7kFgYxCQjdRvb3e43dL2qyqzMygwWBsPCshyrUMRVhG5Iccjjw0Ld/CbquODbs8tHD98rbB6Q7eqpDveq906kLvZcOEnaV4FYj0RJrOgdwiFzyoIhBSVOMsuUtXnXavm/apJv0yyCUFkwAUwAkiAppZQSWWThA2UxscREPrU979B7mQNLKUklFfQgipdRbeso59tFby9ejTsxHqjafdxWn+0781AB9OyHzarPy9uREoNEJknGpUxMDABURNCnX0NQa3bNXi7+9GJvCPPNcjT3n483dpiSHk5c+fm21182FCloAECY7GjuTBmNVzZE29rXdnl71uqFj8YCkUb9n+uo8Y9JTNJJO9pJiDe3iOTB/3aZQSAGAQxiUIYAmAUIUGE8SEHlkHiUirmrLYtOZIiROBVE5eRtfYqokg82hNAr0Ylo6pg3opqID1pMZZf0hAFiRG9Udn3ImA3aD7aWwSephpBnolUjCXuYQIUjKCgOWfUxxsGkrrOzqNrxOOgXDrC+dTLHra4UbFSyUiY3i1ejhQUbrrRmWLuFpHpcBthTyRaAENYPZb6j2k3GJaUGP0rfumyU2MeBNY/DpAAo9yzP/lL3t9nc3TWujaXwN1pMk3fNFMPLcl04Hz4hqOxvrdptuNn42VPbjE0rH1xPl6v7++c72Astnvf3Qh4KxbwoD8XZy1CN/Zlt+kJIz/mLm6f31JP++Jrc8aljmkU1ba9ME28nOsTlc8n7I7Inf4l9PP6p3Lj1cltdolYMqHDpFr+b4810fnjhVqeyavtDnB/c9rzIPjyLTW5+HpOEkictXdCpTdYs++MLGdcyZCEXN2ezV+VKG5mqYg1A1U861ny0/e7R49+OV1d0tnnwBy42ed31Tbx3uMl8cackQLu9zzoU3zbbrj7/ZW7d4uXa9rh+MrxQy81wOp1cDd98RVHkMaUxBlfe9PWv2I/tn0beHl48UD+uX18qb/RVMRpmCGG1tUqeD/6+dSt7dxROmt1KzkY7Sl2e6MYvz12+hlLLSAh6vmtqc6KXd/VCyVm9JD7BvNKloRVVhPOotE2EJE+NXBaL0Rzm84Uw86MC1ZQrMdZYU1hwBrUwwGEGtLVEiDWwOQLaUmMMM+D2GGgLA9AH8zFcfwQANz1yOsqTN5M5O+BVHX1c98rSxfX+dE0Ada4CgMz/R6HoTGeCm6luPQeDBIRCBAAIvH1pYPA8kGPjibsFvSmr/vtz61EFQU45WwzllCon2OskxNDEgwuUFh8Dqnn0GABazqDEEiooHXMmdVcQ60GWnMORBMh1FQB0md/QgrJ8A7JMlESWQBa2gFD56qMKQIrEIkqGCEXmLBiTpCSSzZyFAfA3X6VUMSuoddoAAAAASUVORK5CYII=",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-013": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.5,
+   "giai điệu và hòa âm": 8.0,
+   "phối và cân bằng": 8.0,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.25,
+  "ghi_chu": "Marimba nói từng câu ngắn, guitar và trầm giữ nhịp; năng lượng đều cả bài",
+  "anh_sha": "4c2bdc2fc0506a21",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAADzklEQVR4nI1U2WodVxCs7tNzZr2bpFiykZ2FGBKTPOQl/5JfzR/kF0ywEy8ILZau7ty5M3OW7jwIGwI2uPup6OqmoOiiCV9XcvWS2+n0bkJ9qEL1i3yR2J1TOVb10oq6mm6+fJH2MUaJQD00KVbRBdDGfY540IzsIxxTVmdJonj6HHH+uG4EKH8aJEnkHrARkIVcckYp01gprFRm5ex6mf2+rOaVccJhCajM6b67df18MOlumjItCxnncEjp6NVZf9bQo39l/KkB6PWf0SgnGAAysJFEGOuDMBhDsfqDmG6n+2arfTiA260vtS3q+xDSnFfvTvozz9+8d9OvZxQpFEGyzFnH2pJ4dS5L5Dsfym3rw7HKZNMGiDQXAADl7JTTR2MMwQd2KgAsCxDpq70mMgJgZDBjAEQGNTZSBowpE1gQxbKZgykjQx3AZLAEMcpMyI6jg5PBi2VVgypT5JzZmADNakpRzJm5lIkgEAQzhSZBhDo2x5ahmtVNVCaIBmcOZRQbDUY5A4lNzLwxp8Q0FWwGsJurZB0gOo9J6n1oZtayT94b0RTZGSXOria/s6o2goQrqvv9KDH6sM312KVKeop+bvZVcKr+EEYlQIj2Wy2v3MRBlrfdXA5uGWxaXZku9/4oNLtZn7wYKsmvpL7AHYpS95e8z1Wo+131gdP59fXxveb57Unc6SLKuJ39Hc+5ua54UJSqRYgjT/W2zJdy6I+ma0cMyDxZ4ftB5nxTUew037TlbVvL61X0qMMYJotQhqDqXzaHWx+q1EvYV0pybxfOaOzbfp2kTzzP4wI8v2x/3++7RcrrVaxPojs62fi1p/ZkWa0l5bxamgaA29/e/PX8nPzzNnz7wvHz41lTm5+tvecS335/8t1U//CoACR8OMVyWgWrO777MbbyYhger6ri52a7ahYehS6tawwCt2m0fjS/2hQmG7lrCvd0fbrP5k47J/v18GT5zxKXx8JLZ1UNa4l4oVax8dqlVoBOclFLA6oLO4viz1W8NHPFDEMBkllMJXAFzotQIDfFkSloB4/JFRh8gb4WbDvB7Ybw4Ri4OYHdHiPvNsDX/0y4fIq3nNxeuuridIt1bTuTgbF4t0jNY8IbR08A0OHmGIP0zQEKonLoYqMHmWRY7+pQspVJ7o89mIaLx7g8/C/gDIAZK32MP35GLPb3KIVkgJKxZBVxW8cYKowlHErN2TkAEhaFSDFlyo55Fk+WO1NtDYWR88kHx7UA1F+XDwGg/NCfQDYxMgKMVmBJ789KB5p8IgqSORSxsJnZkpKpeahqA+A/iONCS4tPNDUAAAAASUVORK5CYII=",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-014": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.5,
+   "giai điệu và hòa âm": 8.0,
+   "phối và cân bằng": 8.0,
+   "khép câu vừa thời lượng": 8.0
+  },
+  "diem": 8.12,
+  "ghi_chu": "Trầm đi bước, accordion liền; phổ cao hơi phủ kín",
+  "anh_sha": "5e6bb6c747298920",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEAklEQVR4nI1Qy44cxxGMzKxHd89jZ/YtrigBNnz0wSf//9k3GwINCxQpUHzsrLizOz093V1VWemDBEKwIMBxisgMBBBBE/4/uPvXvBpunhYH3ey4+dsfGxcXHBD97mZ/deiOf5xIQ5ngilGc2gkMZAcIdP2/RgaCqCeYYyZR8Uwgld8nTr+//YLKv1Xq2P3CjJJwEmcgFDHVIl4DyMwEgDnlol5RTss364lFmno214cSctEoN+b109ZtCHCP3/Us4/WPVXqrTERYlTIYWMXY+e3jzPHvfyJ2smHyYbPPMXF2Rs7OppphksVc61bJQrNtrdDstUq1Orfv1tm882hK6XOcVDtcQOrj0nVApuS/FCPKjgFAGVqL5+oIMGMAmSaiLxsY/WaQL8IIMHN5qsXVdjYrVAEmOEkVpmwE5pAzU7eCujKUKWo9ohYqFd7Yu1NVUhKqTrohIdIZVQctxddMJ1IkjZMv4NlUzSUSZT9VSWr7lbMpZVR/tFQUPGJCmeyEajWbiAv6HMNk59lBzWrOOZlh5KDCWoaaSXIN2ep0pCy1Cji07XLdSlhIEjRdjJb0vF6JbeqJJC4vtJaOAZeOOXUT7brefLSdYE29LauU53qGPjCz2giARUxqoSa4MEbXBldyi+OH2XE45sXEMiKQKVxJljKf9IE0vJILQnXdv2N4uv6pWTzc0fj91zknLYG5P1mT1fZpeCPN/j6+u//5xbB9+Nf5+//UDza9fPX59eQW4Fye+qfh03ebcbykMqz++VLelcvjy7/s7v6Mzx9Vrt5vxgq4+hargzXxSalHr2X54Sr3BZman8P5/lPe5psHZ4DDOO+/6nva9S/mUzd8/tq9i095OYyum98r9ds9aFLADcvx9LZ5vLs8/RQ/Xrz84fszO8yLH+Zv+t3y+a8ftm/q/bcXAvChLXe71+t0+Ob59flUz/lHocW0pIftx/tG2quHt5t07QFuMlFMt22qxbYvDl478beOryWt+XZaPYdyuxiqwXldT8tGXFfiJVr1cumbzWdcnR5vZimdLu7YF9xfOMvxELcpce6uxqrWrUzRUHEcJElCs6il4jY7WTIQvYfo+XHJjW9tudx2ln2oUQKYfG3NQD08MLbA6B1wXAJDIyi5BQ5rYKIIPG0AJwDgAQQCEH8l7AE0v36wAOB0fw047JIbwtExhyphHDgvBgHauP1UWr4FQKe+BZE9oBIVIjABFVWFKlPFclLGhQO7+o+7hk+Ny1OUo2tz6mRgp1PrBg6YlXvp7r9iuHy2YfJNCYtULzPHwtHLbIvJ1sptcWTRNh6g/iggA1VWIjM2EIwqVUgRMrZKLBHs0qtraoyVLXlVYZTIM7jOEUqejEt1XSD8F7NQWXnOod/rAAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-015": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.5,
+   "giai điệu và hòa âm": 8.0,
+   "phối và cân bằng": 8.0,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.25,
+  "ghi_chu": "Đã sửa: synth hát ngay từ ô nhịp thứ ba, celesta thêm ở nửa sau; đoạn cuối vẫn đầy năng lượng",
+  "anh_sha": "9b8284c0fb6c3cff",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAD60lEQVR4nI2Uy4ueVQzGn+TkvLf5bnNr7VjEilA33bhyIQhu/c91IyhYN2LtdKYz02++23s9l8RFsRa80EDgIfkRkkBCIz7M5Pa5b9pquLjrcPq0+m+QtvdaDWVvQVZvnhT/A+5Dq1VSK13K0VWdl8hG9ewf4AggSSYCKcNg6oz/reIk73T6W0JB2REAZPc2RwzkwNFN5b7iJmmJ3MJPqVBH3crJAXVFIMkJ/PINj1taru24OshpGKdAh8lKXFwer9yN33/1mECvfmC/3iAnYjVmtdqCGWcAcJkKmmCPvyNHQYBtz/1gy1ucHO38akr95A4dSvr4t4uZvPbtsxqRggdMSRGla1CoCmwkDuazg3rmXsQBkUb3blKj99ZhpPxeNAsBCJlMOYPIiA2AUYaxkTnAAO9BAgAxQA2RiMEMMzOKnEVdKhiabVEjSspKMSXNpMySmFUZlikEpnpUTzGXGZuZ6Agax+Cic5NsvMt11InIRRO3dqngGDvBcZS0TW5k63PWIjRpki2rWe+zZSzvVoN0pXYAJPfwcdjNM2god6GqXO/7EGvaz3Uf75qqCxIACHIKVsw7UirTzSN7ea677cp1QoPLaDTSZSiVIaxeLknc1dFic3d+S3HvBv+aD/R4zYfp09K1vOqsK4RjeRh3dobhGtXU42KY5dmWj9Oa7x/tWteHRm9TnaX7nkqHvu/b01R2fJflEimqtIcTZd101U25EuUs6ZOhfLGuxodF2N6LO3NpqIY4lIv5GKZbfU2LeH20rSH2S6jW+5n+mmZte1ZuUA31ZKabserTVkve+g3tPoLEHSZ/8XvZF+vm0Sb19Rh3cnh4P2kn9xeh2b86LvxkEP9gvrjqvrl/vmxe29fxx+Z4X9QPXmBbLOXznwqpPmvl2VPOMv/WfBuuiMtile7GUhrG9GbWHOomXTfJKuNkZpAULR3pLZ9Jez5FHKPLU5NCPk+HOY58QWu/8Hp7IlYoSCtUkQ3si5RFHWWat1HKUZWdmNHDKLIwOy8XoEhQiGRgElPwYGURnOe5p1NS0B4FdGyA3fKtt0WBEGbI7RK4PwE2K8K+pg94e0YAJNxc4Lo1xOgjOy1SY3FkTZIp1lmeHP1s05cMFj2sfXNkbs/OiMtBACS/81kdl8H34VTiOAcEhQYCUgkAmFih0E7MweUJmSInnmpiCa9O+GLxfkvba1X668aZ1DBfAXJ09gX+uEGenExwkrnQIlCmgT0VvVfxEUyAgNexnCdrnVuqY1VxGSmnIovoUrxkaTMT6HBVwwwGIBOxEUGN1CgTUxaQAm5WMXNXn7Jp0AxNlmlCyJqIAsiyZUpTRlkBfwI2H3TTHSzjRAAAAABJRU5ErkJggg==",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-016": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.5,
+   "giai điệu và hòa âm": 8.5,
+   "phối và cân bằng": 8.0,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.38,
+  "ghi_chu": "Bassoon và pizzicato chừa khoảng trống rõ, sóng nhấp nhô kiểu rón rén",
+  "anh_sha": "4b175856f2fcb114",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAD/0lEQVR4nI1TS28cZRCs7q9ndmZ2xrvrV5zggBIRkvCS4MqZf82ZX8CFJEoEBBs7tte7O8/v0c0hiRACBfrSdajuVlWpaQQAKOM/Si6f8Xx7uItl/frR8OgDxPqUZnUFx+uPfPzARmpDr8XgKOuXO7hQRIpCtvonsVdVFTVmCZqEzEgdZf8kTu49VFai5N6ilIrE9pfEJAQzRwN6nlx1u9cfKutmcZWuH15JJYXmSVECSuuboR5nr3hbbKXp8+nO9nS82rvoh0X0J8azgzb1Xx1QoJc/sFGbJJK6BKdOmy5KBPJgyD3Ney3ufc9Ml2dD3fFv0hY7mU2S9ref9G/qmyk23u9zKo82IX1zSoG8molbo+WJF9fL3d2Uh83+Wbp4cCMrVKnyllaEQNM7JxInl4hDDiBkIYSFZxN6rzrQ+IE0/hYhZ4AqjNVcEGNlJfKZsVoSSll6ezEIAGhgdckwARazABk5SYy+Js9BCECXC8yQIiWGmlchT0ktTElTikGjCyLqSCDmyZKqgqIlDuZFpzywmQ3ekc80JEBmQax3at4n4eC9lQgxH3rTMNMuUZZ6NdNKAEm9uHGKrqO+iQ4Ghg4K2bH1fiaJkgs0ByT5Kcapr/qYsjazEI67ljqSkPdh0XWrKqQ6AyC6M1i3+2VR0CuzeTZeVf360N9U+SYbyW2jDTtnbSFhTNlN356M62dfUHM7Hl2drPm8rX9Z9cOy2fHDa8m9NUFiF+b5sLzepM+1fX5EL2SGUQ/8XhUPb72jM7ukbwwQHvytDC/3hsWLeSx2XC76y1efPveL5mpvKPcadz6bj8FBph8pFNlmxK29SU2+obwY52c2v7lyQ1ucpXo02z99AA5DaPJeHGac/O3rsJzaBI6vNoiW5at5x7HzAZCQH8LMf/fTWO3/PjzgAHrs65dHl93Jx5d31qCT9mJREXg4afr2yUM+H0Oqm4+uvX15WM/lgVvebRbDVfv1NfO3xwbJ73Z75d7cbZ903ByX20dZkzfze3X/xWG2+r2sV+sv6VguDqT8+Neiybw1R7m6hpvGUkhTg2ahQfPsiOsTLnESpLqbLBfJnx4UyDJ+sqrEJTfLHu+bK2e0rJ7uVxUUtEWOiTNMWmJEgcEq9KjQU4nOFej4bf//P+Mv7mO9G+ct6fEfoRJdzt7cNpvoltduWbR873adf0YA9Wf7BI0MJCKDZsSBSGPKgZAxGcgkB4u+SY6SESEBpORApmQKgpGxi0wqRw7ctxnzopwPKvnMNchQVMXcNepcXjmHJYstHUDd+SkAtDW2XKMt3XpJ/yqGVglGRsEkJnXjTKZMCZTgojPCuymm7uf71U41EMOM2aIzZ5Eym1zKDISqBAD+E5HRZEyGFBKFAAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-017": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.5,
+   "giai điệu và hòa âm": 8.5,
+   "phối và cân bằng": 8.0,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.38,
+  "ghi_chu": "Piano một mình, nhiều khoảng lặng, sóng tắt hẳn giữa các câu; đúng tên Ghế Trống",
+  "anh_sha": "2974f50819c6dce0",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEMklEQVR4nI2UyW8cZRDFX31bb9OzeMbLODYmkQgBQUQOOeXCgT8cCQkhgRCrWBKb2InjZDyLe6ant28pDiARCYhSt9Kv9EpVpXrU4O1CzS9lbzW6HjS9O28sFLIqi36xHJXfvFmRKg4UIMFOEoFs5FkFon+37l6NS+nYZtG1BMeVdkx8oP+t+NbDkHk9DQIA0Eqo1nj1D+gEAQi2Ke0Wbuvq0KHizfJ5g0W5XAMAKs8AKeY2Wjg9T5v3ngWh63L/6fTX5PLo5HT3yclBbmaDyyTZIdDFVZedVQJrc+/neHs8M/2u25pFHEabbUSH9aAqdtefjhQ1etO/8PFMu4+/Nz5X6+Pfpz+OLg5vnea/3R1N0qv8YmCO4KjTgPO+TepRWydtapObvNiW0+HTYRmPCUGsjZaw1GkADBAAJi8BJq6U0HVsNQEAEwBLzX9cAUxMjNcAsyIJ8F+7RyACEwPEghhM9BcjwCuSQGAKxCKAiIkAz5DkKZASARRIEIJiZlhnOhEiZ6XykF7Wok1Ep1okOjB7oeWyTzUxtVZ6ClnlpbKkraqoiYWnVums062Tqqes8t5TRZZCECVYB4kmlLLMqTNVLKmJW5+VkYKy1olS3yjTypXqYlJV0d/2Nwj1zioN7NuksUyA4hrSdsIvfdQxdZ4zsVl1q8jVi0ravFUFsnIvhvIbmWyjGhyllyTTInPbQQS/6KQrormph7rMinIAxcJ711lBzgdiP6q6RgslEqHTdhtREldNrfXWKK8jJQ8sV/2YJtd93lX5eT9KNj2xbG9fG6eG/aiUEavwPBktF/MP6Iv7i1eDjfvpk2fpH6MbP9uXfLauERVKrC53nNKq55Li1o9i8lLH/mW791Uytt/6D6PleF32M1skpdn0AGGp1Y8pfX+23D/lvciJR+9cV0eTs2c/ndrD7rfnZ19/no9agM6/dNvUXBz7nXamltO687dW+Ytf7hXT9fmBPVl9dFbOzaPPWAmRZTBxPmcfRVUu9ufzeRW9u1M35SS1eWUO+OiHISD8wc4Dmhylx+Ke3JmMh/qh9Ke/s9yn/cV1lhzZO70HD08EVFf6q5U8d/oxLeQst6usMXxUrIVMkdubNGxeTW46QMGVrtu80Oeq8dtZjpe9+vZm+nzHETtVJE3Lz449rvZEaKE9G1dG/UAanqCToaEQ4GTwnkNAqP0UCmGydxXfbc3Jre/yk2G1N1bJ/W4v6xJMc47jNJ1mgQFa3Jh4YXwoRuMXqTMupE6SL0yQaLWNpDTb/mLaYyo4BhZjYJUZNO0AeLUPLHsGlR0A17vAIjf/Z3tMf7/za7bXXZ1gXqU3QU1XtQ4SWZ2UN2E0vtKedzM182XEh4qoXqWKZGvgtCMI6kwVF5kl7fRiBAEhnAK8UNsnh9qaTVzLuEqrGEHU1JrGWE3NpjPck9vYDjP8CTe+YK9X/4FIAAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-018": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.5,
+   "giai điệu và hòa âm": 8.5,
+   "phối và cân bằng": 8.5,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.5,
+  "ghi_chu": "Vĩ cầm vào từ giây 7, trầm thêm từ giây 38, cao trào ở giây 50 rồi lắng",
+  "anh_sha": "e2af047ea082215d",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEOUlEQVR4nI1US48kxRH+IjMy69VV3dUzO73jeSzsYowR4gRCQlws+eQf4bt/oG/IZwNCgIADsA/YXc+ze3r6UV1VWZkZPhgDK1aIOEZ88YW+CMVHHX5f8OUjVc5P/KLqk+PxbwGLPWX1wcV0XTX0W4y02SUuEqmgwb0IRy1Dmv8aqAhWR9YqkFKsTWRS5mXU1OmXTpKoXoAHVvxjhUQIBEDQJ932fH865D75qZEBIU+r0boVXz77o9bmCX1yclYs82W4f/tBlYhQUyjQ1XxZfi2XqSNBFA6J9Q2JgIwDYNOyIWnu/s0w16jGWI4aIYp9HvNs7WIUInYgycqJAWKde3IGEAym68NQXR4roiv18f1nyTxrh9eX76UshKAxkDM/K/2/zqD87nJ/HEz8aSUDdfTSgwjwy7wIkwY8iZCOFIIiEoneRNVbgIhVICghBCYNdNIrZYS2GjGl2EXXM7wj4ybpoIU9m8iAYMsePbt0MFF6cJu0Ie0LB+X6IXqYNpOSBcA2+L7Lu6TLyJk+63xsE+Ywn5CLGlEP7jQwROjGebodrZMhy3dGhp1zXdmNN33oXb/vvV4Wh4pFgraykC6s9pJ4PhT96NqlS8s/eFfkPi5DG6aZgCXuzPbK7UU7xXOZGe5vhnHW3Kzv7npe+zgd7cz31Zua0QhQuWsqmCaph7h6ZW/mp6Yfd3fWeYuUdlYilMpZTYb6Qff4y+v8cl8Ndl5/kaXn34RF9zhGjyfRjKsedJucmyfbj6o9c320GVY4PLNNeZZkJA+ndnU0siRrX/+d6fnF4u6HM2mvXLuXjPzi/HjSWNWaYT5sx3cT151XB2X9l5y+/Seqhzpk/S3NZ0Wmq1XcxGIR3cSuPJR6wBddV/zjiKs7X14Ue/8+6LQ+Kb869ZcHlzuDVV7d9moaTLqMVNV5A97k715dv3rmbJr7BztV6DkfbVg5aqv1PI1qANmS7xB3fnr8r/r1XP5TLerX9meLp7vld0XdLk72HskyaY+HmG1iBrqQp8cXJ5/tP5e8PP78dNPmz7++SdyBfXQ5ntVTWVxXh9Pyr8SZ3ZU6PYrhrVKS4yKWJY9P8Ql/m47fnn0zabPpG7Mn5mrGoMooXTezREeujTVWHTnz/sXTB/JO8UMqh/rP2Xk6A4MMKbZyj83AGVPgxCJV1elROY6v7Pd/KpkORyS0gQGaTAHrCghdAezYAqsxEHYl0CkL3E5YA0BCAFIAlABIBUAGQKUArADIwWF5AEctDUNU1lshdv1gPDa1JzvUJjjquywD7TYjLIP876+jAhCVgLwmiaSSauUA0J7m5tM/JN6uEg62sducY76GT71jr8Da3SgKmgoBbc7uYRk6u8q2WdC2z7okOPOsjhw3RSzafT2wS6eg1mn08UWb6FljcK7kwfxoM9ZyfPgG0hdgy6YBJRvjbpOuHHKfcWtz/BdC+j0NqZ8nQAAAAABJRU5ErkJggg==",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-019": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.5,
+   "giai điệu và hòa âm": 8.0,
+   "phối và cân bằng": 8.0,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.25,
+  "ghi_chu": "Nền và tiếng hơi rất thưa, piano rơi lẻ; có chỗ gần im ở giây 21–24 đúng ý khoảng lặng",
+  "anh_sha": "407d58ff7c7618a9",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEMUlEQVR4nI1UyW5c1xE9VbfufVO/190cQoqkYcmWkASJs0iycJClP9mAlwb8AYEXycKIrMkaKLIldrO733iHyoKKYcCG4bM7hVMHVQeoogG/DXL1hOvV2Y5qas+Pfk1YHbLL8jGu5mHza0LaddnI0SSLiAiLlMiELP+5I0EiOIIIoyAQS0hifsFx+IXiHVQpEX8gUVgAKCWCsiajQYBoEHlYF25bS/GhS6BYzzue+vcP3Gv/YL2m/uzZiSTz/VpmMelfxzJ3RKDtV/nzOZn87fhQn9rZ1MmUD4ZAHiBAq/HY7rMvFiLL/HKhXGymhUo+77z1s8kxIyizcsxROykaoslidL2ZYrt0m/58u6dUXx3KZF+sXJmUP5tMbgieJns3LEgJiREEClAiv7PZphZ3t4yngejHPAg/hd7l9yEqIfMTHf0oVqhRUvy/NwoZIAEgKIIxQZkjKSUlVSgRq4KBJAAQOUhC4giMxlBENBGTBIhNTiOIbmqBIsYUUoLovpxGsqwazMRD7r3LhDGS2gMv2vKkGItBuX5XjjzWbuDJtOjKIfdlXmPr8ryExDd5Jx70LpyMl020g2t1SLTH1PKq2vslxeZ9dR9CSX2KNGq3Wo48jnsjNvU+FMPsVq4XGjgOg4sQMMbcaZi09uWociJbkiLvp9BnvLQqDM0pGk5je9N30g7rtnu2t+Vq10e/H1dRMsn8kNpeXN+2ENyYy/Xx7k1XvLzdP8tJrt/kYU7TS3ITzR3NJ/KZ3IdMr00Mz46ivr45KgraP704Nis/NXVsV4vvcLbFcXtbJYh1YYfs26oy6TFcwfLKNAf9Jo5xKJ/Hi9Wn/O/DanfVSHw3bTaL4+tud8qz7W2RXB//24RdbPiqJuVLrkc/vngowwt9e/bDgbvqHhX/0ou1SU3Wxu5k8Kxdfr1Z7B/K+/HPKuDqk35977Mnt3/7+MnVq+XSPU9BHr5szr/8ZHZ440vTLYr5BbNy+qaPFb77+tJ//pfGxs3jp9c0r0/uPQobSsnTshxjA/HvG9lst4Oxkzd//NMrCldN8+m9psY/XoTT5zcj/jn/tnxzIaY5uX+L3D4qciP2dKe1dZuPMl+CDmhRzWaoy7o6hWS/P//7N7en9eft1s5NeaDzQ71pKCyRjWb+YFHhyP6hWIB2sMCuBgZ2SG0N3NaMKRbAZgF0TuCnCrj7RzkAYYByABXdEZQAMgJMBkDi+ndQajkzAUrW+1hHJI5Iph/bPM/TZCwAMXnEQDsZgil7ytpkhl6jBBuxF5mGw7iV3BGL/88yqHM73jeBfTkpTy6hrzungWPerdoFmeHegZjZ+frAN3I9+5jeIrMj31RdY5LZ706T9VV2tDCbowVo15qkLK7vZthy8eHmJ0q2VwdWCwCaW0mP55PRrONQDJxYiGLRc18MNhAHFwwbY9qz+f8Ae3ZIj45sgFYAAAAASUVORK5CYII=",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-020": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.5,
+   "giai điệu và hòa âm": 8.5,
+   "phối và cân bằng": 8.0,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.38,
+  "ghi_chu": "Oboe rõ nét, trống chỉ vào ở nửa sau rồi rút; đỉnh trống nhô cao so với phần còn lại",
+  "anh_sha": "08503837c990bf0d",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAD80lEQVR4nH2Uy3NUVRDGvz6nzzlz752ZZB5kICEFAUEUcOHCBX+3f4Pl0oULS0QLBhNSJPO487r3vNpFElQQe/n1r7q6v6qvqcFNtQ7/U3z+SvW2bn4wL+yl/ab8PFiNlM1jY4qWD1e7z4O02jqvA0erG63Fk6bqvycSbNISNZSGp9xJ+TMTG/2pmImEsspQQtdSYsUfY0JejOdocjbB3IjXmABAZCGA6qqV+N5djikoHoMEIIDX56E4zy9HamXr0aIPdhdmhQaq2GWVO4+Jzvanz54q5kEoQh4MiS0G2CO2TZG18cZSVqkYkGr21/sukv+wBQkJAdi6kM3SzIYIrHvX3fA3+I/ysN54G8R5+wFsiD7mBCAhIQHd2CPC9ImPcrMHCErUjY9Xpgroqk9CSURlnVUGSAmUgAiZJWUoBKUiSEcCqZCSDpyFsiaWTFkpvejRFlnlHAmiMnto6JBEhAJptB2jSEcF5wLnJhmfcm6hFYmQMIWmdQjdGJtOxZQRHTlw9r4NeqHVqtC8KgJM01q/qOxrNrSljpdGB+6B45Z4URfiy/VF4VY296mcs57Kg3o58csE2vqKb0HpAsHca3Ydd/xkFMeW6jpMGvXoZJvGZ0TslXMxRtC6icovlbuYd8p+ekcTW+ezx2+oubfZ3bm8i3RW2WGpLF38SXa1nI0qe7EtYLi7XHfl9NbG9M+Nleag7P58+PboRWCkELb2aP2uHK7qiqZpNEpUZvGbgc+r7nIRx79P7gJ0+mM2gdeFO9+o27vU1Q2aS8kyXvff2EN0uHvKxcm3kdM6aBkt5kL3p4uFnrvJshnqtPN1OJE6Fklbt1oIePdrrOJ01/Doj3c5VpN8/r45WeBi3e7RZkb2sFos3+dIXDxpi7PR9NjXz1BOH49f63I0e/7bnt0dbJ7+VJqvZqpsHnLi7otWnQ8W370s7RcPv//ybdWLR79cLifHr49fhUe6296evpg/J6gUggzT/Wi/Ho7VSa4O+r12WBebXKXR2m5oO5jYiT8HiyLO6r50C7fLx3aP3cyABjVKTQmSjHvAWe4E1h3q6JQVSqtcUfbhejaE0uzv+pT61NddcskIaAUDYN0FsC4V0CgLhLYLYLkHYFVqoIXjq8g4AHAEwACAIQAoAKCjABgBp/kBdjLbQ5OUySopCqalGI1qtfLFRHbb4nLQA2uXsPO8JiDlq3S2EB0pWWTHae1R27ZUvP7hyIkEgXYr25qSuIYGWg+lVaLTgqP4fQFXx89w6i5Ln3XVn+0lqMoui0VZNNWm13S4wkWpRwzaeZY2X8X6+o2qJBw5chSTrm5lqzi/Oi47//oUdW6zykZSQMqOulfqX6JHHIr3ntEaAAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-021": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.0,
+   "giai điệu và hòa âm": 8.0,
+   "phối và cân bằng": 8.0,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.12,
+  "ghi_chu": "Hai guitar thép, cello trầm thở theo câu, trống mềm; sóng đều, ít cao trào",
+  "anh_sha": "e83c77d2e6d9aa6f",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEHElEQVR4nI2UWW8cVRBGv6pbfXuZnrHHYzshggAKJkSACBIS4gn+PD8BhMTiiLDE23imp5fbdyse2F4AcZ6P6uEr6ZDDnwQ2+Hfk+puiCexNlvrs7L/E1Tu56s9e1vBx8R8eaLddTqHgDC1kAMP42i3bfxAdgGQUyYCUACUF/dPFWQAgE2VOlMkAQMwGJgWmAgAyKyEKgdEVlB2J6mElMH01RlMchY6jHNuxHJpYgyQdtP6qVLncpHqa2qL2ynuzrVl2LbYXXPFuvfuwAf3yZWquQ6p3pS+QTa6d5EiBk/XMsQlNTnZ48oUhr4a/a2V+taZy6I8qg6nc875ehPtWd+9WsdiejA8okC+AQBkpF5GmRtS4YvJW6nmiVFUmyFRFi0Du77/9tUwGK6mC/t4pCTxpgrKSUs5GWVkVSqyJlUQzKUEMSeqzzpxN4sg5VERBkCSQxEycakRCLBbrIHHK7AgMnQ2CyRQjJZeTTcqIGZlVvb1vRSfFoYBx4sDZCcVCI2YJKRJ55WByNOVbQSh5Sd6zRy6zr0IdGc7AH8gZNZxMVkGfIZRFkUak+u7UBVenfe14RhG1WybRVHvbWVXIvEfeS6Remy5zCKGZU15tU6iMNp1JxhflVACCCcmpl1Kv26kpYvqxqdyVMXDUd2Q0La68yFhJdGTmWIefVubOxh2YzdTbK3tmDsYtirl29WhrC5lvZNypX/J0S75ZppleWuSwP4j37WUrpp7t9e4zFu7keLw+GwMqE8ntW3PKcx6smAXbZkP2PqN4QhA6urvU829b33S22LNvplssIqf7A52MTqLx1OOHL8DptnvA39eL4efUv0pLM/Y4vpxe7EdqtpN3bnd8L3E3gKnYdP1yc9M9b3l98nL/5Fzunm2LAx+50zlZtzq8eZgrAnv68HH/kT1Zzcf1hTla+uXpuv/4dV8+XHbvjY/0jVX/6eHzY8jiKX/QF/79h0PzePHrJ1uuxovb9eH5wr21O7uon87Pbh4/b29OqDvsTr/uX2y8twtcPxy4evXmxDfm7cul2zh98ONFOJ8enQeRVbU4K41QZpuO7HFetKcO6/GEqtj4ec2vGds2GdTBAvsjIPVHQNcIsD0BBimBuw3gtAbuNr8n5f8g/uoRXmIpN0VN/m5l6oHtfn2/2gz30egjuw1zVa3AdPj+XBKSD01WBvxCZspxJhgJRahgKaq2FSSXMWZOKpGHNhL5kExgE00wigBSVR6yGJHxDXqB2WiyUwwFpWqyzua5iPNch8lo5aq+JHBeEMqo3NNV2Gb00pch+z3dpVvfHXJvk8w0KGj45WEREWMZOUvMVZBE2Td9PRcZ5ViZP0oiVCeecqKgalymmCnZREOaUlZKXvF7plnC5SmUlJT+zI8yIRooEaDAFkB7gt8A9+aDw8nCO4sAAAAASUVORK5CYII=",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-022": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.5,
+   "giai điệu và hòa âm": 8.5,
+   "phối và cân bằng": 8.0,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.38,
+  "ghi_chu": "Hộp nhạc cũ trên piano nhịp ba, sàn nhiễu băng từ rất nhẹ, dây vào từ giây 25",
+  "anh_sha": "69357925c368563c",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEEUlEQVR4nIVUyY4cRRSM9zKztq7qvcceD8ZmMAe2X+DvfQHJQkhItpBlA2ZmbPf0Vt21ZeZ7HAxYwljEKQ4RIUUcgjoACLD4H9jXz7kaZjtLh6Sef+k+KuTRYlFqzoVJuoe9fjyR6kbzEIwIkfV5Y01QJanMB4lsoT6SOAAWhlWYDeTDxO5vrxIA4X+4AvReFy2/66va5dEnzZg1GjkxXBzyDFAFA4BaQEF6a7t1mb8ebebnQ99n17fT4vXm0SM19X48ZwJA1z83PH3DG/J91caYEt15mXWeABSG57uQFlh+PTLWzlKeBj9QS2WwobCoioKioYgs47HviwnNxi7Q4ABobfrN2G6K9eKs79ReHyf5ev3ZQ1BzLCsC4N8JAeiQxuhOI1JlbYy4GJIEgL7r7qnj9/MoKf33PKqWIABB9J2boKQcYSIBRlVJmZgQLYYBBBUoKSkMIivHaEWNOGgEG00KiJVmECJAhAIRsSp3TodE1cCpRrChmG8rK00PUh5YTpSrBmtMF80gMUtOheOgxnKczr0d9i1baBtOud3ExLk+b5Iji+yQtLCOFTKaj2DDydshDmZQr84dJh15buOgyUAc4qTubS4mACzRd4iWA0nwvQSJGgcD7TPm6CNJbHsIYLVhT62F4TpONQmD0UNbtutZF4qW60xSj0OIsC4NeZ7Jers4yKpvg1zwLmJrrubJc3ve2TS06fGUpza6tpfD6FQ8rc4e01ksfrysp88mrrjydyrt61HMmMvSW31Z1nV5fXv/br9ZydWDRVbOzXmQzkzmryZ2/2a+HYXTAtaXb5Gvbx+e9iGnMy/Ps5e5bEgK6Z9+ruUxPL2XLVVg/Q+j/fz3syeF9mHIeH2T3F3vll36StpHP1FZbj9Z109Hd6zVZvDHSprjkMHcYjkTNaXvGmeqfSOW0304Zjtvrbmsqb8ZP9oItoW6/AX3462byGTzprzsp92N/aK7eJiC2yu1Mol/1EZjXP9BVZWEqfltGPyEf73Z0sK+OGxyBxt3+9XF5M2zxm8u7unb8jvWbdb/ciMXF+snenY/u/1e8vZmZd2yHi1H/QK5md0dTVYz1iL6r/bFcuZX4e7K9Mt0Vp0HW3xzvZzlyK6K9Hw1/tSRkwxx/GC6mjIPl1PEb3m+AKiGQ1NgQIK6Qo8UhzFak2A/wcklepjgmJvYWgMgAawCGWABZIBjIAdygAogI3BK9fYMwDHywRTbvEmngQ+zW8mHXVYuTLcztrIAYE0aAVDLpE2ijCZUtCec3HzwdRYRpa4IYHt8fEF5nWhvRa2X0YlTbkwQ4pCIjLNtIjE/L0H11YN/XaZcw++ZYZ2vnEEI2bC0oFPsDUCRlIRBoJ47jmpAEKOkAOBcytY/KT7+8H8hvwT+BLLhU6voSV57AAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-023": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.5,
+   "giai điệu và hòa âm": 8.5,
+   "phối và cân bằng": 8.0,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.38,
+  "ghi_chu": "Harmonica hát, guitar thép đệm, dây mở ra ở nửa sau",
+  "anh_sha": "93b59b9653f62e29",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEJklEQVR4nH2UWW9dRRCEa3p6Zs56V9s4i5MQRUAgEcoD8AT/nn+AEIpEhANZbCe+vj73nmW25iEhilCgnlqlT62uemg14oM8LP5TfPY7tX113Yx6mK9v/A9Yr8mqZabaoLr8H1B1vTiftehk4AEt7E39CZCIoZhhMoStZpnA8ZMbR/0JV1QmiPrISUz8foycCEoUZCz29WD02HgHvOeFIYCMKu7c8rQe1vuFefs2jbdf6L6wxdG0CFtbWgb4zS8D+X5MU7W8CLEW6zY5gChnymhwcFFuV9X3K2Je9TQZG1W77HisY1NMIZHNEjlQm+aj8/O6dVF5I0o8pQnzV3Vsxpq6S97deqFH2/AsNrErtCEE5c37MJkyvTvd277cWx6rYD6kDmqkd4VAQdQ/EQEowUf1iDC8CEJWSmVI1gTKSFFT0ioQi1IqgQudOHd9IXtAnEwQZQp1rXMCe+GIWnGgzFzozIjsRwyQkEPSivtiaxKi9aHpC6R2X/a1pMuW096baRTtI00U2DcRo5ooZHTYR90PgwS1WAWWzClLUFbSUGihHFLwlDzDeCeDIoTAAWAVp8NXfSSKkTaFrUfOSONez5L0aZ8Vmb2bEsCewzb5Xe6rg3Nsii47s93JctzFIK7IZvcity4CrN4MTTJtavFczYpdTeWZXg+bxtihPCvL3i2Ek09gTh2KqY9VUbw+a22/nV+kdFDFp2t9vmysn4Z4aIvRcvcM9Dx0tQ8725+dTO6KtP/LayVBX16Ja3U8VcfHkX0YNsc7W74xzWWq3rKiiyrnavRdmeQ4pKeOtO0AxpjopbVDuA6h3e9nMAI/pWGxlS6E+WDpsq5nGYRqOSfD2a5K2l4fzPK26KJ36UpLdofbhYw6SyegHAfQBnmsr05lNo7blahLTudJpVCoWT8pmU2ZQO7o7Kodf+Xza/X5n6fbc3r64qiL+PLZKxpyyfFicdGXpQKF9ZMvrp6c3Phqd9KdnNz/ek0PDz+7vDfde3y8fn3n5bePFu3rB3cBdstFsZ3/4I7UUn7S2vz53cF+ebjOP67+uLGY3VqtTm+bmT1bc3UU3YNUOXt/drMly+03Ex3fPLjVzuZFu3hYc1OuWnMc2NrMR31lEtvHK3Fyd+ELueket7NpOmhuF+6zvKqUQHUwGErsGgyGZdfieoa94xBLXC2wbWnQNg0NWAMwgAOsAgqgABxBK6AGagULkAM4bY7QR5G+bc5Im/28fDOZKaTFtXeFse1GR45LgLVLmBJgp0yUveljTKQ5xcJySoPxmbzqS+Ldz3fAedLBaJ+jVTADTdqFKJyoypuQxZQVwPWdR+gSZR5cXyhw0B5IbooWKrvBmqAzN4AagpYRokQJlChREtmnUbt+5q0kQyqTlIpU9/L2v97tb6a3nlQywYiwVF0ZD+f6bxMfXzSMoyJ8AAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-024": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.0,
+   "giai điệu và hòa âm": 8.0,
+   "phối và cân bằng": 8.0,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.12,
+  "ghi_chu": "Piano điện nhòe với dây và nhiễu băng, cao trào ở giây 43; phần đệm vibraphone rõ hơn trước",
+  "anh_sha": "54f3d0ade6ed6552",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEF0lEQVR4nI1Uy25URxA91V23753HnRmP7fEYG8wjLCIsZYcUKatkwSbKL+Tf8hVZJGsWkZCiECAgGZuAwY+x53kf3bersgBFCQSF2p2qo1OnzqKowqcVnz5J2uVWPE3q9ZDE9PbHiDS9kGzRn9Z50STrq+7aR4mzadNfUtP2UE6aSNEFw8vWOr1PrCAQcMORCARADFTsh4o1/+emkHj3T9wYMsaAfF2JWa6qADLV6nSy+CPcX75akRqqRYwxROWkbh+4p3nRWTtsnW/E8bWfR89GxWrzZHTWH8fxPDkc7W5tBnr1Y5POEEhBCpBSb6H6DgEgtdEk2/eYvG2SE/ekt1jbeNQ92aLtjZ92f7laHN/5df/5zs2wM4svR7stCvCqKhqbKOprEVWVuqnlQg5C3aioRhFV9VR9mAQAKMV/DSKTKEhB+tYiAIKCIBrxt1EDYqobkIIAQKEENRAiCAyUVE00hK4NrGUAlN7qqBDUQEGkb3tihUDZvMvqKyMEkJIYFUNCWrPaxlCdwIiTaJCvBVbfQCkkYqCitmFboeKgBtmSYVFbz81aF6yhiaR1FGuECuNUy7wRa2OVoRjAejRILMASguckeMPkXWCvVsp5psyLtOAFsamLbr3og2NoaBaVl8RHebsnzMtQFae2aR31IAnlaRHm6Le4OYrx5ejw+ul2p/usNax2eo95MagO9w/Gv9/IrDweLroDZKDJ/cVgWqwWa0Qp4kmeuov2BOKmZpg+3GvD9k8l3f1OeflwQZpNVyG0ztNJC0U2L1/0k2X7TTMzfjE4m8hwa1I7DtOIYEt+7SN31D81+SppJqFKsmmTHOhZvjmTP4tXNziccGc1s6GMastWnZSry7YrYx3PBylqiVGTlZkUyhvfu90fzk9G5HozO70+mrUehelee5I/qfztcUyPOxc3u+mIuPWFRtfZd+d7mwfJTs8P2SWftctrg4fj7VwxmK5fyZovx5FVon4l/dVgevFNNnr9G5vt7N7xgxK7t74+PID9tjs8fOzOhgyJZgfq7v52cS1z5R1kYzfw+8fm7tZg3C2Hu5SOzHAr0NI3Nqp4HJWfO1p06/YJ50XyTPJ8EDqzHiIH18kizeEAzPoAdLoGYMUpgIshgFLbACbr717KpxX7kyt4o+cpbXdeeLXlrdZhfpDHaji9etTZ6Zjnshyst42h+eGWExN8ouQTgqVkDiPc0Mx1DEvqheAcgTWpa0A0ig0RBkDNgujTigtiKaGg0nUtc3GVnvPKBcpKV6UutObWs6HgL+Fc6C7T2qQtAl0+GIo1geoIJI21wt4G00RbM1lS07GFJd5zVJxtvXffpcx6i8Q7Pl9b5jI0F/lsvQVaTduqqlaNwABKOoFYqIJIIWTEANnAcniU/3+IVwl/AQC2XpYbp9/eAAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-025": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.0,
+   "giai điệu và hòa âm": 8.5,
+   "phối và cân bằng": 7.5,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.0,
+  "ghi_chu": "Đã sửa: đường đàn bầu liền, thấy rõ chỗ uốn nốt; phần đệm rải bốn nốt đều nên hơi khuôn",
+  "anh_sha": "c9084a8324670215",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEMklEQVR4nI1Uy24cVRCtqlu3b3dPz9se22McgUMESCwQKxZIIBb8AV8KHxBYsCNRICibvO1kYjv2jKff91UsCESKFCm1Kp1zVFWqF3bwYcYXJzQ8P76QHLGrPt59r5ASgD6tGu7g2Trh90fE2gKDoCchryPaNEZhj4jJO6lja4tObO4gCVSThB6UD8bTO1VgR288wbeoAKAA4FswMuk3nNMRbYIAAMGDK8oERbs3LDgGEGyUJRcnL+dXY/ZFrSv79ID/PlrvkFYIJQ0BAC8sm7tpGdbHxSPX3zrTXz7pr+d3DmmTbo+qfEG792/iZ8pxfX8eT2zwNrKsFF0ob8/COp55LOOpg1c8f+FsMVfY6KBfZNe8mcz+2ju/EWT5Ul8Nfv1ifufG2XE73RPzdDrM0KHVABEjiM3btE44cqDOWZytxj1nLgcIwgAO+/+mERRAfNOrAMIeCf8HwOMHLwUpEIpAQUUEoUgRIknUHjByVIKCIASOIQhAL7rPA1lMrPZRQFzRRhXSwJGFULBjll4FDOJr1SU25L0TbBEaqoNpoTchEeJoBFhqENX6tBbPLfqu6LDXrg29qBjspMt9yDEWjmPF1PuyXh+0xrpQOhVaMheLTT8UUwV02AVYAHDYgnbq9cCfT66ENp3pG26hX4VG1i31ITdb3ZkcyILB8gpsL1fV+om4h35kfHPpS8dx+7pqqpNYVgkA2fW2r6dyWa6qdr7z/HzWr24/ifYR1Y8venOVhVurbd33QGGmaPjHn/lihuWzZ4cH20H59f5ptvd8ecVYTVXy+ySZtwJ4enfKD26+etjdnHb19aTtZ7oaDX+5Obx3vChOLrW5Ve+f/rjvOIyL4V+LLHu5Kutvnlj6odm4O/jJWfO5vr08MN9e3/j5KzYAeHKv4M2sdQLh7NOquMiSQbvO+0gmrsdexsnw8W/j774PJAMEmp7u1Avcy++PJuPM6jrtRmk5qqbFJMns4qfZEoH8pVbnOlIqZqNujLdQ2sn1VGMFs2bQuq7cX092lgjkZn5XTdPCxUJ2hblfymwycvZARkOl7dIlmKQGgI1GM6CkHfbjAVtXZEQ6gsoT1BSzYECrLCcBkmSHOR5hmiUKRQ0UHgZAJjwSTnIFqYyikRUw5EM0OJHRQBlKzaRJMxzxRPEYxgOwNKJdzHDpWKWkMqWyVMWM51olBvjQ7DWG1EeKjJop4gwBsERCHzWAR2AfEkGvRHlngJpMRERHbAcohEKoHRFJ1KgtKYqBUUWlMIJiFVCRBwFs+gwChBB1sgUyIiZg9GU6vBz0WlIl6BQiAIeNhseOnSSz60YlPSyvI0Ktxltyyif721BlvNCKuweKzKya9NjQ8nKQkTVcGQjB6CaT2CVMJiADNlfDd049WsSy2EaGXDdxoAEAFXG06h3h2TWChA0AdMNXsDf79wX/A+82VYTv2KmBAAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-026": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.5,
+   "giai điệu và hòa âm": 8.5,
+   "phối và cân bằng": 8.0,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.38,
+  "ghi_chu": "Mở bằng piano, hợp xướng vào từ giây 6, dày nhất giây 36–50 rồi lắng; đúng ý ngập ngừng rồi mở lòng",
+  "anh_sha": "d0a482293703cf03",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEIUlEQVR4nH2U22sbVxDGZ+acs3v2ol3Jkm35lmCHPhRKoJD+A/3XC4W2kIa2oaWBJo2bKIq8tlarvZ3b9CEQSDD5Hmd+fN/MPAwO8EFewBclN9c0qc5vLq6rr86/BFIEMII1G9CrLzpiawEQvTSKAVmMxIICBBF9Hu1bn9dIRJ1PhQWHYURIeTj93HGge3IYAD+tBEnqHs70lDIGZT8OYCUAQAAn6lTVCWgbQeOd+fWb9tXJm7PmMhZY5wIBsFdD9LR8fvnsaqike7B6kP9Y7qbXOqsmTebj4vjkh6vN93OL6/+2s2fRu9ld6jj4tEv1rfDSAQUAQJbiYJV2T54INBKg1uv584fwehIuNqfql7xJfn6U/fHo39PufLaMnz7qz9GiUR/W9AICATICez+uDlIj97N+CgiMAGBxlPedx5IEgA8MAAA4HO7h7pMkiRAwUGAEJmBES4xecKBASAAYCACtZGYcpVEWKDBKL2hAkIbYKStRIYsxYjVIGQziIAZtUBjB0ik5MstBsfOjIM0hHhiRQQYPuBV7vZcOKGgTQR/6ole0l03OqVB6XYTDhZVsRlHZu2JQXfAwcdo1aKqqhE7vp26CNFn1Ti5AusZpnsrpLiQDppoxeZ32LBXm0SwlHZvY58kMgIIJEHm7N15x1nvTeOFDFHHGIXQkYGyEFAAgUXbiWqyL2A/7QFnub96AmHLVhcQVEy7q7DYpH+QkmQrCTd11s8FaW/5zHNWKt6+W6lbp9kVKB30//FlfkATD2GVGV5kIqYuCkYVtpgdJwflKj7FKkyommThph1Fs4e0ycW5LPF+a3Vrx3e2+viv78kSL9aw6OSoZJDujY3MYjXnGXRZvjjKTGHyTi9lE+22qDianUbUEkPZ374UIu9P41hdszuKtN3h7FMU7J5qHu4uNwP3VHICQ66F2N2xd4ezG9WFa1fJw3Nu6F0etqps2OrkzASQu4uMXk2Px4uq7DrR/9fjbVTGHdtCnxfFv+93DZTm7WZ2Qp75uI1HaM7Ve92W3iF7ettHL90vUg3yJsVaj/gt1DCDVbNtk8TZ5XNlC3n39+K3fHrtaF+ldGS51VPw08uHy8t2hzM42SapSKDg5pjzFRZkl1IuFzuI8j6dJnMx1Gh9aqSYnR2Y4o2LGPT5Ixdn04jBsucSLxbQv8vj8qIwSCYAtB8HQx4gMo5SM2CbM4AmQ2Gh0AkZNxJI5AgApBAD0GgACKQAYMAaAUaAAaAUwYDcmAPDJa2bkYCNARsCPHem3Cm7UkFRxNhBEXZ5tvBCGcJQhgkXY6m08VSCk/XvInOgsOT/GrcI9V6naZm1Uq2KT3JTsY7OZZ4Btk3x8D4KQEaw04v2c2nyXt1oqCOSUIGzWS9i4XjdpLzzoXgdHRlkkj4xMqKO7tFsc0f+lWzgL76WYGAAAAABJRU5ErkJggg==",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-027": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.5,
+   "giai điệu và hòa âm": 8.5,
+   "phối và cân bằng": 8.0,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.38,
+  "ghi_chu": "Vĩ cầm và guitar, trống nhẹ thêm ở nửa sau; tiếng hát sát mức phần đệm",
+  "anh_sha": "93105eb94cfaf403",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEG0lEQVR4nH1UyW4bRxCt6m0WDjdRFrV6UxzkkiDwKYBvOeSUHzbyDzlmEWIHdhRLpEiJnBn29HR3deXgLF4Qv2OhUG8B6qEDAACSAEnAJ6CWF2Lg9l4/Xu29HjfP1P8vVqeYtQdtxfJgbD5xEes2DftOCtb9sAsaSbuMSBX5h4s2sqSggaTECMjRRAGA4kMR2MuPWBgZSTK/a44ESimllCxBEAshQKbABA6sSw5JiiRQSIkqJldYqFO6nRI1c2hPLnm9t+6m6zQhcTDfAJr+EYK6+sHnbBOyIMGMKAQlRkZ+S5kFTJi+Oxe4cc24dTWGZiDC5hDd8SWvZjdUbeOIxP7JGjnffaMCeg3AyN5400mNHI0jAaIe1joPGWfsTZIIAXv9kWuSJKImlum/RAI6BgR4q4gB/82HARkZAYAREEBByxJSUIExt0Jg0tEr4QUpQh0zjAmyNDZBRZd04lrpiNFFLIIgucWUR+ZQKq889KWsdkZhjBxF8uwTkWcmE7sIJLokSXuVXIx5YgUqtsY6ZSGl1FsDkcglkvWul1JazEuf4p2cTYIA4YGsSdR0jiquEWOtXedNT9C0XYxe5q0HENhbrZtVgFGG6SUJR2mw4oEXw8X2qEg2yHpZWwDV97wII9tMblkO4U6LHgMv9dQ1U/din7QDlpMKQPGfMNtdVbxUGH9Tk8TGUhysd0X89QgvhnkJcdsMs1wpQhdsQ2NxPevrm/ldoWz0ULosvDlFGdtmNxNmGFS3RZe8GSUc9Z06bLPpWtLxdcx/rI5E3wbZZ6qVAMp2m30LVt3avB43yon9NaC6FkdZbv+wveCD7XW8egIKrMyj9/WwoZLcZdHb7XwRiydXD27CFhNltsdtCSB6Pwkr+zCuDnm5+mzPfF58/eax7F9sL+o53y3ESX+q+8iAL55fPeKfd5kb69HNpjp55fXg9cxs8KxdjP1xHc8arr//lhTeb2a/5+Ppgxcrl06wmMOrw0PWX02fl/O4Wyufm0WwCRQcj2cvq6fjQj78RT6TNMh+HHyx9tVkPHp6uaPy/FDRDpf3VD7n0RmV5YhyN6qKIsjjTpqpFeeGylM9OEau7h8dRdwayi4UD8ut2HTTTJF66VRddNOWZWRhZJK9/nKPsAYDALCZAAC0KgeAtJ0CANyNJABYKAEAbtB9osHehfKLM1i6mBKRilwkU/YuQIg6kIlYnC87Ibr7Q8D6ZqAjE2PQQfocUtGBNz0VHpKRKQOOSpRC4O1PExAJ4J8OQX77v5gQGf+ez0ZCGfMQ16IVygtSUUnQDSAj5+sxIIL2IFBWAApmCqpQ6HaSKMJAQTuViypCIzu7byfpnrwa7lgC2i4HG97rUUCSUSWWUZEERkZdCsWvzsryvSDuSDMiMKAUCNhnoHKAvwDkCX0YlnL3fwAAAABJRU5ErkJggg==",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-028": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.0,
+   "giai điệu và hòa âm": 8.0,
+   "phối và cân bằng": 8.0,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.12,
+  "ghi_chu": "Lofi ấm, nền vào lại từ giây 31, trống rút trước câu kết; gần màu với MUS-003",
+  "anh_sha": "e60c853f43b3a6d6",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAENUlEQVR4nI2US28c1xGFT9Wt232758GZEckRaQqWbMmWX0CkVTb5C15km/+QH5ss4kWsyBbFx2g4HM5093TfV2VhBYgXhn0WBRTwoVDnLA71AIDM+B3J6gdb7883M0/Fv5dPZ78NTp9ntzniAnDPg//ti/TwkEYdRTcYFRtjhqFoczZZHv0a7AFESJREBAKS0cwERP7120ICsElWSBIMYBi+iOJdhMkmm49cFGLAa69Zirs6VJKkxUFzWx5iAR3ZQOpHAEni3eRfcnW0NZ/+cLFa5nz6ZvGfkzbJdnF7NtCrt6dXxfxJAXr/5mr2jhoXtDy4w2RA1ZTdqFVS5EmH8/V4J/L6SyYvSld2VTXms39e3M8lz3+aXU5SKFcnNzO2L26nGz4pKZC3gBefCVXLZI0v0mBj2doQXSIpFUgCBOoNoKTKmVV/SSSZ/MumpPTRdaKBAFUASkogBSEToJQZBCUCAEIWykmzKmmykQmknLNKypyJGGoIAGoKokNE0EyIZWBSVpM0SVJKTMzZkoJRbceCGDBkphylN0zJ5hSHsUeGJOFMyMzI8yCaM6c8EAeHwUiMEjJyQNEaVW+kl1BYBSTFwI1EsHf3pW0LQjzoQ5g2/XzQhAyfvUkWEoeH+n6wo27Hzd5w78qBbi6GK5fu1nXZP+6HUrJzkNjs0375j1nk0HX9or58ciixQZPyh1zdxtPrkzejNblCDpvrcbMvbub94cNU77Ym3oSupv34/vH2YdFc63tdfxKqJOr3/uFkNb5sYufXY93vu+ObBD/m3er4wQwb6cIlfZ1k+PH98YpXm6n3b8/99XE09/sw5La9nw230Qw/L9eHp1BIuO733aXkG/Pj1uwmK3f1YfRh0bBuzN1J2lJc93x1quDxN+ehmN4yrTv3yBdxteZuglnMshGMp9FdDPluNYDn3//t78cXJ3352uxfnh3qP1H4rvvSvFimV/lZ+fhl/OYTU80JzKasXpRTN9fvXg9TeZS+rRefL55NR7R4evxs5/7sFvmLv5ZgJuIRNZ+eJj4LzWdnefJt/flhtn30Sl76o+Wkqvu/fOFWEIBh+IjNyCCPDY2Lyriusm7kUnZns268/OqIlkEITFN6YcrEZV/bcXaHaTTH/bJchNGCJkX9fFQhg3YoABxMAWBXC4DNAv+bsT0C0KH+WCl/ROJvz3GjjfX2yXUKp62ftqP749arGfJsPT1/X+7GEydM23fjaqg7NY31856tL7zbGenqh3ljXTcLEoMuSgiJ8fkQNFjrfU6JYxqg0WaOqkF7jZr4ICzSPaGfTEvGl4cUUPiqKQM4FH1IkBBCmbwrAQH11Qw2Om8rTH2RiwL1ZtLWIU63dapK97FIm7dHaeb+39+2y9pYk3tryFrHLXWjJSTZHnsFZYKCkA36YHiirJZIEVIGFRxE9N34dzOkZ4z/AtDGYuKQdJUMAAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-029": {
+  "tieu_chi": {
+   "đúng cảm xúc": 9.0,
+   "giai điệu và hòa âm": 8.5,
+   "phối và cân bằng": 8.5,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.62,
+  "ghi_chu": "Nửa đầu nén, từ giây 25 trống định âm và bè lấp cùng vào, sóng nở gấp đôi; đúng dáng cao trào",
+  "anh_sha": "fcb914e89f8b2bc1",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEDklEQVR4nI1UTascVRCturfu7Y+Z6Xnz5n3ExMQkBCJIEEFdKAS3/gl/nSD+BBduXAhuhRBJVMTk5X3MvJnpme6+3fejykUEkzwjnmVx6hTnQB3sAQCAFSv4T9DFL6ZsD+pxbSxfzu/nbyVW9zjf7ut8dL5ff7h8uyzWdZr0LlMsxjpGBpuA5VBfIfYAAElB0oAAIkpQ5F+ECQkAzJW5ML82jIT/bAsCAECQYWOag5/uuRsFZOi6rNCAOBCrZToZ7bIXk+npzcFMfqieZ9vcbmwoaH68hqdHxZdFwPpRyP/c1bYvW1K+GHLaySsnTaAI8MX7Gj0BJrUzIa3K6cUxpPLH2VN9me89njfvZsfXdu3Pd6sHGNBfMSICXd4Uz4/BmkTAGAkhYH8lsZdgeC2jRAgAAgCCAqJAEBMwMgJGFEREYBQCJCSAXjEOuXDU1BvtRCCgSCLBQkcajFgVSKKoIYL0MXGAyU7nHacE1BtnAg3j6NocrBuTdBEHz+BjZB2DxFjzoKKYwEzk4sC9VeUsUDoL1u2UvSwwRpjsiuwMBpu8EmctmkkAryCvgLgb8l7czql1nBgXNrO+ULwpU5p0rXFZxxKxZyBFKelVtydDqcNipI56iQsrbcLBTwyHoruskkJRMC25K2nhZXGiS9J/8FBjdEOx29bb1oUzlBaLHij8HsqTgUfLeQtPwu3zw2d+6pJOm+FmqhfjLltfTlfvHQNxdK3zJ8X4vC3MWZflsNouS086XTzbp95LPHcmIJA/NdeW65ntq1gXB/mAnBdKvFJtPud1hdOSoQ4KiCbLJ37/jNYLLrINrDzsOmFZ581AZmTMjpvxKCQiuFB5H0yVZnjhbF7to+K296XKsjAEnUqnnWIGmnzVtN91oO1hWSc3UgfjJyESNllrW9t3Mx92nI+KRGim1Z34zfXq18cPJ9/enz06X+Yv9rq94jScH06N+a14dm08MChArR58dOvWJ0fq7sc373w6VZymySu32OSpYYlpHPthAQQAgPqzyY0szbPP37mNB99nextjuMhzZayZ6yzY4ojRa5Far1SuBraXdmz5a9I7BXA212hHWRdTKB9+kHALFpoxtNbIdgqbSnk/htU+7HLD9Qw2lXJSwuX8ZaX8D5A/vw6rJkBSfSZIMY4c9JLI6wHJ6lunqin99ZnG9ukRoQgPYHsTMtGm0ZFj0sl6MmEEHlI2I8DtyeiVl/67fUwkWFUvI4FggCqtdLc/J2o58drzMiQeGr9sF13vdwvnotR+MfRjBOIRQte7GHQXyLe+gG5w0AySwja0FWZNS/3eCLDZHLzhb2DtTVTJF75MWrksWg1ASOkN4gYhaVaBUvKCIJ3oSiuCFzfL14mNVl4lEUSxSmFizljDX4wRb4Jgn78KAAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "MUS-030": {
+  "tieu_chi": {
+   "đúng cảm xúc": 8.5,
+   "giai điệu và hòa âm": 8.5,
+   "phối và cân bằng": 8.0,
+   "khép câu vừa thời lượng": 8.5
+  },
+  "diem": 8.38,
+  "ghi_chu": "Nhịp ba rõ, bè đối và trống vào giữa bài; trầm khá đậm",
+  "anh_sha": "4649c27c044c3725",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAADxklEQVR4nI1Uy3IVVwxs6Txm5j6w78U2xoZUQlhAJass2CWLfHi+I0mFVyjABmzf18ych85RFoSKg4tUtGtVS+pqlUQB/y/su995Ok4uH76DKzaOy7Ofv0Cc3aNmc0txKzXgZv/s6AsdabOrXRInpnqKZGr1iSrP3Q3iIGqqkMmGXKkQCyqmOnNjtPGfZSqqvTm5WPpYWxWxQyXpd0UXm7tOavSpJTIVYKDagavokOKljTOj4UxVgg/3jjdyledNfdi8XN39zgL09BeOvvSqpABIP2n/Gzc1AU9+IKbzqBH9tlz6cUqIV0olWFkcDbKNM58f08vd4Y8tZUpOSYFckCYs1Pd95vnqQTfqrpHOGpezc0Cm+LljiaQrN9zJ9OVdKyld85EtAE1QIySMWiwK1RaFkk3kmhqM9Yxsa1El2Y08W3MlE4mxa8uCtpMVudwu01pnC+69LakWKuNuHBODJBpouLKgfgipM6Ot2xInzsLmvmQTVpyvUhNpRLS1MoVGiyDAWx4jjbMm2/haoi2bPFpXYuCUW78ys6XbFikWB1ne6mJyQLBVimjceSPreTsNGYjcpPOOKUSzeHVsWLUowZZtTjab1JObX/j1tFml+fuDOeLQdX1/WHoONQFgLPbm82WZnkymv7qLxdmFPVqfnpTdrZNXW3S/8eFqttznLej50zg6xNcflsO3r0+euSM8dyxHR384uyJ9ZN6EOP3p+yZbI5Xo/fZ08nZv/qB5AE3d6Yt5frHczmZ/PvblmD4cThrAlm1KTZNSe9rsQrsZpLRvU+uJ5hXHMUhXfBiUYOVsjNbUXoJ3oYu5mjDsX2nXi2kHz2pF9t+Jg2Vvda9n4yz7xjcSYbomsNdMdtJlajSQLQ62vAj2jY9q2PhVq6HtjTiv0owTXrcWPDazZ09a2DiWlRsbXalzUUbu3VB8j8l72VgpqIph3BeFlQsaptuJGcQZSiLZJzViylCqUqxliq2bbvJtBglXlkxkuFZTKStVtpkMVMHMypb0Duz0Ua5WwKV4k5kCqjLYomhRaliakv2diYI28MBuBqz2gZEb6NUSuLgNbBuPmObAhwMA/3Ez/w6bzu8D67VEH4xRk2pFaPq7Krxmo+arcZ0n9yxAu/N55VpYxJpqqlQtsIapVKXqwKZI6z3YxrOgBODTL4EC1++UFLv2DsHW4evEuStSmbUUU0wtzYCpCNnqpLRSeI8AO/nm9jXJl30e0nTl9ODzB2JpUa5B03UKJVMjKgHEH6UAbPXl/ck/xFhAREANocIoKWlRN7PAX7kHVfSBrJW3AAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
  "PRP-001": {
   "tieu_chi": {
    "nhận ra ngay": 9.0,
@@ -2264,6 +2684,90 @@
   "ghi_chu": "Giọng người vang rộng, tiếng loa ở xa",
   "anh_sha": "3175f1da7cca5b1c",
   "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAADyklEQVR4nI2Vy45cVQxFt3187q1XU50HSRigREIwQEhMED/AD/Cp/AdTxAQhBQIRpLur69Z9nZdtJgkIIaF44Mle2rb3xJTwfiXTb3vcPm2xO8r/g+XVJl38p+vbb579L0gJAJxw9+jfghMAOOgdeLqNzaIZE2pf+XgW9b4FL7a1tGnUXvztWKOGhqDy1qV0AAAjAoD2dnVa/3tDs+7dZIIxAEBZ1zmgEHFtQS1RSQEL8bjw7CU3vZQVwOoyfF8/qWN+eH2ze/Tqwa8Pz/mL6eVH+x/7T/94sbzWbjjk9vE6fkU/f+fcZScgysIWKwllMSdiDgmsIGeybwUOS4ADpcBQ4dWhgLsBgAIOAyAI2vWpBmnbzSmWvmCPy8YKR4oyQCqTCVXI4cv2abr4g8OdPP7z+Mvjc/r88tuzww+bz14/n2+bDFcJz/L4gCZpO2/RqbI091i9q8sRC2+WXrXDtLWOPTMl/m+OkH9ydHICYIKEuEY2OIGpdOqduZF6bBRKNOIiUO+F7vzhqw/D0s9b9P7m2VSfDK2TsT2+3/WnRwt3d9uQ8nOxlI+XI806NzFKafK6upcFSyZaWzOddJMnFzQjK9Cag/ctAalUt64pKvdr9obS5VyIrWpR9doctZjORb1kTw3Vloxa1EsGZZXphrp8o2G5NNwnfpNwv1y2Uko7H9pNIuVFa25FMOYwLkH7ESE3m7xQHnI/RPNzP2a0iGUElH1Xk+ZFGGtLmupMtUZeoV1CXnMqnme1bJJfzqw5cZf365wCakjT5Zoz5v7UtVvmmdbbq/PX0m7jMFSVHcK8oibaWS0n2pfal7qyo14vcaLKSks1UZxnqvAp2hx0bTSaZDWQzXunEEwklIyxqnW26noJ095chy7R/VEk3oUwytWwq3mVNqUNZYVBVi7bsp0iIVGnlac6U+CUIpU3xOk+VH+06afBeeh5O44017ae+HxaZakHzyqXs5NQPS3HNdxI/R2Zzoc5vNbtoJy59i109xouud+UJqAcZ/hWrbiPXrXsaDUsIlC0VmC+pJEg+TZQsfQ0ZWeUdF1PV7tZNjHLzW7e3uwpBY3MJu512l3kvDh7jWHFlWepefVDTX22IXANBeRMnbiFmA3YkjGpw6kFeIhyYIm9iJOiSgjGtDHdWEXkxqTCHqWHmGhgDS1YRAemymBXRBSnTgMRapbGblZUEBsbFc8QM2Ilp8DKGoyoK2jRK2WzYBq4QYoT0f2fBMCJvUYLjQgOZ5gTgRzsbsGBJzT4Bpj3AC4fvGvDEWhlB8xdfCue6X3fx19DKtWzP31J8QAAAABJRU5ErkJggg==",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "VOX-001": {
+  "tieu_chi": {
+   "rõ lời": 9.0,
+   "hợp giới và tuổi": 8.5,
+   "biểu cảm": 8.0,
+   "sạch": 8.5
+  },
+  "diem": 8.5,
+  "ghi_chu": "Máy chép đúng cả bảy câu, chỉ lệch dấu tên \"Mây\"; đường cao độ lên xuống rõ giữa câu vui, buồn, giận; nền im giữa các câu",
+  "anh_sha": "ec9d1a18ff9f5e09",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEAUlEQVR4nI1US29TZxA9M9/j3ms7sR0nJJAIBEWtRIpARYJ2w6ab/ulKXXRTqaJl0ZYCgZAEEhLHsX19H9+7C6KSVJVgpBnN42hmdBaHWnyeycnLIMut/YdLnwIONztsZM6f2kjzKXzhA1FMvqCQghJBrPwPsA0CQIoCQDgPiT6kHzuAJNIUGU2GIJoMQJ1FTjFmAIBFkEKXrISVeNstmvbmZKmy11LNmse9SgjSjFKL7uQko+2dfnOHJD3p9A+am79rf/xg48d+7+7kcEeor/o/3Xui5Q8779zq9t/98R3I0ArXuNqEZNqmlqhMazmYZlE3Qdam9aa2rauZzMtO3i6+fr08Nzei40K96pSkdK7ERKnhqxPF938ZLr5xZHxBgbgpUpBNTkDV9QLBFQCA0msu5lJqd07PBR4u1Bc7zI3l4HW0npIQ0UpEapLQC07J6DJar1PdaGb4NvpIiWOiFF1I4OBdohYelqyLnkLjGkgwJ3hwzBPgFThwI4wmkZwHigBCMkpAIrAtzbD2Jen8jJVq55USsmOcr8Oqnys/OG7jqpeYdZuyvDVmpULvtP6iDcGEyHDl6XSEdl73MLP1LTBMwHJAV+g2Zwa81y2b2ueZbRkhBQkuOgTG9H2oLGLgXxH2sdBYsE8zOUVafheqd4sGZXMawAhc1RHW25VIznonVFI2phJNy1Bn3KDIhAGjTjaUsBNBbXJHMbnmbDFl3w00IXJ5WcL41IFEdTjYsXg7aZ+vj87M0drZ/ttxsxWf5nvj42/jEXK8WN99DAnj5OkEc7e7ez8sRC1QvDciiLF/wyGIk1BgSjaBcWBwdAOVtHkrXgz+2OPTzUrWYT7pLAfkW5sFbvXHHhJrb3ruaUqHcRzc7f24cmr+rGd3edD+/OVKKn9LK+nZ6EQExt6gLETaGzu5hOfNxtCu43o4bl9ffxhPI3NvSKthmyChrg59F1tdt76peo8U9fVjdbKkB4NHb/4Kq9+LSbp3snq8InH76pWswL1kY08+uBF52MvQX1u6n6/IOvVvZrvY0KMrXuJu3ss4jaSHou8ksdREckDbYim/I+Qo86kYdRJoDg1UXWDR++CNFvBtD5j1P3ilFaynz1Yz/6xnQOCQJFNaO8iEQQKkkUrYK9Or5+rFEoUKyKpItFEZM8uiQmLaaOUAAJY/ilQ1YUosHEP5mEhYyRExc6q4dJklQJYdiCi3NnSbRAYiQaR4WTKpOmi1jYGLNoxobkfTYl5Y3Wbx2nxwYSlzrJejzqUyHW57yz0nsl4SKKScjk6M+NeI6mMZg/JJRV+Qg1dWJkCVI4+lSz+myIwA6YXUnqAgk4Lljvovj8nMhnXQw+PYPdQWGzO1ej65DPwHPzBXOrEW214AAAAASUVORK5CYII=",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "VOX-002": {
+  "tieu_chi": {
+   "rõ lời": 8.0,
+   "hợp giới và tuổi": 8.5,
+   "biểu cảm": 8.0,
+   "sạch": 8.5
+  },
+  "diem": 8.25,
+  "ghi_chu": "Giọng cao, sáng; câu \"bận, bận, bận\" máy chép thừa một chữ \"bận\"; dỗi và vui khác nhau rõ về nhịp",
+  "anh_sha": "2b986aa76377c77f",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEBUlEQVR4nI2USYsdZRSG33O+qaruvd2d2wNm0CTEJOKIEgfiRsWNoH/UjYssRRRx0agQFBRBEyFEu9se7u2qW1Vf1TccFwYyEIhn8ayexcNZvOTx/06f/JF0nN5984VniNT/XVE762nnWWJdh7C11MBQxqzFjkzYeprokwIQNYSSApAYBCQFPE5NsAQEpYV6J6DWUWZ0DgD6/2h6Y0eN+2cY66eLdT/hPZumy71Z0jtptCLccXbNtF2s6Cpp+sEE9WH748v3Llz/tjr8ePxpvHj82e4w8/O3fznlQt44usP2KnQKIavOD33n+x59H3wYhq7zedBdv9KROt9T6pjGX7cTbx8Mc18WBy5uLOuKcfHElZnU3vo4WW6c+I5eChjaJFnqUZJ0KWepk0SRVkREOhERaeNpJ+OD9zyBp5BZIfbaClMqZBDjVKZgbRKCFVGiTAHFlhk1MUIbVsFhJV7iae1BHSLX5GPQyOPY+B5a/spde35YlJrPHtvsVo138XrDwsvtZZ5WWcc6u00wIUmOcV1kHTxGVygXM+zQDQoqa9JqLKYTBwY4FJbSwCQ5h+zHVZygz5EyhEaLMfVtC2jo1M1cuLc11HZpxuAzdxZNmvsMcxpzMvqkN+egsRdrCvmkOnXbB2dDE0/FZzTRcIM+H9bDlVyTTtCyn/u43f1tmjM4rg7PVfd14VEfBtNhcbRYb8/bOtvBMEIXloTe5CDLpiHp8nREtzoeVlh05Vg523pVgenGvf6oKIud/Yyby87NXm4Hg+dV/ccUz3VLf5i0tX8BjFsby7SQ+vbkDH2lNsfjLyUucLuvhru4m+fLC/P45/45gPHKbuON30/f3Zede7snG5Nv3B25trzz+wbWfv76zK3fQ/nP5wkaN77Xw1b44Fq4gve+uHHVfHS5u0kXtvdeex2v7NvdT+ab7w4HnDXcpyloXJ69dSFvvL9dYLPwc0zeWehNTN/pzatb5ly6RNAwFwE2E72loV50BGNLC7e9Fh14rXhzasglezDXoEKYxLFRUAYsmlnBViwGbJUYFkVmI2iwAguMMgSjsghbZTIbIc6kdVYQnTmDPcrS1dlySlKZnLJBpULIsykfwdqcY9aeQ6b/vWbxt2lTSYDxxq3UTmhiFSRopLKpygLrDzzWKNUs0jTA0Y5CP4pNTCasle2lJ2bvgIveRZBwmnimdtYzc+RoybiHHutsMGDlvAElilA8xOx6E7My6bFGrHKv0KEpR2/HTqWkgstZYzFdP3pkKHWWPF+UozbZsi5CmMR2kpTOWtZGqx5pXB1qCqlIKojh8pQ1vAZRBOkiyexhI5EbXQQzK0oEQ3AQIRQS9GONchwG6LYCbxyNqfHUE7DJww4A84j4L4INYgUvq/6RAAAAAElFTkSuQmCC",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "VOX-003": {
+  "tieu_chi": {
+   "rõ lời": 8.0,
+   "hợp giới và tuổi": 8.5,
+   "biểu cảm": 8.0,
+   "sạch": 8.0
+  },
+  "diem": 8.12,
+  "ghi_chu": "Giọng Nam, máy chép lệch vài chữ đầu câu do phương ngữ (chiều/tiều, mình/tình); nhịp nhanh, tươi",
+  "anh_sha": "dc47ab4bc3239a5a",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAEGUlEQVR4nI1US48UZRQ9935fVXVVv2a6h3kwBGUQY4yKRjBsXJgYdy5c+Tf9AayMBtm4IIwY3giZgZmeR3dX1Vff87pBBF3AXZzNPTn3nrM41OHdRh/fjzpUy+zD1bcQV7crNlXX9t+m6DOftEex8BR7loVYKFK2ov5DJCMMAIkICFooMQRICgASA0BUAKBBOQCyrAlRqWQLAGhfocuNT5V2Grvb1d4qje9NBoPdi4f5RlPU/axrV6PYoJ9Uo+Ph72em66RxY/XrX7j64WYlP94tb25t/nSudd9ft1tfXL/Yb351V55+83xWfAedUmcDtAk2GG+db01jTWvd0rRWKe87awKkLcjcuDB+MOXN29Ph9OeP9ovzXTUflftuK/kOg7u99fnazenaOU8GhQBskTHqgsRXANC+RIHPOkND7d+IJ6p/wvg/smqVdr7p+RBzqA5lAmKeIFlCj1tDUppwkrNGnygjJlIggSRSAqJEQgBpzSykSJqC8VfnD5YGM1Pj2B0upLF1DR9c6LpoFgvXyv6+UdB4OslP4aazGKddOMhwAoprh72yqHulP8i0WzkqORMNa/hIO/jWU5OyOVKdKRodm6oxY2tTqKW1GwBjctpwEnAW5ThxjV6RDaQ+XTpMUjX0jaU8qAQGGWVqhTbNhJxO9MIsZ5GPGk3cJifosCiCAyM6WdoW3HryiE5OQmTu/FJqXyfr2Ir2NoJx0oY2dTjtChy7vQ4tFh2CK1IdOHbeGnGNLqHlt533Hi9WcGeY49HOg6E8Lo72rrx45tJt3nK33OqJ3Nu884Fm+GUs61NADMpunzGL0qLJIrWW673ZC0toDUHTXMdZew0vZiG2dNZKeqQPZXZQ2sY3ZudgdE/2mpGtWLaSnZzZlc1+Du3+cIJxqJLbPqBlKnj36b1TnC04QtPDbG93upD7owXMYS+Xg3b6MBw9O79cHGzsZWRyujW63A0ZvfHq9uZVGvYUeuOvmC6sro9TNcznapmFbz+7UCHPzi6h8UmxdS1O8WlYp7Nbk0f0uaDH21tOn5sOxitdNcWlYrgOLZcx2PGVfIwuXZgawY7q3udLg9nk6ka50l/vZ/gy5hq0QI6mjxAL1AM4KTAfI9g+FkMK3QDzEaXFCkDv3Gbhz0GTc5KYJWJTBL2SFgyfe4rMCp1KasNkK6xRZqUZz/sulWvP+mUdatGWaE0wfqU2BkDtaRTFjCTInVBEKDkor3IpX7/MGuAg3mtBSTaOYmKXJBWZRKE3+/FIoutlc2362HzSqWCpF0wZctl+eul1Iod+KjyyQmlLIyE/WZKaBCVrrvd6mWo1iUVKkVVOuZQQLnIvmSQJVVX/+yZr5AksCqSD1gQuCKwJCFlWvqGYTjk5neeyCH1fs9aT5xu9l7vXzfwNRKNpvgazLsIAAAAASUVORK5CYII=",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "VOX-004": {
+  "tieu_chi": {
+   "rõ lời": 8.5,
+   "hợp giới và tuổi": 8.5,
+   "biểu cảm": 8.0,
+   "sạch": 8.0
+  },
+  "diem": 8.25,
+  "ghi_chu": "Giọng Nam dịu; máy chép đúng gần hết; nhịp nói giữa các cảm xúc đổi vừa phải",
+  "anh_sha": "583be57a9c310334",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAECUlEQVR4nI1UW2+VVRCdmX37vnM/9AItKdJoYipINF4ejC++G/+y8VEeTIyGgBYESgvt6WnP+W779u09PiDYRBOYh0lmZmVlzXpY6OD9Sl4cJtlO1t+9Ezi/OaAsqncyYlVFnjU9smJfkCcxl/8PtEwAnAUw9pKRMQkAgCs9EwCAZKEZsDMA4IeQkKoSAaAzAADWAIAlzkWQcD7JzUZljUD/5+4qbbrlDS8y5k4qsUqGcn9kLu6hhB8/iod3Ro/2jvbUb7vDl5+uD283l188244X+YPF8dSkz3+9+cvtkczRe29ViNYl32lvffDRua5NXeq8pZhs9MmW2J3MYbW9hkLI9nSvCjfqy71OEo4aqdWL4QhT/Gt4+jVA5zllbjIzrxP7yKvMmbllZuaOmbkLruHw2p7XPvzHmKtrDGtFCXWnQtE7WfpBXI/BTXIUXaExQC/HC5WmgCGh4ExMSbU5j5IJruQwZMhJIPVoVWkxZyOhJYVOJ7Sztpo1ft6uN3xXpMhWG8syIZyZMDQEF9HV1lta9DosXJ1C3cZLHypXtclWbd3xOi0TEIORY52dGCgZHAOxkjjCPMi9VAMYcAathQRCa5tFWUanRVRZh6TWNgw960GR44BDcw7RzYdAfEnpsfVdcE1sQt10kdq8yjXEpuvqxTF2QK8WDgjAJbfsem69WoZsU2psu24vXNc4253mswostZdACHFVK6zWKxuZg2WqFdreVVW3yom6FGEZFmOQcJLs80/4j43feWsp49Nb8USbx1trX/qzab8827Lw4O6Tb4AAN/WklttPxjQ1TTcdTspbaX5dFEXTGK1XFuFAxwQE939++fzV+f2dpVseymV68nT5oHl4lE4bn05evEjlBfx09AyA4Pu7u+LL6/e2eTX56uxgul/uFR8fjEiY/fnOrWuzYwGTD+/UIGHfxNEsHYy+nW3xzendzWI6L8QuxXk13Qif4ZnEH66Nr4GEoeZCyam5YcRsC+a6pCFM5BgMl1psmFEJm4UIIEHpvqBcyoEgpXqFwghQoFEaIeUIZwoKBXOQIIkQsSBNKJAIBRJrVCC0ICiYKUuRkckBKg9EXOhGoqXMHtCBAqeKNepe6FiBWnl87zTrH468zAmBMoa9VUanwOseAMWWHRdvcERQCp2FkgnKuG8zsgINrKBIO2EwFG8KsVv1JugoACCj6nuVAVOvWPZQIJdvGSWm3GFMObtBKtnlwgKhTLEdRIP5isa09kVg1Ck56Mvax1ZDHzfrEPzocnYlH+vjlAcRIhIwb6Sa+itjTttvGdHIDCZjEJS1ymP2Cg17jcwFuu309mskCUA5ahQiSAYJQCIajQpImSsauVsPfSI9PI+Tzueed1w/n/xz1f8C/wb+coMuS2AmLQAAAABJRU5ErkJggg==",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "VOX-005": {
+  "tieu_chi": {
+   "rõ lời": 8.5,
+   "hợp giới và tuổi": 8.5,
+   "biểu cảm": 8.0,
+   "sạch": 8.0
+  },
+  "diem": 8.25,
+  "ghi_chu": "Trầm, chậm, có hơi; tiếng thở dài đầu câu cuối thấy rõ trên phổ; hợp lời dẫn",
+  "anh_sha": "ccc858f9f7d049dc",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAENElEQVR4nI1Uy44cRRDMzKrunumex45nxl7LxiywPoABy3uDC+KC+Ae+F1lISCDAlmUh+bW73p33dFdX1zs52FowkhFxiENmKBSKQ6CBt3A5/Bfk5s8o1WwbxcG+7O7eeK8Qu/OSuupVNUq+zWf99zv6zIe+HQuwPRSrHMkRAmCQvdG7jhoRACCKN8TIUQIAp7eHNx8AGbPC5VG0hctBFwAAugBGWA6lz00uPBSMAE7CbydnpZi+HKmjfF06qK/5jpQcb14fNn16NK/6cjlbH2QSf7zxk+Tvfyb/x8lZ+/SzX757OCyf7n44X6ZHD9yv4tvT3sOP1Fczmbj1MWkPsWmtUm3XaQHGKeO0Nz6wMcFp20WJ94+5kvMHQ3W3X935VMzm30h5RIdHs9vjoVTXpjer+eFiLqDpuGPPTeqYFTMzt8yJ+aJ1ym9N0i0nTuz+Xc+7/I96SKaAaLNdpEb2IWUkQAgRs8yZhLJNWRZFCJIIyBEmCCQMIRNQShRjQORIhCJH75NHA8SOO4PUT6EExxi8IJ8lyWafAnkdIvQSJwAJq6FDM3CqMsNa2lwdai4Vi3Z9I3A4sweqrzkbAQHhRaOSSfU5qLoyO5KncueyduGWWCq7w1NVNR4IswPRzrg9o0NRAHXsecQlhVjhXPpxq1c670sA4mcIjNjpM+EzeeltVLx2ta5FsUkr1VE10hetA4mK227Kwbnp2Pt9GWCn3EjfNG2HtWD2aWOao/2EwKTNWiM0MTWdPw81WCc6DWHb+vOoVRjgPlgBxI+2z5a/B7c7Pd9f7l/FF265r15fOnuxf1K3z5+Wg9HLfAEgYbttxN6f1k3Vi/HZyTouhTmzwfr0cgwXKTZ1q6wHCV1wcOGKVjV+Uzm7o31VL9fJJ7uDfKP9Su/WnQOCjHdQxHOMylcQTdbU28xOvE6xga6QNnULu/Yg8dJNWm/3l1UqVtRLjRxabZ8HyYq018FsmVopgGDatdi5e9StMxCN6npgBAiKmdD2YERMmjN5CZI/x94Qso9vKV/NfCU/lIKnk3lRXO+PBtW9x2lmB9eXE5Dw5fDuRFdwz+xGk90X86/p9mB2fKs8hPL+nd4xjaZ88slgAlhDDm0FagBqALpHwVZQj2A/BtUXBnqpPoDtBAAN/D/I8GQQNfXQSCYjBc9dE8ZN9GMXOUdDWE1WHwAQqhelE02PIwifDbO9neyEK1JA5OyaS1c7iO0GBLLPMDJhBiFIxhilSMCxEH6Ib3REnNiCARO9DwHYeLLBJZOitRwkpKuMcTHsOHexVINos5smWgvtbJtLn6c4hcXx1T5eOJ+KPNgkOZ9uGGOIRR5sEpBPW7j+95AuCBhCHlBmaMgLjDGPMS9DHDNetUPEIQ+SkDMCBMReRBQsckCZh3SVEECCSbHxkzYQ+uFgkUqdfIYCVsP6dovzK+Ffx6rSWH2yMGcAAAAASUVORK5CYII=",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "ngay": "2026-12-25"
+ },
+ "VOX-006": {
+  "tieu_chi": {
+   "rõ lời": 8.5,
+   "hợp giới và tuổi": 8.5,
+   "biểu cảm": 8.0,
+   "sạch": 8.5
+  },
+  "diem": 8.38,
+  "ghi_chu": "Dịu, chậm; hai chữ đầu câu bị chép lệch (gửi/người, hóa/phải); hợp đọc thư",
+  "anh_sha": "6fc17710d91ae039",
+  "anh_thu_nho": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAAAAACpleexAAAENklEQVR4nI2USW8UZxCG3/q2XmfGnjE2GMJiBARLLAoi4pL8h/zhXJByiKIoECkBk7AYQrwM45me6e6v+1sqByeQ5ICoQ6lKeg5V7+Ehi08rNfstqOrCQva7o4+C1L7NqcuaxG7Kj4NV5dzmPIpoekWCg9cRSaNkmf4PbIgAIEgmIBJAHCUTECROWxQAoCJy9ppaJSOhVxJAo4mASkjWi6EzbcJR9rR6qYbHYbLx4/1Hhdg5WEtkrY/LYrb+IrFamde0lWfH41QrvBCfPQrqm1/OP9P9le8uv9mZ3/7pknr41bHej+fHP1McuO/PPZio2EsbfGxD67hrO9s0bdN1nbc99+xcRGe60LZBiR2aBL+RX708HVD+YHJPr7K7w8H62ZdmZGR+HdtlWp4tJK1CyS6hRhkH4U+fMZKAuZFsFoXLbB5Z+A/xAEAkej+/j+d0FYqYYltnrnGhT8lVCBkLQDleskyCdbKKLIQAkYCUSEgJTZKN0ACRpkCCnTAEUonqoFCzdjbHgq3sLrS+05HqhFrFrW9YzftUYi4ICo0fzK1BpzALWMhahaxrh9Oz3PZB5tNmZHzoJhDgmIAJJuMYuVdpZApEiQICCUq9iD35CME28pFbxKWZVjnVqzogzhYz18Iezbs+nJSryhYOAh5Nn9r4Oy+aFt2R5eC8ntdLyyuuBevQ6dozFLFg8p1IKWUJZvKhtxlJEWQSay9BCBQCBNpDezK1+MPPl695qhbdO2o5vGvak3bl7bPpLOHDZYTip94c7F3EbPG0tPxqeJAdXvl11D1+MJUHOLPaa4pbJ3tHdzYElbnxymPq0y7AN9XyUKUuq7oN06/rMCUym3ZfQ+GHcbGIx5h2+y3zs6vvto3r/J+VfWtXezf0yk/f7L+55iFwTWbd8z0+aYhcuL549vxx+nY6fulGkydnwlY49ht59dBD4fPm0q65JL7OvpzbcC3fveT1zsX1jW1j79yLk/vL6+Pb1bcFFAbDtd2tMd1YPz+Mam18d7PE7qb8YhKLWxuJuem2zeC2cVAolJ4kKQ3zAUk5SEfZRIwTecUwnS2VWkMheXTzPBRyRanQcSQLRRimo0xjmNKWibRuIAphiDIpQRUM6gKrEqsSrZHelliMsBihTlTvc8zGOFkH6JNt5p+UVtcZvI6IbNgWk0OlDsqkU56IVIyRwjghhSyNPOQ+ZRIecvNQNhLVORcym0YWYxe3TiVVzwDIoCgE5QctC08ihDRE8kNnNJ0qCkJxlC4YrqV0IlJrRIA3PbP0QlAkiH9uDEfjo3KZ1NGIbvLKDysisXApyXP7k+I/fjxosyoNxcprwplpP64SK9h0TUbbJ+XoX+ARIZJPPeBV4Tx5wQzdQ0QMPA3+5oRgr4OGAUlKpCZwHgQphhIq1UZ9yBE2tmWLNkfUmy8TY1uHNhO+SFcXoD/c+BdAGmEFrlR3igAAAABJRU5ErkJggg==",
   "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
   "ngay": "2026-12-25"
  }

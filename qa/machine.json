@@ -6084,8 +6084,8 @@
  },
  "MUS-001": {
   "id": "MUS-001",
-  "diem_may": 0.75,
-  "dat": false,
+  "diem_may": 9.38,
+  "dat": true,
   "phep_do": [
    {
     "do": "mức bản phối",
@@ -6096,7 +6096,7 @@
    },
    {
     "do": "bản nghe thử không vỡ tiếng",
-    "gia_tri": -2.8911,
+    "gia_tri": -2.8879,
     "nguong": -1.0,
     "don_vi": "dBTP",
     "diem": 10.0
@@ -6138,10 +6138,10 @@
    },
    {
     "do": "nhịp bị co giãn nhiều nhất",
-    "gia_tri": 0.2507,
+    "gia_tri": 0.1253,
     "nguong": 0.3,
     "don_vi": "quãng tám",
-    "diem": 8.12
+    "diem": 9.68
    },
    {
     "do": "khớp thời lượng yêu cầu",
@@ -6172,6 +6172,13 @@
     "diem": 10.0
    },
    {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -4.2872,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
     "do": "giai điệu nổi hơn phần đệm",
     "gia_tri": 1.5472,
     "nguong": -3,
@@ -6194,10 +6201,10 @@
    },
    {
     "do": "máy nghe nhận đúng không khí",
-    "gia_tri": 14.0,
+    "gia_tri": 2.0,
     "nguong": 5,
     "don_vi": "hạng",
-    "diem": 0.75
+    "diem": 9.38
    },
    {
     "do": "máy chấm chất lượng thu và phối",
@@ -6214,12 +6221,12 @@
     "diem": 9.98
    }
   ],
-  "khoa": "a15d2d78a21d9b4c.c69b9c69f8d3.765f9d09a541.6b93b408"
+  "khoa": "b7f5aa69bcd55207.c69b9c69f8d3.65962d791e0c.7c4b1a43"
  },
  "MUS-002": {
   "id": "MUS-002",
-  "diem_may": 6.75,
-  "dat": false,
+  "diem_may": 8.75,
+  "dat": true,
   "phep_do": [
    {
     "do": "mức bản phối",
@@ -6230,7 +6237,7 @@
    },
    {
     "do": "bản nghe thử không vỡ tiếng",
-    "gia_tri": -1.8312,
+    "gia_tri": -2.7777,
     "nguong": -1.0,
     "don_vi": "dBTP",
     "diem": 10.0
@@ -6306,6 +6313,13 @@
     "diem": 8.75
    },
    {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -4.9854,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
     "do": "giai điệu nổi hơn phần đệm",
     "gia_tri": 5.8703,
     "nguong": -3,
@@ -6328,10 +6342,10 @@
    },
    {
     "do": "máy nghe nhận đúng không khí",
-    "gia_tri": 6.0,
+    "gia_tri": 1.0,
     "nguong": 5,
     "don_vi": "hạng",
-    "diem": 6.75
+    "diem": 10.0
    },
    {
     "do": "máy chấm chất lượng thu và phối",
@@ -6348,12 +6362,12 @@
     "diem": 9.15
    }
   ],
-  "khoa": "989337cb913ccb24.9307e6fa38a3.dbc7453ce491.6b93b408"
+  "khoa": "4cd56bdfa309b39c.9307e6fa38a3.668f8caf3b93.7c4b1a43"
  },
  "MUS-003": {
   "id": "MUS-003",
-  "diem_may": 5.03,
-  "dat": false,
+  "diem_may": 8.53,
+  "dat": true,
   "phep_do": [
    {
     "do": "mức bản phối",
@@ -6364,10 +6378,10 @@
    },
    {
     "do": "bản nghe thử không vỡ tiếng",
-    "gia_tri": -1.4383,
+    "gia_tri": -2.3227,
     "nguong": -1.0,
     "don_vi": "dBTP",
-    "diem": 9.69
+    "diem": 10.0
    },
    {
     "do": "nốt phách mạnh nằm trong hợp âm",
@@ -6406,10 +6420,10 @@
    },
    {
     "do": "nhịp bị co giãn nhiều nhất",
-    "gia_tri": 0.3988,
+    "gia_tri": 0.0769,
     "nguong": 0.3,
     "don_vi": "quãng tám",
-    "diem": 5.03
+    "diem": 10.0
    },
    {
     "do": "khớp thời lượng yêu cầu",
@@ -6420,7 +6434,7 @@
    },
    {
     "do": "đuôi tắt gọn",
-    "gia_tri": -99.0091,
+    "gia_tri": -98.9422,
     "nguong": -14,
     "don_vi": "dB",
     "diem": 10.0
@@ -6440,11 +6454,18 @@
     "diem": 10.0
    },
    {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -8.5865,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 9.21
+   },
+   {
     "do": "giai điệu nổi hơn phần đệm",
-    "gia_tri": -0.632,
+    "gia_tri": -0.9483,
     "nguong": -3,
     "don_vi": "LU",
-    "diem": 8.68
+    "diem": 8.53
    },
    {
     "do": "không ù trầm",
@@ -6462,10 +6483,10 @@
    },
    {
     "do": "máy nghe nhận đúng không khí",
-    "gia_tri": 2.0,
+    "gia_tri": 1.0,
     "nguong": 5,
     "don_vi": "hạng",
-    "diem": 9.38
+    "diem": 10.0
    },
    {
     "do": "máy chấm chất lượng thu và phối",
@@ -6482,7 +6503,7 @@
     "diem": 9.78
    }
   ],
-  "khoa": "87a3f5de64e3cf72.76e84bc0c5b3.e1db82618464.6b93b408"
+  "khoa": "d5f3c12f082e5f47.76e84bc0c5b3.a56296b13ca6.7c4b1a43"
  },
  "MUS-004": {
   "id": "MUS-004",
@@ -6498,10 +6519,10 @@
    },
    {
     "do": "bản nghe thử không vỡ tiếng",
-    "gia_tri": -1.2306,
+    "gia_tri": -2.3868,
     "nguong": -1.0,
     "don_vi": "dBTP",
-    "diem": 8.65
+    "diem": 10.0
    },
    {
     "do": "nốt phách mạnh nằm trong hợp âm",
@@ -6540,10 +6561,10 @@
    },
    {
     "do": "nhịp bị co giãn nhiều nhất",
-    "gia_tri": 0.258,
+    "gia_tri": 0.1146,
     "nguong": 0.3,
     "don_vi": "quãng tám",
-    "diem": 8.02
+    "diem": 9.82
    },
    {
     "do": "khớp thời lượng yêu cầu",
@@ -6554,7 +6575,7 @@
    },
    {
     "do": "đuôi tắt gọn",
-    "gia_tri": -98.5215,
+    "gia_tri": -98.4021,
     "nguong": -14,
     "don_vi": "dB",
     "diem": 10.0
@@ -6574,8 +6595,15 @@
     "diem": 7.5
    },
    {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -3.6765,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
     "do": "giai điệu nổi hơn phần đệm",
-    "gia_tri": 5.1179,
+    "gia_tri": 4.4511,
     "nguong": -3,
     "don_vi": "LU",
     "diem": 10.0
@@ -6596,14 +6624,14 @@
    },
    {
     "do": "máy nghe nhận đúng không khí",
-    "gia_tri": 4.0,
+    "gia_tri": 5.0,
     "nguong": 5,
     "don_vi": "hạng",
-    "diem": 8.12
+    "diem": 7.5
    },
    {
     "do": "máy chấm chất lượng thu và phối",
-    "gia_tri": 8.21,
+    "gia_tri": 8.2,
     "nguong": 6.5,
     "don_vi": "",
     "diem": 10.0
@@ -6616,26 +6644,26 @@
     "diem": 10.0
    }
   ],
-  "khoa": "cea7c988e09ff386.450650315dd7.3edbfc5b41dc.6b93b408"
+  "khoa": "710ba9a680eda998.450650315dd7.3d75c1abea81.7c4b1a43"
  },
  "MUS-005": {
   "id": "MUS-005",
-  "diem_may": 6.75,
-  "dat": false,
+  "diem_may": 7.69,
+  "dat": true,
   "phep_do": [
    {
     "do": "mức bản phối",
-    "gia_tri": 0.0146,
+    "gia_tri": 0.0,
     "nguong": 1.5,
     "don_vi": "LU",
-    "diem": 9.98
+    "diem": 10.0
    },
    {
     "do": "bản nghe thử không vỡ tiếng",
-    "gia_tri": -1.4747,
+    "gia_tri": -2.7955,
     "nguong": -1.0,
     "don_vi": "dBTP",
-    "diem": 9.87
+    "diem": 10.0
    },
    {
     "do": "nốt phách mạnh nằm trong hợp âm",
@@ -6674,10 +6702,10 @@
    },
    {
     "do": "nhịp bị co giãn nhiều nhất",
-    "gia_tri": 0.2261,
+    "gia_tri": 0.1462,
     "nguong": 0.3,
     "don_vi": "quãng tám",
-    "diem": 8.42
+    "diem": 9.42
    },
    {
     "do": "khớp thời lượng yêu cầu",
@@ -6688,7 +6716,7 @@
    },
    {
     "do": "đuôi tắt gọn",
-    "gia_tri": -98.4597,
+    "gia_tri": -69.911,
     "nguong": -14,
     "don_vi": "dB",
     "diem": 10.0
@@ -6702,59 +6730,66 @@
    },
    {
     "do": "có đủ bè",
-    "gia_tri": 4.0,
+    "gia_tri": 3.0,
     "nguong": 2,
     "don_vi": "",
+    "diem": 8.75
+   },
+   {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -3.3204,
+    "nguong": -12,
+    "don_vi": "dB",
     "diem": 10.0
    },
    {
     "do": "giai điệu nổi hơn phần đệm",
-    "gia_tri": 0.3466,
+    "gia_tri": -2.6254,
     "nguong": -3,
     "don_vi": "LU",
-    "diem": 9.17
+    "diem": 7.69
    },
    {
     "do": "không ù trầm",
-    "gia_tri": -9.1321,
+    "gia_tri": -16.3453,
     "nguong": 2,
     "don_vi": "dB",
     "diem": 10.0
    },
    {
     "do": "không chói",
-    "gia_tri": -24.3006,
+    "gia_tri": -48.9325,
     "nguong": -10,
     "don_vi": "dB",
     "diem": 10.0
    },
    {
     "do": "máy nghe nhận đúng không khí",
-    "gia_tri": 6.0,
+    "gia_tri": 2.0,
     "nguong": 5,
     "don_vi": "hạng",
-    "diem": 6.75
+    "diem": 9.38
    },
    {
     "do": "máy chấm chất lượng thu và phối",
-    "gia_tri": 7.87,
+    "gia_tri": 8.15,
     "nguong": 6.5,
     "don_vi": "",
     "diem": 10.0
    },
    {
     "do": "máy chấm độ dễ nghe",
-    "gia_tri": 7.02,
+    "gia_tri": 7.52,
     "nguong": 6.0,
     "don_vi": "",
-    "diem": 9.2
+    "diem": 10.0
    }
   ],
-  "khoa": "3a062150893ca635.7ba2a93717fa.5ae86dd671de.6b93b408"
+  "khoa": "2952a50e473917bc.940adffc5af1.df5a223a4465.7c4b1a43"
  },
  "MUS-006": {
   "id": "MUS-006",
-  "diem_may": 7.67,
+  "diem_may": 8.75,
   "dat": true,
   "phep_do": [
    {
@@ -6766,10 +6801,10 @@
    },
    {
     "do": "bản nghe thử không vỡ tiếng",
-    "gia_tri": -1.4011,
+    "gia_tri": -2.7587,
     "nguong": -1.0,
     "don_vi": "dBTP",
-    "diem": 9.51
+    "diem": 10.0
    },
    {
     "do": "nốt phách mạnh nằm trong hợp âm",
@@ -6808,10 +6843,10 @@
    },
    {
     "do": "nhịp bị co giãn nhiều nhất",
-    "gia_tri": 0.2863,
+    "gia_tri": 0.1943,
     "nguong": 0.3,
     "don_vi": "quãng tám",
-    "diem": 7.67
+    "diem": 8.82
    },
    {
     "do": "khớp thời lượng yêu cầu",
@@ -6822,7 +6857,7 @@
    },
    {
     "do": "đuôi tắt gọn",
-    "gia_tri": -98.6078,
+    "gia_tri": -98.6485,
     "nguong": -14,
     "don_vi": "dB",
     "diem": 10.0
@@ -6842,11 +6877,18 @@
     "diem": 10.0
    },
    {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -3.9145,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
     "do": "giai điệu nổi hơn phần đệm",
-    "gia_tri": -0.8912,
+    "gia_tri": -0.0421,
     "nguong": -3,
     "don_vi": "LU",
-    "diem": 8.55
+    "diem": 8.98
    },
    {
     "do": "không ù trầm",
@@ -6864,14 +6906,14 @@
    },
    {
     "do": "máy nghe nhận đúng không khí",
-    "gia_tri": 1.0,
+    "gia_tri": 3.0,
     "nguong": 5,
     "don_vi": "hạng",
-    "diem": 10.0
+    "diem": 8.75
    },
    {
     "do": "máy chấm chất lượng thu và phối",
-    "gia_tri": 8.26,
+    "gia_tri": 8.27,
     "nguong": 6.5,
     "don_vi": "",
     "diem": 10.0
@@ -6884,12 +6926,12 @@
     "diem": 9.45
    }
   ],
-  "khoa": "c0797d438122fabb.ff3fb3c033fe.fc61658fb3b8.6b93b408"
+  "khoa": "f8be2254773bd6e3.ff3fb3c033fe.4e41b201e479.7c4b1a43"
  },
  "MUS-007": {
   "id": "MUS-007",
-  "diem_may": 6.75,
-  "dat": false,
+  "diem_may": 8.75,
+  "dat": true,
   "phep_do": [
    {
     "do": "mức bản phối",
@@ -6900,10 +6942,10 @@
    },
    {
     "do": "bản nghe thử không vỡ tiếng",
-    "gia_tri": -1.4537,
+    "gia_tri": -2.0728,
     "nguong": -1.0,
     "don_vi": "dBTP",
-    "diem": 9.77
+    "diem": 10.0
    },
    {
     "do": "nốt phách mạnh nằm trong hợp âm",
@@ -6942,10 +6984,10 @@
    },
    {
     "do": "nhịp bị co giãn nhiều nhất",
-    "gia_tri": 0.1731,
+    "gia_tri": 0.0724,
     "nguong": 0.3,
     "don_vi": "quãng tám",
-    "diem": 9.09
+    "diem": 10.0
    },
    {
     "do": "khớp thời lượng yêu cầu",
@@ -6976,6 +7018,13 @@
     "diem": 8.75
    },
    {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -3.4134,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
     "do": "giai điệu nổi hơn phần đệm",
     "gia_tri": 4.424,
     "nguong": -3,
@@ -6998,10 +7047,10 @@
    },
    {
     "do": "máy nghe nhận đúng không khí",
-    "gia_tri": 6.0,
+    "gia_tri": 3.0,
     "nguong": 5,
     "don_vi": "hạng",
-    "diem": 6.75
+    "diem": 8.75
    },
    {
     "do": "máy chấm chất lượng thu và phối",
@@ -7018,23 +7067,23 @@
     "diem": 10.0
    }
   ],
-  "khoa": "dd02f326ea9b4da4.5005164ba6e2.11dd50a75cfc.6b93b408"
+  "khoa": "c7b7fb6ad0c7a202.5005164ba6e2.a741d8ed82d6.7c4b1a43"
  },
  "MUS-008": {
   "id": "MUS-008",
-  "diem_may": 8.02,
+  "diem_may": 7.5,
   "dat": true,
   "phep_do": [
    {
     "do": "mức bản phối",
-    "gia_tri": 0.0545,
+    "gia_tri": 0.5166,
     "nguong": 1.5,
     "don_vi": "LU",
-    "diem": 9.91
+    "diem": 9.14
    },
    {
     "do": "bản nghe thử không vỡ tiếng",
-    "gia_tri": -1.6757,
+    "gia_tri": -2.0178,
     "nguong": -1.0,
     "don_vi": "dBTP",
     "diem": 10.0
@@ -7076,10 +7125,10 @@
    },
    {
     "do": "nhịp bị co giãn nhiều nhất",
-    "gia_tri": 0.258,
+    "gia_tri": 0.0829,
     "nguong": 0.3,
     "don_vi": "quãng tám",
-    "diem": 8.02
+    "diem": 10.0
    },
    {
     "do": "khớp thời lượng yêu cầu",
@@ -7090,7 +7139,7 @@
    },
    {
     "do": "đuôi tắt gọn",
-    "gia_tri": -99.0918,
+    "gia_tri": -98.5298,
     "nguong": -14,
     "don_vi": "dB",
     "diem": 10.0
@@ -7110,54 +7159,61 @@
     "diem": 10.0
    },
    {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -6.8518,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
     "do": "giai điệu nổi hơn phần đệm",
-    "gia_tri": -1.3557,
+    "gia_tri": 2.4334,
     "nguong": -3,
     "don_vi": "LU",
-    "diem": 8.32
+    "diem": 10.0
    },
    {
     "do": "không ù trầm",
-    "gia_tri": -11.992,
+    "gia_tri": -8.8765,
     "nguong": 2,
     "don_vi": "dB",
     "diem": 10.0
    },
    {
     "do": "không chói",
-    "gia_tri": -30.2285,
+    "gia_tri": -28.9951,
     "nguong": -10,
     "don_vi": "dB",
     "diem": 10.0
    },
    {
     "do": "máy nghe nhận đúng không khí",
-    "gia_tri": 3.0,
+    "gia_tri": 5.0,
     "nguong": 5,
     "don_vi": "hạng",
-    "diem": 8.75
+    "diem": 7.5
    },
    {
     "do": "máy chấm chất lượng thu và phối",
-    "gia_tri": 7.22,
+    "gia_tri": 7.83,
     "nguong": 6.5,
     "don_vi": "",
-    "diem": 8.88
+    "diem": 10.0
    },
    {
     "do": "máy chấm độ dễ nghe",
-    "gia_tri": 6.64,
+    "gia_tri": 7.19,
     "nguong": 6.0,
     "don_vi": "",
-    "diem": 8.57
+    "diem": 9.48
    }
   ],
-  "khoa": "0d8b5dfa4ed06d4b.88c34fd9f0dc.b8b43b013236.6b93b408"
+  "khoa": "d3640f873f712dd0.442ea6cbc8be.844be14aabb0.7c4b1a43"
  },
  "MUS-009": {
   "id": "MUS-009",
-  "diem_may": 4.7,
-  "dat": false,
+  "diem_may": 8.75,
+  "dat": true,
   "phep_do": [
    {
     "do": "mức bản phối",
@@ -7168,7 +7224,7 @@
    },
    {
     "do": "bản nghe thử không vỡ tiếng",
-    "gia_tri": -1.954,
+    "gia_tri": -2.6451,
     "nguong": -1.0,
     "don_vi": "dBTP",
     "diem": 10.0
@@ -7210,10 +7266,10 @@
    },
    {
     "do": "nhịp bị co giãn nhiều nhất",
-    "gia_tri": 0.4118,
+    "gia_tri": 0.0653,
     "nguong": 0.3,
     "don_vi": "quãng tám",
-    "diem": 4.7
+    "diem": 10.0
    },
    {
     "do": "khớp thời lượng yêu cầu",
@@ -7224,7 +7280,7 @@
    },
    {
     "do": "đuôi tắt gọn",
-    "gia_tri": -75.5813,
+    "gia_tri": -91.0765,
     "nguong": -14,
     "don_vi": "dB",
     "diem": 10.0
@@ -7244,8 +7300,15 @@
     "diem": 8.75
    },
    {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -4.7425,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
     "do": "giai điệu nổi hơn phần đệm",
-    "gia_tri": 4.131,
+    "gia_tri": 3.8271,
     "nguong": -3,
     "don_vi": "LU",
     "diem": 10.0
@@ -7273,7 +7336,7 @@
    },
    {
     "do": "máy chấm chất lượng thu và phối",
-    "gia_tri": 8.11,
+    "gia_tri": 8.1,
     "nguong": 6.5,
     "don_vi": "",
     "diem": 10.0
@@ -7286,23 +7349,23 @@
     "diem": 10.0
    }
   ],
-  "khoa": "0bd1bd48c8f5f987.22048130e578.a992070680bf.6b93b408"
+  "khoa": "0a0074b55ef581c8.22048130e578.d4e49b148c13.7c4b1a43"
  },
  "MUS-010": {
   "id": "MUS-010",
-  "diem_may": 6.93,
-  "dat": false,
+  "diem_may": 9.12,
+  "dat": true,
   "phep_do": [
    {
     "do": "mức bản phối",
-    "gia_tri": 0.046,
+    "gia_tri": 0.0287,
     "nguong": 1.5,
     "don_vi": "LU",
-    "diem": 9.92
+    "diem": 9.95
    },
    {
     "do": "bản nghe thử không vỡ tiếng",
-    "gia_tri": -1.8167,
+    "gia_tri": -1.9964,
     "nguong": -1.0,
     "don_vi": "dBTP",
     "diem": 10.0
@@ -7344,10 +7407,10 @@
    },
    {
     "do": "nhịp bị co giãn nhiều nhất",
-    "gia_tri": 0.3228,
+    "gia_tri": 0.1397,
     "nguong": 0.3,
     "don_vi": "quãng tám",
-    "diem": 6.93
+    "diem": 9.5
    },
    {
     "do": "khớp thời lượng yêu cầu",
@@ -7358,7 +7421,7 @@
    },
    {
     "do": "đuôi tắt gọn",
-    "gia_tri": -85.4845,
+    "gia_tri": -85.6387,
     "nguong": -14,
     "don_vi": "dB",
     "diem": 10.0
@@ -7378,32 +7441,39 @@
     "diem": 10.0
    },
    {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -4.1724,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
     "do": "giai điệu nổi hơn phần đệm",
-    "gia_tri": 1.0396,
+    "gia_tri": 1.2243,
     "nguong": -3,
     "don_vi": "LU",
-    "diem": 9.52
+    "diem": 9.61
    },
    {
     "do": "không ù trầm",
-    "gia_tri": -20.0711,
+    "gia_tri": -19.3635,
     "nguong": 2,
     "don_vi": "dB",
     "diem": 10.0
    },
    {
     "do": "không chói",
-    "gia_tri": -18.5113,
+    "gia_tri": -17.7832,
     "nguong": -10,
     "don_vi": "dB",
-    "diem": 9.27
+    "diem": 9.12
    },
    {
     "do": "máy nghe nhận đúng không khí",
-    "gia_tri": 2.0,
+    "gia_tri": 1.0,
     "nguong": 5,
     "don_vi": "hạng",
-    "diem": 9.38
+    "diem": 10.0
    },
    {
     "do": "máy chấm chất lượng thu và phối",
@@ -7414,18 +7484,18 @@
    },
    {
     "do": "máy chấm độ dễ nghe",
-    "gia_tri": 7.64,
+    "gia_tri": 7.67,
     "nguong": 6.0,
     "don_vi": "",
     "diem": 10.0
    }
   ],
-  "khoa": "f011e5b7b0b10334.e4442fd5ecbe.637c3cdb6f5f.6b93b408"
+  "khoa": "43a79d0db66f9439.27574e7d2ad9.77d70856a21e.7c4b1a43"
  },
  "MUS-011": {
   "id": "MUS-011",
-  "diem_may": 5.25,
-  "dat": false,
+  "diem_may": 8.75,
+  "dat": true,
   "phep_do": [
    {
     "do": "mức bản phối",
@@ -7512,6 +7582,13 @@
     "diem": 8.75
    },
    {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -3.8769,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
     "do": "giai điệu nổi hơn phần đệm",
     "gia_tri": 7.6382,
     "nguong": -3,
@@ -7534,10 +7611,10 @@
    },
    {
     "do": "máy nghe nhận đúng không khí",
-    "gia_tri": 8.0,
+    "gia_tri": 2.0,
     "nguong": 5,
     "don_vi": "hạng",
-    "diem": 5.25
+    "diem": 9.38
    },
    {
     "do": "máy chấm chất lượng thu và phối",
@@ -7554,7 +7631,7 @@
     "diem": 9.68
    }
   ],
-  "khoa": "3e8120ef1e99c149.c94b852392c8.c4c927f280a7.6b93b408"
+  "khoa": "22fabb7b085f0752.c94b852392c8.c4c927f280a7.7c4b1a43"
  },
  "MUS-012": {
   "id": "MUS-012",
@@ -7570,10 +7647,10 @@
    },
    {
     "do": "bản nghe thử không vỡ tiếng",
-    "gia_tri": -1.3239,
+    "gia_tri": -2.5842,
     "nguong": -1.0,
     "don_vi": "dBTP",
-    "diem": 9.12
+    "diem": 10.0
    },
    {
     "do": "nốt phách mạnh nằm trong hợp âm",
@@ -7612,10 +7689,10 @@
    },
    {
     "do": "nhịp bị co giãn nhiều nhất",
-    "gia_tri": 0.1287,
+    "gia_tri": 0.039,
     "nguong": 0.3,
     "don_vi": "quãng tám",
-    "diem": 9.64
+    "diem": 10.0
    },
    {
     "do": "khớp thời lượng yêu cầu",
@@ -7643,6 +7720,13 @@
     "gia_tri": 4.0,
     "nguong": 2,
     "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -6.2241,
+    "nguong": -12,
+    "don_vi": "dB",
     "diem": 10.0
    },
    {
@@ -7675,20 +7759,20 @@
    },
    {
     "do": "máy chấm chất lượng thu và phối",
-    "gia_tri": 7.91,
+    "gia_tri": 7.9,
     "nguong": 6.5,
     "don_vi": "",
     "diem": 10.0
    },
    {
     "do": "máy chấm độ dễ nghe",
-    "gia_tri": 7.02,
+    "gia_tri": 7.01,
     "nguong": 6.0,
     "don_vi": "",
-    "diem": 9.2
+    "diem": 9.18
    }
   ],
-  "khoa": "7b6847668dc337ae.5d1a2edfda9e.220017b7998c.6b93b408"
+  "khoa": "c11cc0a3c79fc7b7.5d1a2edfda9e.0f762d8e7e24.7c4b1a43"
  },
  "MUS-013": {
   "id": "MUS-013",
@@ -7704,10 +7788,10 @@
    },
    {
     "do": "bản nghe thử không vỡ tiếng",
-    "gia_tri": -1.4836,
+    "gia_tri": -2.23,
     "nguong": -1.0,
     "don_vi": "dBTP",
-    "diem": 9.92
+    "diem": 10.0
    },
    {
     "do": "nốt phách mạnh nằm trong hợp âm",
@@ -7746,10 +7830,10 @@
    },
    {
     "do": "nhịp bị co giãn nhiều nhất",
-    "gia_tri": 0.1708,
+    "gia_tri": 0.0788,
     "nguong": 0.3,
     "don_vi": "quãng tám",
-    "diem": 9.11
+    "diem": 10.0
    },
    {
     "do": "khớp thời lượng yêu cầu",
@@ -7777,6 +7861,13 @@
     "gia_tri": 5.0,
     "nguong": 2,
     "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -3.6943,
+    "nguong": -12,
+    "don_vi": "dB",
     "diem": 10.0
    },
    {
@@ -7809,7 +7900,7 @@
    },
    {
     "do": "máy chấm chất lượng thu và phối",
-    "gia_tri": 8.18,
+    "gia_tri": 8.17,
     "nguong": 6.5,
     "don_vi": "",
     "diem": 10.0
@@ -7822,11 +7913,11 @@
     "diem": 10.0
    }
   ],
-  "khoa": "635339d2c60b67b2.4c2bdc2fc050.d79c333b7ed8.6b93b408"
+  "khoa": "c154a727c945a141.4c2bdc2fc050.bb697e094b32.7c4b1a43"
  },
  "MUS-014": {
   "id": "MUS-014",
-  "diem_may": 7.5,
+  "diem_may": 8.33,
   "dat": true,
   "phep_do": [
    {
@@ -7838,7 +7929,7 @@
    },
    {
     "do": "bản nghe thử không vỡ tiếng",
-    "gia_tri": -1.7144,
+    "gia_tri": -2.8703,
     "nguong": -1.0,
     "don_vi": "dBTP",
     "diem": 10.0
@@ -7914,6 +8005,13 @@
     "diem": 10.0
    },
    {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -3.7169,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
     "do": "giai điệu nổi hơn phần đệm",
     "gia_tri": -0.8906,
     "nguong": -3,
@@ -7936,10 +8034,10 @@
    },
    {
     "do": "máy nghe nhận đúng không khí",
-    "gia_tri": 5.0,
+    "gia_tri": 1.0,
     "nguong": 5,
     "don_vi": "hạng",
-    "diem": 7.5
+    "diem": 10.0
    },
    {
     "do": "máy chấm chất lượng thu và phối",
@@ -7956,26 +8054,26 @@
     "diem": 8.52
    }
   ],
-  "khoa": "66272118dbcebef0.5e6bb6c74729.bbb6afc25abf.6b93b408"
+  "khoa": "e0435b3355b19aae.5e6bb6c74729.f436e3175aa6.7c4b1a43"
  },
  "MUS-015": {
   "id": "MUS-015",
-  "diem_may": 7.25,
-  "dat": false,
+  "diem_may": 8.33,
+  "dat": true,
   "phep_do": [
    {
     "do": "mức bản phối",
-    "gia_tri": 0.0328,
+    "gia_tri": 0.0,
     "nguong": 1.5,
     "don_vi": "LU",
-    "diem": 9.95
+    "diem": 10.0
    },
    {
     "do": "bản nghe thử không vỡ tiếng",
-    "gia_tri": -1.1879,
+    "gia_tri": -2.1915,
     "nguong": -1.0,
     "don_vi": "dBTP",
-    "diem": 8.44
+    "diem": 10.0
    },
    {
     "do": "nốt phách mạnh nằm trong hợp âm",
@@ -8014,10 +8112,10 @@
    },
    {
     "do": "nhịp bị co giãn nhiều nhất",
-    "gia_tri": 0.1099,
+    "gia_tri": 0.0639,
     "nguong": 0.3,
     "don_vi": "quãng tám",
-    "diem": 9.88
+    "diem": 10.0
    },
    {
     "do": "khớp thời lượng yêu cầu",
@@ -8028,7 +8126,7 @@
    },
    {
     "do": "đuôi tắt gọn",
-    "gia_tri": -99.0707,
+    "gia_tri": -98.8709,
     "nguong": -14,
     "don_vi": "dB",
     "diem": 10.0
@@ -8048,54 +8146,61 @@
     "diem": 10.0
    },
    {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -4.4573,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
     "do": "giai điệu nổi hơn phần đệm",
-    "gia_tri": -3.2994,
+    "gia_tri": -1.3164,
     "nguong": -3,
     "don_vi": "LU",
-    "diem": 7.25
+    "diem": 8.34
    },
    {
     "do": "không ù trầm",
-    "gia_tri": -5.7693,
+    "gia_tri": -6.1764,
     "nguong": 2,
     "don_vi": "dB",
-    "diem": 9.44
+    "diem": 9.54
    },
    {
     "do": "không chói",
-    "gia_tri": -22.2517,
+    "gia_tri": -22.3485,
     "nguong": -10,
     "don_vi": "dB",
     "diem": 10.0
    },
    {
     "do": "máy nghe nhận đúng không khí",
-    "gia_tri": 5.0,
+    "gia_tri": 1.0,
     "nguong": 5,
     "don_vi": "hạng",
-    "diem": 7.5
+    "diem": 10.0
    },
    {
     "do": "máy chấm chất lượng thu và phối",
-    "gia_tri": 8.18,
+    "gia_tri": 8.24,
     "nguong": 6.5,
     "don_vi": "",
     "diem": 10.0
    },
    {
     "do": "máy chấm độ dễ nghe",
-    "gia_tri": 7.48,
+    "gia_tri": 7.28,
     "nguong": 6.0,
     "don_vi": "",
-    "diem": 9.97
+    "diem": 9.63
    }
   ],
-  "khoa": "eda096507fad2bf2.324b4c7ec846.2f7e0686298b.6b93b408"
+  "khoa": "aaf7151064e447c6.9b8284c0fb6c.b848c8da883f.7c4b1a43"
  },
  "MUS-016": {
   "id": "MUS-016",
-  "diem_may": 5.25,
-  "dat": false,
+  "diem_may": 8.64,
+  "dat": true,
   "phep_do": [
    {
     "do": "mức bản phối",
@@ -8148,10 +8253,10 @@
    },
    {
     "do": "nhịp bị co giãn nhiều nhất",
-    "gia_tri": 0.1433,
+    "gia_tri": 0.069,
     "nguong": 0.3,
     "don_vi": "quãng tám",
-    "diem": 9.46
+    "diem": 10.0
    },
    {
     "do": "khớp thời lượng yêu cầu",
@@ -8182,6 +8287,13 @@
     "diem": 10.0
    },
    {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -4.3855,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
     "do": "giai điệu nổi hơn phần đệm",
     "gia_tri": -0.7167,
     "nguong": -3,
@@ -8204,10 +8316,10 @@
    },
    {
     "do": "máy nghe nhận đúng không khí",
-    "gia_tri": 8.0,
+    "gia_tri": 1.0,
     "nguong": 5,
     "don_vi": "hạng",
-    "diem": 5.25
+    "diem": 10.0
    },
    {
     "do": "máy chấm chất lượng thu và phối",
@@ -8224,7 +8336,7 @@
     "diem": 10.0
    }
   ],
-  "khoa": "e091880be8d72506.4b175856f2fc.68dff05ad195.6b93b408"
+  "khoa": "2d6dec4b6b0263d0.4b175856f2fc.68dff05ad195.7c4b1a43"
  },
  "MUS-017": {
   "id": "MUS-017",
@@ -8240,10 +8352,10 @@
    },
    {
     "do": "bản nghe thử không vỡ tiếng",
-    "gia_tri": -1.0726,
+    "gia_tri": -2.3776,
     "nguong": -1.0,
     "don_vi": "dBTP",
-    "diem": 7.86
+    "diem": 10.0
    },
    {
     "do": "nốt phách mạnh nằm trong hợp âm",
@@ -8282,10 +8394,10 @@
    },
    {
     "do": "nhịp bị co giãn nhiều nhất",
-    "gia_tri": 0.1614,
+    "gia_tri": 0.1562,
     "nguong": 0.3,
     "don_vi": "quãng tám",
-    "diem": 9.23
+    "diem": 9.3
    },
    {
     "do": "khớp thời lượng yêu cầu",
@@ -8314,6 +8426,13 @@
     "nguong": 2,
     "don_vi": "",
     "diem": 7.5
+   },
+   {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -5.0606,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
    },
    {
     "do": "giai điệu nổi hơn phần đệm",
@@ -8345,25 +8464,25 @@
    },
    {
     "do": "máy chấm chất lượng thu và phối",
-    "gia_tri": 8.14,
+    "gia_tri": 8.13,
     "nguong": 6.5,
     "don_vi": "",
     "diem": 10.0
    },
    {
     "do": "máy chấm độ dễ nghe",
-    "gia_tri": 7.44,
+    "gia_tri": 7.43,
     "nguong": 6.0,
     "don_vi": "",
-    "diem": 9.9
+    "diem": 9.88
    }
   ],
-  "khoa": "68ab51ebf5548cf3.2974f50819c6.49941b3076a7.6b93b408"
+  "khoa": "fe62f71c86e9a187.2974f50819c6.8eb5bcb06b0c.7c4b1a43"
  },
  "MUS-018": {
   "id": "MUS-018",
-  "diem_may": 6.0,
-  "dat": false,
+  "diem_may": 9.38,
+  "dat": true,
   "phep_do": [
    {
     "do": "mức bản phối",
@@ -8416,10 +8535,10 @@
    },
    {
     "do": "nhịp bị co giãn nhiều nhất",
-    "gia_tri": 0.1287,
+    "gia_tri": 0.0609,
     "nguong": 0.3,
     "don_vi": "quãng tám",
-    "diem": 9.64
+    "diem": 10.0
    },
    {
     "do": "khớp thời lượng yêu cầu",
@@ -8450,6 +8569,13 @@
     "diem": 10.0
    },
    {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -3.455,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
     "do": "giai điệu nổi hơn phần đệm",
     "gia_tri": 2.0257,
     "nguong": -3,
@@ -8472,10 +8598,10 @@
    },
    {
     "do": "máy nghe nhận đúng không khí",
-    "gia_tri": 7.0,
+    "gia_tri": 2.0,
     "nguong": 5,
     "don_vi": "hạng",
-    "diem": 6.0
+    "diem": 9.38
    },
    {
     "do": "máy chấm chất lượng thu và phối",
@@ -8492,11 +8618,11 @@
     "diem": 10.0
    }
   ],
-  "khoa": "7445e1e700f02348.e2af047ea082.b2b2406bdcc8.6b93b408"
+  "khoa": "81029f8131a63de8.e2af047ea082.b2b2406bdcc8.7c4b1a43"
  },
  "MUS-019": {
   "id": "MUS-019",
-  "diem_may": 8.75,
+  "diem_may": 9.17,
   "dat": true,
   "phep_do": [
    {
@@ -8508,7 +8634,7 @@
    },
    {
     "do": "bản nghe thử không vỡ tiếng",
-    "gia_tri": -2.0818,
+    "gia_tri": -2.8514,
     "nguong": -1.0,
     "don_vi": "dBTP",
     "diem": 10.0
@@ -8543,17 +8669,17 @@
    },
    {
     "do": "có câu kết ở mọi độ dài 15–70 giây",
-    "gia_tri": 4.0,
+    "gia_tri": 5.0,
     "nguong": 5,
     "don_vi": "",
     "diem": 10.0
    },
    {
     "do": "nhịp bị co giãn nhiều nhất",
-    "gia_tri": 0.1099,
+    "gia_tri": 0.0639,
     "nguong": 0.3,
     "don_vi": "quãng tám",
-    "diem": 9.88
+    "diem": 10.0
    },
    {
     "do": "khớp thời lượng yêu cầu",
@@ -8584,6 +8710,13 @@
     "diem": 10.0
    },
    {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -3.4551,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
     "do": "giai điệu nổi hơn phần đệm",
     "gia_tri": 0.6908,
     "nguong": -3,
@@ -8606,10 +8739,10 @@
    },
    {
     "do": "máy nghe nhận đúng không khí",
-    "gia_tri": 3.0,
+    "gia_tri": 1.0,
     "nguong": 5,
     "don_vi": "hạng",
-    "diem": 8.75
+    "diem": 10.0
    },
    {
     "do": "máy chấm chất lượng thu và phối",
@@ -8626,23 +8759,23 @@
     "diem": 9.97
    }
   ],
-  "khoa": "464203d46a72ebe5.407d58ff7c76.aecb870b7d75.6b93b408"
+  "khoa": "8538c76041dc7a9c.407d58ff7c76.d9078f095f0f.7c4b1a43"
  },
  "MUS-020": {
   "id": "MUS-020",
-  "diem_may": 7.52,
+  "diem_may": 8.75,
   "dat": true,
   "phep_do": [
    {
     "do": "mức bản phối",
-    "gia_tri": 0.1352,
+    "gia_tri": 0.1016,
     "nguong": 1.5,
     "don_vi": "LU",
-    "diem": 9.77
+    "diem": 9.83
    },
    {
     "do": "bản nghe thử không vỡ tiếng",
-    "gia_tri": -1.752,
+    "gia_tri": -2.9481,
     "nguong": -1.0,
     "don_vi": "dBTP",
     "diem": 10.0
@@ -8684,10 +8817,10 @@
    },
    {
     "do": "nhịp bị co giãn nhiều nhất",
-    "gia_tri": 0.2987,
+    "gia_tri": 0.074,
     "nguong": 0.3,
     "don_vi": "quãng tám",
-    "diem": 7.52
+    "diem": 10.0
    },
    {
     "do": "khớp thời lượng yêu cầu",
@@ -8698,7 +8831,7 @@
    },
    {
     "do": "đuôi tắt gọn",
-    "gia_tri": -90.9603,
+    "gia_tri": -97.737,
     "nguong": -14,
     "don_vi": "dB",
     "diem": 10.0
@@ -8712,74 +8845,81 @@
    },
    {
     "do": "có đủ bè",
-    "gia_tri": 4.0,
+    "gia_tri": 3.0,
     "nguong": 2,
     "don_vi": "",
+    "diem": 8.75
+   },
+   {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -4.6335,
+    "nguong": -12,
+    "don_vi": "dB",
     "diem": 10.0
    },
    {
     "do": "giai điệu nổi hơn phần đệm",
-    "gia_tri": 1.5257,
+    "gia_tri": 6.401,
     "nguong": -3,
     "don_vi": "LU",
-    "diem": 9.76
+    "diem": 10.0
    },
    {
     "do": "không ù trầm",
-    "gia_tri": -9.0836,
+    "gia_tri": -9.9703,
     "nguong": 2,
     "don_vi": "dB",
     "diem": 10.0
    },
    {
     "do": "không chói",
-    "gia_tri": -28.2681,
+    "gia_tri": -28.9411,
     "nguong": -10,
     "don_vi": "dB",
     "diem": 10.0
    },
    {
     "do": "máy nghe nhận đúng không khí",
-    "gia_tri": 3.0,
+    "gia_tri": 2.0,
     "nguong": 5,
     "don_vi": "hạng",
-    "diem": 8.75
+    "diem": 9.38
    },
    {
     "do": "máy chấm chất lượng thu và phối",
-    "gia_tri": 8.16,
+    "gia_tri": 8.12,
     "nguong": 6.5,
     "don_vi": "",
     "diem": 10.0
    },
    {
     "do": "máy chấm độ dễ nghe",
-    "gia_tri": 7.51,
+    "gia_tri": 7.49,
     "nguong": 6.0,
     "don_vi": "",
-    "diem": 10.0
+    "diem": 9.98
    }
   ],
-  "khoa": "0b4ee4d2766c3f05.31a52446608d.4d7610ed6e2c.6b93b408"
+  "khoa": "95a7f40643ad2a0e.08503837c990.48e3436dfe80.7c4b1a43"
  },
  "MUS-021": {
   "id": "MUS-021",
-  "diem_may": 0.0,
-  "dat": false,
+  "diem_may": 8.33,
+  "dat": true,
   "phep_do": [
    {
     "do": "mức bản phối",
-    "gia_tri": 0.1455,
+    "gia_tri": 0.1465,
     "nguong": 1.5,
     "don_vi": "LU",
     "diem": 9.76
    },
    {
     "do": "bản nghe thử không vỡ tiếng",
-    "gia_tri": -0.7046,
+    "gia_tri": -2.1691,
     "nguong": -1.0,
     "don_vi": "dBTP",
-    "diem": 5.28
+    "diem": 10.0
    },
    {
     "do": "nốt phách mạnh nằm trong hợp âm",
@@ -8818,10 +8958,10 @@
    },
    {
     "do": "nhịp bị co giãn nhiều nhất",
-    "gia_tri": 0.2162,
+    "gia_tri": 0.0829,
     "nguong": 0.3,
     "don_vi": "quãng tám",
-    "diem": 8.55
+    "diem": 10.0
    },
    {
     "do": "khớp thời lượng yêu cầu",
@@ -8832,7 +8972,7 @@
    },
    {
     "do": "đuôi tắt gọn",
-    "gia_tri": -98.7764,
+    "gia_tri": -98.4757,
     "nguong": -14,
     "don_vi": "dB",
     "diem": 10.0
@@ -8852,49 +8992,56 @@
     "diem": 10.0
    },
    {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -3.8218,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
     "do": "giai điệu nổi hơn phần đệm",
-    "gia_tri": 0.2528,
+    "gia_tri": 0.8865,
     "nguong": -3,
     "don_vi": "LU",
-    "diem": 9.13
+    "diem": 9.44
    },
    {
     "do": "không ù trầm",
-    "gia_tri": -13.8826,
+    "gia_tri": -14.0284,
     "nguong": 2,
     "don_vi": "dB",
     "diem": 10.0
    },
    {
     "do": "không chói",
-    "gia_tri": -17.8993,
+    "gia_tri": -16.5917,
     "nguong": -10,
     "don_vi": "dB",
-    "diem": 9.15
+    "diem": 8.87
    },
    {
     "do": "máy nghe nhận đúng không khí",
-    "gia_tri": 23.0,
+    "gia_tri": 1.0,
     "nguong": 5,
     "don_vi": "hạng",
-    "diem": 0.0
+    "diem": 10.0
    },
    {
     "do": "máy chấm chất lượng thu và phối",
-    "gia_tri": 8.29,
+    "gia_tri": 8.17,
     "nguong": 6.5,
     "don_vi": "",
     "diem": 10.0
    },
    {
     "do": "máy chấm độ dễ nghe",
-    "gia_tri": 7.77,
+    "gia_tri": 7.78,
     "nguong": 6.0,
     "don_vi": "",
     "diem": 10.0
    }
   ],
-  "khoa": "3203b475cf352b78.0a93e1d2d489.5f527abdbed7.6b93b408"
+  "khoa": "0b7b1332d18fa585.e83c77d2e6d9.b2a6275e20ef.7c4b1a43"
  },
  "MUS-022": {
   "id": "MUS-022",
@@ -8945,7 +9092,7 @@
    },
    {
     "do": "có câu kết ở mọi độ dài 15–70 giây",
-    "gia_tri": 4.0,
+    "gia_tri": 5.0,
     "nguong": 5,
     "don_vi": "",
     "diem": 10.0
@@ -8983,6 +9130,13 @@
     "gia_tri": 4.0,
     "nguong": 2,
     "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -3.5855,
+    "nguong": -12,
+    "don_vi": "dB",
     "diem": 10.0
    },
    {
@@ -9028,12 +9182,12 @@
     "diem": 9.77
    }
   ],
-  "khoa": "047b1d33fa53feba.69357925c368.5b4341878aba.6b93b408"
+  "khoa": "7a7587b31bf8dda9.69357925c368.5b4341878aba.7c4b1a43"
  },
  "MUS-023": {
   "id": "MUS-023",
-  "diem_may": 5.25,
-  "dat": false,
+  "diem_may": 8.96,
+  "dat": true,
   "phep_do": [
    {
     "do": "mức bản phối",
@@ -9044,7 +9198,7 @@
    },
    {
     "do": "bản nghe thử không vỡ tiếng",
-    "gia_tri": -2.1215,
+    "gia_tri": -2.5604,
     "nguong": -1.0,
     "don_vi": "dBTP",
     "diem": 10.0
@@ -9086,10 +9240,10 @@
    },
    {
     "do": "nhịp bị co giãn nhiều nhất",
-    "gia_tri": 0.143,
+    "gia_tri": 0.0444,
     "nguong": 0.3,
     "don_vi": "quãng tám",
-    "diem": 9.46
+    "diem": 10.0
    },
    {
     "do": "khớp thời lượng yêu cầu",
@@ -9100,7 +9254,7 @@
    },
    {
     "do": "đuôi tắt gọn",
-    "gia_tri": -92.8849,
+    "gia_tri": -97.697,
     "nguong": -14,
     "don_vi": "dB",
     "diem": 10.0
@@ -9120,11 +9274,18 @@
     "diem": 10.0
    },
    {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -5.0761,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
     "do": "giai điệu nổi hơn phần đệm",
-    "gia_tri": -0.1503,
+    "gia_tri": -0.0799,
     "nguong": -3,
     "don_vi": "LU",
-    "diem": 8.92
+    "diem": 8.96
    },
    {
     "do": "không ù trầm",
@@ -9142,10 +9303,10 @@
    },
    {
     "do": "máy nghe nhận đúng không khí",
-    "gia_tri": 8.0,
+    "gia_tri": 2.0,
     "nguong": 5,
     "don_vi": "hạng",
-    "diem": 5.25
+    "diem": 9.38
    },
    {
     "do": "máy chấm chất lượng thu và phối",
@@ -9162,12 +9323,12 @@
     "diem": 9.42
    }
   ],
-  "khoa": "753a2318008fc20d.93b59b9653f6.aacabae29287.6b93b408"
+  "khoa": "79a92d5300817700.93b59b9653f6.4503be509637.7c4b1a43"
  },
  "MUS-024": {
   "id": "MUS-024",
-  "diem_may": 5.99,
-  "dat": false,
+  "diem_may": 8.75,
+  "dat": true,
   "phep_do": [
    {
     "do": "mức bản phối",
@@ -9178,7 +9339,7 @@
    },
    {
     "do": "bản nghe thử không vỡ tiếng",
-    "gia_tri": -3.1785,
+    "gia_tri": -2.9484,
     "nguong": -1.0,
     "don_vi": "dBTP",
     "diem": 10.0
@@ -9220,10 +9381,10 @@
    },
    {
     "do": "nhịp bị co giãn nhiều nhất",
-    "gia_tri": 0.3603,
+    "gia_tri": 0.1772,
     "nguong": 0.3,
     "don_vi": "quãng tám",
-    "diem": 5.99
+    "diem": 9.03
    },
    {
     "do": "khớp thời lượng yêu cầu",
@@ -9234,7 +9395,7 @@
    },
    {
     "do": "đuôi tắt gọn",
-    "gia_tri": -84.4466,
+    "gia_tri": -84.4598,
     "nguong": -14,
     "don_vi": "dB",
     "diem": 10.0
@@ -9254,65 +9415,72 @@
     "diem": 10.0
    },
    {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -7.1806,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 9.91
+   },
+   {
     "do": "giai điệu nổi hơn phần đệm",
-    "gia_tri": 0.2334,
+    "gia_tri": 0.3221,
     "nguong": -3,
     "don_vi": "LU",
-    "diem": 9.12
+    "diem": 9.16
    },
    {
     "do": "không ù trầm",
-    "gia_tri": -21.1758,
+    "gia_tri": -21.1297,
     "nguong": 2,
     "don_vi": "dB",
     "diem": 10.0
    },
    {
     "do": "không chói",
-    "gia_tri": -33.499,
+    "gia_tri": -33.4578,
     "nguong": -10,
     "don_vi": "dB",
     "diem": 10.0
    },
    {
     "do": "máy nghe nhận đúng không khí",
-    "gia_tri": 2.0,
+    "gia_tri": 3.0,
     "nguong": 5,
     "don_vi": "hạng",
-    "diem": 9.38
+    "diem": 8.75
    },
    {
     "do": "máy chấm chất lượng thu và phối",
-    "gia_tri": 7.69,
+    "gia_tri": 7.68,
     "nguong": 6.5,
     "don_vi": "",
-    "diem": 9.79
+    "diem": 9.77
    },
    {
     "do": "máy chấm độ dễ nghe",
-    "gia_tri": 7.21,
+    "gia_tri": 7.19,
     "nguong": 6.0,
     "don_vi": "",
-    "diem": 9.52
+    "diem": 9.48
    }
   ],
-  "khoa": "dab77af718a20b09.9d8cf18f0686.bf181ef4532b.6b93b408"
+  "khoa": "cf8f5641db212755.54f3d0ade6ed.120de7494a4f.7c4b1a43"
  },
  "MUS-025": {
   "id": "MUS-025",
-  "diem_may": 8.75,
+  "diem_may": 7.5,
   "dat": true,
   "phep_do": [
    {
     "do": "mức bản phối",
-    "gia_tri": 0.0941,
+    "gia_tri": 0.0148,
     "nguong": 1.5,
     "don_vi": "LU",
-    "diem": 9.84
+    "diem": 9.98
    },
    {
     "do": "bản nghe thử không vỡ tiếng",
-    "gia_tri": -1.6641,
+    "gia_tri": -1.8438,
     "nguong": -1.0,
     "don_vi": "dBTP",
     "diem": 10.0
@@ -9354,10 +9522,10 @@
    },
    {
     "do": "nhịp bị co giãn nhiều nhất",
-    "gia_tri": 0.1125,
+    "gia_tri": 0.0844,
     "nguong": 0.3,
     "don_vi": "quãng tám",
-    "diem": 9.84
+    "diem": 10.0
    },
    {
     "do": "khớp thời lượng yêu cầu",
@@ -9368,7 +9536,7 @@
    },
    {
     "do": "đuôi tắt gọn",
-    "gia_tri": -88.4488,
+    "gia_tri": -98.0358,
     "nguong": -14,
     "don_vi": "dB",
     "diem": 10.0
@@ -9382,71 +9550,78 @@
    },
    {
     "do": "có đủ bè",
-    "gia_tri": 3.0,
+    "gia_tri": 2.0,
     "nguong": 2,
     "don_vi": "",
-    "diem": 8.75
+    "diem": 7.5
+   },
+   {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -10.7615,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 8.12
    },
    {
     "do": "giai điệu nổi hơn phần đệm",
-    "gia_tri": 4.3755,
+    "gia_tri": 3.3625,
     "nguong": -3,
     "don_vi": "LU",
     "diem": 10.0
    },
    {
     "do": "không ù trầm",
-    "gia_tri": -25.1578,
+    "gia_tri": -21.0914,
     "nguong": 2,
     "don_vi": "dB",
     "diem": 10.0
    },
    {
     "do": "không chói",
-    "gia_tri": -41.3017,
+    "gia_tri": -33.2223,
     "nguong": -10,
     "don_vi": "dB",
     "diem": 10.0
    },
    {
     "do": "máy nghe nhận đúng không khí",
-    "gia_tri": 1.0,
+    "gia_tri": 5.0,
     "nguong": 5,
     "don_vi": "hạng",
-    "diem": 10.0
+    "diem": 7.5
    },
    {
     "do": "máy chấm chất lượng thu và phối",
-    "gia_tri": 8.12,
+    "gia_tri": 7.93,
     "nguong": 6.5,
     "don_vi": "",
     "diem": 10.0
    },
    {
     "do": "máy chấm độ dễ nghe",
-    "gia_tri": 7.5,
+    "gia_tri": 7.09,
     "nguong": 6.0,
     "don_vi": "",
-    "diem": 10.0
+    "diem": 9.32
    }
   ],
-  "khoa": "66809bea223873f3.5d15f82a1c44.1b6db5ebfeb3.6b93b408"
+  "khoa": "c93b0f228936212f.c9084a832467.fc5f27552728.7c4b1a43"
  },
  "MUS-026": {
   "id": "MUS-026",
-  "diem_may": 0.0,
-  "dat": false,
+  "diem_may": 8.16,
+  "dat": true,
   "phep_do": [
    {
     "do": "mức bản phối",
-    "gia_tri": 0.2263,
+    "gia_tri": 0.0404,
     "nguong": 1.5,
     "don_vi": "LU",
-    "diem": 9.62
+    "diem": 9.93
    },
    {
     "do": "bản nghe thử không vỡ tiếng",
-    "gia_tri": -1.5825,
+    "gia_tri": -1.6907,
     "nguong": -1.0,
     "don_vi": "dBTP",
     "diem": 10.0
@@ -9488,10 +9663,10 @@
    },
    {
     "do": "nhịp bị co giãn nhiều nhất",
-    "gia_tri": 0.3988,
+    "gia_tri": 0.1397,
     "nguong": 0.3,
     "don_vi": "quãng tám",
-    "diem": 5.03
+    "diem": 9.5
    },
    {
     "do": "khớp thời lượng yêu cầu",
@@ -9502,7 +9677,7 @@
    },
    {
     "do": "đuôi tắt gọn",
-    "gia_tri": -87.5602,
+    "gia_tri": -98.1328,
     "nguong": -14,
     "don_vi": "dB",
     "diem": 10.0
@@ -9522,53 +9697,60 @@
     "diem": 8.75
    },
    {
-    "do": "giai điệu nổi hơn phần đệm",
-    "gia_tri": 3.9577,
-    "nguong": -3,
-    "don_vi": "LU",
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -4.4359,
+    "nguong": -12,
+    "don_vi": "dB",
     "diem": 10.0
    },
    {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": -1.6764,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 8.16
+   },
+   {
     "do": "không ù trầm",
-    "gia_tri": -9.2918,
+    "gia_tri": -12.1294,
     "nguong": 2,
     "don_vi": "dB",
     "diem": 10.0
    },
    {
     "do": "không chói",
-    "gia_tri": -26.5326,
+    "gia_tri": -28.8488,
     "nguong": -10,
     "don_vi": "dB",
     "diem": 10.0
    },
    {
     "do": "máy nghe nhận đúng không khí",
-    "gia_tri": 15.0,
+    "gia_tri": 2.0,
     "nguong": 5,
     "don_vi": "hạng",
-    "diem": 0.0
+    "diem": 9.38
    },
    {
     "do": "máy chấm chất lượng thu và phối",
-    "gia_tri": 8.2,
+    "gia_tri": 7.96,
     "nguong": 6.5,
     "don_vi": "",
     "diem": 10.0
    },
    {
     "do": "máy chấm độ dễ nghe",
-    "gia_tri": 7.63,
+    "gia_tri": 7.41,
     "nguong": 6.0,
     "don_vi": "",
-    "diem": 10.0
+    "diem": 9.85
    }
   ],
-  "khoa": "480cb688673a20a6.ca0d1150655e.34a715404019.6b93b408"
+  "khoa": "0dfe945d93dde985.d0a482293703.13ca405a978a.7c4b1a43"
  },
  "MUS-027": {
   "id": "MUS-027",
-  "diem_may": 7.62,
+  "diem_may": 7.73,
   "dat": true,
   "phep_do": [
    {
@@ -9580,7 +9762,7 @@
    },
    {
     "do": "bản nghe thử không vỡ tiếng",
-    "gia_tri": -2.1483,
+    "gia_tri": -2.75,
     "nguong": -1.0,
     "don_vi": "dBTP",
     "diem": 10.0
@@ -9622,10 +9804,10 @@
    },
    {
     "do": "nhịp bị co giãn nhiều nhất",
-    "gia_tri": 0.1488,
+    "gia_tri": 0.0568,
     "nguong": 0.3,
     "don_vi": "quãng tám",
-    "diem": 9.39
+    "diem": 10.0
    },
    {
     "do": "khớp thời lượng yêu cầu",
@@ -9636,7 +9818,7 @@
    },
    {
     "do": "đuôi tắt gọn",
-    "gia_tri": -98.4174,
+    "gia_tri": -98.1453,
     "nguong": -14,
     "don_vi": "dB",
     "diem": 10.0
@@ -9656,11 +9838,18 @@
     "diem": 10.0
    },
    {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -3.5754,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
     "do": "giai điệu nổi hơn phần đệm",
-    "gia_tri": -2.7505,
+    "gia_tri": -2.5463,
     "nguong": -3,
     "don_vi": "LU",
-    "diem": 7.62
+    "diem": 7.73
    },
    {
     "do": "không ù trầm",
@@ -9678,10 +9867,10 @@
    },
    {
     "do": "máy nghe nhận đúng không khí",
-    "gia_tri": 3.0,
+    "gia_tri": 2.0,
     "nguong": 5,
     "don_vi": "hạng",
-    "diem": 8.75
+    "diem": 9.38
    },
    {
     "do": "máy chấm chất lượng thu và phối",
@@ -9692,17 +9881,17 @@
    },
    {
     "do": "máy chấm độ dễ nghe",
-    "gia_tri": 7.47,
+    "gia_tri": 7.48,
     "nguong": 6.0,
     "don_vi": "",
-    "diem": 9.95
+    "diem": 9.97
    }
   ],
-  "khoa": "276e753f469659a2.93105eb94cfa.836bf988234f.6b93b408"
+  "khoa": "7da2c9577623e0ca.93105eb94cfa.51ec68d4a6c3.7c4b1a43"
  },
  "MUS-028": {
   "id": "MUS-028",
-  "diem_may": 7.67,
+  "diem_may": 7.5,
   "dat": true,
   "phep_do": [
    {
@@ -9714,10 +9903,10 @@
    },
    {
     "do": "bản nghe thử không vỡ tiếng",
-    "gia_tri": -1.3221,
+    "gia_tri": -2.2927,
     "nguong": -1.0,
     "don_vi": "dBTP",
-    "diem": 9.11
+    "diem": 10.0
    },
    {
     "do": "nốt phách mạnh nằm trong hợp âm",
@@ -9756,10 +9945,10 @@
    },
    {
     "do": "nhịp bị co giãn nhiều nhất",
-    "gia_tri": 0.2863,
+    "gia_tri": 0.1032,
     "nguong": 0.3,
     "don_vi": "quãng tám",
-    "diem": 7.67
+    "diem": 9.96
    },
    {
     "do": "khớp thời lượng yêu cầu",
@@ -9790,6 +9979,13 @@
     "diem": 10.0
    },
    {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -5.9429,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
     "do": "giai điệu nổi hơn phần đệm",
     "gia_tri": 0.174,
     "nguong": -3,
@@ -9812,10 +10008,10 @@
    },
    {
     "do": "máy nghe nhận đúng không khí",
-    "gia_tri": 2.0,
+    "gia_tri": 5.0,
     "nguong": 5,
     "don_vi": "hạng",
-    "diem": 9.38
+    "diem": 7.5
    },
    {
     "do": "máy chấm chất lượng thu và phối",
@@ -9832,23 +10028,23 @@
     "diem": 10.0
    }
   ],
-  "khoa": "08085fef2e633b3e.e60c853f43b3.d68bbcca7fb3.6b93b408"
+  "khoa": "e8771403b508fc17.e60c853f43b3.e589d486d2f5.7c4b1a43"
  },
  "MUS-029": {
   "id": "MUS-029",
-  "diem_may": 5.25,
-  "dat": false,
+  "diem_may": 8.33,
+  "dat": true,
   "phep_do": [
    {
     "do": "mức bản phối",
-    "gia_tri": 0.0002,
+    "gia_tri": 0.0,
     "nguong": 1.5,
     "don_vi": "LU",
     "diem": 10.0
    },
    {
     "do": "bản nghe thử không vỡ tiếng",
-    "gia_tri": -1.5684,
+    "gia_tri": -2.8892,
     "nguong": -1.0,
     "don_vi": "dBTP",
     "diem": 10.0
@@ -9904,7 +10100,7 @@
    },
    {
     "do": "đuôi tắt gọn",
-    "gia_tri": -90.2395,
+    "gia_tri": -88.0431,
     "nguong": -14,
     "don_vi": "dB",
     "diem": 10.0
@@ -9924,53 +10120,60 @@
     "diem": 10.0
    },
    {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -7.2209,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 9.89
+   },
+   {
     "do": "giai điệu nổi hơn phần đệm",
-    "gia_tri": 0.6929,
+    "gia_tri": -0.4902,
     "nguong": -3,
     "don_vi": "LU",
-    "diem": 9.35
+    "diem": 8.75
    },
    {
     "do": "không ù trầm",
-    "gia_tri": -6.08,
+    "gia_tri": -4.6161,
     "nguong": 2,
     "don_vi": "dB",
-    "diem": 9.52
+    "diem": 9.15
    },
    {
     "do": "không chói",
-    "gia_tri": -23.1125,
+    "gia_tri": -25.5663,
     "nguong": -10,
     "don_vi": "dB",
     "diem": 10.0
    },
    {
     "do": "máy nghe nhận đúng không khí",
-    "gia_tri": 8.0,
+    "gia_tri": 3.0,
     "nguong": 5,
     "don_vi": "hạng",
-    "diem": 5.25
+    "diem": 8.75
    },
    {
     "do": "máy chấm chất lượng thu và phối",
-    "gia_tri": 8.03,
+    "gia_tri": 7.89,
     "nguong": 6.5,
     "don_vi": "",
     "diem": 10.0
    },
    {
     "do": "máy chấm độ dễ nghe",
-    "gia_tri": 7.29,
+    "gia_tri": 6.99,
     "nguong": 6.0,
     "don_vi": "",
-    "diem": 9.65
+    "diem": 9.15
    }
   ],
-  "khoa": "b122b236cefc166e.5825cd45013a.d2cdc601b43b.6b93b408"
+  "khoa": "8b82b47c45390def.fcb914e89f8b.1c45213b3b53.7c4b1a43"
  },
  "MUS-030": {
   "id": "MUS-030",
-  "diem_may": 8.28,
+  "diem_may": 8.12,
   "dat": true,
   "phep_do": [
    {
@@ -10024,10 +10227,10 @@
    },
    {
     "do": "nhịp bị co giãn nhiều nhất",
-    "gia_tri": 0.2373,
+    "gia_tri": 0.087,
     "nguong": 0.3,
     "don_vi": "quãng tám",
-    "diem": 8.28
+    "diem": 10.0
    },
    {
     "do": "khớp thời lượng yêu cầu",
@@ -10058,6 +10261,13 @@
     "diem": 10.0
    },
    {
+    "do": "nốt giai điệu yếu nhất so với trung vị",
+    "gia_tri": -5.5326,
+    "nguong": -12,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
     "do": "giai điệu nổi hơn phần đệm",
     "gia_tri": 1.0176,
     "nguong": -3,
@@ -10080,10 +10290,10 @@
    },
    {
     "do": "máy nghe nhận đúng không khí",
-    "gia_tri": 3.0,
+    "gia_tri": 4.0,
     "nguong": 5,
     "don_vi": "hạng",
-    "diem": 8.75
+    "diem": 8.12
    },
    {
     "do": "máy chấm chất lượng thu và phối",
@@ -10100,7 +10310,7 @@
     "diem": 9.22
    }
   ],
-  "khoa": "e74092ca259be2ed.4649c27c044c.f4500be80317.6b93b408"
+  "khoa": "43df5b005656c73b.4649c27c044c.f4500be80317.7c4b1a43"
  },
  "PRP-001": {
   "id": "PRP-001",
@@ -14064,5 +14274,725 @@
    }
   ],
   "khoa": "c67892a62aed7ea2.3175f1da7cca.cfbecd7186e2.3a99b183"
+ },
+ "VOX-001": {
+  "id": "VOX-001",
+  "diem_may": 8.09,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -4.0172,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "sai lệch khi máy chép lại, câu tệ nhất",
+    "gia_tri": 0.071,
+    "nguong": 0.15,
+    "don_vi": "",
+    "diem": 9.15
+   },
+   {
+    "do": "câu còn lỗi đọc",
+    "gia_tri": 0.0,
+    "nguong": 0,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "cao độ hợp giới",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "nửa cung lệch dải",
+    "diem": 10.0
+   },
+   {
+    "do": "ngữ điệu trong câu (trung vị các câu)",
+    "gia_tri": 7.6299,
+    "nguong": 5,
+    "don_vi": "nửa cung",
+    "diem": 9.14
+   },
+   {
+    "do": "cao độ đổi theo cảm xúc",
+    "gia_tri": 2.5958,
+    "nguong": 1.5,
+    "don_vi": "nửa cung",
+    "diem": 8.6
+   },
+   {
+    "do": "nhịp nói đổi theo cảm xúc",
+    "gia_tri": 1.4562,
+    "nguong": 1.2,
+    "don_vi": "lần",
+    "diem": 9.1
+   },
+   {
+    "do": "nhịp nói thường",
+    "gia_tri": 0.2455,
+    "nguong": 1.6,
+    "don_vi": "lệch 4,3 âm tiết/giây",
+    "diem": 10.0
+   },
+   {
+    "do": "nền sạch, câu tệ nhất",
+    "gia_tri": 40.8901,
+    "nguong": 28,
+    "don_vi": "dB",
+    "diem": 9.4
+   },
+   {
+    "do": "đỉnh",
+    "gia_tri": -3.4867,
+    "nguong": -1,
+    "don_vi": "dBFS",
+    "diem": 10.0
+   },
+   {
+    "do": "mức câu",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "miệng mở theo tiếng",
+    "gia_tri": 0.683,
+    "nguong": 0.45,
+    "don_vi": "tương quan",
+    "diem": 9.44
+   },
+   {
+    "do": "miệng khép khi im",
+    "gia_tri": 1.0,
+    "nguong": 0.9,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu âm tiết khớp",
+    "gia_tri": 17.3,
+    "nguong": 45,
+    "don_vi": "ms",
+    "diem": 9.81
+   },
+   {
+    "do": "khác giọng gần nhất",
+    "gia_tri": 0.6409,
+    "nguong": 0.7,
+    "don_vi": "độ giống",
+    "diem": 8.09
+   },
+   {
+    "do": "máy chấm chất lượng thu",
+    "gia_tri": 7.88,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "890ce1d87a4246d1.ec9d1a18ff9f.9dd4a7b66c33.7c4b1a43"
+ },
+ "VOX-002": {
+  "id": "VOX-002",
+  "diem_may": 7.79,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -3.8766,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "sai lệch khi máy chép lại, câu tệ nhất",
+    "gia_tri": 0.136,
+    "nguong": 0.15,
+    "don_vi": "",
+    "diem": 7.79
+   },
+   {
+    "do": "câu còn lỗi đọc",
+    "gia_tri": 0.0,
+    "nguong": 0,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "cao độ hợp giới",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "nửa cung lệch dải",
+    "diem": 10.0
+   },
+   {
+    "do": "ngữ điệu trong câu (trung vị các câu)",
+    "gia_tri": 8.0615,
+    "nguong": 5,
+    "don_vi": "nửa cung",
+    "diem": 9.41
+   },
+   {
+    "do": "cao độ đổi theo cảm xúc",
+    "gia_tri": 2.3117,
+    "nguong": 1.5,
+    "don_vi": "nửa cung",
+    "diem": 8.31
+   },
+   {
+    "do": "nhịp nói đổi theo cảm xúc",
+    "gia_tri": 1.2925,
+    "nguong": 1.2,
+    "don_vi": "lần",
+    "diem": 8.08
+   },
+   {
+    "do": "nhịp nói thường",
+    "gia_tri": 1.1187,
+    "nguong": 1.6,
+    "don_vi": "lệch 4,3 âm tiết/giây",
+    "diem": 8.59
+   },
+   {
+    "do": "nền sạch, câu tệ nhất",
+    "gia_tri": 50.1381,
+    "nguong": 28,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đỉnh",
+    "gia_tri": -3.552,
+    "nguong": -1,
+    "don_vi": "dBFS",
+    "diem": 10.0
+   },
+   {
+    "do": "mức câu",
+    "gia_tri": 0.01,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "miệng mở theo tiếng",
+    "gia_tri": 0.618,
+    "nguong": 0.45,
+    "don_vi": "tương quan",
+    "diem": 8.9
+   },
+   {
+    "do": "miệng khép khi im",
+    "gia_tri": 1.0,
+    "nguong": 0.9,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu âm tiết khớp",
+    "gia_tri": 19.1,
+    "nguong": 45,
+    "don_vi": "ms",
+    "diem": 9.66
+   },
+   {
+    "do": "khác giọng gần nhất",
+    "gia_tri": 0.5415,
+    "nguong": 0.7,
+    "don_vi": "độ giống",
+    "diem": 9.08
+   },
+   {
+    "do": "máy chấm chất lượng thu",
+    "gia_tri": 7.76,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 9.92
+   }
+  ],
+  "khoa": "d562251b2c5a1f67.2b986aa76377.75255cf2abda.7c4b1a43"
+ },
+ "VOX-003": {
+  "id": "VOX-003",
+  "diem_may": 8.54,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -2.669,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "sai lệch khi máy chép lại, câu tệ nhất",
+    "gia_tri": 0.1,
+    "nguong": 0.15,
+    "don_vi": "",
+    "diem": 8.54
+   },
+   {
+    "do": "câu còn lỗi đọc",
+    "gia_tri": 0.0,
+    "nguong": 0,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "cao độ hợp giới",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "nửa cung lệch dải",
+    "diem": 10.0
+   },
+   {
+    "do": "ngữ điệu trong câu (trung vị các câu)",
+    "gia_tri": 8.7686,
+    "nguong": 5,
+    "don_vi": "nửa cung",
+    "diem": 9.86
+   },
+   {
+    "do": "cao độ đổi theo cảm xúc",
+    "gia_tri": 4.9804,
+    "nguong": 1.5,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp nói đổi theo cảm xúc",
+    "gia_tri": 1.4505,
+    "nguong": 1.2,
+    "don_vi": "lần",
+    "diem": 9.07
+   },
+   {
+    "do": "nhịp nói thường",
+    "gia_tri": 0.2654,
+    "nguong": 1.6,
+    "don_vi": "lệch 4,3 âm tiết/giây",
+    "diem": 10.0
+   },
+   {
+    "do": "nền sạch, câu tệ nhất",
+    "gia_tri": 43.0759,
+    "nguong": 28,
+    "don_vi": "dB",
+    "diem": 9.72
+   },
+   {
+    "do": "đỉnh",
+    "gia_tri": -3.0062,
+    "nguong": -1,
+    "don_vi": "dBFS",
+    "diem": 10.0
+   },
+   {
+    "do": "mức câu",
+    "gia_tri": 0.02,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "miệng mở theo tiếng",
+    "gia_tri": 0.723,
+    "nguong": 0.45,
+    "don_vi": "tương quan",
+    "diem": 9.78
+   },
+   {
+    "do": "miệng khép khi im",
+    "gia_tri": 1.0,
+    "nguong": 0.9,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu âm tiết khớp",
+    "gia_tri": 21.4,
+    "nguong": 45,
+    "don_vi": "ms",
+    "diem": 9.47
+   },
+   {
+    "do": "khác giọng gần nhất",
+    "gia_tri": 0.4664,
+    "nguong": 0.7,
+    "don_vi": "độ giống",
+    "diem": 9.84
+   },
+   {
+    "do": "máy chấm chất lượng thu",
+    "gia_tri": 7.59,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 9.6
+   }
+  ],
+  "khoa": "5260cc316048f846.dc47ab4bc323.d74964b4af2e.7c4b1a43"
+ },
+ "VOX-004": {
+  "id": "VOX-004",
+  "diem_may": 7.63,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -3.3761,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "sai lệch khi máy chép lại, câu tệ nhất",
+    "gia_tri": 0.067,
+    "nguong": 0.15,
+    "don_vi": "",
+    "diem": 9.23
+   },
+   {
+    "do": "câu còn lỗi đọc",
+    "gia_tri": 0.0,
+    "nguong": 0,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "cao độ hợp giới",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "nửa cung lệch dải",
+    "diem": 10.0
+   },
+   {
+    "do": "ngữ điệu trong câu (trung vị các câu)",
+    "gia_tri": 7.1673,
+    "nguong": 5,
+    "don_vi": "nửa cung",
+    "diem": 8.85
+   },
+   {
+    "do": "cao độ đổi theo cảm xúc",
+    "gia_tri": 2.1225,
+    "nguong": 1.5,
+    "don_vi": "nửa cung",
+    "diem": 8.12
+   },
+   {
+    "do": "nhịp nói đổi theo cảm xúc",
+    "gia_tri": 1.2213,
+    "nguong": 1.2,
+    "don_vi": "lần",
+    "diem": 7.63
+   },
+   {
+    "do": "nhịp nói thường",
+    "gia_tri": 0.6768,
+    "nguong": 1.6,
+    "don_vi": "lệch 4,3 âm tiết/giây",
+    "diem": 9.6
+   },
+   {
+    "do": "nền sạch, câu tệ nhất",
+    "gia_tri": 56.5184,
+    "nguong": 28,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đỉnh",
+    "gia_tri": -3.2461,
+    "nguong": -1,
+    "don_vi": "dBFS",
+    "diem": 10.0
+   },
+   {
+    "do": "mức câu",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "miệng mở theo tiếng",
+    "gia_tri": 0.849,
+    "nguong": 0.45,
+    "don_vi": "tương quan",
+    "diem": 10.0
+   },
+   {
+    "do": "miệng khép khi im",
+    "gia_tri": 1.0,
+    "nguong": 0.9,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu âm tiết khớp",
+    "gia_tri": 19.0,
+    "nguong": 45,
+    "don_vi": "ms",
+    "diem": 9.67
+   },
+   {
+    "do": "khác giọng gần nhất",
+    "gia_tri": 0.5415,
+    "nguong": 0.7,
+    "don_vi": "độ giống",
+    "diem": 9.08
+   },
+   {
+    "do": "máy chấm chất lượng thu",
+    "gia_tri": 7.86,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "19a6f76cb510bb3c.583be57a9c31.aa9ca0b2bd47.7c4b1a43"
+ },
+ "VOX-005": {
+  "id": "VOX-005",
+  "diem_may": 8.09,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -3.2561,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "sai lệch khi máy chép lại, câu tệ nhất",
+    "gia_tri": 0.094,
+    "nguong": 0.15,
+    "don_vi": "",
+    "diem": 8.67
+   },
+   {
+    "do": "câu còn lỗi đọc",
+    "gia_tri": 0.0,
+    "nguong": 0,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "cao độ hợp giới",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "nửa cung lệch dải",
+    "diem": 10.0
+   },
+   {
+    "do": "ngữ điệu trong câu (trung vị các câu)",
+    "gia_tri": 8.6822,
+    "nguong": 5,
+    "don_vi": "nửa cung",
+    "diem": 9.8
+   },
+   {
+    "do": "cao độ đổi theo cảm xúc",
+    "gia_tri": 4.2711,
+    "nguong": 1.5,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp nói đổi theo cảm xúc",
+    "gia_tri": 1.4672,
+    "nguong": 1.2,
+    "don_vi": "lần",
+    "diem": 9.17
+   },
+   {
+    "do": "nhịp nói thường",
+    "gia_tri": 0.4078,
+    "nguong": 1.6,
+    "don_vi": "lệch 4,3 âm tiết/giây",
+    "diem": 10.0
+   },
+   {
+    "do": "nền sạch, câu tệ nhất",
+    "gia_tri": 43.6717,
+    "nguong": 28,
+    "don_vi": "dB",
+    "diem": 9.8
+   },
+   {
+    "do": "đỉnh",
+    "gia_tri": -3.1864,
+    "nguong": -1,
+    "don_vi": "dBFS",
+    "diem": 10.0
+   },
+   {
+    "do": "mức câu",
+    "gia_tri": 0.01,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "miệng mở theo tiếng",
+    "gia_tri": 0.798,
+    "nguong": 0.45,
+    "don_vi": "tương quan",
+    "diem": 10.0
+   },
+   {
+    "do": "miệng khép khi im",
+    "gia_tri": 1.0,
+    "nguong": 0.9,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu âm tiết khớp",
+    "gia_tri": 15.4,
+    "nguong": 45,
+    "don_vi": "ms",
+    "diem": 9.97
+   },
+   {
+    "do": "khác giọng gần nhất",
+    "gia_tri": 0.6409,
+    "nguong": 0.7,
+    "don_vi": "độ giống",
+    "diem": 8.09
+   },
+   {
+    "do": "máy chấm chất lượng thu",
+    "gia_tri": 7.11,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 8.67
+   }
+  ],
+  "khoa": "328ba5cab010f295.ccc858f9f7d0.2fde8398da97.7c4b1a43"
+ },
+ "VOX-006": {
+  "id": "VOX-006",
+  "diem_may": 8.4,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -5.6921,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "sai lệch khi máy chép lại, câu tệ nhất",
+    "gia_tri": 0.107,
+    "nguong": 0.15,
+    "don_vi": "",
+    "diem": 8.4
+   },
+   {
+    "do": "câu còn lỗi đọc",
+    "gia_tri": 0.0,
+    "nguong": 0,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "cao độ hợp giới",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "nửa cung lệch dải",
+    "diem": 10.0
+   },
+   {
+    "do": "ngữ điệu trong câu (trung vị các câu)",
+    "gia_tri": 6.7919,
+    "nguong": 5,
+    "don_vi": "nửa cung",
+    "diem": 8.62
+   },
+   {
+    "do": "cao độ đổi theo cảm xúc",
+    "gia_tri": 2.4338,
+    "nguong": 1.5,
+    "don_vi": "nửa cung",
+    "diem": 8.43
+   },
+   {
+    "do": "nhịp nói đổi theo cảm xúc",
+    "gia_tri": 1.4352,
+    "nguong": 1.2,
+    "don_vi": "lần",
+    "diem": 8.97
+   },
+   {
+    "do": "nhịp nói thường",
+    "gia_tri": 0.363,
+    "nguong": 1.6,
+    "don_vi": "lệch 4,3 âm tiết/giây",
+    "diem": 10.0
+   },
+   {
+    "do": "nền sạch, câu tệ nhất",
+    "gia_tri": 52.0057,
+    "nguong": 28,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "đỉnh",
+    "gia_tri": -5.2046,
+    "nguong": -1,
+    "don_vi": "dBFS",
+    "diem": 10.0
+   },
+   {
+    "do": "mức câu",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "miệng mở theo tiếng",
+    "gia_tri": 0.814,
+    "nguong": 0.45,
+    "don_vi": "tương quan",
+    "diem": 10.0
+   },
+   {
+    "do": "miệng khép khi im",
+    "gia_tri": 1.0,
+    "nguong": 0.9,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu âm tiết khớp",
+    "gia_tri": 14.7,
+    "nguong": 45,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "khác giọng gần nhất",
+    "gia_tri": 0.4848,
+    "nguong": 0.7,
+    "don_vi": "độ giống",
+    "diem": 9.65
+   },
+   {
+    "do": "máy chấm chất lượng thu",
+    "gia_tri": 7.36,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 9.15
+   }
+  ],
+  "khoa": "dacc0b027d84ded4.6fc17710d91a.883a0aa62246.7c4b1a43"
  }
 }

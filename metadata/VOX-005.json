@@ -1,0 +1,82 @@
+{
+ "id": "VOX-005",
+ "name": "Người Kể Chuyện",
+ "group": "nam",
+ "source": "assets/voices/vox_nam.py",
+ "source_sha256": "ff16937c6645bc931f21c654a40edd616f0a920d438f9c9007ad4608811d943f",
+ "license": "Giọng có sẵn trong VieNeu-TTS v3 Turbo (Apache-2.0, dùng thương mại được); hồ sơ chỉnh giọng © chủ dự án",
+ "origin": "Tổng hợp offline bằng VieNeu-TTS v3 Turbo, giọng dựng sẵn «Phạm Tuyên»; không nhân bản giọng ai. Nhà phát triển model không công bố nguồn thu của từng giọng nên không tự kiểm chứng được. Phát hành phim phải gắn nhãn âm thanh AI (Luật 134/2025/QH15).",
+ "tags": [
+  "miền Bắc",
+  "trầm",
+  "kể chuyện"
+ ],
+ "use": "Lời dẫn trầm, chậm, tâm tình đêm khuya; cũng dùng cho nhân vật chững chạc",
+ "region": "miền Bắc",
+ "lines": [
+  [
+   "thường",
+   "Có những người, chỉ cần ngồi cạnh thôi là đã thấy bình yên."
+  ],
+  [
+   "ngọt",
+   "Yêu xa, là thương một người qua màn hình bé xíu."
+  ],
+  [
+   "khẽ",
+   "Đêm ấy, thành phố ngủ rồi, còn hai đứa vẫn thức."
+  ],
+  [
+   "buồn",
+   "Rồi một ngày, họ không còn nhắn tin cho nhau nữa."
+  ],
+  [
+   "vui",
+   "Và cậu ấy đã chạy, chạy thật nhanh về phía cô."
+  ],
+  [
+   "giận",
+   "Không ai chịu nhường ai một lời nào cả."
+  ],
+  [
+   "thở dài",
+   "Giá như ngày đó, họ chịu nói thật với nhau."
+  ]
+ ],
+ "profile": {
+  "voice": "Phạm Tuyên",
+  "speed": 0.94,
+  "pitch": 0.0,
+  "formant": 0.0,
+  "breath": 0.05,
+  "eq": [
+   [
+    "low",
+    140,
+    1.5,
+    0.7
+   ],
+   [
+    "high",
+    6000,
+    0.8,
+    0.7
+   ]
+  ],
+  "temperature": 0.75
+ },
+ "preview": [
+  "previews/VOX-005.jpg",
+  "previews/VOX-005.ogg"
+ ],
+ "qa": {
+  "diem_may": 8.09,
+  "diem_xem": 8.25,
+  "diem_cuoi": 8.09,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "khác giọng gần nhất = 0.6409 độ giống",
+  "ghi_chu": "Trầm, chậm, có hơi; tiếng thở dài đầu câu cuối thấy rõ trên phổ; hợp lời dẫn"
+ }
+}

@@ -44,16 +44,16 @@ mus('MUS-004', 'Thư Tay Màu Hồng', 'ngọt ngào', 'Viết thư, đọc thư
             'G5:1 F#5:1 E5:1 G5:1 | E5:3 r:1', đối='F#3:4 | G3:2 B3:2 | A3:3 F#3:1 | E3:2 C#4:2 | D4:4 | B3:2 G3:2 | E3:2 G3:2 | A3:4', dyn=.8)],
     end=S(3, 'G A D', 'B4:1 D5:1 G5:2 | E5:1 C#5:1 A4:2 | D5:4', dyn=.56))
 
-mus('MUS-005', 'Dưới Giàn Hoa Giấy', 'ngọt ngào', 'Dạo phố, hẹn hò buổi chiều, không khí dịu và duyên', ('relaxed romantic bossa nova music, clarinet and nylon guitar', 'soft bossa nova with nylon guitar and clarinet, relaxed romantic'),
-    key='La trưởng', bpm=122, tags=('bossa nova', 'clarinet'),
-    voices={'hát': ('clarinet', 1, .1, -14), 'đệm': ('guitar', 0, -.2, -20), 'trầm': ('bass', -1, 0, -30), 'trống': ('kit_choi', -7, .1, -18), 'nền': ('vibes', -8, .28, -12)},
-    base={'đệm': 'bossa', 'trầm': 'bbossa', 'trống': 'bossa', 'nền': 'hold'}, registers={'nền': (43, 67)},
-    intro=S(4, 'Amaj7 F#m7 Bm7 E7', bỏ='nền', dyn=.6),
+mus('MUS-005', 'Dưới Giàn Hoa Giấy', 'ngọt ngào', 'Dạo phố, hẹn hò buổi chiều, không khí dịu và duyên', ('gentle romantic harp music, harp and clarinet', 'gentle romantic music for harp and clarinet with soft bass, warm and graceful'),
+    key='La trưởng', bpm=96, tags=('đàn hạc', 'clarinet', 'duyên'),
+    voices={'hát': ('clarinet', 0, .1, -12), 'đệm': ('harp', 4, -.2, -12), 'trầm': ('bass', -3, 0, -30)},
+    base={'đệm': 'pick8', 'trầm': 'b13'},
+    intro=S(4, 'Amaj7 F#m7 Bm7 E7', dyn=.6),
     body=[S(8, 'Amaj7 Amaj7 Bm7 E7 Amaj7 F#m7 Bm7 E7', 'r:1 C#5:1.5 E5:.5 G#5:1 | F#5:1.5 E5:.5 C#5:2 | r:1 D5:1.5 F#5:.5 A5:1 | G#5:1.5 F#5:.5 E5:2 | '
-            'r:.5 E5:1 C#5:.5 B4:1 A4:1 | C#5:2.5 A4:.5 F#4:1 | B4:1.5 C#5:.5 D5:1 F#5:1 | E5:3 r:1', bỏ='nền', dyn=.68),
+            'r:.5 E5:1 C#5:.5 B4:1 A4:1 | C#5:2.5 A4:.5 F#4:1 | B4:1.5 C#5:.5 D5:1 F#5:1 | E5:3 r:1', dyn=.68),
           S(8, 'Dmaj7 C#m7 Bm7 Amaj7 Dmaj7 C#m7 Bm7 E7', 'F#5:1.5 A5:.5 C#6:2 | B5:1.5 G#5:.5 E5:2 | D5:1.5 F#5:.5 A5:2 | G#5:2.5 r:1.5 | '
             'A5:1 F#5:1.5 D5:1.5 | G#5:1 E5:1.5 C#5:1.5 | F#5:1 D5:1 B4:1 D5:1 | E5:2 G#4:1 B4:1', dyn=.76)],
-    end=S(3, 'Bm7 E7 Amaj7', 'D5:1.5 F#5:.5 A5:2 | G#5:1 F#5:1 E5:2 | C#5:4', bỏ='nền', dyn=.62))
+    end=S(3, 'Bm7 E7 Amaj7', 'D5:1.5 F#5:.5 A5:2 | G#5:1 F#5:1 E5:2 | C#5:4', dyn=.62))
 
 mus('MUS-006', 'Ly Kem Hai Thìa', 'ngọt ngào', 'Đút kem, chọc má, trêu nhau vui vẻ', ('cute happy folk music, whistling and ukulele', 'cute happy ukulele and whistling tune'),
     key='Fa trưởng', bpm=96, tags=('ukulele', 'huýt sáo'),

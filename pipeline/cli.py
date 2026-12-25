@@ -104,6 +104,11 @@ def cmd_say(a):
     print(a.out or wav, f"{m['dur']}s", 'CER', m['cer'], '| máy chép:', m['heard'])
 
 
+def cmd_bible(a):
+    from pipeline import bible
+    bible.write()
+
+
 def cmd_bench(a):
     from pipeline import bench
     bench.run()
@@ -152,6 +157,8 @@ def main():
     q.add_argument('--take', type=int, default=0)
     q.add_argument('-o', '--out')
     q.set_defaults(f=cmd_say)
+    q = s.add_parser('bible', help='sinh lại docs/ASSET_BIBLE.md')
+    q.set_defaults(f=cmd_bible)
     q = s.add_parser('bench', help='đo tốc độ máy: dựng hình, tổng hợp tiếng, đọc thoại; ghi docs/BENCHMARK.md')
     q.set_defaults(f=cmd_bench)
     a = p.parse_args()

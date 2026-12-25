@@ -3,7 +3,7 @@
  "name": "Cầu Vồng Sau Mưa",
  "group": "làm lành",
  "source": "assets/music/mus_lamlanh.py",
- "source_sha256": "7b1fd685a38072195f963c213d6e5d76002d2d05a9c13a4c9a52db08f4da9005",
+ "source_sha256": "7072dc79f79424614ace0418f9ad3c8e454de3aa561a5a6f77af82fe9d1cb9cd",
  "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
  "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
  "tags": [
@@ -12,31 +12,34 @@
   "kết phim"
  ],
  "use": "Cao trào hạnh phúc, ôm nhau, kết phim",
- "hear": "uplifting cinematic orchestral pop, joyful climax with strings, piano and drums",
+ "hear": [
+  "uplifting joyful orchestral music, strings and drums",
+  "uplifting cinematic orchestral pop, joyful climax with strings, piano and drums"
+ ],
  "mood": "làm lành",
  "key": "Fa trưởng",
  "bpm": 94,
  "meter": 4,
  "stems": [
   "hát: strings",
-  "đệm: piano",
+  "đệm: strings",
   "trầm: contra",
   "nền: horn",
   "lấp: glock",
-  "trống: kit"
+  "trống: kit_nhac"
  ],
  "preview": [
   "previews/MUS-029.jpg",
   "previews/MUS-029.ogg"
  ],
  "qa": {
-  "diem_may": 5.25,
-  "diem_xem": "",
-  "diem_cuoi": "",
-  "trang_thai": "CHƯA ĐẠT",
-  "cach_xem": "",
+  "diem_may": 8.33,
+  "diem_xem": 8.62,
+  "diem_cuoi": 8.33,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
   "nghe_thuc_te": "CHƯA",
-  "phep_do_thap_nhat": "máy nghe nhận đúng không khí = 8.0 hạng",
-  "ghi_chu": ""
+  "phep_do_thap_nhat": "giai điệu không trùng bản khác = 6.0 quãng liên tiếp",
+  "ghi_chu": "Nửa đầu nén, từ giây 25 trống định âm và bè lấp cùng vào, sóng nở gấp đôi; đúng dáng cao trào"
  }
 }

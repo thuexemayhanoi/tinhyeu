@@ -476,6 +476,13 @@ def _same(a, b):
     return best
 
 
+def _faint(x, notes):
+    """Nốt nghe yếu nhất của bè hát: mức .4 giây đầu mỗi nốt so với trung vị cả bài."""
+    from engine.audio import dsp
+    L = [dsp.rms_db(a) for t, d, *_ in notes if len(a := x[int((t + .02) * dsp.SR):int((t + .02 + min(d, .4)) * dsp.SR)]) > 1000]
+    return min(L) - np.median(L)
+
+
 def mus(id):
     from engine.audio import dsp, music, sound
     from engine.registry import ids
@@ -497,13 +504,14 @@ def mus(id):
     want = (15., 22., 30., 45., 70.)
     r.add('có câu kết ở mọi độ dài 15–70 giây', sum(music.plan(p, d)[2] for d in want), 5, 5, 0)
     r.add('nhịp bị co giãn nhiều nhất', max(abs(np.log2(music.plan(p, d)[1])) for d in want), .1, .3, .6, 'quãng tám')
-    y, st, _, _ = music.perform(p, 30.)
+    y, st, notes, _ = music.perform(p, 30.)
     r.add('khớp thời lượng yêu cầu', abs(len(y) / dsp.SR - 30) * 1000, 0, 5, 200, 'ms')
     r.add('đuôi tắt gọn', dsp.rms_db(y[-dsp.SR // 4:]) - dsp.rms_db(y), -30, -14, 0, 'dB')
     r.add('stem cộng lại đúng bản phối', dsp.db(np.abs(sum(st.values()) - y).max() + 1e-9), -100, -60, -20, 'dB')
     r.add('có đủ bè', len(st), 4, 2, 0)
     lead, rest = st['hát'], sum(v for k, v in st.items() if k != 'hát')
     on = np.abs(lead).max(1) > .01
+    r.add('nốt giai điệu yếu nhất so với trung vị', _faint(dsp.mono(lead), notes['hát']), -7, -12, -24, 'dB')
     r.add('giai điệu nổi hơn phần đệm', dsp.lufs(lead[on]) - dsp.lufs(rest[on]), 2, -3, -12, 'LU')
     e = np.abs(np.fft.rfft(dsp.mono(x))) ** 2
     f = np.fft.rfftfreq(len(x), 1 / dsp.SR)

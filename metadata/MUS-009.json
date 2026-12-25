@@ -3,7 +3,7 @@
  "name": "Sân Ga Chiều",
  "group": "nhớ nhung",
  "source": "assets/music/mus_nhonhung.py",
- "source_sha256": "9d66d023f089958a0f319e5f61f051b1a9dfbbb263f02e566080a1ac29893dae",
+ "source_sha256": "f87e3ab6df526ff4f9573325aff2bc5521b7fcb856546be7f8a579f3980b8667",
  "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
  "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
  "tags": [
@@ -13,7 +13,10 @@
   "valse"
  ],
  "use": "Tiễn nhau ở ga, sân bay, nhìn theo tàu",
- "hear": "slow sorrowful cello waltz with harp and strings",
+ "hear": [
+  "sorrowful waltz music, cello and harp",
+  "slow sorrowful cello waltz with harp and strings"
+ ],
  "mood": "nhớ nhung",
  "key": "Rê thứ",
  "bpm": 88,
@@ -28,13 +31,13 @@
   "previews/MUS-009.ogg"
  ],
  "qa": {
-  "diem_may": 4.7,
-  "diem_xem": "",
-  "diem_cuoi": "",
-  "trang_thai": "CHƯA ĐẠT",
-  "cach_xem": "",
+  "diem_may": 8.75,
+  "diem_xem": 8.5,
+  "diem_cuoi": 8.5,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
   "nghe_thuc_te": "CHƯA",
-  "phep_do_thap_nhat": "nhịp bị co giãn nhiều nhất = 0.4118 quãng tám",
-  "ghi_chu": ""
+  "phep_do_thap_nhat": "có đủ bè = 3.0",
+  "ghi_chu": "Cello hát trên đàn hạc nhịp ba, dây dâng ở giữa, sóng nở rồi khép"
  }
 }

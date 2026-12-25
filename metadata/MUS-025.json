@@ -3,24 +3,27 @@
  "name": "Lời Ru Trong Phố",
  "group": "hồi tưởng",
  "source": "assets/music/mus_hoituong.py",
- "source_sha256": "aa1523a9ec0581451ee87a1bc13951b3b3a4baa53df7696a57a626e07855113c",
+ "source_sha256": "dd6e0aa50c69af0a1152aacc1b1e4d17026477fbd5eee6f2f2aa0a6979b4cc7c",
  "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
  "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
  "tags": [
   "hồi tưởng",
   "đàn bầu",
+  "đàn tranh",
   "ru"
  ],
  "use": "Ký ức tuổi thơ, chuyện kể của người lớn, làng cũ",
- "hear": "vietnamese traditional monochord lullaby with harp, tender and nostalgic",
+ "hear": [
+  "nostalgic vietnamese folk music, monochord and zither",
+  "vietnamese traditional monochord lullaby with zither and bamboo flute, tender and nostalgic"
+ ],
  "mood": "hồi tưởng",
  "key": "Fa ngũ cung",
  "bpm": 60,
  "meter": 4,
  "stems": [
   "hát: bau",
-  "đệm: harp",
-  "nền: nen",
+  "đệm: koto",
   "đối: tieu"
  ],
  "preview": [
@@ -28,13 +31,13 @@
   "previews/MUS-025.ogg"
  ],
  "qa": {
-  "diem_may": 8.75,
-  "diem_xem": "",
-  "diem_cuoi": "",
-  "trang_thai": "CHỜ XEM",
-  "cach_xem": "",
+  "diem_may": 7.5,
+  "diem_xem": 8.0,
+  "diem_cuoi": 7.5,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
   "nghe_thuc_te": "CHƯA",
-  "phep_do_thap_nhat": "có đủ bè = 3.0",
-  "ghi_chu": ""
+  "phep_do_thap_nhat": "có đủ bè = 2.0",
+  "ghi_chu": "Đã sửa: đường đàn bầu liền, thấy rõ chỗ uốn nốt; phần đệm rải bốn nốt đều nên hơi khuôn"
  }
 }

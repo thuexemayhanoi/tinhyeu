@@ -3,7 +3,7 @@
  "name": "Nắm Tay Về Nhà",
  "group": "làm lành",
  "source": "assets/music/mus_lamlanh.py",
- "source_sha256": "7b1fd685a38072195f963c213d6e5d76002d2d05a9c13a4c9a52db08f4da9005",
+ "source_sha256": "7072dc79f79424614ace0418f9ad3c8e454de3aa561a5a6f77af82fe9d1cb9cd",
  "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
  "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
  "tags": [
@@ -12,7 +12,10 @@
   "violin"
  ],
  "use": "Làm lành rồi cùng đi về, bước chậm bên nhau",
- "hear": "warm heartwarming acoustic guitar with violin and light drums",
+ "hear": [
+  "warm heartwarming folk music, violin and acoustic guitar",
+  "warm heartwarming acoustic guitar with violin and light drums"
+ ],
  "mood": "làm lành",
  "key": "La trưởng",
  "bpm": 88,
@@ -29,13 +32,13 @@
   "previews/MUS-027.ogg"
  ],
  "qa": {
-  "diem_may": 7.62,
-  "diem_xem": "",
-  "diem_cuoi": "",
-  "trang_thai": "CHỜ XEM",
-  "cach_xem": "",
+  "diem_may": 7.73,
+  "diem_xem": 8.38,
+  "diem_cuoi": 7.73,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
   "nghe_thuc_te": "CHƯA",
-  "phep_do_thap_nhat": "giai điệu nổi hơn phần đệm = -2.7505 LU",
-  "ghi_chu": ""
+  "phep_do_thap_nhat": "giai điệu nổi hơn phần đệm = -2.5463 LU",
+  "ghi_chu": "Vĩ cầm và guitar, trống nhẹ thêm ở nửa sau; tiếng hát sát mức phần đệm"
  }
 }

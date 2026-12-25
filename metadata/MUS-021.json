@@ -3,7 +3,7 @@
  "name": "Mưa Không Ô",
  "group": "buồn",
  "source": "assets/music/mus_buon.py",
- "source_sha256": "f0444a55262682a550496fa9721b90f17f083ea90ed215bd87e3337de7c299bb",
+ "source_sha256": "375667d46f6407895b3b352a7ad74e519e3c4288212222a07bf8b250741ee4ad",
  "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
  "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
  "tags": [
@@ -13,16 +13,19 @@
   "mưa"
  ],
  "use": "Đi bộ dưới mưa một mình, hối hận",
- "hear": "sad acoustic guitar lofi, slow and moody",
+ "hear": [
+  "moody sad lofi music, acoustic guitar",
+  "sad acoustic guitar lofi, slow and moody"
+ ],
  "mood": "buồn",
  "key": "Đô thăng thứ",
- "bpm": 68,
+ "bpm": 62,
  "meter": 4,
  "stems": [
   "hát: steel",
-  "đệm: guitar",
+  "đệm: steel",
   "trầm: fbass",
-  "nền: warm",
+  "nền: cello",
   "trống: kit_phong",
   "bụi: bui"
  ],
@@ -31,13 +34,13 @@
   "previews/MUS-021.ogg"
  ],
  "qa": {
-  "diem_may": 0.0,
-  "diem_xem": "",
-  "diem_cuoi": "",
-  "trang_thai": "CHƯA ĐẠT",
-  "cach_xem": "",
+  "diem_may": 8.33,
+  "diem_xem": 8.12,
+  "diem_cuoi": 8.12,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
   "nghe_thuc_te": "CHƯA",
-  "phep_do_thap_nhat": "máy nghe nhận đúng không khí = 23.0 hạng",
-  "ghi_chu": ""
+  "phep_do_thap_nhat": "giai điệu không trùng bản khác = 6.0 quãng liên tiếp",
+  "ghi_chu": "Hai guitar thép, cello trầm thở theo câu, trống mềm; sóng đều, ít cao trào"
  }
 }

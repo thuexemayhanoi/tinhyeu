@@ -3,39 +3,41 @@
  "name": "Xin Lỗi Nhé",
  "group": "làm lành",
  "source": "assets/music/mus_lamlanh.py",
- "source_sha256": "7b1fd685a38072195f963c213d6e5d76002d2d05a9c13a4c9a52db08f4da9005",
+ "source_sha256": "7072dc79f79424614ace0418f9ad3c8e454de3aa561a5a6f77af82fe9d1cb9cd",
  "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được. Bộ tiếng FluidR3_GM: MIT (Frank Wen)",
  "origin": "Giai điệu, hòa âm và phối khí viết riêng cho dự án; tiếng nhạc cụ từ engine/audio/music.py và bộ tiếng FluidR3_GM (MIT)",
  "tags": [
   "làm lành",
   "piano",
-  "dây",
+  "hợp xướng",
   "hy vọng"
  ],
  "use": "Lời xin lỗi, bắt đầu ngập ngừng rồi mở lòng",
- "hear": "hopeful emotional piano with rising strings, heartfelt apology",
+ "hear": [
+  "hopeful choir music, soft choir and piano",
+  "hopeful gentle choir humming with piano, forgiveness and warmth"
+ ],
  "mood": "làm lành",
  "key": "Mi giáng trưởng",
- "bpm": 74,
+ "bpm": 78,
  "meter": 4,
  "stems": [
   "hát: piano",
   "đệm: piano",
-  "nền: strings",
-  "đối: horn"
+  "nền: choir"
  ],
  "preview": [
   "previews/MUS-026.jpg",
   "previews/MUS-026.ogg"
  ],
  "qa": {
-  "diem_may": 0.0,
-  "diem_xem": "",
-  "diem_cuoi": "",
-  "trang_thai": "CHƯA ĐẠT",
-  "cach_xem": "",
+  "diem_may": 8.16,
+  "diem_xem": 8.38,
+  "diem_cuoi": 8.16,
+  "trang_thai": "ĐẠT MÁY · CHỜ NGHE",
+  "cach_xem": "xem phổ, sóng âm và số đo; CHƯA nghe bằng tai",
   "nghe_thuc_te": "CHƯA",
-  "phep_do_thap_nhat": "máy nghe nhận đúng không khí = 15.0 hạng",
-  "ghi_chu": ""
+  "phep_do_thap_nhat": "giai điệu nổi hơn phần đệm = -1.6764 LU",
+  "ghi_chu": "Mở bằng piano, hợp xướng vào từ giây 6, dày nhất giây 36–50 rồi lắng; đúng ý ngập ngừng rồi mở lòng"
  }
 }

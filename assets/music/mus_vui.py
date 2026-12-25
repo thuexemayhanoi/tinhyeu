@@ -36,7 +36,7 @@ mus('MUS-014', 'Công Viên Thứ Bảy', 'vui', 'Cuối tuần thong thả, d�
 
 mus('MUS-015', 'Nhảy Dưới Mưa', 'vui', 'Cảnh phấn khích, nhảy cẫng, chạy tới ôm nhau', ('happy upbeat synth pop dance music, synthesizer and piano', 'bright happy synth pop dance music, upbeat'),
     key='Mi trưởng', bpm=112, tags=('synth pop', 'nhảy'),
-    voices={'hát': ('calliope', 0, .06, -15), 'đệm': ('piano', -3, -.18, -20), 'lấp': ('celesta', -8, .3, -13), 'trầm': ('fbass', 0, 0, -40), 'nền': ('warm', -7, 0, -14), 'trống': ('kit', -2, 0, -22)},
+    voices={'hát': ('square', 1.5, .06, -15), 'đệm': ('piano', -3, -.18, -20), 'lấp': ('celesta', -8, .3, -13), 'trầm': ('fbass', 0, 0, -40), 'nền': ('warm', -7, 0, -14), 'trống': ('kit', -2, 0, -22)},
     base={'đệm': 'pulse4', 'lấp': 'tick', 'trầm': 'boct', 'nền': 'hold', 'trống': 'four'}, registers={'lấp': (52, 71)},
     intro=S(2, 'C#m A', bỏ='trống trầm', dyn=.65),
     body=[S(8, 'E B C#m A E B C#m A', 'G#5:.5 B5:.5 E5:1 G#5:.5 F#5:.5 E5:1 | F#5:1.5 D#5:.5 B4:2 | E5:.5 G#5:.5 C#6:1 B5:.5 G#5:.5 E5:1 | C#5:.5 E5:.5 A5:1 G#5:.5 F#5:.5 E5:1 | '
