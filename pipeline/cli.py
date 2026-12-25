@@ -56,6 +56,59 @@ def cmd_qa(a):
     return good < 198 and a.strict
 
 
+def cmd_render(a):
+    """ID tài sản hình -> MP4 cảnh mẫu 1080×1920; ID tiếng -> wav (nhạc kèm stem nếu --stems); file .json -> cả phim."""
+    import json
+    from pathlib import Path
+    from engine import film, render
+    from engine.registry import ROOT, fingerprint, get, ids
+    if a.what.endswith('.json'):
+        r = film.make(a.what, a.out, scale=a.scale, jobs=a.jobs, crf=a.crf, stems=a.stems)
+        print(json.dumps({k: r[k] for k in ('file', 'khung', 'fps', 'so_khung', 'giay', 'lufs_mp4', 'true_peak_mp4', 'lech_hinh_tieng_ms', 'canh_dung_lai', 'thoi_gian', 'dat')}, ensure_ascii=False, indent=1))
+        return not r['dat']
+    x = get(a.what)
+    out = Path(a.out or ROOT / 'out/render')
+    out.mkdir(parents=True, exist_ok=True)
+    if x.kind in ('MUS', 'SFX', 'VOX'):
+        import soundfile as sf
+        from engine.audio import dsp, music, sound
+        from pipeline import previews
+        if x.kind == 'MUS':
+            y, st, _, closed = music.perform(x.body(), a.dur)
+            for k, v in st.items() if a.stems else ():
+                sf.write(out / f'{x.id}-{k}.wav', v, dsp.SR, subtype='FLOAT')
+            if not closed:
+                print('quá ngắn nên không có câu kết')
+        elif x.kind == 'SFX':
+            y = sound.bed(x.id, a.dur or 10.) if x.extra['loop'] else sound.sfx(x.id)
+        else:
+            y = previews.vox_demo(x.id)[0]
+        p = out / f'{x.id}.wav'
+        sf.write(p, y, dsp.SR, subtype='PCM_24')
+        print(p, f'{len(y) / dsp.SR:.2f}s {dsp.lufs(y):.1f} LUFS')
+        return
+    from pipeline.previews import SCENE
+    sc = SCENE[x.kind](x.id)
+    key = '-'.join([fingerprint(x.id), *(fingerprint(i) for i in ids('CHR'))])
+    p = out / f'{x.id}.mp4'
+    r = render.video(sc, p, scale=a.scale, jobs=a.jobs, crf=a.crf, key=key)
+    print(p, r)
+
+
+def cmd_say(a):
+    import shutil
+    from engine.audio import voice
+    wav, m = voice.say(a.vox, a.text, a.tone, a.take)
+    if a.out:
+        shutil.copy(wav, a.out)
+    print(a.out or wav, f"{m['dur']}s", 'CER', m['cer'], '| máy chép:', m['heard'])
+
+
+def cmd_bench(a):
+    from pipeline import bench
+    bench.run()
+
+
 def cmd_review(a):
     from pipeline import ledger
     n = 0
@@ -83,6 +136,24 @@ def main():
     q = s.add_parser('review', help='nạp lời chấm sau khi xem preview: mỗi dòng `ID điểm điểm điểm điểm | ghi chú`')
     q.add_argument('file')
     q.set_defaults(f=cmd_review)
+    q = s.add_parser('render', help='dựng theo ID (MOT-030, MUS-005...) hoặc theo kịch bản scenes/*.json; ngắt giữa chừng chạy lại là tiếp tục')
+    q.add_argument('what')
+    q.add_argument('-o', '--out', help='thư mục ra (mặc định out/)')
+    q.add_argument('-j', '--jobs', type=int, default=os.cpu_count())
+    q.add_argument('--scale', type=float, default=1., help='1 = 1080×1920')
+    q.add_argument('--crf', type=int, default=19)
+    q.add_argument('--dur', type=float, help='giây, cho nhạc và âm nền')
+    q.add_argument('--stems', action='store_true', help='ghi thêm từng bè / từng stem')
+    q.set_defaults(f=cmd_render)
+    q = s.add_parser('say', help='đọc một câu: say VOX-002 "Anh ơi" --tone ngọt -o cau.wav')
+    q.add_argument('vox')
+    q.add_argument('text')
+    q.add_argument('--tone', default='thường')
+    q.add_argument('--take', type=int, default=0)
+    q.add_argument('-o', '--out')
+    q.set_defaults(f=cmd_say)
+    q = s.add_parser('bench', help='đo tốc độ máy: dựng hình, tổng hợp tiếng, đọc thoại; ghi docs/BENCHMARK.md')
+    q.set_defaults(f=cmd_bench)
     a = p.parse_args()
     sys.exit(int(bool(a.f(a))))
 

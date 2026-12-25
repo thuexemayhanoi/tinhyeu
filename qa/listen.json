@@ -1,4 +1,424 @@
 {
+ "MUS-001": {
+  "ogg": "765f9d09a541f8d8",
+  "hang": 14,
+  "tren": 25,
+  "khop": 0.402,
+  "nghe_ra": [
+   "vietnamese traditional monochord lullaby with harp, tender and nostalgic (0.62)",
+   "soft bossa nova with nylon guitar and clarinet, relaxed romantic (0.58)",
+   "dramatic sad breakup ballad with oboe, piano, strings and slow drums (0.60)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 8.13,
+  "de_nghe": 7.49
+ },
+ "MUS-002": {
+  "ogg": "dbc7453ce491e27c",
+  "hang": 6,
+  "tren": 25,
+  "khop": 0.444,
+  "nghe_ra": [
+   "nostalgic old music box with piano, childhood memories, dreamy waltz (0.62)",
+   "vietnamese traditional monochord lullaby with harp, tender and nostalgic (0.61)",
+   "dramatic sad breakup ballad with oboe, piano, strings and slow drums (0.62)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 7.96,
+  "de_nghe": 6.99
+ },
+ "MUS-003": {
+  "ogg": "e1db826184647045",
+  "hang": 2,
+  "tren": 25,
+  "khop": 0.509,
+  "nghe_ra": [
+   "groovy light funk with electric piano, bass and marimba, fun city night (0.53)",
+   "chill lofi hip hop beat with electric piano and jazz guitar, cozy cafe (0.51)",
+   "sad lofi hip hop beat, late night, mellow electric piano (0.53)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 7.88,
+  "de_nghe": 7.37
+ },
+ "MUS-004": {
+  "ogg": "3edbfc5b41dcee5a",
+  "hang": 4,
+  "tren": 25,
+  "khop": 0.567,
+  "nghe_ra": [
+   "vietnamese traditional monochord lullaby with harp, tender and nostalgic (0.61)",
+   "dramatic sad breakup ballad with oboe, piano, strings and slow drums (0.61)",
+   "very sad slow solo piano, lonely and sparse (0.50)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 8.21,
+  "de_nghe": 7.73
+ },
+ "MUS-005": {
+  "ogg": "5ae86dd671de14b4",
+  "hang": 6,
+  "tren": 25,
+  "khop": 0.413,
+  "nghe_ra": [
+   "groovy light funk with electric piano, bass and marimba, fun city night (0.54)",
+   "swing jazz with accordion, walking bass and brushes, playful french cafe (0.45)",
+   "bright happy synth pop dance music, upbeat (0.44)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 7.87,
+  "de_nghe": 7.02
+ },
+ "MUS-006": {
+  "ogg": "fc61658fb3b89628",
+  "hang": 1,
+  "tren": 25,
+  "khop": 0.501,
+  "nghe_ra": [
+   "cute happy ukulele and whistling tune (0.50)",
+   "groovy light funk with electric piano, bass and marimba, fun city night (0.52)",
+   "vietnamese traditional monochord lullaby with harp, tender and nostalgic (0.53)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 8.26,
+  "de_nghe": 7.17
+ },
+ "MUS-007": {
+  "ogg": "11dd50a75cfcbd2d",
+  "hang": 6,
+  "tren": 26,
+  "khop": 0.506,
+  "nghe_ra": [
+   "dramatic sad breakup ballad with oboe, piano, strings and slow drums (0.64)",
+   "tender romantic solo piano ballad with cello (0.61)",
+   "vietnamese traditional monochord lullaby with harp, tender and nostalgic (0.60)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 8.22,
+  "de_nghe": 7.74
+ },
+ "MUS-008": {
+  "ogg": "b8b43b013236bcf1",
+  "hang": 3,
+  "tren": 26,
+  "khop": 0.524,
+  "nghe_ra": [
+   "chill lofi hip hop beat with electric piano and jazz guitar, cozy cafe (0.51)",
+   "groovy light funk with electric piano, bass and marimba, fun city night (0.51)",
+   "sad lofi hip hop beat, late night, mellow electric piano (0.52)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 7.22,
+  "de_nghe": 6.64
+ },
+ "MUS-009": {
+  "ogg": "a992070680bfecb1",
+  "hang": 1,
+  "tren": 26,
+  "khop": 0.676,
+  "nghe_ra": [
+   "slow sorrowful cello waltz with harp and strings (0.68)",
+   "vietnamese traditional monochord lullaby with harp, tender and nostalgic (0.68)",
+   "tender romantic solo piano ballad with cello (0.66)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 8.11,
+  "de_nghe": 7.72
+ },
+ "MUS-010": {
+  "ogg": "637c3cdb6f5f5359",
+  "hang": 2,
+  "tren": 26,
+  "khop": 0.534,
+  "nghe_ra": [
+   "warm cozy lofi beat with nylon guitar and soft electric piano, soothing (0.63)",
+   "dreamy ambient electronic with vibraphone and soft synth pads (0.53)",
+   "sad lofi hip hop beat, late night, mellow electric piano (0.61)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 8.42,
+  "de_nghe": 7.64
+ },
+ "MUS-011": {
+  "ogg": "c4c927f280a733ef",
+  "hang": 8,
+  "tren": 26,
+  "khop": 0.445,
+  "nghe_ra": [
+   "cute happy ukulele and whistling tune (0.60)",
+   "soft bossa nova with nylon guitar and clarinet, relaxed romantic (0.62)",
+   "dramatic sad breakup ballad with oboe, piano, strings and slow drums (0.63)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 7.78,
+  "de_nghe": 7.31
+ },
+ "MUS-012": {
+  "ogg": "220017b7998c2f19",
+  "hang": 1,
+  "tren": 26,
+  "khop": 0.63,
+  "nghe_ra": [
+   "upbeat cheerful acoustic folk with strumming guitar, claps and glockenspiel (0.63)",
+   "soft bossa nova with nylon guitar and clarinet, relaxed romantic (0.66)",
+   "cute happy ukulele and whistling tune (0.57)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 7.91,
+  "de_nghe": 7.02
+ },
+ "MUS-013": {
+  "ogg": "d79c333b7ed8c7ee",
+  "hang": 1,
+  "tren": 26,
+  "khop": 0.559,
+  "nghe_ra": [
+   "groovy light funk with electric piano, bass and marimba, fun city night (0.56)",
+   "sad lofi hip hop beat, late night, mellow electric piano (0.52)",
+   "chill lofi hip hop beat with electric piano and jazz guitar, cozy cafe (0.47)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 8.18,
+  "de_nghe": 7.75
+ },
+ "MUS-014": {
+  "ogg": "bbb6afc25abf2240",
+  "hang": 5,
+  "tren": 26,
+  "khop": 0.434,
+  "nghe_ra": [
+   "groovy light funk with electric piano, bass and marimba, fun city night (0.52)",
+   "cute happy ukulele and whistling tune (0.49)",
+   "dramatic sad breakup ballad with oboe, piano, strings and slow drums (0.53)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 8.04,
+  "de_nghe": 6.61
+ },
+ "MUS-015": {
+  "ogg": "2f7e0686298b19bf",
+  "hang": 5,
+  "tren": 26,
+  "khop": 0.465,
+  "nghe_ra": [
+   "chill lofi hip hop beat with electric piano and jazz guitar, cozy cafe (0.56)",
+   "warm cozy lofi beat with nylon guitar and soft electric piano, soothing (0.57)",
+   "groovy light funk with electric piano, bass and marimba, fun city night (0.51)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 8.18,
+  "de_nghe": 7.48
+ },
+ "MUS-016": {
+  "ogg": "68dff05ad195170c",
+  "hang": 8,
+  "tren": 26,
+  "khop": 0.343,
+  "nghe_ra": [
+   "swing jazz with accordion, walking bass and brushes, playful french cafe (0.55)",
+   "groovy light funk with electric piano, bass and marimba, fun city night (0.57)",
+   "elegant romantic orchestral waltz with strings and piano, ballroom dance (0.55)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 7.97,
+  "de_nghe": 7.52
+ },
+ "MUS-017": {
+  "ogg": "49941b3076a720fb",
+  "hang": 1,
+  "tren": 26,
+  "khop": 0.513,
+  "nghe_ra": [
+   "very sad slow solo piano, lonely and sparse (0.51)",
+   "vietnamese traditional monochord lullaby with harp, tender and nostalgic (0.56)",
+   "dramatic sad breakup ballad with oboe, piano, strings and slow drums (0.56)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 8.14,
+  "de_nghe": 7.44
+ },
+ "MUS-018": {
+  "ogg": "b2b2406bdcc85f54",
+  "hang": 7,
+  "tren": 26,
+  "khop": 0.452,
+  "nghe_ra": [
+   "dreamy vintage synth ambient, hazy retro memories (0.59)",
+   "dreamy ambient electronic with vibraphone and soft synth pads (0.52)",
+   "slow sorrowful cello waltz with harp and strings (0.54)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 8.0,
+  "de_nghe": 7.51
+ },
+ "MUS-019": {
+  "ogg": "aecb870b7d7538fe",
+  "hang": 3,
+  "tren": 26,
+  "khop": 0.4,
+  "nghe_ra": [
+   "dreamy ambient electronic with vibraphone and soft synth pads (0.51)",
+   "slow sorrowful cello waltz with harp and strings (0.51)",
+   "dramatic sad breakup ballad with oboe, piano, strings and slow drums (0.57)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 7.8,
+  "de_nghe": 7.48
+ },
+ "MUS-020": {
+  "ogg": "4d7610ed6e2c9e77",
+  "hang": 3,
+  "tren": 26,
+  "khop": 0.593,
+  "nghe_ra": [
+   "sad lofi hip hop beat, late night, mellow electric piano (0.59)",
+   "warm cozy lofi beat with nylon guitar and soft electric piano, soothing (0.59)",
+   "dramatic sad breakup ballad with oboe, piano, strings and slow drums (0.59)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 8.16,
+  "de_nghe": 7.51
+ },
+ "MUS-021": {
+  "ogg": "5f527abdbed75fdb",
+  "hang": 23,
+  "tren": 26,
+  "khop": 0.317,
+  "nghe_ra": [
+   "soft bossa nova with nylon guitar and clarinet, relaxed romantic (0.66)",
+   "upbeat cheerful acoustic folk with strumming guitar, claps and glockenspiel (0.58)",
+   "warm cozy lofi beat with nylon guitar and soft electric piano, soothing (0.60)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 8.29,
+  "de_nghe": 7.77
+ },
+ "MUS-022": {
+  "ogg": "5b4341878aba6825",
+  "hang": 1,
+  "tren": 27,
+  "khop": 0.561,
+  "nghe_ra": [
+   "nostalgic old music box with piano, childhood memories, dreamy waltz (0.56)",
+   "vietnamese traditional monochord lullaby with harp, tender and nostalgic (0.59)",
+   "dreamy vintage synth ambient, hazy retro memories (0.48)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 7.82,
+  "de_nghe": 7.36
+ },
+ "MUS-023": {
+  "ogg": "aacabae292870052",
+  "hang": 8,
+  "tren": 27,
+  "khop": 0.467,
+  "nghe_ra": [
+   "soft bossa nova with nylon guitar and clarinet, relaxed romantic (0.61)",
+   "vietnamese traditional monochord lullaby with harp, tender and nostalgic (0.61)",
+   "upbeat cheerful acoustic folk with strumming guitar, claps and glockenspiel (0.56)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 8.16,
+  "de_nghe": 7.15
+ },
+ "MUS-024": {
+  "ogg": "bf181ef4532bde91",
+  "hang": 2,
+  "tren": 27,
+  "khop": 0.569,
+  "nghe_ra": [
+   "dreamy ambient electronic with vibraphone and soft synth pads (0.53)",
+   "dreamy vintage synth ambient, hazy retro memories (0.57)",
+   "melancholy piano with cello, rainy day longing (0.48)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 7.69,
+  "de_nghe": 7.21
+ },
+ "MUS-025": {
+  "ogg": "1b6db5ebfeb360e1",
+  "hang": 1,
+  "tren": 27,
+  "khop": 0.638,
+  "nghe_ra": [
+   "vietnamese traditional monochord lullaby with harp, tender and nostalgic (0.64)",
+   "warm cozy lofi beat with nylon guitar and soft electric piano, soothing (0.62)",
+   "sad lofi hip hop beat, late night, mellow electric piano (0.61)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 8.12,
+  "de_nghe": 7.5
+ },
+ "MUS-026": {
+  "ogg": "34a7154040192d10",
+  "hang": 15,
+  "tren": 26,
+  "khop": 0.396,
+  "nghe_ra": [
+   "vietnamese traditional monochord lullaby with harp, tender and nostalgic (0.62)",
+   "dramatic sad breakup ballad with oboe, piano, strings and slow drums (0.60)",
+   "tender romantic solo piano ballad with cello (0.57)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 8.2,
+  "de_nghe": 7.63
+ },
+ "MUS-027": {
+  "ogg": "836bf988234f94e8",
+  "hang": 3,
+  "tren": 26,
+  "khop": 0.559,
+  "nghe_ra": [
+   "soft bossa nova with nylon guitar and clarinet, relaxed romantic (0.65)",
+   "upbeat cheerful acoustic folk with strumming guitar, claps and glockenspiel (0.58)",
+   "warm heartwarming acoustic guitar with violin and light drums (0.56)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 8.25,
+  "de_nghe": 7.47
+ },
+ "MUS-028": {
+  "ogg": "d68bbcca7fb32e24",
+  "hang": 2,
+  "tren": 26,
+  "khop": 0.566,
+  "nghe_ra": [
+   "chill lofi hip hop beat with electric piano and jazz guitar, cozy cafe (0.54)",
+   "warm cozy lofi beat with nylon guitar and soft electric piano, soothing (0.57)",
+   "sad lofi hip hop beat, late night, mellow electric piano (0.54)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 8.15,
+  "de_nghe": 7.62
+ },
+ "MUS-029": {
+  "ogg": "d2cdc601b43b601e",
+  "hang": 8,
+  "tren": 26,
+  "khop": 0.405,
+  "nghe_ra": [
+   "warm cozy lofi beat with nylon guitar and soft electric piano, soothing (0.55)",
+   "chill lofi hip hop beat with electric piano and jazz guitar, cozy cafe (0.52)",
+   "sad lofi hip hop beat, late night, mellow electric piano (0.53)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 8.03,
+  "de_nghe": 7.29
+ },
+ "MUS-030": {
+  "ogg": "f4500be8031720c7",
+  "hang": 3,
+  "tren": 26,
+  "khop": 0.46,
+  "nghe_ra": [
+   "swing jazz with accordion, walking bass and brushes, playful french cafe (0.48)",
+   "groovy light funk with electric piano, bass and marimba, fun city night (0.49)",
+   "elegant romantic orchestral waltz with strings and piano, ballroom dance (0.46)"
+  ],
+  "mo_hinh": "laion/clap-htsat-unfused",
+  "chat_luong": 7.62,
+  "de_nghe": 7.03
+ },
  "SFX-001": {
   "ogg": "872c825fc395b473",
   "hang": 3,

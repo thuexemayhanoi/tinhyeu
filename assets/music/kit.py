@@ -14,7 +14,7 @@ def S(bars, chords, lead=None, dyn=.7, bỏ='', **parts):
 
 
 def mus(id, name, mood, use, hear, *, key, bpm, meter=4, voices, base, intro, body, end, tags=(), **more):
-    """voices: {bè: (nhạc cụ, dB, pan, vang dB)}; bè 'hát' là giai điệu. hear: mô tả tiếng Anh để máy nghe độc lập đối chiếu."""
+    """voices: {bè: (nhạc cụ, dB, pan, vang dB)}; bè 'hát' là giai điệu. hear: hai cách tả bằng tiếng Anh (không khí + nhạc cụ thật sự có trong bài) để máy nghe độc lập đối chiếu."""
     assert mood in MOODS, mood
 
     def full(s):
@@ -27,5 +27,5 @@ def mus(id, name, mood, use, hear, *, key, bpm, meter=4, voices, base, intro, bo
     def score():
         return dict(so=int(id[-3:]), id=id, bpm=bpm, meter=meter, voices=voices, intro=full(intro), body=[full(b) for b in body], end=full(end), **more)
     score.__doc__ = use
-    return asset(id, name, group=mood, tags=(mood, *tags), use=use, license=LIC, origin=HOW, hear=hear, mood=mood, key=key, bpm=bpm, meter=meter,
+    return asset(id, name, group=mood, tags=(mood, *tags), use=use, license=LIC, origin=HOW, hear=list(hear), mood=mood, key=key, bpm=bpm, meter=meter,
                  stems=[f'{k}: {v[0]}' for k, v in voices.items()])(score)

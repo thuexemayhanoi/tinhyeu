@@ -20,5 +20,19 @@
  "stems": [
   "hát: piano",
   "đệm: piano"
- ]
+ ],
+ "preview": [
+  "previews/MUS-017.jpg",
+  "previews/MUS-017.ogg"
+ ],
+ "qa": {
+  "diem_may": 7.5,
+  "diem_xem": "",
+  "diem_cuoi": "",
+  "trang_thai": "CHỜ XEM",
+  "cach_xem": "",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "có đủ bè = 2.0",
+  "ghi_chu": ""
+ }
 }

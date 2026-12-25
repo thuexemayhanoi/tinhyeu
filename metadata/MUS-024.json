@@ -24,5 +24,19 @@
   "nền: warm",
   "dây: choir",
   "bụi: bui"
- ]
+ ],
+ "preview": [
+  "previews/MUS-024.jpg",
+  "previews/MUS-024.ogg"
+ ],
+ "qa": {
+  "diem_may": 5.99,
+  "diem_xem": "",
+  "diem_cuoi": "",
+  "trang_thai": "CHƯA ĐẠT",
+  "cach_xem": "",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "nhịp bị co giãn nhiều nhất = 0.3603 quãng tám",
+  "ghi_chu": ""
+ }
 }

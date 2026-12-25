@@ -23,5 +23,19 @@
   "đệm: koto",
   "nền: hoi",
   "đối: cam"
- ]
+ ],
+ "preview": [
+  "previews/MUS-011.jpg",
+  "previews/MUS-011.ogg"
+ ],
+ "qa": {
+  "diem_may": 5.25,
+  "diem_xem": "",
+  "diem_cuoi": "",
+  "trang_thai": "CHƯA ĐẠT",
+  "cach_xem": "",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "máy nghe nhận đúng không khí = 8.0 hạng",
+  "ghi_chu": ""
+ }
 }

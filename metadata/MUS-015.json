@@ -24,5 +24,19 @@
   "trầm: fbass",
   "nền: warm",
   "trống: kit"
- ]
+ ],
+ "preview": [
+  "previews/MUS-015.jpg",
+  "previews/MUS-015.ogg"
+ ],
+ "qa": {
+  "diem_may": 7.25,
+  "diem_xem": "",
+  "diem_cuoi": "",
+  "trang_thai": "CHƯA ĐẠT",
+  "cach_xem": "",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "giai điệu nổi hơn phần đệm = -3.2994 LU",
+  "ghi_chu": ""
+ }
 }

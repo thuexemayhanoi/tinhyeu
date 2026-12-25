@@ -67,11 +67,11 @@ DRUMS = {
     'waltz': [(0, 'o', .55), (1, 'b', .32), (2, 'b', .28), (1, 'r', .22)], 'toc': [(0, 'o', .5), (1, 's', .42), (2, 'o', .4), (2.5, 's', .3), (3, 's', .45)],
     'lacnhe': [(i / 2, 'm', .30 if i % 2 == 0 else .18) for i in range(8)],
 }
-KITS = {'kit': 0, 'kit_phong': 8, 'kit_jazz': 32, 'kit_choi': 40}
+KITS = {'kit_nhac': 48, 'kit': 0, 'kit_phong': 8, 'kit_jazz': 32, 'kit_choi': 40}
 GM = {'piano': 0, 'epiano': 4, 'celesta': 8, 'glock': 9, 'musicbox': 10, 'vibes': 11, 'marimba': 12, 'reed': 20, 'accordion': 21, 'harmonica': 22, 'guitar': 24, 'steel': 25,
       'jazzgtr': 26, 'bass': 32, 'fbass': 33, 'violin': 40, 'cello': 42, 'contra': 43, 'pizz': 45, 'harp': 46, 'strings': 49, 'choir': 52, 'horn': 60, 'oboe': 68, 'bassoon': 70,
-      'clarinet': 71, 'flute': 73, 'panflute': 75, 'whistle': 78, 'calliope': 82, 'warm': 89, 'koto': 107}
-BOWED = {'reed', 'accordion', 'harmonica', 'violin', 'cello', 'contra', 'strings', 'choir', 'horn', 'oboe', 'bassoon', 'clarinet', 'flute', 'panflute', 'whistle', 'calliope', 'warm'}
+      'clarinet': 71, 'flute': 73, 'panflute': 75, 'shakuhachi': 77, 'whistle': 78, 'calliope': 82, 'warm': 89, 'koto': 107}
+BOWED = {'reed', 'accordion', 'harmonica', 'violin', 'cello', 'contra', 'strings', 'choir', 'horn', 'oboe', 'bassoon', 'clarinet', 'flute', 'panflute', 'shakuhachi', 'whistle', 'calliope', 'warm'}
 STILL = {'reed', 'accordion', 'warm'}                   # không nắn hơi từng nốt
 TONE = {'piano': [('hp', 45), ('high', 3200, -6, .7)], 'epiano': [('hp', 60), ('high', 3500, -5, .7)], 'strings': [('hp', 90), ('high', 5000, -4, .7)], 'reed': [('hp', 70), ('high', 2200, -8, .7)],
         'accordion': [('hp', 120), ('high', 3000, -6, .7)], 'harmonica': [('hp', 200), ('high', 4000, -5, .7)], 'marimba': [('high', 3000, -4, .7)], 'cello': [('hp', 50), ('high', 4500, -3, .7)],
@@ -165,7 +165,7 @@ def plan(p, dur):
     size = lambda s: s['bars'] * p['meter'] * beat
     body, ring = p['body'], p.get('ring', 3.5)
     if dur is None:
-        return [p['intro'], *body, p['end']], 1., True
+        return [p['intro'], *body, p['end']], 1., True, ring
     cut = [half(b, p['meter']) if b['bars'] >= 8 else b for b in body]
     for low, high in ((.84, 1.18), (.72, 1.36)):    # cue lỡ cỡ thì cho co giãn nhiều hơn một chút
         best = None
@@ -179,15 +179,17 @@ def plan(p, dur):
                         mid[-1] = cut[(k - 1) % len(body)]
                     seq = ([p['intro']] if intro else []) + mid + [p['end']]
                     t = sum(map(size, seq))
-                    r = (dur - min(ring, .18 * dur)) / t
-                    cost = abs(np.log(r)) + (0 if intro else .08) + (.25 if k == 0 else 0) + (.06 if tail else 0)
-                    if low <= r <= high and (best is None or cost < best[0]):
-                        best = (cost, seq, r)
+                    for f in (1., 1.5, .7):         # nốt cuối ngân dài hay ngắn hơn cho đỡ phải co nhịp
+                        w = f * min(ring, .18 * dur)
+                        r = (dur - w) / t
+                        cost = abs(np.log(r)) + (0 if intro else .08) + (.25 if k == 0 else 0) + (.06 if tail else 0) + (0 if f == 1 else .05)
+                        if low <= r <= high and (best is None or cost < best[0]):
+                            best = (cost, seq, r, w)
                 if t > dur * 2:
                     break
         if best:
-            return best[1], best[2], True
-    return [p['intro'], *body], 1., False           # cue quá ngắn: chơi từ đầu rồi buông
+            return best[1], best[2], True, best[3]
+    return [p['intro'], *body], 1., False, 0.           # cue quá ngắn: chơi từ đầu rồi buông
 
 
 def echo(ev, rng):
@@ -203,7 +205,7 @@ def echo(ev, rng):
 
 def schedule(p, dur, rng):
     """-> {bè: [(t, dài, cao độ, lực, cờ)]} tính bằng giây, và thời điểm hết nốt."""
-    seq, ratio, closed = plan(p, dur)
+    seq, ratio, closed, ring = plan(p, dur)
     meter, base = p['meter'], 60 / p['bpm'] * ratio
     beats = [s['bars'] * meter for s in seq]
     total = sum(beats)
@@ -224,7 +226,7 @@ def schedule(p, dur, rng):
         slow *= 1 + (.12 if hard else .30) * np.clip((grid - (total - last)) / last, 0, 1) ** 2
     clock = np.concatenate([[0], np.cumsum(slow[:-1] * .25 * base)])
     if closed and dur is not None:
-        clock *= (dur - min(p.get('ring', 3.5), .18 * dur)) / clock[-1]
+        clock *= (dur - ring) / clock[-1]
 
     def when(b):
         return float(np.interp(b, grid, clock))

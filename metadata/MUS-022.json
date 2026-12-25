@@ -22,5 +22,19 @@
   "đệm: piano",
   "nền: choir",
   "bụi: bui"
- ]
+ ],
+ "preview": [
+  "previews/MUS-022.jpg",
+  "previews/MUS-022.ogg"
+ ],
+ "qa": {
+  "diem_may": 9.17,
+  "diem_xem": "",
+  "diem_cuoi": "",
+  "trang_thai": "CHỜ XEM",
+  "cach_xem": "",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "giai điệu không trùng bản khác = 5.0 quãng liên tiếp",
+  "ghi_chu": ""
+ }
 }

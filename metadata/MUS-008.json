@@ -23,5 +23,19 @@
   "trầm: fbass",
   "trống: kit_phong",
   "bụi: bui"
- ]
+ ],
+ "preview": [
+  "previews/MUS-008.jpg",
+  "previews/MUS-008.ogg"
+ ],
+ "qa": {
+  "diem_may": 8.02,
+  "diem_xem": "",
+  "diem_cuoi": "",
+  "trang_thai": "CHỜ XEM",
+  "cach_xem": "",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "nhịp bị co giãn nhiều nhất = 0.258 quãng tám",
+  "ghi_chu": ""
+ }
 }

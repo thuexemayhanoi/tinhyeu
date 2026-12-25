@@ -493,16 +493,13 @@ def mus(id):
     leap = [abs(b[2] - c[2]) for s in p['body'] for b, c in zip(_tune(p, s), _tune(p, s)[1:])]
     r.add('bước nhảy lớn nhất của giai điệu', max(leap), 9, 12, 20, 'nửa cung')
     r.add('giai điệu không trùng bản khác', max(_same(_moves(id), _moves(j)) for j in ids('MUS') if j != id), 4, 7, 12, 'quãng liên tiếp')
-    # dựng: co đúng thời lượng mà vẫn có câu kết, stem cộng khớp
-    off, close = 0., 0
-    for d in (20., 45.):
-        y, st, _, ok = music.perform(p, d)
-        off = max(off, abs(len(y) / dsp.SR - d) * 1000)
-        close += ok
-        tail = dsp.rms_db(y[-dsp.SR // 4:]) - dsp.rms_db(y)
-        r.add(f'đuôi tắt gọn khi dài {d:.0f} giây', tail, -30, -14, 0, 'dB')
-    r.add('khớp thời lượng yêu cầu', off, 0, 5, 200, 'ms')
-    r.add('có câu kết ở cả hai độ dài', close, 2, 2, 0)
+    # dựng: thử xếp câu cho năm độ dài thường gặp, dựng thật một độ dài
+    want = (15., 22., 30., 45., 70.)
+    r.add('có câu kết ở mọi độ dài 15–70 giây', sum(music.plan(p, d)[2] for d in want), 5, 5, 0)
+    r.add('nhịp bị co giãn nhiều nhất', max(abs(np.log2(music.plan(p, d)[1])) for d in want), .1, .3, .6, 'quãng tám')
+    y, st, _, _ = music.perform(p, 30.)
+    r.add('khớp thời lượng yêu cầu', abs(len(y) / dsp.SR - 30) * 1000, 0, 5, 200, 'ms')
+    r.add('đuôi tắt gọn', dsp.rms_db(y[-dsp.SR // 4:]) - dsp.rms_db(y), -30, -14, 0, 'dB')
     r.add('stem cộng lại đúng bản phối', dsp.db(np.abs(sum(st.values()) - y).max() + 1e-9), -100, -60, -20, 'dB')
     r.add('có đủ bè', len(st), 4, 2, 0)
     lead, rest = st['hát'], sum(v for k, v in st.items() if k != 'hát')
@@ -519,7 +516,55 @@ def mus(id):
     return r.done()
 
 
-RUN = {'MUS': mus, 'SFX': sfx, 'CHR': chr_, 'BG': bg, 'CAM': cam, 'EXP': exp_, 'PRP': prp, 'MOT': mot}
+def vox(id):
+    from engine.audio import dsp, lipsync, voice
+    from engine.registry import ids
+    from pipeline.previews import vox_demo
+    r, a = Report(id), get(id)
+    _, _, got = vox_demo(id)
+    X = {tone: voice.read(wav) for tone, _, wav, _ in got}
+    o = decode(ROOT / f'previews/{id}.ogg')
+    r.add('bản nghe thử không vỡ tiếng', dsp.true_peak(o), -1.5, -1., 0., 'dBTP')
+    # rõ lời: whisper chép lại từng câu, lấy câu tệ nhất chứ không lấy trung bình
+    r.add('sai lệch khi máy chép lại, câu tệ nhất', max(m['cer'] for *_, m in got), .03, .15, .5)
+    r.add('câu còn lỗi đọc', sum(bool(m['issues']) for *_, m in got), 0, 0, 2)
+    # hợp giới: cao độ nằm trong dải người lớn nói thường
+    f0 = {k: voice.pitch(x) for k, x in X.items()}
+    lo, hi = (85, 175) if a.group == 'nam' else (175, 300)
+    r.add('cao độ hợp giới', max(0, 12 * np.log2(max(lo / f0['thường'][0], f0['thường'][0] / hi))), 0, 1, 4, 'nửa cung lệch dải')
+    # biểu cảm: ngữ điệu trong câu, và các cảm xúc phải khác nhau đo được
+    r.add('ngữ điệu trong câu (trung vị các câu)', np.median([v[1] for v in f0.values()]), 9, 5, 2, 'nửa cung')
+    med = [12 * np.log2(v[0] / f0['thường'][0]) for v in f0.values()]
+    r.add('cao độ đổi theo cảm xúc', max(med) - min(med), 4, 1.5, 0, 'nửa cung')
+    rate = {k: len(lipsync.words(text)) / (len(X[k]) / dsp.SR) for k, text, *_ in got}
+    r.add('nhịp nói đổi theo cảm xúc', max(rate.values()) / min(rate.values()), 1.6, 1.2, 1., 'lần')
+    r.add('nhịp nói thường', abs(rate['thường'] - 4.3), .5, 1.6, 3.5, 'lệch 4,3 âm tiết/giây')
+    # sạch: nền giữa các chữ, đỉnh, mức
+    snr = []
+    for x in X.values():
+        k = int(.02 * dsp.SR)
+        lev = 10 * np.log10(np.mean(x[:len(x) // k * k].reshape(-1, k) ** 2, 1) + 1e-12)
+        snr.append(np.percentile(lev, 90) - np.percentile(lev, 3))
+    r.add('nền sạch, câu tệ nhất', min(snr), 45, 28, 15, 'dB')
+    r.add('đỉnh', max(dsp.db(np.abs(x).max()) for x in X.values()), -3, -1, 0, 'dBFS')
+    r.add('mức câu', max(abs(m['lufs'] - voice.LEVEL - voice.TONES[t].get('gain', 0)) for t, *_, m in got), .3, 1.5, 4, 'LU')
+    # khớp miệng: chạy lipsync thật trên câu thường
+    q = lipsync.score(lipsync.track(got[0][2], got[0][1]), got[0][2])
+    r.add('miệng mở theo tiếng', q['corr_open_energy'], .75, .45, .1, 'tương quan')
+    r.add('miệng khép khi im', q['closed_in_silence'], 1, .9, .6)
+    r.add('đầu âm tiết khớp', q['mean_offset_ms'], 15, 45, 120, 'ms')
+    # sáu giọng phải là sáu người: độ giống vector người nói (ngưỡng cùng người của model là .75)
+    E = {}
+    for i in ids('VOX'):
+        wav = voice.say(i, get(i).extra['lines'][0][1], get(i).extra['lines'][0][0])[0]
+        e = np.asarray(voice.worker().ask(op='spk', wav=str(wav))['emb'])
+        E[i] = e / np.linalg.norm(e)
+    r.add('khác giọng gần nhất', max(float(E[id] @ E[j]) for j in E if j != id), .45, .70, .95, 'độ giống')
+    r.add('máy chấm chất lượng thu', heard(id)['chat_luong'], 7.8, 6.5, 4.5)
+    return r.done()
+
+
+RUN = {'VOX': vox, 'MUS': mus, 'SFX': sfx, 'CHR': chr_, 'BG': bg, 'CAM': cam, 'EXP': exp_, 'PRP': prp, 'MOT': mot}
 
 
 def machine(id):

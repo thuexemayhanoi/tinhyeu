@@ -6082,6 +6082,4026 @@
   ],
   "khoa": "449fa2aa5932fb38.4c03add9f11f.bbb159bed31b.65d45fd7"
  },
+ "MUS-001": {
+  "id": "MUS-001",
+  "diem_may": 0.75,
+  "dat": false,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -2.8911,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 0.9667,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 7.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 4.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 10.0
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.2507,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 8.12
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -92.9074,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 4.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": 1.5472,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 9.77
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -13.6405,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -43.3043,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 14.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 0.75
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 8.13,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.49,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 9.98
+   }
+  ],
+  "khoa": "a15d2d78a21d9b4c.c69b9c69f8d3.765f9d09a541.6b93b408"
+ },
+ "MUS-002": {
+  "id": "MUS-002",
+  "diem_may": 6.75,
+  "dat": false,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.0416,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 9.93
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -1.8312,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 1.0,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 6.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 5.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 9.17
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.1056,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 9.93
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -89.9674,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 3.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 8.75
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": 5.8703,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -4.2981,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 9.07
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -22.307,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 6.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 6.75
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 7.96,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 6.99,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 9.15
+   }
+  ],
+  "khoa": "989337cb913ccb24.9307e6fa38a3.dbc7453ce491.6b93b408"
+ },
+ "MUS-003": {
+  "id": "MUS-003",
+  "diem_may": 5.03,
+  "dat": false,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.1381,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 9.77
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -1.4383,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 9.69
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 0.9643,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 10.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 9.17
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 4.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 10.0
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.3988,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 5.03
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -99.0091,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 5.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": -0.632,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 8.68
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -10.794,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -29.7193,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 2.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 9.38
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 7.88,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.37,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 9.78
+   }
+  ],
+  "khoa": "87a3f5de64e3cf72.76e84bc0c5b3.e1db82618464.6b93b408"
+ },
+ "MUS-004": {
+  "id": "MUS-004",
+  "diem_may": 7.5,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.1477,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 9.75
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -1.2306,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 8.65
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 1.0,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 7.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 3.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 10.0
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.258,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 8.02
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -98.5215,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 2.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 7.5
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": 5.1179,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -7.6434,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 9.91
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -26.0394,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 4.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 8.12
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 8.21,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.73,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "cea7c988e09ff386.450650315dd7.3edbfc5b41dc.6b93b408"
+ },
+ "MUS-005": {
+  "id": "MUS-005",
+  "diem_may": 6.75,
+  "dat": false,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.0146,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 9.98
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -1.4747,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 9.87
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 0.9259,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 8.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 3.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 10.0
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.2261,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 8.42
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -98.4597,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 4.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": 0.3466,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 9.17
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -9.1321,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -24.3006,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 6.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 6.75
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 7.87,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.02,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 9.2
+   }
+  ],
+  "khoa": "3a062150893ca635.7ba2a93717fa.5ae86dd671de.6b93b408"
+ },
+ "MUS-006": {
+  "id": "MUS-006",
+  "diem_may": 7.67,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.0407,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 9.93
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -1.4011,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 9.51
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 0.8421,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 9.03
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 7.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 5.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 9.17
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.2863,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 7.67
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -98.6078,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 5.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": -0.8912,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 8.55
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -12.3661,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -27.9604,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 1.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 8.26,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.17,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 9.45
+   }
+  ],
+  "khoa": "c0797d438122fabb.ff3fb3c033fe.fc61658fb3b8.6b93b408"
+ },
+ "MUS-007": {
+  "id": "MUS-007",
+  "diem_may": 6.75,
+  "dat": false,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.1088,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 9.82
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -1.4537,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 9.77
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 0.9643,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 5.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 5.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 9.17
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.1731,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 9.09
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -95.9902,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 3.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 8.75
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": 4.424,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -9.0389,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -26.2661,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 6.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 6.75
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 8.22,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.74,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "dd02f326ea9b4da4.5005164ba6e2.11dd50a75cfc.6b93b408"
+ },
+ "MUS-008": {
+  "id": "MUS-008",
+  "diem_may": 8.02,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.0545,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 9.91
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -1.6757,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 1.0,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 9.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 4.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 10.0
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.258,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 8.02
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -99.0918,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 5.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": -1.3557,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 8.32
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -11.992,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -30.2285,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 3.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 8.75
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 7.22,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 8.88
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 6.64,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 8.57
+   }
+  ],
+  "khoa": "0d8b5dfa4ed06d4b.88c34fd9f0dc.b8b43b013236.6b93b408"
+ },
+ "MUS-009": {
+  "id": "MUS-009",
+  "diem_may": 4.7,
+  "dat": false,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -1.954,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 0.8889,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 9.61
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 5.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 4.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 10.0
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.4118,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 4.7
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -75.5813,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 3.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 8.75
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": 4.131,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -24.5657,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -30.2006,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 1.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 8.11,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.72,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "0bd1bd48c8f5f987.22048130e578.a992070680bf.6b93b408"
+ },
+ "MUS-010": {
+  "id": "MUS-010",
+  "diem_may": 6.93,
+  "dat": false,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.046,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 9.92
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -1.8167,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 1.0,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 10.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 9.17
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 5.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 9.17
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.3228,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 6.93
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -85.4845,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 5.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": 1.0396,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 9.52
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -20.0711,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -18.5113,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 9.27
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 2.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 9.38
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 8.42,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.64,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "f011e5b7b0b10334.e4442fd5ecbe.637c3cdb6f5f.6b93b408"
+ },
+ "MUS-011": {
+  "id": "MUS-011",
+  "diem_may": 5.25,
+  "dat": false,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -3.6248,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 0.9,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 9.75
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 10.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 9.17
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 3.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 10.0
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.0829,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 10.0
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -86.6442,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 3.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 8.75
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": 7.6382,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -25.2081,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -35.6544,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 8.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 5.25
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 7.78,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 9.96
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.31,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 9.68
+   }
+  ],
+  "khoa": "3e8120ef1e99c149.c94b852392c8.c4c927f280a7.6b93b408"
+ },
+ "MUS-012": {
+  "id": "MUS-012",
+  "diem_may": 7.78,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.0758,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 9.87
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -1.3239,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 9.12
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 1.0,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 6.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 5.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 9.17
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.1287,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 9.64
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -97.88,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 4.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": -1.4207,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 8.29
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -6.6352,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 9.66
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -11.3307,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 7.78
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 1.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 7.91,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.02,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 9.2
+   }
+  ],
+  "khoa": "7b6847668dc337ae.5d1a2edfda9e.220017b7998c.6b93b408"
+ },
+ "MUS-013": {
+  "id": "MUS-013",
+  "diem_may": 8.07,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.0523,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 9.91
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -1.4836,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 9.92
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 1.0,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 7.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 4.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 10.0
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.1708,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 9.11
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -99.1369,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 5.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": -1.8537,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 8.07
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -10.3703,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -30.6579,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 1.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 8.18,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.75,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "635339d2c60b67b2.4c2bdc2fc050.d79c333b7ed8.6b93b408"
+ },
+ "MUS-014": {
+  "id": "MUS-014",
+  "diem_may": 7.5,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -1.7144,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 1.0,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 8.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 6.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 8.33
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.0694,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 10.0
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -98.6411,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 4.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": -0.8906,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 8.55
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -6.9891,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 9.75
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -15.8314,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 8.71
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 7.5
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 8.04,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 6.61,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 8.52
+   }
+  ],
+  "khoa": "66272118dbcebef0.5e6bb6c74729.bbb6afc25abf.6b93b408"
+ },
+ "MUS-015": {
+  "id": "MUS-015",
+  "diem_may": 7.25,
+  "dat": false,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.0328,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 9.95
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -1.1879,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 8.44
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 0.9048,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 9.81
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 9.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 6.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 8.33
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.1099,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 9.88
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -99.0707,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 6.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": -3.2994,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 7.25
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -5.7693,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 9.44
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -22.2517,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 7.5
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 8.18,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.48,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 9.97
+   }
+  ],
+  "khoa": "eda096507fad2bf2.324b4c7ec846.2f7e0686298b.6b93b408"
+ },
+ "MUS-016": {
+  "id": "MUS-016",
+  "diem_may": 5.25,
+  "dat": false,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -3.779,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 1.0,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 8.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 3.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 10.0
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.1433,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 9.46
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -99.1815,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 5.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": -0.7167,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 8.64
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -9.4475,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -30.1509,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 8.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 5.25
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 7.97,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.52,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "e091880be8d72506.4b175856f2fc.68dff05ad195.6b93b408"
+ },
+ "MUS-017": {
+  "id": "MUS-017",
+  "diem_may": 7.5,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.1318,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 9.78
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -1.0726,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 7.86
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 0.9655,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 8.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 5.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 9.17
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.1614,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 9.23
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -97.9698,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 2.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 7.5
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": 6.3781,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -6.5876,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 9.65
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -27.9868,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 1.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 8.14,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.44,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 9.9
+   }
+  ],
+  "khoa": "68ab51ebf5548cf3.2974f50819c6.49941b3076a7.6b93b408"
+ },
+ "MUS-018": {
+  "id": "MUS-018",
+  "diem_may": 6.0,
+  "dat": false,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -3.2271,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 1.0,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 9.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 3.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 10.0
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.1287,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 9.64
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -77.7459,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 4.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": 2.0257,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -28.5253,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -27.572,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 7.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 6.0
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 8.0,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.51,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "7445e1e700f02348.e2af047ea082.b2b2406bdcc8.6b93b408"
+ },
+ "MUS-019": {
+  "id": "MUS-019",
+  "diem_may": 8.75,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.0031,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 9.99
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -2.0818,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 1.0,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 7.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 5.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 9.17
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 4.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.1099,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 9.88
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -75.5535,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 4.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": 0.6908,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 9.35
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -9.573,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -32.3467,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 3.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 8.75
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 7.8,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.48,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 9.97
+   }
+  ],
+  "khoa": "464203d46a72ebe5.407d58ff7c76.aecb870b7d75.6b93b408"
+ },
+ "MUS-020": {
+  "id": "MUS-020",
+  "diem_may": 7.52,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.1352,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 9.77
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -1.752,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 0.9667,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 5.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 4.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 10.0
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.2987,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 7.52
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -90.9603,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 4.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": 1.5257,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 9.76
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -9.0836,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -28.2681,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 3.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 8.75
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 8.16,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.51,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "0b4ee4d2766c3f05.31a52446608d.4d7610ed6e2c.6b93b408"
+ },
+ "MUS-021": {
+  "id": "MUS-021",
+  "diem_may": 0.0,
+  "dat": false,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.1455,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 9.76
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -0.7046,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 5.28
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 0.9333,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 9.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 6.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 8.33
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.2162,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 8.55
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -98.7764,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 6.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": 0.2528,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 9.13
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -13.8826,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -17.8993,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 9.15
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 23.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 0.0
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 8.29,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.77,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "3203b475cf352b78.0a93e1d2d489.5f527abdbed7.6b93b408"
+ },
+ "MUS-022": {
+  "id": "MUS-022",
+  "diem_may": 9.17,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -3.7797,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 1.0,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 7.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 5.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 9.17
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 4.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.0812,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 10.0
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -87.4506,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 4.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": 2.4145,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -9.2169,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -25.4059,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 1.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 7.82,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.36,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 9.77
+   }
+  ],
+  "khoa": "047b1d33fa53feba.69357925c368.5b4341878aba.6b93b408"
+ },
+ "MUS-023": {
+  "id": "MUS-023",
+  "diem_may": 5.25,
+  "dat": false,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.0002,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -2.1215,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 1.0,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 7.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 4.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 10.0
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.143,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 9.46
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -92.8849,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 4.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": -0.1503,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 8.92
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -12.4221,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -17.138,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 8.99
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 8.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 5.25
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 8.16,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.15,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 9.42
+   }
+  ],
+  "khoa": "753a2318008fc20d.93b59b9653f6.aacabae29287.6b93b408"
+ },
+ "MUS-024": {
+  "id": "MUS-024",
+  "diem_may": 5.99,
+  "dat": false,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -3.1785,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 1.0,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 9.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 4.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 10.0
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.3603,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 5.99
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -84.4466,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 6.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": 0.2334,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 9.12
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -21.1758,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -33.499,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 2.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 9.38
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 7.69,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 9.79
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.21,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 9.52
+   }
+  ],
+  "khoa": "dab77af718a20b09.9d8cf18f0686.bf181ef4532b.6b93b408"
+ },
+ "MUS-025": {
+  "id": "MUS-025",
+  "diem_may": 8.75,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.0941,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 9.84
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -1.6641,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 0.9394,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 9.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 3.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 10.0
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.1125,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 9.84
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -88.4488,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 3.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 8.75
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": 4.3755,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -25.1578,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -41.3017,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 1.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 8.12,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.5,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "66809bea223873f3.5d15f82a1c44.1b6db5ebfeb3.6b93b408"
+ },
+ "MUS-026": {
+  "id": "MUS-026",
+  "diem_may": 0.0,
+  "dat": false,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.2263,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 9.62
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -1.5825,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 0.9706,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 7.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 5.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 9.17
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.3988,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 5.03
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -87.5602,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 3.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 8.75
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": 3.9577,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -9.2918,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -26.5326,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 15.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 0.0
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 8.2,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.63,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "480cb688673a20a6.ca0d1150655e.34a715404019.6b93b408"
+ },
+ "MUS-027": {
+  "id": "MUS-027",
+  "diem_may": 7.62,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.0211,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 9.96
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -2.1483,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 1.0,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 8.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 5.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 9.17
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.1488,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 9.39
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -98.4174,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 5.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": -2.7505,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 7.62
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -10.0657,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -18.3723,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 9.24
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 3.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 8.75
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 8.25,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.47,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 9.95
+   }
+  ],
+  "khoa": "276e753f469659a2.93105eb94cfa.836bf988234f.6b93b408"
+ },
+ "MUS-028": {
+  "id": "MUS-028",
+  "diem_may": 7.67,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.2584,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 9.57
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -1.3221,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 9.11
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 0.9697,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 5.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 4.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 10.0
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.2863,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 7.67
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -98.403,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 6.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": 0.174,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 9.09
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -11.6195,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -27.7001,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 2.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 9.38
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 8.15,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.62,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "08085fef2e633b3e.e60c853f43b3.d68bbcca7fb3.6b93b408"
+ },
+ "MUS-029": {
+  "id": "MUS-029",
+  "diem_may": 5.25,
+  "dat": false,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.0002,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -1.5684,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 0.9697,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 9.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 6.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 8.33
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.0838,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 10.0
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -90.2395,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 6.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": 0.6929,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 9.35
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -6.08,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 9.52
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -23.1125,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 8.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 5.25
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 8.03,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.29,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 9.65
+   }
+  ],
+  "khoa": "b122b236cefc166e.5825cd45013a.d2cdc601b43b.6b93b408"
+ },
+ "MUS-030": {
+  "id": "MUS-030",
+  "diem_may": 8.28,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "mức bản phối",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "LU",
+    "diem": 10.0
+   },
+   {
+    "do": "bản nghe thử không vỡ tiếng",
+    "gia_tri": -4.1302,
+    "nguong": -1.0,
+    "don_vi": "dBTP",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt phách mạnh nằm trong hợp âm",
+    "gia_tri": 0.92,
+    "nguong": 0.72,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nốt dài chạm nửa cung với hợp âm",
+    "gia_tri": 0.0,
+    "nguong": 0.03,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "bước nhảy lớn nhất của giai điệu",
+    "gia_tri": 10.0,
+    "nguong": 12,
+    "don_vi": "nửa cung",
+    "diem": 9.17
+   },
+   {
+    "do": "giai điệu không trùng bản khác",
+    "gia_tri": 4.0,
+    "nguong": 7,
+    "don_vi": "quãng liên tiếp",
+    "diem": 10.0
+   },
+   {
+    "do": "có câu kết ở mọi độ dài 15–70 giây",
+    "gia_tri": 5.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "nhịp bị co giãn nhiều nhất",
+    "gia_tri": 0.2373,
+    "nguong": 0.3,
+    "don_vi": "quãng tám",
+    "diem": 8.28
+   },
+   {
+    "do": "khớp thời lượng yêu cầu",
+    "gia_tri": 0.0,
+    "nguong": 5,
+    "don_vi": "ms",
+    "diem": 10.0
+   },
+   {
+    "do": "đuôi tắt gọn",
+    "gia_tri": -98.3253,
+    "nguong": -14,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "stem cộng lại đúng bản phối",
+    "gia_tri": -180.0,
+    "nguong": -60,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "có đủ bè",
+    "gia_tri": 5.0,
+    "nguong": 2,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "giai điệu nổi hơn phần đệm",
+    "gia_tri": 1.0176,
+    "nguong": -3,
+    "don_vi": "LU",
+    "diem": 9.51
+   },
+   {
+    "do": "không ù trầm",
+    "gia_tri": -3.246,
+    "nguong": 2,
+    "don_vi": "dB",
+    "diem": 8.81
+   },
+   {
+    "do": "không chói",
+    "gia_tri": -24.7709,
+    "nguong": -10,
+    "don_vi": "dB",
+    "diem": 10.0
+   },
+   {
+    "do": "máy nghe nhận đúng không khí",
+    "gia_tri": 3.0,
+    "nguong": 5,
+    "don_vi": "hạng",
+    "diem": 8.75
+   },
+   {
+    "do": "máy chấm chất lượng thu và phối",
+    "gia_tri": 7.62,
+    "nguong": 6.5,
+    "don_vi": "",
+    "diem": 9.65
+   },
+   {
+    "do": "máy chấm độ dễ nghe",
+    "gia_tri": 7.03,
+    "nguong": 6.0,
+    "don_vi": "",
+    "diem": 9.22
+   }
+  ],
+  "khoa": "e74092ca259be2ed.4649c27c044c.f4500be80317.6b93b408"
+ },
  "PRP-001": {
   "id": "PRP-001",
   "diem_may": 9.77,

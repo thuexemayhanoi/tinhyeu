@@ -23,5 +23,19 @@
   "trầm: bass",
   "nền: cello",
   "trống: kit_choi"
- ]
+ ],
+ "preview": [
+  "previews/MUS-027.jpg",
+  "previews/MUS-027.ogg"
+ ],
+ "qa": {
+  "diem_may": 7.62,
+  "diem_xem": "",
+  "diem_cuoi": "",
+  "trang_thai": "CHỜ XEM",
+  "cach_xem": "",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "giai điệu nổi hơn phần đệm = -2.7505 LU",
+  "ghi_chu": ""
+ }
 }

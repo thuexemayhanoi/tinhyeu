@@ -1,0 +1,26 @@
+{
+ "id": "THU-001",
+ "title": "Cảnh thử: Muộn mười lăm phút",
+ "note": "Cảnh ngắn để chứng minh dây chuyền: thoại, khẩu hình, nhạc tự lùi, tiếng động khớp động tác, chuyển cảnh. Không phải clip phát hành.",
+ "voices": {"A": "VOX-001", "B": "VOX-002"},
+ "music": [{"id": "MUS-026", "from": 0, "to": 3}],
+ "shots": [
+  {"bg": "BG-008", "tail": 0.5,
+   "roles": {
+    "A": {"chr": "CHR-001", "x": 300, "face": 1, "moves": [[0, "MOT-001"], ["L2-.2", "MOT-010"]], "moods": [[0, "EXP-009"], ["L2", "EXP-010"]], "looks": [[0, "B"]]},
+    "B": {"chr": "CHR-002", "x": 770, "face": -1, "moves": [[0, "MOT-012"]], "moods": [[0, "EXP-015"]]}},
+   "cams": [[0, "CAM-002"]],
+   "lines": [[0.6, "B", "dỗi", "Anh đến muộn mười lăm phút rồi đấy nhé."], ["+.45", "A", "buồn", "Anh xin lỗi. Anh chạy đi mua cái này cho em."]]},
+  {"bg": "BG-008", "tail": 0.6,
+   "roles": {
+    "A": {"chr": "CHR-001", "x": 330, "face": 1, "moves": [[0, "MOT-022", {"prop": "PRP-006"}]], "looks": [[0, "B"]]},
+    "B": {"chr": "CHR-002", "x": 760, "face": -1, "moves": [[0, "MOT-001"]], "moods": [[0, "EXP-015"], [1.7, "EXP-008"], ["L2-.2", "EXP-005"]], "looks": [[0, "down"], [1.6, "A"]]}},
+   "cams": [[0, "CAM-002"], ["L1-.1", "CAM-003", {"who": "B"}]],
+   "lines": [[2.2, "B", "vui", "Ơ, kem dâu à?"], ["+.5", "B", "ngọt", "Thôi được rồi, tha cho anh lần này."]]},
+  {"bg": "BG-008", "dur": 5.0,
+   "roles": {
+    "A": {"chr": "CHR-001", "x": 400, "face": 1, "moves": [[0, "MOT-030"]]},
+    "B": {"chr": "CHR-002", "x": 690, "face": -1, "moves": [[0, "MOT-030"]]}},
+   "cams": [[0, "CAM-001"], [3.6, "CAM-010", {"mode": "khép"}]]}
+ ]
+}

@@ -22,5 +22,19 @@
   "đệm: piano",
   "trầm: bass",
   "trống: kit_choi"
- ]
+ ],
+ "preview": [
+  "previews/MUS-014.jpg",
+  "previews/MUS-014.ogg"
+ ],
+ "qa": {
+  "diem_may": 7.5,
+  "diem_xem": "",
+  "diem_cuoi": "",
+  "trang_thai": "CHỜ XEM",
+  "cach_xem": "",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "máy nghe nhận đúng không khí = 5.0 hạng",
+  "ghi_chu": ""
+ }
 }

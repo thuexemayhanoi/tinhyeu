@@ -22,5 +22,19 @@
   "nền: nen",
   "đối: cello",
   "hơi: hoi"
- ]
+ ],
+ "preview": [
+  "previews/MUS-019.jpg",
+  "previews/MUS-019.ogg"
+ ],
+ "qa": {
+  "diem_may": 8.75,
+  "diem_xem": "",
+  "diem_cuoi": "",
+  "trang_thai": "CHỜ XEM",
+  "cach_xem": "",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "máy nghe nhận đúng không khí = 3.0 hạng",
+  "ghi_chu": ""
+ }
 }

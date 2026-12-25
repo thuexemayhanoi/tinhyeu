@@ -24,5 +24,19 @@
   "trống: kit_phong",
   "nền: warm",
   "bụi: bui"
- ]
+ ],
+ "preview": [
+  "previews/MUS-028.jpg",
+  "previews/MUS-028.ogg"
+ ],
+ "qa": {
+  "diem_may": 7.67,
+  "diem_xem": "",
+  "diem_cuoi": "",
+  "trang_thai": "CHỜ XEM",
+  "cach_xem": "",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "nhịp bị co giãn nhiều nhất = 0.2863 quãng tám",
+  "ghi_chu": ""
+ }
 }

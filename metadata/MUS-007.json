@@ -23,5 +23,19 @@
   "đệm: piano",
   "đối: cello",
   "nền: nen"
- ]
+ ],
+ "preview": [
+  "previews/MUS-007.jpg",
+  "previews/MUS-007.ogg"
+ ],
+ "qa": {
+  "diem_may": 6.75,
+  "diem_xem": "",
+  "diem_cuoi": "",
+  "trang_thai": "CHƯA ĐẠT",
+  "cach_xem": "",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "máy nghe nhận đúng không khí = 6.0 hạng",
+  "ghi_chu": ""
+ }
 }

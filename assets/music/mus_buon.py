@@ -1,7 +1,7 @@
 """Năm bản buồn: cãi nhau, im lặng, chia tay."""
 from .kit import S, mus
 
-mus('MUS-017', 'Ghế Trống', 'buồn', 'Ngồi một mình, chỗ bên cạnh không còn ai', 'very sad slow solo piano, lonely and sparse',
+mus('MUS-017', 'Ghế Trống', 'buồn', 'Ngồi một mình, chỗ bên cạnh không còn ai', ('very sad lonely music, slow solo piano', 'very sad slow solo piano, lonely and sparse'),
     key='Đô thứ', bpm=58, tags=('piano', 'cô đơn'),
     voices={'hát': ('piano', 2, .05, -10), 'đệm': ('piano', -4, -.12, -11)},
     base={'đệm': 'thin4'}, registers={'đệm': (36, 58)},
@@ -12,7 +12,7 @@ mus('MUS-017', 'Ghế Trống', 'buồn', 'Ngồi một mình, chỗ bên cạnh
             đệm='roll4', dyn=.72)],
     end=S(3, 'Fm7 G7 Cm', 'C5:1 Ab4:1 F4:2 | G4:1 F4:1 D4:2 | C4:4', dyn=.45))
 
-mus('MUS-018', 'Tin Chưa Đọc', 'buồn', 'Chờ mãi không trả lời, nước mắt rơi', 'emotional sad violin with strings and harp, heartbreaking',
+mus('MUS-018', 'Tin Chưa Đọc', 'buồn', 'Chờ mãi không trả lời, nước mắt rơi', ('heartbreaking sad music, violin and strings', 'emotional sad violin with strings and harp, heartbreaking'),
     key='Fa thăng thứ', bpm=64, tags=('violin', 'dây'),
     voices={'hát': ('violin', 1, .05, -9), 'đệm': ('harp', -3, -.22, -11), 'nền': ('strings', -5, .12, -9), 'trầm': ('cello', -6, .1, -11)},
     base={'đệm': 'arp4', 'nền': 'hold', 'trầm': 'root'}, registers={'trầm': (42, 60)},
@@ -22,7 +22,7 @@ mus('MUS-018', 'Tin Chưa Đọc', 'buồn', 'Chờ mãi không trả lời, nư
           S(8, 'D E C#m F#m Bm C#7 F#m F#m', 'A5:1.5 F#5:.5~ D5:2 | B5:1.5 G#5:.5~ E5:2 | C#6:1 G#5:1 E5:1 G#5:1 | A5:3 r:1 | D6:1 B5:1 F#5:2 | F5:1 G#5:1 B5:1 G#5:1 | F#5:4 | r:4', dyn=.84)],
     end=S(3, 'Bm C#7 F#m', 'D5:1 F#5:1 B4:2 | C#5:1 G#4:1 F4:2 | F#4:4', dyn=.5))
 
-mus('MUS-019', 'Khoảng Lặng', 'buồn', 'Hai người im lặng sau cãi vã, không ai mở lời', 'dark melancholic ambient drone with sparse piano and cello',
+mus('MUS-019', 'Khoảng Lặng', 'buồn', 'Hai người im lặng sau cãi vã, không ai mở lời', ('dark melancholic ambient music, sparse piano and drone', 'dark melancholic ambient drone with sparse piano and cello'),
     key='Sol thứ', bpm=56, tags=('ambient', 'im lặng'), room='mơ',
     voices={'hát': ('piano', 1, .05, -7), 'nền': ('nen', -5, 0, -9), 'đối': ('cello', -2, -.2, -8), 'hơi': ('hoi', -12, .1, -8)},
     base={'nền': 'hold', 'hơi': 'root'}, registers={'hơi': (55, 72)},
@@ -33,7 +33,7 @@ mus('MUS-019', 'Khoảng Lặng', 'buồn', 'Hai người im lặng sau cãi vã
             đối='C3:4 | D3:4 | Eb3:3 G3:1 | A3:2 F3:2 | Eb3:2 C3:2 | D3:4 | G2:4 | G2:4', dyn=.72)],
     end=S(2, 'Eb Gm', 'G4:2 Bb4:2 | D5:4', đối='Eb3:4 | G2:4', dyn=.48))
 
-mus('MUS-020', 'Mình Dừng Ở Đây', 'buồn', 'Chia tay, quay lưng đi hai ngả', 'dramatic sad breakup ballad with oboe, piano, strings and slow drums',
+mus('MUS-020', 'Mình Dừng Ở Đây', 'buồn', 'Chia tay, quay lưng đi hai ngả', ('dramatic sad ballad music, oboe and piano with drums', 'dramatic sad breakup ballad with oboe, piano, strings and slow drums'),
     key='Fa thứ', bpm=72, tags=('ballad', 'chia tay'),
     voices={'hát': ('oboe', 1, .08, -11), 'đệm': ('piano', -1, -.12, -15), 'trầm': ('fbass', -4, 0, -40), 'nền': ('strings', -5, .1, -10), 'trống': ('kit_phong', -6, 0, -15)},
     base={'đệm': 'pick8', 'trầm': 'b13', 'nền': 'hold', 'trống': 'ballad'}, registers={'đệm': (41, 60)},
@@ -44,7 +44,7 @@ mus('MUS-020', 'Mình Dừng Ở Đây', 'buồn', 'Chia tay, quay lưng đi hai
             'G5:1 Bb5:1 Eb6:2 | C6:1.5 Ab5:.5 F5:2 | r:4', dyn=.84)],
     end=S(3, 'Bbm C7 Fm', 'Db5:1 F5:1 Bb5:2 | G5:1 E5:1 C5:2 | F5:4', bỏ='trống', dyn=.55))
 
-mus('MUS-021', 'Mưa Không Ô', 'buồn', 'Đi bộ dưới mưa một mình, hối hận', 'sad acoustic guitar lofi, slow and moody',
+mus('MUS-021', 'Mưa Không Ô', 'buồn', 'Đi bộ dưới mưa một mình, hối hận', ('moody sad lofi music, acoustic guitar', 'sad acoustic guitar lofi, slow and moody'),
     key='Đô thăng thứ', bpm=68, tags=('guitar', 'lofi', 'mưa'), swing=.6, high=-3.,
     voices={'hát': ('steel', 2, .1, -11), 'đệm': ('guitar', -2, -.2, -15), 'trầm': ('fbass', -2, 0, -40), 'nền': ('warm', -9, 0, -12), 'trống': ('kit_phong', -7, 0, -16), 'bụi': ('bui', -21, 0, -60)},
     base={'đệm': 'pick8', 'trầm': 'blofi', 'nền': 'hold', 'trống': 'lofi2', 'bụi': 'suốt'}, registers={'đệm': (40, 59)},

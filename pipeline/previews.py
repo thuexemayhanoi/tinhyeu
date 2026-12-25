@@ -156,15 +156,23 @@ def make_chr(id):
         body.Actor(sp, S, {**get(e).body['face']}, L, .4).draw(g)
         g.c.restore()
     jpg = _save(s, id)
-    sc = Follow(STUDIO, 4.2, {'A': Role(id, 540, 1, moods=[(0, 'EXP-001'), (1.4, 'EXP-003'), (2.8, 'EXP-005')], moves=[(0, 'MOT-010' if id == 'CHR-001' else 'MOT-011'), (3.0, 'MOT-001')])})
-    return [jpg, clip(sc, id)]
+    return [jpg, clip(acting(id), id)]
 
 
-def make_exp(id):
+def acting(id):
+    return Follow(STUDIO, 4.2, {'A': Role(id, 540, 1, moods=[(0, 'EXP-001'), (1.4, 'EXP-003'), (2.8, 'EXP-005')], moves=[(0, 'MOT-010' if id == 'CHR-001' else 'MOT-011'), (3.0, 'MOT-001')])})
+
+
+def feeling(id):
     base = dict(face=dict(mc=.35))
     r = {'A': Role('CHR-001', 392, 1, h=760, moods=[(0, base), (.4, id)]), 'B': Role('CHR-002', 690, -1, h=760, moods=[(0, base), (.4, id)], seed='b')}
     v = Fixed(STUDIO, 2.4, r)
     v.view = Cam(540, 960, 1.72)
+    return v
+
+
+def make_exp(id):
+    v = feeling(id)
     n = v.fps
     sheet(v.bake(), [int(.25 * n), int(.60 * n), int(.95 * n), int(2.1 * n)], OUT / f'{id}.jpg', crop=(0, 560, 1080, 880), cols=4, w=520,
           labels=['bình thường', 'đang chuyển', f'{id} · {get(id).name}', 'giữ 1,7 s'])
@@ -183,11 +191,23 @@ def bbox(draw, L=None, t=1.1, **kw):
     return (xs[0] - 700, ys[0] - 900, xs[-1] - 700, ys[-1] - 900) if len(xs) else (0, 0, 1, 1)
 
 
+def using(id):
+    """Nhân vật dùng thật đạo cụ: cầm bằng IK, hoặc đứng cạnh để so tỉ lệ."""
+    if get(id).body['grip'] == 'tay':
+        mv = {'PRP-003': 'MOT-025', 'PRP-004': 'MOT-017'}.get(id)
+        r = Role('CHR-002', 420, 1, moves=[(0, mv or 'MOT-001')], props=[] if mv else [(0, 99, 'r', id, {})], pose=None if mv else dict(rx=.135, ry_=-.055, rz=.0, rk=15., rw=1., rs_='hold'))
+        sc = Fixed(STUDIO, 1.4, {'A': r})
+        sc.view = Cam(520, 1000, 1.45)
+    else:
+        sc = Fixed(STUDIO, 1.4, {'A': Role('CHR-001', 250, 1)}, items=[(id, 700, {})])
+        sc.view = Cam(540, 1040, 1.)
+    return sc
+
+
 def make_prp(id):
     """Ba ô: vật đặt riêng ban ngày, ban đêm, và khi nhân vật dùng thật (cầm bằng IK hoặc đứng cạnh để so tỉ lệ)."""
     from engine import body
     b = get(id).body
-    held = b['grip'] == 'tay'
     s, g = _canvas(1500, 620, '#f3ddd0')
     x0, y0, x1, y1 = bbox(b['draw'])
     k = min(410 / (x1 - x0), 500 / (y1 - y0), 3.2)
@@ -198,15 +218,7 @@ def make_prp(id):
         with g.at(j * 500 + 250 - k * (x0 + x1) / 2, 325 - k * (y0 + y1) / 2, 0, k):
             b['draw'](g, 1.1 + j * .7, L)
         g.c.restore()
-    if held:
-        mv = {'PRP-003': 'MOT-025', 'PRP-004': 'MOT-017'}.get(id)
-        r = Role('CHR-002', 420, 1, moves=[(0, mv or 'MOT-001')], props=[] if mv else [(0, 99, 'r', id, {})], pose=None if mv else dict(rx=.135, ry_=-.055, rz=.0, rk=15., rw=1., rs_='hold'))
-        sc = Fixed(STUDIO, 1.4, {'A': r})
-        sc.view = Cam(520, 1000, 1.45)
-    else:
-        sc = Fixed(STUDIO, 1.4, {'A': Role('CHR-001', 250, 1)}, items=[(id, 700, {})])
-        sc.view = Cam(540, 1040, 1.)
-    img = render.frame(sc.bake(), 36, .62).makeImageSnapshot()
+    img = render.frame(using(id).bake(), 36, .62).makeImageSnapshot()
     kx = 498 / img.width()
     g.c.save()
     g.c.clipRect(skia.Rect.MakeXYWH(1002, 0, 498, 620))
@@ -393,7 +405,38 @@ def make_mus(id):
     return [p, ogg(x, OUT / f'{id}.ogg', '48k')]
 
 
-MAKE = {'MUS': make_mus, 'SFX': make_sfx, 'CHR': make_chr, 'BG': make_bg, 'CAM': make_cam, 'EXP': make_exp, 'PRP': make_prp, 'MOT': make_mot}
+def vox_demo(id):
+    """Bản nghe thử giọng: từng câu của hồ sơ nối nhau, nghỉ .5 giây. Trả (tiếng, mốc đầu câu, [(cảm xúc, câu, wav, siêu dữ liệu)])."""
+    from engine.audio import dsp, voice
+    got = [(tone, text, *voice.say(id, text, tone)) for tone, text in get(id).extra['lines']]
+    parts, marks, t = [], [], .15
+    for *_, wav, _ in got:
+        x = voice.read(wav)
+        parts.append((t, x))
+        marks.append(t)
+        t += len(x) / dsp.SR + .5
+    out = np.zeros((int(t * dsp.SR), 2))
+    for t, x in parts:
+        dsp.add(out, dsp.stereo(x), int(t * dsp.SR))
+    return out, marks, got
+
+
+def make_vox(id):
+    from engine.audio import dsp
+    a = get(id)
+    x, marks, got = vox_demo(id)
+    rows = []
+    for (tone, text, _, m), t0 in zip(got, marks):
+        rows.append((f"{tone}: “{text}”   |   máy chép: “{m['heard']}”   |   {t0:.1f}s", np.zeros(900)))
+    p = panel(x, OUT / f'{id}.jpg', f'{id}  {a.name}', f"{a.group}, {a.extra['region']}  ·  {a.use}", marks, h=430 + 18 * len(rows), rows=rows, top=9000)
+    y = dsp.limiter(x * dsp.undb(-18 - dsp.lufs(x)), -3.)[0]
+    return [p, ogg(y, OUT / f'{id}.ogg', '48k')]
+
+
+MAKE = {'VOX': make_vox, 'MUS': make_mus, 'SFX': make_sfx, 'CHR': make_chr, 'BG': make_bg, 'CAM': make_cam, 'EXP': make_exp, 'PRP': make_prp, 'MOT': make_mot}
+
+
+SCENE = {'CHR': acting, 'EXP': feeling, 'PRP': using, 'MOT': motion, 'BG': lambda id: place(id), 'CAM': lambda id: shot(id)}
 
 
 def make(id):

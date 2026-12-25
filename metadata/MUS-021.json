@@ -25,5 +25,19 @@
   "nền: warm",
   "trống: kit_phong",
   "bụi: bui"
- ]
+ ],
+ "preview": [
+  "previews/MUS-021.jpg",
+  "previews/MUS-021.ogg"
+ ],
+ "qa": {
+  "diem_may": 0.0,
+  "diem_xem": "",
+  "diem_cuoi": "",
+  "trang_thai": "CHƯA ĐẠT",
+  "cach_xem": "",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "máy nghe nhận đúng không khí = 23.0 hạng",
+  "ghi_chu": ""
+ }
 }

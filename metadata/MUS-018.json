@@ -22,5 +22,19 @@
   "đệm: harp",
   "nền: strings",
   "trầm: cello"
- ]
+ ],
+ "preview": [
+  "previews/MUS-018.jpg",
+  "previews/MUS-018.ogg"
+ ],
+ "qa": {
+  "diem_may": 6.0,
+  "diem_xem": "",
+  "diem_cuoi": "",
+  "trang_thai": "CHƯA ĐẠT",
+  "cach_xem": "",
+  "nghe_thuc_te": "CHƯA",
+  "phep_do_thap_nhat": "máy nghe nhận đúng không khí = 7.0 hạng",
+  "ghi_chu": ""
+ }
 }
