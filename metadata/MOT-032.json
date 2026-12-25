@@ -1,0 +1,31 @@
+{
+ "id": "MOT-032",
+ "name": "Ngồi tựa vai",
+ "group": "motions",
+ "source": "assets/motions/mot_doi.py",
+ "source_sha256": "9033d515011d8441068163bd7d69a13037aba64a04688e04077c24fa6ead9ab1",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "đôi",
+  "ngồi",
+  "bình yên"
+ ],
+ "use": "Ghế công viên, bến xe, hiên nhà; ghế băng PRP-019 đặt đúng tâm hai người.",
+ "seconds": 5.0,
+ "loop": true,
+ "preview": [
+  "previews/MOT-032.jpg",
+  "previews/MOT-032.mp4"
+ ],
+ "qa": {
+  "diem_may": 8.47,
+  "diem_xem": 8.38,
+  "diem_cuoi": 8.38,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "khung hình thật sự chuyển động trong MP4 = 0.3708",
+  "ghi_chu": ""
+ }
+}

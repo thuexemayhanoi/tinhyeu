@@ -1,0 +1,4943 @@
+{
+ "CHR-001": {
+  "id": "CHR-001",
+  "diem_may": 8.64,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "sai lệch độ dài xương lớn nhất qua 60 tư thế",
+    "gia_tri": 0.0,
+    "nguong": 2.0,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "không điểm khớp nào vô cực",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "trùng dáng (IoU bóng đen) với nhân vật kia",
+    "gia_tri": 0.6114,
+    "nguong": 0.82,
+    "don_vi": "",
+    "diem": 8.91
+   },
+   {
+    "do": "khác màu trung bình với nhân vật kia",
+    "gia_tri": 37.1378,
+    "nguong": 18,
+    "don_vi": "",
+    "diem": 8.64
+   },
+   {
+    "do": "chênh sáng 10% điểm nổi nhất so với nền ngày",
+    "gia_tri": 185.7434,
+    "nguong": 55,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "chênh sáng 10% điểm nổi nhất so với nền đêm",
+    "gia_tri": 157.408,
+    "nguong": 55,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "góc nhìn nào cũng khác nhau (chênh nhỏ nhất)",
+    "gia_tri": 11.4103,
+    "nguong": 2.0,
+    "don_vi": "",
+    "diem": 9.85
+   }
+  ],
+  "khoa": "250821703d2677e8.7e172a574b19.21668784c1c4.65d45fd7"
+ },
+ "CHR-002": {
+  "id": "CHR-002",
+  "diem_may": 8.64,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "sai lệch độ dài xương lớn nhất qua 60 tư thế",
+    "gia_tri": 0.0,
+    "nguong": 2.0,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "không điểm khớp nào vô cực",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "trùng dáng (IoU bóng đen) với nhân vật kia",
+    "gia_tri": 0.6114,
+    "nguong": 0.82,
+    "don_vi": "",
+    "diem": 8.91
+   },
+   {
+    "do": "khác màu trung bình với nhân vật kia",
+    "gia_tri": 37.1378,
+    "nguong": 18,
+    "don_vi": "",
+    "diem": 8.64
+   },
+   {
+    "do": "chênh sáng 10% điểm nổi nhất so với nền ngày",
+    "gia_tri": 185.7434,
+    "nguong": 55,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "chênh sáng 10% điểm nổi nhất so với nền đêm",
+    "gia_tri": 156.9776,
+    "nguong": 55,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "góc nhìn nào cũng khác nhau (chênh nhỏ nhất)",
+    "gia_tri": 10.7695,
+    "nguong": 2.0,
+    "don_vi": "",
+    "diem": 9.69
+   }
+  ],
+  "khoa": "9e11bf7ddc989ade.33d14126d1c1.6d6c67bf79b5.65d45fd7"
+ },
+ "EXP-001": {
+  "id": "EXP-001",
+  "diem_may": 9.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khác biểu cảm gần nhất (EXP-002)",
+    "gia_tri": 1.8156,
+    "nguong": 0.5,
+    "don_vi": "%",
+    "diem": 9.69
+   },
+   {
+    "do": "số kênh mặt độc lập tham gia",
+    "gia_tri": 8.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 9.0
+   },
+   {
+    "do": "chớp mắt và thở luôn chạy",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung đổi khi đang giữ biểu cảm (không đóng băng)",
+    "gia_tri": 0.3762,
+    "nguong": 0.05,
+    "don_vi": "",
+    "diem": 9.31
+   }
+  ],
+  "khoa": "a0473ca2fc3dadf2.7bc06151d286.9b148b8fb3cc.65d45fd7"
+ },
+ "EXP-002": {
+  "id": "EXP-002",
+  "diem_may": 8.65,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khác nét mặt nền EXP-001 (điểm ảnh đổi rõ)",
+    "gia_tri": 1.8156,
+    "nguong": 0.8,
+    "don_vi": "%",
+    "diem": 8.65
+   },
+   {
+    "do": "khác biểu cảm gần nhất (EXP-001)",
+    "gia_tri": 1.8156,
+    "nguong": 0.5,
+    "don_vi": "%",
+    "diem": 9.69
+   },
+   {
+    "do": "số kênh mặt độc lập tham gia",
+    "gia_tri": 11.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "chớp mắt và thở luôn chạy",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung đổi khi đang giữ biểu cảm (không đóng băng)",
+    "gia_tri": 0.3863,
+    "nguong": 0.05,
+    "don_vi": "",
+    "diem": 9.37
+   }
+  ],
+  "khoa": "4a34bbb3e7371946.299a6861a4ca.c8b4a312ffd5.65d45fd7"
+ },
+ "EXP-003": {
+  "id": "EXP-003",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khác nét mặt nền EXP-001 (điểm ảnh đổi rõ)",
+    "gia_tri": 4.8381,
+    "nguong": 0.8,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "khác biểu cảm gần nhất (EXP-004)",
+    "gia_tri": 2.39,
+    "nguong": 0.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "số kênh mặt độc lập tham gia",
+    "gia_tri": 11.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "chớp mắt và thở luôn chạy; có động riêng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung đổi khi đang giữ biểu cảm (không đóng băng)",
+    "gia_tri": 0.9367,
+    "nguong": 0.05,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "ac1ea28c19d57827.fbc649d2aafb.544d68ec20e4.65d45fd7"
+ },
+ "EXP-004": {
+  "id": "EXP-004",
+  "diem_may": 9.5,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khác nét mặt nền EXP-001 (điểm ảnh đổi rõ)",
+    "gia_tri": 4.1383,
+    "nguong": 0.8,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "khác biểu cảm gần nhất (EXP-003)",
+    "gia_tri": 2.39,
+    "nguong": 0.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "số kênh mặt độc lập tham gia",
+    "gia_tri": 9.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 9.5
+   },
+   {
+    "do": "chớp mắt và thở luôn chạy; có động riêng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung đổi khi đang giữ biểu cảm (không đóng băng)",
+    "gia_tri": 1.9524,
+    "nguong": 0.05,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "2c983f4d4cd25be3.b5ce6a250887.2fc759c4256a.65d45fd7"
+ },
+ "EXP-005": {
+  "id": "EXP-005",
+  "diem_may": 9.52,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khác nét mặt nền EXP-001 (điểm ảnh đổi rõ)",
+    "gia_tri": 3.7523,
+    "nguong": 0.8,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "khác biểu cảm gần nhất (EXP-006)",
+    "gia_tri": 3.5991,
+    "nguong": 0.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "số kênh mặt độc lập tham gia",
+    "gia_tri": 14.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "chớp mắt và thở luôn chạy; có động riêng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung đổi khi đang giữ biểu cảm (không đóng băng)",
+    "gia_tri": 0.4135,
+    "nguong": 0.05,
+    "don_vi": "",
+    "diem": 9.52
+   }
+  ],
+  "khoa": "26854a11cd3e462e.49f4cdf06968.a6168de041da.65d45fd7"
+ },
+ "EXP-006": {
+  "id": "EXP-006",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khác nét mặt nền EXP-001 (điểm ảnh đổi rõ)",
+    "gia_tri": 4.6244,
+    "nguong": 0.8,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "khác biểu cảm gần nhất (EXP-007)",
+    "gia_tri": 3.0102,
+    "nguong": 0.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "số kênh mặt độc lập tham gia",
+    "gia_tri": 19.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "chớp mắt và thở luôn chạy; có động riêng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung đổi khi đang giữ biểu cảm (không đóng băng)",
+    "gia_tri": 0.7244,
+    "nguong": 0.05,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "54f8dd041da02727.b5c07b2d693e.7870afe0b4ad.65d45fd7"
+ },
+ "EXP-007": {
+  "id": "EXP-007",
+  "diem_may": 9.94,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khác nét mặt nền EXP-001 (điểm ảnh đổi rõ)",
+    "gia_tri": 2.9437,
+    "nguong": 0.8,
+    "don_vi": "%",
+    "diem": 9.94
+   },
+   {
+    "do": "khác biểu cảm gần nhất (EXP-008)",
+    "gia_tri": 2.4456,
+    "nguong": 0.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "số kênh mặt độc lập tham gia",
+    "gia_tri": 15.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "chớp mắt và thở luôn chạy; có động riêng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung đổi khi đang giữ biểu cảm (không đóng băng)",
+    "gia_tri": 0.7142,
+    "nguong": 0.05,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "828d7bbac3ca3433.afb8ae606ae7.cc533906d73b.65d45fd7"
+ },
+ "EXP-008": {
+  "id": "EXP-008",
+  "diem_may": 9.29,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khác nét mặt nền EXP-001 (điểm ảnh đổi rõ)",
+    "gia_tri": 3.7573,
+    "nguong": 0.8,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "khác biểu cảm gần nhất (EXP-007)",
+    "gia_tri": 2.4456,
+    "nguong": 0.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "số kênh mặt độc lập tham gia",
+    "gia_tri": 15.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "chớp mắt và thở luôn chạy; có động riêng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung đổi khi đang giữ biểu cảm (không đóng băng)",
+    "gia_tri": 0.3724,
+    "nguong": 0.05,
+    "don_vi": "",
+    "diem": 9.29
+   }
+  ],
+  "khoa": "fbc1d8339cfeaa14.da94bc0afeb4.592f783628e3.65d45fd7"
+ },
+ "EXP-009": {
+  "id": "EXP-009",
+  "diem_may": 9.34,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khác nét mặt nền EXP-001 (điểm ảnh đổi rõ)",
+    "gia_tri": 2.4191,
+    "nguong": 0.8,
+    "don_vi": "%",
+    "diem": 9.34
+   },
+   {
+    "do": "khác biểu cảm gần nhất (EXP-001)",
+    "gia_tri": 2.4191,
+    "nguong": 0.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "số kênh mặt độc lập tham gia",
+    "gia_tri": 17.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "chớp mắt và thở luôn chạy; có động riêng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung đổi khi đang giữ biểu cảm (không đóng băng)",
+    "gia_tri": 0.6171,
+    "nguong": 0.05,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "37ccba233dc8603e.47f95d1d2e88.945fca8f8b9d.65d45fd7"
+ },
+ "EXP-010": {
+  "id": "EXP-010",
+  "diem_may": 9.32,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khác nét mặt nền EXP-001 (điểm ảnh đổi rõ)",
+    "gia_tri": 2.4048,
+    "nguong": 0.8,
+    "don_vi": "%",
+    "diem": 9.32
+   },
+   {
+    "do": "khác biểu cảm gần nhất (EXP-001)",
+    "gia_tri": 2.4048,
+    "nguong": 0.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "số kênh mặt độc lập tham gia",
+    "gia_tri": 15.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "chớp mắt và thở luôn chạy; có động riêng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung đổi khi đang giữ biểu cảm (không đóng băng)",
+    "gia_tri": 0.6108,
+    "nguong": 0.05,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "cc7305a60d86214a.95806358c8ac.fa9d76680884.65d45fd7"
+ },
+ "EXP-011": {
+  "id": "EXP-011",
+  "diem_may": 9.56,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khác nét mặt nền EXP-001 (điểm ảnh đổi rõ)",
+    "gia_tri": 5.8797,
+    "nguong": 0.8,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "khác biểu cảm gần nhất (EXP-019)",
+    "gia_tri": 2.6738,
+    "nguong": 0.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "số kênh mặt độc lập tham gia",
+    "gia_tri": 14.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "chớp mắt và thở luôn chạy; có động riêng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung đổi khi đang giữ biểu cảm (không đóng băng)",
+    "gia_tri": 0.4209,
+    "nguong": 0.05,
+    "don_vi": "",
+    "diem": 9.56
+   }
+  ],
+  "khoa": "9988298e99af6fdd.4e3a1cb97de4.8561bcd5027b.65d45fd7"
+ },
+ "EXP-012": {
+  "id": "EXP-012",
+  "diem_may": 9.49,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khác nét mặt nền EXP-001 (điểm ảnh đổi rõ)",
+    "gia_tri": 5.6288,
+    "nguong": 0.8,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "khác biểu cảm gần nhất (EXP-010)",
+    "gia_tri": 2.6492,
+    "nguong": 0.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "số kênh mặt độc lập tham gia",
+    "gia_tri": 17.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "chớp mắt và thở luôn chạy; có động riêng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung đổi khi đang giữ biểu cảm (không đóng băng)",
+    "gia_tri": 0.409,
+    "nguong": 0.05,
+    "don_vi": "",
+    "diem": 9.49
+   }
+  ],
+  "khoa": "90564adf00e60620.3f3f32defabf.f10973804e4c.65d45fd7"
+ },
+ "EXP-013": {
+  "id": "EXP-013",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khác nét mặt nền EXP-001 (điểm ảnh đổi rõ)",
+    "gia_tri": 7.945,
+    "nguong": 0.8,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "khác biểu cảm gần nhất (EXP-012)",
+    "gia_tri": 4.1827,
+    "nguong": 0.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "số kênh mặt độc lập tham gia",
+    "gia_tri": 16.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "chớp mắt và thở luôn chạy; có động riêng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung đổi khi đang giữ biểu cảm (không đóng băng)",
+    "gia_tri": 1.6845,
+    "nguong": 0.05,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "7dd188a0dcdca2db.118b6f850b1b.ab2427a6cd69.65d45fd7"
+ },
+ "EXP-014": {
+  "id": "EXP-014",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khác nét mặt nền EXP-001 (điểm ảnh đổi rõ)",
+    "gia_tri": 5.8245,
+    "nguong": 0.8,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "khác biểu cảm gần nhất (EXP-012)",
+    "gia_tri": 3.8655,
+    "nguong": 0.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "số kênh mặt độc lập tham gia",
+    "gia_tri": 20.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "chớp mắt và thở luôn chạy; có động riêng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung đổi khi đang giữ biểu cảm (không đóng băng)",
+    "gia_tri": 0.6497,
+    "nguong": 0.05,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "87666793fdf0f485.1e305e3199dc.250488a9f048.65d45fd7"
+ },
+ "EXP-015": {
+  "id": "EXP-015",
+  "diem_may": 9.37,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khác nét mặt nền EXP-001 (điểm ảnh đổi rõ)",
+    "gia_tri": 4.7939,
+    "nguong": 0.8,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "khác biểu cảm gần nhất (EXP-018)",
+    "gia_tri": 4.545,
+    "nguong": 0.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "số kênh mặt độc lập tham gia",
+    "gia_tri": 15.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "chớp mắt và thở luôn chạy; có động riêng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung đổi khi đang giữ biểu cảm (không đóng băng)",
+    "gia_tri": 0.3865,
+    "nguong": 0.05,
+    "don_vi": "",
+    "diem": 9.37
+   }
+  ],
+  "khoa": "f6d85ba1c9b50781.3884ecffca0e.b919f2ceb9aa.65d45fd7"
+ },
+ "EXP-016": {
+  "id": "EXP-016",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khác nét mặt nền EXP-001 (điểm ảnh đổi rõ)",
+    "gia_tri": 4.9339,
+    "nguong": 0.8,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "khác biểu cảm gần nhất (EXP-001)",
+    "gia_tri": 4.9339,
+    "nguong": 0.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "số kênh mặt độc lập tham gia",
+    "gia_tri": 17.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "chớp mắt và thở luôn chạy; có động riêng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung đổi khi đang giữ biểu cảm (không đóng băng)",
+    "gia_tri": 1.4725,
+    "nguong": 0.05,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "031e8d1ae35bff13.9392fc36c6e7.7b36768f6c00.65d45fd7"
+ },
+ "EXP-017": {
+  "id": "EXP-017",
+  "diem_may": 9.29,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khác nét mặt nền EXP-001 (điểm ảnh đổi rõ)",
+    "gia_tri": 3.9942,
+    "nguong": 0.8,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "khác biểu cảm gần nhất (EXP-020)",
+    "gia_tri": 3.3862,
+    "nguong": 0.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "số kênh mặt độc lập tham gia",
+    "gia_tri": 13.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "chớp mắt và thở luôn chạy",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung đổi khi đang giữ biểu cảm (không đóng băng)",
+    "gia_tri": 0.3726,
+    "nguong": 0.05,
+    "don_vi": "",
+    "diem": 9.29
+   }
+  ],
+  "khoa": "1f1ede74fbb62078.72d52674c9d4.4ddbde8ba420.65d45fd7"
+ },
+ "EXP-018": {
+  "id": "EXP-018",
+  "diem_may": 9.36,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khác nét mặt nền EXP-001 (điểm ảnh đổi rõ)",
+    "gia_tri": 3.1191,
+    "nguong": 0.8,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "khác biểu cảm gần nhất (EXP-020)",
+    "gia_tri": 2.8605,
+    "nguong": 0.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "số kênh mặt độc lập tham gia",
+    "gia_tri": 15.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "chớp mắt và thở luôn chạy",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung đổi khi đang giữ biểu cảm (không đóng băng)",
+    "gia_tri": 0.3848,
+    "nguong": 0.05,
+    "don_vi": "",
+    "diem": 9.36
+   }
+  ],
+  "khoa": "448e7507601b346a.f8f25ad3e015.3b6a6a84a2ed.65d45fd7"
+ },
+ "EXP-019": {
+  "id": "EXP-019",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khác nét mặt nền EXP-001 (điểm ảnh đổi rõ)",
+    "gia_tri": 6.8519,
+    "nguong": 0.8,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "khác biểu cảm gần nhất (EXP-011)",
+    "gia_tri": 2.6738,
+    "nguong": 0.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "số kênh mặt độc lập tham gia",
+    "gia_tri": 16.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "chớp mắt và thở luôn chạy; có động riêng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung đổi khi đang giữ biểu cảm (không đóng băng)",
+    "gia_tri": 0.58,
+    "nguong": 0.05,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "51b27ae53aee92f4.039e34daf5e9.7c72d5ff7b23.65d45fd7"
+ },
+ "EXP-020": {
+  "id": "EXP-020",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khác nét mặt nền EXP-001 (điểm ảnh đổi rõ)",
+    "gia_tri": 3.7414,
+    "nguong": 0.8,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "khác biểu cảm gần nhất (EXP-018)",
+    "gia_tri": 2.8605,
+    "nguong": 0.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "số kênh mặt độc lập tham gia",
+    "gia_tri": 12.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "chớp mắt và thở luôn chạy; có động riêng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung đổi khi đang giữ biểu cảm (không đóng băng)",
+    "gia_tri": 1.0431,
+    "nguong": 0.05,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "8e7807947fd16fe6.2879e666887f.dcdd984541b0.65d45fd7"
+ },
+ "EXP-021": {
+  "id": "EXP-021",
+  "diem_may": 9.75,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khác nét mặt nền EXP-001 (điểm ảnh đổi rõ)",
+    "gia_tri": 2.7786,
+    "nguong": 0.8,
+    "don_vi": "%",
+    "diem": 9.75
+   },
+   {
+    "do": "khác biểu cảm gần nhất (EXP-001)",
+    "gia_tri": 2.7786,
+    "nguong": 0.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "số kênh mặt độc lập tham gia",
+    "gia_tri": 13.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "chớp mắt và thở luôn chạy; có động riêng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung đổi khi đang giữ biểu cảm (không đóng băng)",
+    "gia_tri": 0.4542,
+    "nguong": 0.05,
+    "don_vi": "",
+    "diem": 9.75
+   }
+  ],
+  "khoa": "eaca898d621e57bb.a6b6ab5b423c.8d5fd45fa6af.65d45fd7"
+ },
+ "EXP-022": {
+  "id": "EXP-022",
+  "diem_may": 9.29,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khác nét mặt nền EXP-001 (điểm ảnh đổi rõ)",
+    "gia_tri": 5.0489,
+    "nguong": 0.8,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "khác biểu cảm gần nhất (EXP-010)",
+    "gia_tri": 3.1933,
+    "nguong": 0.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "số kênh mặt độc lập tham gia",
+    "gia_tri": 15.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "chớp mắt và thở luôn chạy; có động riêng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung đổi khi đang giữ biểu cảm (không đóng băng)",
+    "gia_tri": 0.3714,
+    "nguong": 0.05,
+    "don_vi": "",
+    "diem": 9.29
+   }
+  ],
+  "khoa": "4bbddd7639e15bdc.8fe3f7bc31fc.5dea3272e155.65d45fd7"
+ },
+ "EXP-023": {
+  "id": "EXP-023",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khác nét mặt nền EXP-001 (điểm ảnh đổi rõ)",
+    "gia_tri": 3.3238,
+    "nguong": 0.8,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "khác biểu cảm gần nhất (EXP-002)",
+    "gia_tri": 3.2566,
+    "nguong": 0.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "số kênh mặt độc lập tham gia",
+    "gia_tri": 19.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "chớp mắt và thở luôn chạy; có động riêng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung đổi khi đang giữ biểu cảm (không đóng băng)",
+    "gia_tri": 0.9757,
+    "nguong": 0.05,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "b44e0c537d68b3b5.dffb222ffdd5.29650b4f30cd.65d45fd7"
+ },
+ "EXP-024": {
+  "id": "EXP-024",
+  "diem_may": 9.13,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "khác nét mặt nền EXP-001 (điểm ảnh đổi rõ)",
+    "gia_tri": 3.0305,
+    "nguong": 0.8,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "khác biểu cảm gần nhất (EXP-001)",
+    "gia_tri": 3.0305,
+    "nguong": 0.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "số kênh mặt độc lập tham gia",
+    "gia_tri": 15.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "chớp mắt và thở luôn chạy; có động riêng",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khung đổi khi đang giữ biểu cảm (không đóng băng)",
+    "gia_tri": 0.3441,
+    "nguong": 0.05,
+    "don_vi": "",
+    "diem": 9.13
+   }
+  ],
+  "khoa": "30f8012a8e0f798a.bc90cd4625a8.862d54f7b67e.65d45fd7"
+ },
+ "MOT-001": {
+  "id": "MOT-001",
+  "diem_may": 8.29,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0012,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 8.0908,
+    "nguong": 1.8,
+    "don_vi": "% chiều cao",
+    "diem": 8.79
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "mối nối vòng lặp (nhảy một khung)",
+    "gia_tri": 0.0004,
+    "nguong": 0.035,
+    "don_vi": "chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 0.3211,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 8.29
+   }
+  ],
+  "khoa": "5f49bf17e7b9bee5.a20416bb46e6.98bc06588e5f.65d45fd7"
+ },
+ "MOT-002": {
+  "id": "MOT-002",
+  "diem_may": 9.86,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0237,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 9.86
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 183.3825,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 4.3053,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "e047df8198c9a765.241892605b1a.4b2920c173ad.65d45fd7"
+ },
+ "MOT-003": {
+  "id": "MOT-003",
+  "diem_may": 8.28,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0647,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 8.28
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 399.7119,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 7.7795,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "30d6f7d0136c3dff.bb9d2b46c0bc.83865fd56321.65d45fd7"
+ },
+ "MOT-004": {
+  "id": "MOT-004",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0161,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 94.2069,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 2.8353,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "0b133b41841ad884.4ade9850abf3.975eda078296.65d45fd7"
+ },
+ "MOT-005": {
+  "id": "MOT-005",
+  "diem_may": 9.63,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0295,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 9.63
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 22.2061,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 0.9812,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "6fd2d0a800fd362e.d5c0abb8704b.c7e233d98ad4.65d45fd7"
+ },
+ "MOT-006": {
+  "id": "MOT-006",
+  "diem_may": 9.9,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0226,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 9.9
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 18.2327,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 2.2514,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "575046e00a99d461.fe4fc57ae6b9.326699ef1400.65d45fd7"
+ },
+ "MOT-007": {
+  "id": "MOT-007",
+  "diem_may": 9.64,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0293,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 9.64
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 19.4034,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 2.5378,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "1551d8b6eb1178a6.0d705405114b.409e118e72c9.65d45fd7"
+ },
+ "MOT-008": {
+  "id": "MOT-008",
+  "diem_may": 9.02,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0057,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 9.2338,
+    "nguong": 1.8,
+    "don_vi": "% chiều cao",
+    "diem": 9.02
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "mối nối vòng lặp (nhảy một khung)",
+    "gia_tri": 0.0123,
+    "nguong": 0.035,
+    "don_vi": "chiều cao",
+    "diem": 9.77
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 1.2253,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "ca16de7ab2ff5d3d.58d8061e21a9.758cc5515ca7.65d45fd7"
+ },
+ "MOT-009": {
+  "id": "MOT-009",
+  "diem_may": 9.59,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0307,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 9.59
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 37.9289,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 0.8468,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "99efd4356dca42f2.b769f63d9534.5282fbe1d5d7.65d45fd7"
+ },
+ "MOT-010": {
+  "id": "MOT-010",
+  "diem_may": 9.27,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.039,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 9.27
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 62.2456,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 0.6965,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 9.63
+   }
+  ],
+  "khoa": "27011d8954d2b411.e03b0bd631c7.2105d423d4d1.65d45fd7"
+ },
+ "MOT-011": {
+  "id": "MOT-011",
+  "diem_may": 9.62,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0299,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 9.62
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 35.4313,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 1.5476,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "b346b5872745690c.749e7c1e6fa5.580a2c746457.65d45fd7"
+ },
+ "MOT-012": {
+  "id": "MOT-012",
+  "diem_may": 9.35,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0189,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 26.9489,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 0.6176,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 9.35
+   }
+  ],
+  "khoa": "f0c173777613f307.288043e7f9d8.c77b6c94a78d.65d45fd7"
+ },
+ "MOT-013": {
+  "id": "MOT-013",
+  "diem_may": 8.89,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0488,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 8.89
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 14.5854,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 2.4554,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "3018420e9b3fe168.ade203103c3e.e19917f6f2d5.65d45fd7"
+ },
+ "MOT-014": {
+  "id": "MOT-014",
+  "diem_may": 9.56,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.003,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 12.2336,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 9.56
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 1.0813,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "c0e7f4b672051cc1.6296b57c351f.f0ce0971af35.65d45fd7"
+ },
+ "MOT-015": {
+  "id": "MOT-015",
+  "diem_may": 7.86,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0004,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 3.5409,
+    "nguong": 1.8,
+    "don_vi": "% chiều cao",
+    "diem": 7.86
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "mối nối vòng lặp (nhảy một khung)",
+    "gia_tri": 0.0001,
+    "nguong": 0.035,
+    "don_vi": "chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 0.4449,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 8.73
+   }
+  ],
+  "khoa": "3af02be942663164.954a6930e4b3.2e2531b0216c.65d45fd7"
+ },
+ "MOT-016": {
+  "id": "MOT-016",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0176,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 40.3715,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 0.8546,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "ab163f2dc079935c.66b212167ef9.6e0c9fd2c48a.65d45fd7"
+ },
+ "MOT-017": {
+  "id": "MOT-017",
+  "diem_may": 7.93,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0015,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 3.874,
+    "nguong": 1.8,
+    "don_vi": "% chiều cao",
+    "diem": 7.93
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "mối nối vòng lặp (nhảy một khung)",
+    "gia_tri": 0.0005,
+    "nguong": 0.035,
+    "don_vi": "chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 0.4672,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 8.81
+   }
+  ],
+  "khoa": "6ab0a76228bbc47f.32852837fb62.4773a4713d3f.65d45fd7"
+ },
+ "MOT-018": {
+  "id": "MOT-018",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0114,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 98.4841,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 2.4847,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "97bcb3ae1f821e8a.66401d53ad03.58a95d7929bb.65d45fd7"
+ },
+ "MOT-019": {
+  "id": "MOT-019",
+  "diem_may": 7.96,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0077,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 4.0328,
+    "nguong": 1.8,
+    "don_vi": "% chiều cao",
+    "diem": 7.96
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "mối nối vòng lặp (nhảy một khung)",
+    "gia_tri": 0.0005,
+    "nguong": 0.035,
+    "don_vi": "chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 0.5186,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 9.0
+   }
+  ],
+  "khoa": "86abe9e2299e1b18.d71a155e05ad.f7643da5f3af.65d45fd7"
+ },
+ "MOT-020": {
+  "id": "MOT-020",
+  "diem_may": 8.44,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0018,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 14.1852,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 0.3644,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 8.44
+   }
+  ],
+  "khoa": "e125e0bea077866a.85d44708b9f9.f737b12bb997.65d45fd7"
+ },
+ "MOT-021": {
+  "id": "MOT-021",
+  "diem_may": 8.64,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0555,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 8.64
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 61.2553,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 3.8694,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "4ee93285bfc8ec04.1fbdf11e5a7a.b32a51376d4a.65d45fd7"
+ },
+ "MOT-022": {
+  "id": "MOT-022",
+  "diem_may": 9.36,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0365,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 9.36
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 32.0479,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 0.9166,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "7de1d905c68b7fa4.febf12930d7f.c31af4d1cd55.65d45fd7"
+ },
+ "MOT-023": {
+  "id": "MOT-023",
+  "diem_may": 9.4,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0027,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 12.2398,
+    "nguong": 1.8,
+    "don_vi": "% chiều cao",
+    "diem": 9.64
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "mối nối vòng lặp (nhảy một khung)",
+    "gia_tri": 0.0008,
+    "nguong": 0.035,
+    "don_vi": "chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 0.6307,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 9.4
+   }
+  ],
+  "khoa": "895b0c37ff9d44de.5798153137dc.a6a9464ea3cb.65d45fd7"
+ },
+ "MOT-024": {
+  "id": "MOT-024",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.005,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 18.9701,
+    "nguong": 1.8,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "mối nối vòng lặp (nhảy một khung)",
+    "gia_tri": 0.0008,
+    "nguong": 0.035,
+    "don_vi": "chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 0.8188,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "dbbf053b06213499.12400648fd93.d457f69d6c4d.65d45fd7"
+ },
+ "MOT-025": {
+  "id": "MOT-025",
+  "diem_may": 9.92,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0073,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 20.1588,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 0.778,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 9.92
+   }
+  ],
+  "khoa": "b70146cddbb56769.2854bd8539b8.75f8ca3c994b.65d45fd7"
+ },
+ "MOT-026": {
+  "id": "MOT-026",
+  "diem_may": 9.25,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.3611,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 9.25
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0255,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 9.79
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 48.2224,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 1.5368,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "757a57caa8474a1b.6adfde4057d1.d240a3600dbb.65d45fd7"
+ },
+ "MOT-027": {
+  "id": "MOT-027",
+  "diem_may": 7.66,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 2.5822,
+    "nguong": 1.8,
+    "don_vi": "% chiều cao",
+    "diem": 7.66
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "mối nối vòng lặp (nhảy một khung)",
+    "gia_tri": 0.0001,
+    "nguong": 0.035,
+    "don_vi": "chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 0.333,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 8.33
+   }
+  ],
+  "khoa": "7b574401ea40a5c8.552d12add7ae.d7795e94a591.65d45fd7"
+ },
+ "MOT-028": {
+  "id": "MOT-028",
+  "diem_may": 9.03,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "tay tới đích chạm người kia (sai số p90)",
+    "gia_tri": 15.6333,
+    "nguong": 34,
+    "don_vi": "px",
+    "diem": 9.03
+   },
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0176,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 155.9639,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 3.6034,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "102c4a0d1ac28122.70c4be1a29cd.e27dd3118741.65d45fd7"
+ },
+ "MOT-029": {
+  "id": "MOT-029",
+  "diem_may": 9.7,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "tay tới đích chạm người kia (sai số p90)",
+    "gia_tri": 0.6272,
+    "nguong": 34,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0144,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 21.2942,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 0.7154,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 9.7
+   }
+  ],
+  "khoa": "636e246a4ce0ca17.3b6a0580ae9b.c3ccfc2dbbc6.65d45fd7"
+ },
+ "MOT-030": {
+  "id": "MOT-030",
+  "diem_may": 8.45,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "tay tới đích chạm người kia (sai số p90)",
+    "gia_tri": 22.6242,
+    "nguong": 34,
+    "don_vi": "px",
+    "diem": 8.45
+   },
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.297,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 9.38
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0446,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 9.05
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 45.3009,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 1.2679,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "aea0be0f32fed4d0.5d9d2c3a4f90.1ab1b1e03706.65d45fd7"
+ },
+ "MOT-031": {
+  "id": "MOT-031",
+  "diem_may": 8.99,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "tay tới đích chạm người kia (sai số p90)",
+    "gia_tri": 16.1469,
+    "nguong": 34,
+    "don_vi": "px",
+    "diem": 8.99
+   },
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0312,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 9.57
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 23.9129,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 0.7962,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 9.99
+   }
+  ],
+  "khoa": "eaffa167d2dea8c8.9a6b50c93135.be9cf68dd0d7.65d45fd7"
+ },
+ "MOT-032": {
+  "id": "MOT-032",
+  "diem_may": 8.47,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "tay tới đích chạm người kia (sai số p90)",
+    "gia_tri": 9.4638,
+    "nguong": 34,
+    "don_vi": "px",
+    "diem": 9.54
+   },
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0153,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 24.9479,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.2918,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 9.54
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 0.3708,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 8.47
+   }
+  ],
+  "khoa": "42eac7958df6bf18.7b8b28ca6ae0.da278ba60a61.65d45fd7"
+ },
+ "MOT-033": {
+  "id": "MOT-033",
+  "diem_may": 9.54,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "tay tới đích chạm người kia (sai số p90)",
+    "gia_tri": 9.5589,
+    "nguong": 34,
+    "don_vi": "px",
+    "diem": 9.54
+   },
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.019,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 53.6645,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 0.9675,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "24132a0bd5eb3183.25d5fae49777.faba07a0cf72.65d45fd7"
+ },
+ "MOT-034": {
+  "id": "MOT-034",
+  "diem_may": 9.6,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "tay tới đích chạm người kia (sai số p90)",
+    "gia_tri": 8.7997,
+    "nguong": 34,
+    "don_vi": "px",
+    "diem": 9.6
+   },
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0092,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 35.633,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 1.0702,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "e6afc1d4a0f317fb.46996be44c13.b8d0eed2eb83.65d45fd7"
+ },
+ "MOT-035": {
+  "id": "MOT-035",
+  "diem_may": 7.9,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "tay tới đích chạm người kia (sai số p90)",
+    "gia_tri": 29.2301,
+    "nguong": 34,
+    "don_vi": "px",
+    "diem": 7.9
+   },
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0081,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 34.9634,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 0.8576,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "ac8a2c4b08dd9e16.ec82b0fdeb0e.df2300e0749a.65d45fd7"
+ },
+ "MOT-036": {
+  "id": "MOT-036",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "tay tới đích chạm người kia (sai số p90)",
+    "gia_tri": 3.3141,
+    "nguong": 34,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0086,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 34.1859,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 0.8509,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "e9c02228e36f89f2.941a6ceb42d7.5a24f5ad018a.65d45fd7"
+ },
+ "MOT-037": {
+  "id": "MOT-037",
+  "diem_may": 9.87,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "tay tới đích chạm người kia (sai số p90)",
+    "gia_tri": 0.0,
+    "nguong": 34,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0234,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 9.87
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 40.7204,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 0.879,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "ea54d1ed78fd5fba.c92380618797.e12b0d3f323e.65d45fd7"
+ },
+ "MOT-038": {
+  "id": "MOT-038",
+  "diem_may": 7.97,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "tay tới đích chạm người kia (sai số p90)",
+    "gia_tri": 28.3615,
+    "nguong": 34,
+    "don_vi": "px",
+    "diem": 7.97
+   },
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0076,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 20.2497,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 1.5263,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "7db3a4061200dd2f.8fd97dd87f45.e1b05b083094.65d45fd7"
+ },
+ "MOT-039": {
+  "id": "MOT-039",
+  "diem_may": 8.76,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "tay tới đích chạm người kia (sai số p90)",
+    "gia_tri": 0.0,
+    "nguong": 34,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.02,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 10.0
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 20.2015,
+    "nguong": 4.0,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 0.4538,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 8.76
+   }
+  ],
+  "khoa": "1cc89a6bd47193fc.2f28c013b1ff.2f75ba7bd170.65d45fd7"
+ },
+ "MOT-040": {
+  "id": "MOT-040",
+  "diem_may": 7.79,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "tay tới đích chạm người kia (sai số p90)",
+    "gia_tri": 30.5169,
+    "nguong": 34,
+    "don_vi": "px",
+    "diem": 7.79
+   },
+   {
+    "do": "bàn chân trụ bị trượt mỗi khung (p95)",
+    "gia_tri": 0.0,
+    "nguong": 1.2,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "giật khung (gia tốc khớp lớn nhất)",
+    "gia_tri": 0.0492,
+    "nguong": 0.085,
+    "don_vi": "chiều cao/khung²",
+    "diem": 8.88
+   },
+   {
+    "do": "chân bị kéo dài quá xương",
+    "gia_tri": 0.0,
+    "nguong": 1.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "biên độ diễn lớn nhất",
+    "gia_tri": 49.4705,
+    "nguong": 1.8,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "đầu ra khỏi khung hình",
+    "gia_tri": 0.0,
+    "nguong": 1,
+    "don_vi": "khung",
+    "diem": 10.0
+   },
+   {
+    "do": "chân lún xuống sàn",
+    "gia_tri": 0.0,
+    "nguong": 1.6,
+    "don_vi": "% chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "mối nối vòng lặp (nhảy một khung)",
+    "gia_tri": 0.0093,
+    "nguong": 0.035,
+    "don_vi": "chiều cao",
+    "diem": 10.0
+   },
+   {
+    "do": "khung hình thật sự chuyển động trong MP4",
+    "gia_tri": 2.1134,
+    "nguong": 0.1,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "449fa2aa5932fb38.4c03add9f11f.bbb159bed31b.65d45fd7"
+ },
+ "PRP-001": {
+  "id": "PRP-001",
+  "diem_may": 9.77,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "cạnh dài nhất ở cỡ dùng thật",
+    "gia_tri": 233.0,
+    "nguong": 44,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "diện tích mực trong khung bao",
+    "gia_tri": 38.1611,
+    "nguong": 3.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "vẽ lại cho kết quả y hệt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "số cụm màu phân biệt",
+    "gia_tri": 76.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "phản ứng ánh sáng đêm (đổi màu trung bình)",
+    "gia_tri": 23.1612,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 9.77
+   },
+   {
+    "do": "khác đạo cụ giống nhất (PRP-015)",
+    "gia_tri": 40.2008,
+    "nguong": 12,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo cách cầm hoặc đặt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "0407f7574733dd5e.6d46633a6645.65d45fd7"
+ },
+ "PRP-002": {
+  "id": "PRP-002",
+  "diem_may": 8.05,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "cạnh dài nhất ở cỡ dùng thật",
+    "gia_tri": 223.0,
+    "nguong": 44,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "diện tích mực trong khung bao",
+    "gia_tri": 10.6602,
+    "nguong": 3.5,
+    "don_vi": "%",
+    "diem": 8.33
+   },
+   {
+    "do": "vẽ lại cho kết quả y hệt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "số cụm màu phân biệt",
+    "gia_tri": 22.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "phản ứng ánh sáng đêm (đổi màu trung bình)",
+    "gia_tri": 17.8056,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 9.1
+   },
+   {
+    "do": "khác đạo cụ giống nhất (PRP-015)",
+    "gia_tri": 18.1571,
+    "nguong": 12,
+    "don_vi": "",
+    "diem": 8.05
+   },
+   {
+    "do": "khai báo cách cầm hoặc đặt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "fdafdcf575917a15.a513b23bd317.65d45fd7"
+ },
+ "PRP-003": {
+  "id": "PRP-003",
+  "diem_may": 8.16,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "cạnh dài nhất ở cỡ dùng thật",
+    "gia_tri": 549.0,
+    "nguong": 44,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "diện tích mực trong khung bao",
+    "gia_tri": 18.5986,
+    "nguong": 3.5,
+    "don_vi": "%",
+    "diem": 9.26
+   },
+   {
+    "do": "vẽ lại cho kết quả y hệt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "số cụm màu phân biệt",
+    "gia_tri": 35.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "phản ứng ánh sáng đêm (đổi màu trung bình)",
+    "gia_tri": 29.6953,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khác đạo cụ giống nhất (PRP-015)",
+    "gia_tri": 19.3472,
+    "nguong": 12,
+    "don_vi": "",
+    "diem": 8.16
+   },
+   {
+    "do": "khai báo cách cầm hoặc đặt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "bc32e164109e68d3.dc858b2d432a.65d45fd7"
+ },
+ "PRP-004": {
+  "id": "PRP-004",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "cạnh dài nhất ở cỡ dùng thật",
+    "gia_tri": 127.0,
+    "nguong": 44,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "diện tích mực trong khung bao",
+    "gia_tri": 49.502,
+    "nguong": 3.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "vẽ lại cho kết quả y hệt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "số cụm màu phân biệt",
+    "gia_tri": 27.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "quầng sáng quanh vật ban đêm",
+    "gia_tri": 50.498,
+    "nguong": 2.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "khác đạo cụ giống nhất (PRP-015)",
+    "gia_tri": 44.481,
+    "nguong": 12,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo cách cầm hoặc đặt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "37b37eec6baeb4b4.b8d14f84790e.65d45fd7"
+ },
+ "PRP-005": {
+  "id": "PRP-005",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "cạnh dài nhất ở cỡ dùng thật",
+    "gia_tri": 127.0,
+    "nguong": 44,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "diện tích mực trong khung bao",
+    "gia_tri": 60.3652,
+    "nguong": 3.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "vẽ lại cho kết quả y hệt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "số cụm màu phân biệt",
+    "gia_tri": 31.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "phản ứng ánh sáng đêm (đổi màu trung bình)",
+    "gia_tri": 28.8064,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khác đạo cụ giống nhất (PRP-014)",
+    "gia_tri": 45.9775,
+    "nguong": 12,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo cách cầm hoặc đặt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "dd6d2d0cece35f27.ce497c83baf0.65d45fd7"
+ },
+ "PRP-006": {
+  "id": "PRP-006",
+  "diem_may": 9.11,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "cạnh dài nhất ở cỡ dùng thật",
+    "gia_tri": 150.0,
+    "nguong": 44,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "diện tích mực trong khung bao",
+    "gia_tri": 70.2256,
+    "nguong": 3.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "vẽ lại cho kết quả y hệt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "số cụm màu phân biệt",
+    "gia_tri": 30.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "phản ứng ánh sáng đêm (đổi màu trung bình)",
+    "gia_tri": 17.8955,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 9.11
+   },
+   {
+    "do": "khác đạo cụ giống nhất (PRP-012)",
+    "gia_tri": 59.2377,
+    "nguong": 12,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo cách cầm hoặc đặt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "e866f8383c49289a.614af96b659f.65d45fd7"
+ },
+ "PRP-007": {
+  "id": "PRP-007",
+  "diem_may": 9.31,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "cạnh dài nhất ở cỡ dùng thật",
+    "gia_tri": 105.0,
+    "nguong": 44,
+    "don_vi": "px",
+    "diem": 9.81
+   },
+   {
+    "do": "diện tích mực trong khung bao",
+    "gia_tri": 57.4766,
+    "nguong": 3.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "vẽ lại cho kết quả y hệt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "số cụm màu phân biệt",
+    "gia_tri": 41.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "phản ứng ánh sáng đêm (đổi màu trung bình)",
+    "gia_tri": 19.4475,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 9.31
+   },
+   {
+    "do": "khác đạo cụ giống nhất (PRP-019)",
+    "gia_tri": 60.3361,
+    "nguong": 12,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo cách cầm hoặc đặt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "2a7724b405bca501.7d4a08eac86b.65d45fd7"
+ },
+ "PRP-008": {
+  "id": "PRP-008",
+  "diem_may": 8.78,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "cạnh dài nhất ở cỡ dùng thật",
+    "gia_tri": 189.0,
+    "nguong": 44,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "diện tích mực trong khung bao",
+    "gia_tri": 21.752,
+    "nguong": 3.5,
+    "don_vi": "%",
+    "diem": 9.62
+   },
+   {
+    "do": "vẽ lại cho kết quả y hệt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "số cụm màu phân biệt",
+    "gia_tri": 54.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "phản ứng ánh sáng đêm (đổi màu trung bình)",
+    "gia_tri": 19.8668,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 9.36
+   },
+   {
+    "do": "khác đạo cụ giống nhất (PRP-009)",
+    "gia_tri": 26.296,
+    "nguong": 12,
+    "don_vi": "",
+    "diem": 8.78
+   },
+   {
+    "do": "khai báo cách cầm hoặc đặt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "44a10e7157aa9245.f456006754de.65d45fd7"
+ },
+ "PRP-009": {
+  "id": "PRP-009",
+  "diem_may": 8.43,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "cạnh dài nhất ở cỡ dùng thật",
+    "gia_tri": 209.0,
+    "nguong": 44,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "diện tích mực trong khung bao",
+    "gia_tri": 19.3643,
+    "nguong": 3.5,
+    "don_vi": "%",
+    "diem": 9.34
+   },
+   {
+    "do": "vẽ lại cho kết quả y hệt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "số cụm màu phân biệt",
+    "gia_tri": 66.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "phản ứng ánh sáng đêm (đổi màu trung bình)",
+    "gia_tri": 20.3256,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 9.42
+   },
+   {
+    "do": "khác đạo cụ giống nhất (PRP-002)",
+    "gia_tri": 22.4465,
+    "nguong": 12,
+    "don_vi": "",
+    "diem": 8.43
+   },
+   {
+    "do": "khai báo cách cầm hoặc đặt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "cdd57e3b0cfd0739.2be442abc0c4.65d45fd7"
+ },
+ "PRP-010": {
+  "id": "PRP-010",
+  "diem_may": 9.77,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "cạnh dài nhất ở cỡ dùng thật",
+    "gia_tri": 183.0,
+    "nguong": 44,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "diện tích mực trong khung bao",
+    "gia_tri": 53.3438,
+    "nguong": 3.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "vẽ lại cho kết quả y hệt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "số cụm màu phân biệt",
+    "gia_tri": 47.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "phản ứng ánh sáng đêm (đổi màu trung bình)",
+    "gia_tri": 23.1481,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 9.77
+   },
+   {
+    "do": "khác đạo cụ giống nhất (PRP-018)",
+    "gia_tri": 42.6859,
+    "nguong": 12,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo cách cầm hoặc đặt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "228259a8fbadcf4f.cd15d746f37d.65d45fd7"
+ },
+ "PRP-011": {
+  "id": "PRP-011",
+  "diem_may": 9.52,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "cạnh dài nhất ở cỡ dùng thật",
+    "gia_tri": 207.0,
+    "nguong": 44,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "diện tích mực trong khung bao",
+    "gia_tri": 33.9355,
+    "nguong": 3.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "vẽ lại cho kết quả y hệt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "số cụm màu phân biệt",
+    "gia_tri": 36.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "phản ứng ánh sáng đêm (đổi màu trung bình)",
+    "gia_tri": 24.304,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 9.91
+   },
+   {
+    "do": "khác đạo cụ giống nhất (PRP-015)",
+    "gia_tri": 34.666,
+    "nguong": 12,
+    "don_vi": "",
+    "diem": 9.52
+   },
+   {
+    "do": "khai báo cách cầm hoặc đặt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "b5f2f29b7437beee.ffb05aedf499.65d45fd7"
+ },
+ "PRP-012": {
+  "id": "PRP-012",
+  "diem_may": 7.97,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "cạnh dài nhất ở cỡ dùng thật",
+    "gia_tri": 225.0,
+    "nguong": 44,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "diện tích mực trong khung bao",
+    "gia_tri": 50.5732,
+    "nguong": 3.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "vẽ lại cho kết quả y hệt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "số cụm màu phân biệt",
+    "gia_tri": 30.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "phản ứng ánh sáng đêm (đổi màu trung bình)",
+    "gia_tri": 8.7759,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 7.97
+   },
+   {
+    "do": "khác đạo cụ giống nhất (PRP-018)",
+    "gia_tri": 49.335,
+    "nguong": 12,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo cách cầm hoặc đặt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "b27caf878cc16fda.d04e30cf6cc7.65d45fd7"
+ },
+ "PRP-013": {
+  "id": "PRP-013",
+  "diem_may": 9.22,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "cạnh dài nhất ở cỡ dùng thật",
+    "gia_tri": 91.0,
+    "nguong": 44,
+    "don_vi": "px",
+    "diem": 9.28
+   },
+   {
+    "do": "diện tích mực trong khung bao",
+    "gia_tri": 86.957,
+    "nguong": 3.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "vẽ lại cho kết quả y hệt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "số cụm màu phân biệt",
+    "gia_tri": 67.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "phản ứng ánh sáng đêm (đổi màu trung bình)",
+    "gia_tri": 18.7983,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 9.22
+   },
+   {
+    "do": "khác đạo cụ giống nhất (PRP-017)",
+    "gia_tri": 57.0832,
+    "nguong": 12,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo cách cầm hoặc đặt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "db56a912bb7d7efa.4e8356084725.65d45fd7"
+ },
+ "PRP-014": {
+  "id": "PRP-014",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "cạnh dài nhất ở cỡ dùng thật",
+    "gia_tri": 169.0,
+    "nguong": 44,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "diện tích mực trong khung bao",
+    "gia_tri": 46.6807,
+    "nguong": 3.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "vẽ lại cho kết quả y hệt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "số cụm màu phân biệt",
+    "gia_tri": 31.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "phản ứng ánh sáng đêm (đổi màu trung bình)",
+    "gia_tri": 30.8948,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khác đạo cụ giống nhất (PRP-022)",
+    "gia_tri": 40.4425,
+    "nguong": 12,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo cách cầm hoặc đặt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "609bc98a5b890875.5041b2d04659.65d45fd7"
+ },
+ "PRP-015": {
+  "id": "PRP-015",
+  "diem_may": 8.05,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "cạnh dài nhất ở cỡ dùng thật",
+    "gia_tri": 430.0,
+    "nguong": 44,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "diện tích mực trong khung bao",
+    "gia_tri": 11.3057,
+    "nguong": 3.5,
+    "don_vi": "%",
+    "diem": 8.41
+   },
+   {
+    "do": "vẽ lại cho kết quả y hệt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "số cụm màu phân biệt",
+    "gia_tri": 26.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "phản ứng ánh sáng đêm (đổi màu trung bình)",
+    "gia_tri": 21.4874,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 9.56
+   },
+   {
+    "do": "khác đạo cụ giống nhất (PRP-002)",
+    "gia_tri": 18.1571,
+    "nguong": 12,
+    "don_vi": "",
+    "diem": 8.05
+   },
+   {
+    "do": "khai báo cách cầm hoặc đặt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "bee236ee44f01ebf.a2e45687290b.65d45fd7"
+ },
+ "PRP-016": {
+  "id": "PRP-016",
+  "diem_may": 9.68,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "cạnh dài nhất ở cỡ dùng thật",
+    "gia_tri": 211.0,
+    "nguong": 44,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "diện tích mực trong khung bao",
+    "gia_tri": 43.2344,
+    "nguong": 3.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "vẽ lại cho kết quả y hệt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "số cụm màu phân biệt",
+    "gia_tri": 85.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "phản ứng ánh sáng đêm (đổi màu trung bình)",
+    "gia_tri": 22.4782,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 9.68
+   },
+   {
+    "do": "khác đạo cụ giống nhất (PRP-009)",
+    "gia_tri": 41.0051,
+    "nguong": 12,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo cách cầm hoặc đặt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "af0e27bed5d815e5.52011e914840.65d45fd7"
+ },
+ "PRP-017": {
+  "id": "PRP-017",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "cạnh dài nhất ở cỡ dùng thật",
+    "gia_tri": 135.0,
+    "nguong": 44,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "diện tích mực trong khung bao",
+    "gia_tri": 81.7969,
+    "nguong": 3.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "vẽ lại cho kết quả y hệt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "số cụm màu phân biệt",
+    "gia_tri": 73.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "phản ứng ánh sáng đêm (đổi màu trung bình)",
+    "gia_tri": 25.2781,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khác đạo cụ giống nhất (PRP-013)",
+    "gia_tri": 57.0832,
+    "nguong": 12,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo cách cầm hoặc đặt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "72865ef2def0bac2.62c40357c45a.65d45fd7"
+ },
+ "PRP-018": {
+  "id": "PRP-018",
+  "diem_may": 10.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "cạnh dài nhất ở cỡ dùng thật",
+    "gia_tri": 248.0,
+    "nguong": 44,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "diện tích mực trong khung bao",
+    "gia_tri": 44.5576,
+    "nguong": 3.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "vẽ lại cho kết quả y hệt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "số cụm màu phân biệt",
+    "gia_tri": 60.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "phản ứng ánh sáng đêm (đổi màu trung bình)",
+    "gia_tri": 26.7501,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khác đạo cụ giống nhất (PRP-011)",
+    "gia_tri": 41.7537,
+    "nguong": 12,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo cách cầm hoặc đặt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "5c8b443acb6c2098.4f6c0698d2c1.65d45fd7"
+ },
+ "PRP-019": {
+  "id": "PRP-019",
+  "diem_may": 9.0,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "cạnh dài nhất ở cỡ dùng thật",
+    "gia_tri": 581.0,
+    "nguong": 44,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "diện tích mực trong khung bao",
+    "gia_tri": 28.3242,
+    "nguong": 3.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "vẽ lại cho kết quả y hệt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "số cụm màu phân biệt",
+    "gia_tri": 20.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "phản ứng ánh sáng đêm (đổi màu trung bình)",
+    "gia_tri": 16.9653,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 9.0
+   },
+   {
+    "do": "khác đạo cụ giống nhất (PRP-015)",
+    "gia_tri": 46.2299,
+    "nguong": 12,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo cách cầm hoặc đặt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "c086f49308628f7a.15b83fcec496.65d45fd7"
+ },
+ "PRP-020": {
+  "id": "PRP-020",
+  "diem_may": 8.96,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "cạnh dài nhất ở cỡ dùng thật",
+    "gia_tri": 377.0,
+    "nguong": 44,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "diện tích mực trong khung bao",
+    "gia_tri": 21.5264,
+    "nguong": 3.5,
+    "don_vi": "%",
+    "diem": 9.6
+   },
+   {
+    "do": "vẽ lại cho kết quả y hệt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "số cụm màu phân biệt",
+    "gia_tri": 29.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "phản ứng ánh sáng đêm (đổi màu trung bình)",
+    "gia_tri": 19.5342,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 9.32
+   },
+   {
+    "do": "khác đạo cụ giống nhất (PRP-002)",
+    "gia_tri": 28.3861,
+    "nguong": 12,
+    "don_vi": "",
+    "diem": 8.96
+   },
+   {
+    "do": "khai báo cách cầm hoặc đặt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "cd8783d2e9feac65.da1319772392.65d45fd7"
+ },
+ "PRP-021": {
+  "id": "PRP-021",
+  "diem_may": 8.35,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "cạnh dài nhất ở cỡ dùng thật",
+    "gia_tri": 469.0,
+    "nguong": 44,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "diện tích mực trong khung bao",
+    "gia_tri": 10.8066,
+    "nguong": 3.5,
+    "don_vi": "%",
+    "diem": 8.35
+   },
+   {
+    "do": "vẽ lại cho kết quả y hệt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "số cụm màu phân biệt",
+    "gia_tri": 23.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "phản ứng ánh sáng đêm (đổi màu trung bình)",
+    "gia_tri": 18.8152,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 9.23
+   },
+   {
+    "do": "khác đạo cụ giống nhất (PRP-015)",
+    "gia_tri": 25.1609,
+    "nguong": 12,
+    "don_vi": "",
+    "diem": 8.68
+   },
+   {
+    "do": "khai báo cách cầm hoặc đặt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "88c16a3322e5e460.bd3f37b946ab.65d45fd7"
+ },
+ "PRP-022": {
+  "id": "PRP-022",
+  "diem_may": 9.88,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "cạnh dài nhất ở cỡ dùng thật",
+    "gia_tri": 549.0,
+    "nguong": 44,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "diện tích mực trong khung bao",
+    "gia_tri": 29.5654,
+    "nguong": 3.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "vẽ lại cho kết quả y hệt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "số cụm màu phân biệt",
+    "gia_tri": 63.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "phản ứng ánh sáng đêm (đổi màu trung bình)",
+    "gia_tri": 26.9763,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khác đạo cụ giống nhất (PRP-021)",
+    "gia_tri": 38.6199,
+    "nguong": 12,
+    "don_vi": "",
+    "diem": 9.88
+   },
+   {
+    "do": "khai báo cách cầm hoặc đặt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "4c6ebed90e6328bb.8867ac478e91.65d45fd7"
+ },
+ "PRP-023": {
+  "id": "PRP-023",
+  "diem_may": 9.92,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "cạnh dài nhất ở cỡ dùng thật",
+    "gia_tri": 504.0,
+    "nguong": 44,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "diện tích mực trong khung bao",
+    "gia_tri": 34.0361,
+    "nguong": 3.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "vẽ lại cho kết quả y hệt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "số cụm màu phân biệt",
+    "gia_tri": 53.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "phản ứng ánh sáng đêm (đổi màu trung bình)",
+    "gia_tri": 24.323,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 9.92
+   },
+   {
+    "do": "khác đạo cụ giống nhất (PRP-022)",
+    "gia_tri": 43.6891,
+    "nguong": 12,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo cách cầm hoặc đặt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "6c92d507ab46a5ec.84b2e37cab69.65d45fd7"
+ },
+ "PRP-024": {
+  "id": "PRP-024",
+  "diem_may": 8.41,
+  "dat": true,
+  "phep_do": [
+   {
+    "do": "cạnh dài nhất ở cỡ dùng thật",
+    "gia_tri": 128.0,
+    "nguong": 44,
+    "don_vi": "px",
+    "diem": 10.0
+   },
+   {
+    "do": "diện tích mực trong khung bao",
+    "gia_tri": 45.0693,
+    "nguong": 3.5,
+    "don_vi": "%",
+    "diem": 10.0
+   },
+   {
+    "do": "vẽ lại cho kết quả y hệt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "số cụm màu phân biệt",
+    "gia_tri": 72.0,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "phản ứng ánh sáng đêm (đổi màu trung bình)",
+    "gia_tri": 12.2875,
+    "nguong": 5,
+    "don_vi": "",
+    "diem": 8.41
+   },
+   {
+    "do": "khác đạo cụ giống nhất (PRP-020)",
+    "gia_tri": 52.9174,
+    "nguong": 12,
+    "don_vi": "",
+    "diem": 10.0
+   },
+   {
+    "do": "khai báo cách cầm hoặc đặt",
+    "gia_tri": true,
+    "nguong": true,
+    "don_vi": "",
+    "diem": 10.0
+   }
+  ],
+  "khoa": "6adba7e70f653687.825ebec2492f.65d45fd7"
+ }
+}

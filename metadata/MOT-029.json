@@ -1,0 +1,31 @@
+{
+ "id": "MOT-029",
+ "name": "Chạm tay ngập ngừng rồi nắm",
+ "group": "motions",
+ "source": "assets/motions/mot_doi.py",
+ "source_sha256": "9033d515011d8441068163bd7d69a13037aba64a04688e04077c24fa6ead9ab1",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "đôi",
+  "ngại",
+  "yêu"
+ ],
+ "use": "Lần đầu nắm tay: chạm, rụt lại, rồi nắm.",
+ "seconds": 4.6,
+ "loop": false,
+ "preview": [
+  "previews/MOT-029.jpg",
+  "previews/MOT-029.mp4"
+ ],
+ "qa": {
+  "diem_may": 9.7,
+  "diem_xem": 8.75,
+  "diem_cuoi": 8.75,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "khung hình thật sự chuyển động trong MP4 = 0.7154",
+  "ghi_chu": ""
+ }
+}

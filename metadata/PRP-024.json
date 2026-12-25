@@ -1,0 +1,30 @@
+{
+ "id": "PRP-024",
+ "name": "Hũ sao giấy phát sáng",
+ "group": "props",
+ "source": "assets/props/prp_tangvat.py",
+ "source_sha256": "484d0441ce4634c51802c23d2d9efa4482631b0db157d7f483c9325de4a6c826",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "đạo cụ",
+  "quà",
+  "yêu xa"
+ ],
+ "use": "Quà tự làm, mỗi ngôi sao một ngày nhớ; glow 0..1.",
+ "grip": "sàn",
+ "states": "glow",
+ "preview": [
+  "previews/PRP-024.jpg"
+ ],
+ "qa": {
+  "diem_may": 8.41,
+  "diem_xem": 8.5,
+  "diem_cuoi": 8.41,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "phản ứng ánh sáng đêm (đổi màu trung bình) = 12.2875",
+  "ghi_chu": ""
+ }
+}

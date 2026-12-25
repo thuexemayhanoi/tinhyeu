@@ -1,0 +1,29 @@
+{
+ "id": "EXP-015",
+ "name": "Dỗi phụng phịu",
+ "group": "expressions",
+ "source": "assets/expressions/exp_library.py",
+ "source_sha256": "a882a7ca51c88854b2211e8aa415e1eb44a22a341a809d4a34deffa5e4ca3867",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "biểu cảm",
+  "dỗi"
+ ],
+ "use": "Dỗi yêu, chờ được dỗ; liếc trộm rồi quay đi.",
+ "mood": "dỗi",
+ "preview": [
+  "previews/EXP-015.jpg",
+  "previews/EXP-015.mp4"
+ ],
+ "qa": {
+  "diem_may": 9.37,
+  "diem_xem": 8.5,
+  "diem_cuoi": 8.5,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "khung đổi khi đang giữ biểu cảm (không đóng băng) = 0.3865",
+  "ghi_chu": "Má phồng rõ"
+ }
+}

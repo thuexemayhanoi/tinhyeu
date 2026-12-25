@@ -1,0 +1,31 @@
+{
+ "id": "MOT-017",
+ "name": "Đứng nhắn tin",
+ "group": "motions",
+ "source": "assets/motions/mot_mot_minh.py",
+ "source_sha256": "c8b11971ea05b801389c51dce335bc6ad9d29e5befc59dde62ede1b35f64baae",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "đơn",
+  "yêu xa",
+  "nhắn tin"
+ ],
+ "use": "Gõ tin nhắn, ngẩng lên mơ màng nghĩ câu trả lời rồi gõ tiếp.",
+ "seconds": 4.8,
+ "loop": true,
+ "preview": [
+  "previews/MOT-017.jpg",
+  "previews/MOT-017.mp4"
+ ],
+ "qa": {
+  "diem_may": 7.93,
+  "diem_xem": 8.12,
+  "diem_cuoi": 7.93,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "biên độ diễn lớn nhất = 3.874 % chiều cao",
+  "ghi_chu": ""
+ }
+}

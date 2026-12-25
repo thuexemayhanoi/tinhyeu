@@ -1,0 +1,31 @@
+{
+ "id": "MOT-001",
+ "name": "Đứng chờ, đổi trọng tâm",
+ "group": "motions",
+ "source": "assets/motions/mot_dibo.py",
+ "source_sha256": "be78bccb7d9f40d419961cd250b9b82d492d9be22ad6c945187542c9211b5dfd",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "đơn",
+  "nền",
+  "chờ"
+ ],
+ "use": "Nền đứng khi nói chuyện hoặc đợi; chuyển trọng tâm từ chân này sang chân kia.",
+ "seconds": 6.0,
+ "loop": true,
+ "preview": [
+  "previews/MOT-001.jpg",
+  "previews/MOT-001.mp4"
+ ],
+ "qa": {
+  "diem_may": 8.29,
+  "diem_xem": 8.12,
+  "diem_cuoi": 8.12,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "khung hình thật sự chuyển động trong MP4 = 0.3211",
+  "ghi_chu": ""
+ }
+}

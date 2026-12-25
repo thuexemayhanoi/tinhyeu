@@ -16,7 +16,7 @@ Công thức IK hai đoạn và nhịp dáng đi phát triển từ historical/c
 import math
 from dataclasses import dataclass, field
 
-from .draw import clamp, lerp
+from .draw import clamp, lerp, smooth
 
 BUILD = dict(h=1., head=.150, wide=1.04, neck=.026, torso=.222, shoulder=.058, hip=.034, thigh=.200, shin=.200, ankle=.026,
              upper=.150, fore=.142, hand=.026, foot=.066, limb=.032, tilt=.16)
@@ -41,6 +41,11 @@ def mirror(p):
     for k, v in p.items():
         q = SWAP.get(k, k)
         out[q] = -v if k in FLIP else v
+    for k, q in (('lG', 'rG'), ('rG', 'lG')):
+        if p.get(k):
+            out[q] = tuple((w, g, x, y, -z) for w, g, x, y, z in p[k])
+        elif q in out:
+            del out[q]
     return out
 
 
@@ -72,6 +77,17 @@ def ik(a, t, l1, l2, pole):
     n = tuple(p - dot * q for p, q in zip(pole, u))
     k = v_len(n) or 1e-6
     return tuple(a[i] + u[i] * along + n[i] / k * off for i in range(3)), tuple(a[i] + u[i] * m for i in range(3))
+
+
+def swing(o, a, b, w, s):
+    """Bàn tay đi từ a tới b theo cung quanh vai, không cắt thẳng qua thân."""
+    p, q = v_sub(a, o), v_sub(b, o)
+    m, n = v_len(p) or 1e-6, v_len(q) or 1e-6
+    u, v = tuple(c / m for c in p), tuple(c / n for c in q)
+    k = 3.2 * w * (1 - w) * clamp(.15 - sum(i * j for i, j in zip(u, v)))      # hai hướng gần ngược nhau thì vòng ra trước và ra ngoài
+    d = tuple(i * (1 - w) + j * w + c * k for i, j, c in zip(u, v, (.62, s * .78, 0.)))
+    r = lerp(m, n, w) / (v_len(d) or 1e-6)
+    return v_add(o, d, r)
 
 
 def turned(v, deg):
@@ -161,7 +177,7 @@ class Skel:
 FACE_AT = {'mouth': (0, -36, 1.12), 'cheek_l': (52, -20, 1.05), 'cheek_r': (-52, -20, 1.05), 'chin': (0, -72, 1.08), 'brow': (0, 34, 1.04),
            'eye_l': (26, -2, 1.1), 'eye_r': (-26, -2, 1.1), 'top': (0, 88, 1.12), 'nape': (180, -30, 1.05), 'ear_l': (92, -6, 1.1),
            'ear_r': (-92, -6, 1.1), 'crown_l': (90, 58, 1.12), 'crown_r': (-90, 58, 1.12), 'nose': (0, -14, 1.08),
-           'occ_l': (138, -16, 1.12), 'occ_r': (-138, -16, 1.12)}
+           'occ_l': (138, -16, 1.12), 'occ_r': (-138, -16, 1.12), 'side_l': (104, 34, 1.16), 'side_r': (-104, 34, 1.16)}
 BODY_AT = {'heart': ('chest', (.050, .012, -.055)), 'back': ('chest', (-.050, 0, -.075)), 'waist_back': ('pelvis', (-.045, 0, .055)),
            'waist_l': ('pelvis', (.0, .055, .055)), 'waist_r': ('pelvis', (.0, -.055, .055)), 'belly': ('pelvis', (.055, 0, .070)),
            'lap': ('pelvis', (.150, 0, .030)), 'shoulder_l': ('sh_l', (0, .012, .016)), 'shoulder_r': ('sh_r', (0, -.012, .016)),
@@ -184,6 +200,16 @@ def solve(build, pose, x, y, height, others=None, zb=0.):
     S.r = r * h
     leg = b['thigh'] + b['shin'] + b['ankle']
     pel = (0., p['rs'], leg * .992 + p['ry'] + p['hop'])
+    if p['hop'] < .004:                                          # chân đang trụ mà với không tới thì hông tự hạ, bàn chân không bị nhấc theo
+        top = pel[2]
+        for q, s in (('L', 1), ('R', -1)):
+            if p[q + 'y'] < .004:
+                hv = turned((0., s * b['hip'], 0.), p['twist'] * .3)
+                an = b['ankle'] + p[q + 'y'] + max(0., math.sin(math.radians(p[q + 'p']))) * b['foot'] * .85
+                flat = math.hypot(p[q + 'x'] - hv[0], p[q + 'z'] - hv[1] - p['rs'])
+                L = (b['thigh'] + b['shin']) * .9985
+                top = min(top, an + math.sqrt(max(0., L * L - flat * flat)) + s * p['rs'] * .35)
+        pel = (0., p['rs'], top)
     ln, sd = math.radians(p['lean']), math.radians(p['side'])
     up = math.radians(p['lean'] + p['bend'])
     half = b['torso'] / 2
@@ -211,7 +237,7 @@ def solve(build, pose, x, y, height, others=None, zb=0.):
     # chân
     for side, s, q in (('l', 1, 'L'), ('r', -1, 'R')):
         pitch = math.radians(p[q + 'p'])
-        foot = (p[q + 'x'], p[q + 'z'], b['ankle'] + p[q + 'y'] + p['hop'] + max(0., math.sin(pitch)) * b['foot'] * .75)
+        foot = (p[q + 'x'] + (b['foot'] * (1 - math.cos(pitch)) if pitch > 0 else 0.), p[q + 'z'], b['ankle'] + p[q + 'y'] + p['hop'] + max(0., math.sin(pitch)) * b['foot'] * .85)
         k = math.radians(p[q + 'k'])
         pole = (math.cos(k), s * math.sin(k), .12)
         kn, an = ik(P['hip_' + side], foot, b['thigh'], b['shin'], pole)
@@ -235,19 +261,26 @@ def solve(build, pose, x, y, height, others=None, zb=0.):
         if w <= .001:
             continue
         sh, ha = P['sh_' + side], P['ha_' + side]
-        g = p[side + 'g']
-        if g:
-            who, name = g.split('.') if '.' in g else ('', g)
-            src = S if not who else (others or {}).get(who)
-            goal = S.unproj(src.anchor(name)) if src else ha
-            goal = v_add(goal, turned((p[side + 'x'], p[side + 'z'], 0.), 0.) if g[-1:] != '!' else (0, 0, 0))
-            goal = goal[0], goal[1], goal[2] + p[side + ('y' if side == 'l' else 'y_')]
-        else:
-            goal = v_add(chest, turned((p[side + 'x'], p[side + 'z'], 0.), p['twist']))
-            goal = goal[0], goal[1], goal[2] + p[side + ('y' if side == 'l' else 'y_')]
-        t = v_mix(ha, goal, w)
+        goal = (0., 0., 0.)
+        for k, g, gx, gy, gz in p.get(side + 'G') or ((1., p[side + 'g'], p[side + 'x'], p['ly' if side == 'l' else 'ry_'], p[side + 'z']),):
+            if g:
+                who, name = g.split('.') if '.' in g else ('', g)
+                src = S if not who else (others or {}).get(who)
+                q = S.unproj(src.anchor(name)) if src else ha
+                q = q[0] + gx, q[1] + gz, q[2] + gy
+            else:
+                q = v_add(chest, turned((gx, gz, 0.), p['twist']))
+                q = q[0], q[1], q[2] + gy
+            goal = v_add(goal, q, k)
+        t = goal if w >= 1 else swing(sh, ha, goal, w, s)
         k = math.radians(p[side + 'k'])
         pole = (-.55 * math.cos(k) + .2 * math.sin(k), s * (.45 + .9 * math.sin(k)), -.72 * math.cos(k) + .55 * math.sin(k))
+        if w < 1:                                                # khuỷu đi liên tục từ thế FK sang thế IK
+            ax, el = v_sub(ha, sh), v_sub(P['el_' + side], sh)
+            m = sum(i * j for i, j in zip(ax, el)) / (sum(i * i for i in ax) or 1e-9)
+            own = v_sub(el, tuple(i * m for i in ax))
+            u, m = smooth(w), v_len(pole)
+            pole = v_mix(tuple(i / (v_len(own) or 1e-9) for i in own), tuple(i / m for i in pole), u)
         P['el_' + side], P['ha_' + side] = ik(sh, t, b['upper'], b['fore'], pole)
         P['goal_' + side] = goal
     return S

@@ -2,6 +2,7 @@
 import math
 from pathlib import Path
 
+import numpy as np
 import skia
 
 from engine import render
@@ -46,13 +47,6 @@ def sheet(scene, picks, path, crop=None, cols=None, w=330, labels=None, cam=None
             g.text(s, x + 9, y + 18, 12.5, '#ffffff')
     Path(path).parent.mkdir(parents=True, exist_ok=True)
     out.makeImageSnapshot().save(str(path), skia.kJPEG, 84)
-
-
-def expression(id, dur=3.0):
-    """Cận mặt cả hai người: từ bình yên chuyển sang biểu cảm rồi giữ, để thấy chuyển tiếp thật."""
-    base = dict(face=dict(mc=.35))
-    r = {'A': Role('CHR-001', 300, 1, h=700, moods=[(0, base), (.5, id)]), 'B': Role('CHR-002', 780, -1, h=700, moods=[(0, base), (.5, id)], seed='b')}
-    return Scene(STUDIO, dur, r, cams=[], fps=30)
 
 
 class Fixed(Scene):
@@ -112,3 +106,125 @@ def motion(id, dur=None):
         items = [('PRP-021', 150, dict(face=1)), ('PRP-021', 930, dict(face=-1)), ('PRP-020', 340, dict(mid=True, s=.98)), ('PRP-020', 750, dict(mid=True, s=.98))]
         return Follow(STUDIO, dur, {'A': Role('CHR-001', 155, 1, moves=[(0, id)]), 'B': Role('CHR-002', 925, -1, moves=[(0, id)], seed='b')}, items=items)
     return Follow(STUDIO, dur, {'A': Role('CHR-001', 250, 1, moves=[(0, id)]), 'B': Role('CHR-002', 830, -1, moves=[(0, id)], seed='b')}, items=items)
+
+
+# ── ghi preview ra file ──
+OUT = Path(__file__).resolve().parents[1] / 'previews'
+NIGHT = Light(dx=.7, dy=-.6, rim='#bcd0ff', rim_k=.7, tint=(.74, .77, .97), lift=.10, shadow='#0d1230', shadow_a=.40, halo='#8fa4ff', halo_a=.16)
+
+
+def clip(scene, id, crf=27, scale=.4):
+    """MP4 ngắn không tiếng, một luồng, dành cho preview."""
+    p = OUT / f'{id}.mp4'
+    if not scene.frames:
+        scene.bake()
+    render._segment(scene, 0, scene.n, p, scale, crf, 'medium')
+    return p
+
+
+def _canvas(w, h, bg):
+    s = skia.Surface(w, h)
+    s.getCanvas().clear(0xff000000)
+    g = Pen(s.getCanvas(), 1.1)
+    g.rect(0, 0, w, h, bg)
+    return s, g
+
+
+def _save(s, id):
+    p = OUT / f'{id}.jpg'
+    s.makeImageSnapshot().save(str(p), skia.kJPEG, 86)
+    return p
+
+
+def make_chr(id):
+    from engine import body, rig
+    sp = get(id).body
+    s, g = _canvas(1640, 1230, '#f3e4d6')
+    for i, (y, a) in enumerate(((0, 0), (45, .9), (90, -.8), (180, 0), (-45, .3))):
+        S = rig.solve(sp['build'], dict(yaw=y, turn=0), 170 + i * 325, 690, 600)
+        A = body.Actor(sp, S, dict(mc=.6, acc=a), Light(), .4)
+        A.shadow(g, 690)
+        A.draw(g)
+        g.text(('chính diện', '3/4', 'ngang', 'sau lưng', '3/4 trái')[i], 60 + i * 325, 748, 20, '#5a4a52')
+    for i, (e, L, bg) in enumerate((('EXP-003', Light(), '#ffe9d8'), ('EXP-015', Light(), '#ffdcd4'), ('EXP-010', Light(), '#dfe6f2'), ('EXP-005', NIGHT, '#1d2547'), ('EXP-002', NIGHT, '#1d2547'))):
+        x = 4 + i * 328
+        g.c.save()
+        g.c.clipRect(skia.Rect.MakeXYWH(x, 760, 320, 460))
+        g.rect(x, 760, 320, 460, bg)
+        S = rig.solve(sp['build'], dict(yaw=28, turn=-6), x + 160, 1560, 860)
+        body.Actor(sp, S, {**get(e).body['face']}, L, .4).draw(g)
+        g.c.restore()
+    jpg = _save(s, id)
+    sc = Follow(STUDIO, 4.2, {'A': Role(id, 540, 1, moods=[(0, 'EXP-001'), (1.4, 'EXP-003'), (2.8, 'EXP-005')], moves=[(0, 'MOT-010' if id == 'CHR-001' else 'MOT-011'), (3.0, 'MOT-001')])})
+    return [jpg, clip(sc, id)]
+
+
+def make_exp(id):
+    base = dict(face=dict(mc=.35))
+    r = {'A': Role('CHR-001', 392, 1, h=760, moods=[(0, base), (.4, id)]), 'B': Role('CHR-002', 690, -1, h=760, moods=[(0, base), (.4, id)], seed='b')}
+    v = Fixed(STUDIO, 2.4, r)
+    v.view = Cam(540, 960, 1.72)
+    n = v.fps
+    sheet(v.bake(), [int(.25 * n), int(.60 * n), int(.95 * n), int(2.1 * n)], OUT / f'{id}.jpg', crop=(0, 560, 1080, 880), cols=4, w=520,
+          labels=['bình thường', 'đang chuyển', f'{id} · {get(id).name}', 'giữ 1,7 s'])
+    return [OUT / f'{id}.jpg', clip(v, id, scale=.34)]
+
+
+def bbox(draw, L=None, t=1.1, **kw):
+    """Khung bao phần mực thật của một đạo cụ, đơn vị gốc của nó."""
+    s = skia.Surface(1400, 1400)
+    s.getCanvas().clear(0)
+    g = Pen(s.getCanvas(), t)
+    with g.at(700, 900):
+        draw(g, t, L or Light(), **kw)
+    a = s.makeImageSnapshot().toarray()[..., 3] > 200
+    ys, xs = np.where(a.any(1))[0], np.where(a.any(0))[0]
+    return (xs[0] - 700, ys[0] - 900, xs[-1] - 700, ys[-1] - 900) if len(xs) else (0, 0, 1, 1)
+
+
+def make_prp(id):
+    """Ba ô: vật đặt riêng ban ngày, ban đêm, và khi nhân vật dùng thật (cầm bằng IK hoặc đứng cạnh để so tỉ lệ)."""
+    from engine import body
+    b = get(id).body
+    held = b['grip'] == 'tay'
+    s, g = _canvas(1500, 620, '#f3ddd0')
+    x0, y0, x1, y1 = bbox(b['draw'])
+    k = min(410 / (x1 - x0), 500 / (y1 - y0), 3.2)
+    for j, (L, bg) in enumerate(((Light(), '#f6e2d5'), (NIGHT, '#232b52'))):
+        g.c.save()
+        g.c.clipRect(skia.Rect.MakeXYWH(j * 500, 0, 498, 620))
+        g.rect(j * 500, 0, 498, 620, bg)
+        with g.at(j * 500 + 250 - k * (x0 + x1) / 2, 325 - k * (y0 + y1) / 2, 0, k):
+            b['draw'](g, 1.1 + j * .7, L)
+        g.c.restore()
+    if held:
+        mv = {'PRP-003': 'MOT-025', 'PRP-004': 'MOT-017'}.get(id)
+        r = Role('CHR-002', 420, 1, moves=[(0, mv or 'MOT-001')], props=[] if mv else [(0, 99, 'r', id, {})], pose=None if mv else dict(rx=.135, ry_=-.055, rz=.0, rk=15., rw=1., rs_='hold'))
+        sc = Fixed(STUDIO, 1.4, {'A': r})
+        sc.view = Cam(520, 1000, 1.45)
+    else:
+        sc = Fixed(STUDIO, 1.4, {'A': Role('CHR-001', 250, 1)}, items=[(id, 700, {})])
+        sc.view = Cam(540, 1040, 1.)
+    img = render.frame(sc.bake(), 36, .62).makeImageSnapshot()
+    kx = 498 / img.width()
+    g.c.save()
+    g.c.clipRect(skia.Rect.MakeXYWH(1002, 0, 498, 620))
+    g.c.drawImageRect(img, skia.Rect.MakeXYWH(1002, -110, 498, img.height() * kx), skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear))
+    g.c.restore()
+    g.text(f'{id} · {get(id).name}', 14, 30, 21, '#2f2a3d')
+    return [_save(s, id)]
+
+
+def make_mot(id):
+    sc = motion(id).bake()
+    n = 8
+    sheet(sc, [int((j + .35) * sc.n / n) for j in range(n)], OUT / f'{id}.jpg', crop=(0, 320, 1080, 1290), cols=4, w=380)
+    return [OUT / f'{id}.jpg', clip(sc, id)]
+
+
+MAKE = {'CHR': make_chr, 'EXP': make_exp, 'PRP': make_prp, 'MOT': make_mot}
+
+
+def make(id):
+    OUT.mkdir(exist_ok=True)
+    return MAKE[id.split('-')[0]](id)

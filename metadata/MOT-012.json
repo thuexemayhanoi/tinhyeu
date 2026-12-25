@@ -1,0 +1,31 @@
+{
+ "id": "MOT-012",
+ "name": "Khoanh tay quay mặt đi",
+ "group": "motions",
+ "source": "assets/motions/mot_mot_minh.py",
+ "source_sha256": "c8b11971ea05b801389c51dce335bc6ad9d29e5befc59dde62ede1b35f64baae",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "đơn",
+  "dỗi",
+  "giận"
+ ],
+ "use": "Dỗi: hất mặt đi, nhịp mũi chân, thỉnh thoảng liếc xem người kia có dỗ không.",
+ "seconds": 3.6,
+ "loop": true,
+ "preview": [
+  "previews/MOT-012.jpg",
+  "previews/MOT-012.mp4"
+ ],
+ "qa": {
+  "diem_may": 9.35,
+  "diem_xem": 8.5,
+  "diem_cuoi": 8.5,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "khung hình thật sự chuyển động trong MP4 = 0.6176",
+  "ghi_chu": ""
+ }
+}

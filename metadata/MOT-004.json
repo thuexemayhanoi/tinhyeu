@@ -1,0 +1,31 @@
+{
+ "id": "MOT-004",
+ "name": "Rón rén",
+ "group": "motions",
+ "source": "assets/motions/mot_dibo.py",
+ "source_sha256": "be78bccb7d9f40d419961cd250b9b82d492d9be22ad6c945187542c9211b5dfd",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "đơn",
+  "đi",
+  "hài"
+ ],
+ "use": "Lén tới gần để tạo bất ngờ, trốn khi đang bị giận.",
+ "seconds": 1.0,
+ "loop": true,
+ "preview": [
+  "previews/MOT-004.jpg",
+  "previews/MOT-004.mp4"
+ ],
+ "qa": {
+  "diem_may": 10.0,
+  "diem_xem": 8.12,
+  "diem_cuoi": 8.12,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "bàn chân trụ bị trượt mỗi khung (p95) = 0.0 px",
+  "ghi_chu": ""
+ }
+}

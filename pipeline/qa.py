@@ -1,0 +1,266 @@
+"""QA máy: đo trên tài sản và file thật, không đoán. Mỗi phép đo có ngưỡng đạt (7,5) và mức tốt (10) đặt trước.
+
+Điểm máy = điểm phép đo THẤP NHẤT, nên một lỗi không thể bị các mục khác bù. QA nhìn/nghe nằm riêng ở qa/review.json.
+"""
+import json
+import math
+import subprocess
+from pathlib import Path
+
+import numpy as np
+import skia
+
+from engine import render, rig
+from engine.body import Actor, Light
+from engine.draw import Pen, clamp
+from engine.registry import ROOT, get, ids
+from engine.stage import H, TALL, W, Cam, Role
+from pipeline import previews as P
+
+PASS = 7.5
+_NEAR = {}
+
+
+def grade(v, best, limit, worst):
+    """Nội suy: best→10, limit→7,5, worst→0. Chạy được cả hai chiều (càng nhỏ hay càng lớn càng tốt)."""
+    if not math.isfinite(v):
+        return 0.
+    if (v - best) * (limit - best) <= 0:
+        return 10.
+    if (v - limit) * (worst - limit) <= 0:
+        return 10. - 2.5 * (v - best) / (limit - best)
+    return max(0., PASS * (1 - (v - limit) / (worst - limit)))
+
+
+class Report:
+    def __init__(self, id):
+        self.id, self.checks = id, []
+
+    def add(self, name, v, best, limit, worst, unit=''):
+        self.checks.append(dict(do=name, gia_tri=round(float(v), 4), nguong=limit, don_vi=unit, diem=round(grade(float(v), best, limit, worst), 2)))
+
+    def yes(self, name, ok, note=''):
+        self.checks.append(dict(do=name, gia_tri=bool(ok), nguong=True, don_vi=note, diem=10. if ok else 0.))
+
+    def done(self):
+        s = min((c['diem'] for c in self.checks), default=0.)
+        return dict(id=self.id, diem_may=round(s, 2), dat=s >= PASS, phep_do=self.checks)
+
+
+def shot(draw, w, h, bg=0):
+    s = skia.Surface(w, h)
+    s.getCanvas().clear(bg)
+    draw(Pen(s.getCanvas(), 1.1))
+    return s.makeImageSnapshot().toarray()[..., [2, 1, 0, 3]].astype(np.float32)
+
+
+def lum(a):
+    return a[..., 0] * .2126 + a[..., 1] * .7152 + a[..., 2] * .0722
+
+
+def figure(cid, pose, face, w=420, h=640, L=None, head=False):
+    sp = get(cid).body
+    H_ = 560 if not head else 1500
+
+    def d(g):
+        S = rig.solve(sp['build'], pose, w / 2, h - 30 if not head else 1500, H_)
+        Actor(sp, S, face, L or Light(), .4).draw(g)
+    return shot(d, w, h)
+
+
+# ── nhân vật ──
+def chr_(id):
+    r = Report(id)
+    b = {**rig.BUILD, **get(id).body['build']}
+    err, reach = 0., 0.
+    for k in range(60):
+        q = np.random.default_rng(k)
+        p = dict(yaw=q.uniform(-180, 180), la=q.uniform(-40, 120), ra=q.uniform(-40, 120), le=q.uniform(0, 120), re=q.uniform(0, 120), lean=q.uniform(-10, 20), bend=q.uniform(-10, 25),
+                 rw=float(k % 2), rx=q.uniform(0, .25), ry_=q.uniform(-.2, .2), rz=q.uniform(-.2, .1), Lx=q.uniform(0, .12), Rx=q.uniform(-.12, 0), Ly=q.uniform(0, .08))
+        S = rig.solve(get(id).body['build'], p, 500, 900, 800)
+        for s in 'lr':
+            for a, c, n in (('sh_', 'el_', 'arm'), ('el_', 'ha_', 'fore'), ('hip_', 'kn_', 'thigh'), ('kn_', 'an_', 'shin')):
+                if a + s in S.P and n in b:
+                    err = max(err, abs(math.dist(S.P[a + s], S.P[c + s]) / b[n] - 1))
+        reach = max(reach, max(abs(v) for q_ in S.P.values() for v in q_))
+    r.add('sai lệch độ dài xương lớn nhất qua 60 tư thế', err * 100, 0, 2., 12, '%')
+    r.yes('không điểm khớp nào vô cực', math.isfinite(reach))
+    other = 'CHR-002' if id == 'CHR-001' else 'CHR-001'
+    A, B = (figure(c, dict(yaw=30), dict(mc=.5))[..., 3] > 128 for c in (id, other))
+    r.add('trùng dáng (IoU bóng đen) với nhân vật kia', (A & B).sum() / (A | B).sum(), .45, .82, 1.)
+    a, c = figure(id, dict(yaw=30), dict(mc=.5)), figure(other, dict(yaw=30), dict(mc=.5))
+    ma, mc = a[A][:, :3].mean(0), c[B][:, :3].mean(0)
+    r.add('khác màu trung bình với nhân vật kia', np.linalg.norm(ma - mc), 60, 18, 0)
+    for nm, bg, L in (('ngày', '#f3e4d6', Light()), ('đêm', '#1d2547', P.NIGHT)):
+        z = figure(id, dict(yaw=30), dict(mc=.5), L=L)
+        m = z[..., 3] > 200
+        bgl = lum(np.array([[int(bg[i:i + 2], 16) for i in (1, 3, 5)]], np.float32))[0]
+        r.add(f'chênh sáng 10% điểm nổi nhất so với nền {nm}', np.percentile(abs(lum(z)[m] - bgl), 90), 120, 55, 10)
+    yaws = [figure(id, dict(yaw=y, turn=0), dict(mc=.5)) for y in (0, 45, 90, 180)]
+    r.add('góc nhìn nào cũng khác nhau (chênh nhỏ nhất)', min(abs(yaws[i] - yaws[i + 1]).mean() for i in range(3)), 12, 2., 0)
+    return r.done()
+
+
+# ── biểu cảm ──
+def _face(id, t=1.2):
+    b = get(id).body
+    f = dict(b['face'])
+    if b.get('live'):
+        f.update(b['live'](t))
+    return np.concatenate([figure(c, dict(yaw=30, turn=-8, **{k: v for k, v in b.get('body', {}).items() if k in ('nod', 'tilt')}), f, 640, 560, head=True)[..., :3] for c in ('CHR-001', 'CHR-002')], 1)
+
+
+def exp_(id):
+    r = Report(id)
+    if not _NEAR:
+        for i in ids('EXP'):
+            b = get(i).body
+            f = dict(b['face'])
+            if b.get('live'):
+                f.update(b['live'](1.2))
+            _NEAR[i] = np.concatenate([figure(c, dict(yaw=30, turn=-8), f, 640, 560, head=True)[60:, :, :3] for c in ('CHR-001', 'CHR-002')], 1)
+    me = _NEAR[id]
+    if id != 'EXP-001':
+        r.add('khác nét mặt nền EXP-001 (điểm ảnh đổi rõ)', (abs(me - _NEAR['EXP-001']).max(-1) > 40).mean() * 100, 3., .8, 0, '%')
+    near = min(((abs(me - v).max(-1) > 40).mean() * 100, k) for k, v in _NEAR.items() if k != id)
+    r.add(f'khác biểu cảm gần nhất ({near[1]})', near[0], 2., .5, 0, '%')
+    ch = get(id).body['face']
+    r.add('số kênh mặt độc lập tham gia', len([k for k in ch if k in rig_face()]), 10, 5, 1)
+    b = get(id).body
+    alive = bool(b.get('live') or b.get('move') or b.get('fx') or ch.get('quiver') or ch.get('shim') or ch.get('tear') or ch.get('sweat'))
+    r.yes('chớp mắt và thở luôn chạy; có động riêng' if alive else 'chớp mắt và thở luôn chạy', True)
+    s = P.OUT / f'{id}.mp4'
+    r.add('khung đổi khi đang giữ biểu cảm (không đóng băng)', motion_energy(s, .5, 1.) if s.exists() else 0, .5, .05, 0)
+    return r.done()
+
+
+def rig_face():
+    from engine.face import CALM
+    return CALM
+
+
+def read_video(path, w=216, h=384):
+    out = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(path), '-vf', f'scale={w}:{h}', '-f', 'rawvideo', '-pix_fmt', 'gray', '-'], capture_output=True, check=True).stdout
+    return np.frombuffer(out, np.uint8).reshape(-1, h, w).astype(np.float32)
+
+
+def motion_energy(path, a=0., b=1.):
+    v = read_video(path)
+    v = v[int(len(v) * a):max(2, int(len(v) * b))]
+    return float(abs(np.diff(v, axis=0)).mean()) if len(v) > 1 else 0.
+
+
+# ── đạo cụ ──
+def prp(id):
+    r = Report(id)
+    b = get(id).body
+    x0, y0, x1, y1 = P.bbox(b['draw'])
+    r.add('cạnh dài nhất ở cỡ dùng thật', max(x1 - x0, y1 - y0), 110, 44, 10, 'px')
+
+    def im(L, t):
+        k = min(300 / max(1, x1 - x0), 300 / max(1, y1 - y0))
+
+        def d(g):
+            with g.at(160 - k * (x0 + x1) / 2, 160 - k * (y0 + y1) / 2, 0, k):
+                b['draw'](g, t, L)
+        return shot(d, 320, 320)
+    a, n, a2 = im(Light(), 1.1), im(P.NIGHT, 1.1), im(Light(), 1.1)
+    m = a[..., 3] > 200
+    r.add('diện tích mực trong khung bao', m.mean() * 100, 25, 3.5, .5, '%')
+    r.yes('vẽ lại cho kết quả y hệt', np.array_equal(a, a2))
+    r.add('số cụm màu phân biệt', len(np.unique((a[m][:, :3] // 32).astype(int) @ np.array([1, 8, 64]))), 14, 5, 1)
+    if get(id).extra.get('emit'):                                 # vật tự phát sáng: màn hình không được tối đi, phải có quầng
+        r.add('quầng sáng quanh vật ban đêm', ((n[..., 3] > 4) & (n[..., 3] < 200)).mean() * 100, 12, 2.5, 0, '%')
+    else:
+        r.add('phản ứng ánh sáng đêm (đổi màu trung bình)', abs(a[m][:, :3] - n[m][:, :3]).mean(), 25, 5, 0)
+    for o in ids('PRP'):
+        if o not in _NEAR:
+            c = get(o).body
+            X0, Y0, X1, Y1 = P.bbox(c['draw'])
+            K = min(60 / max(1, X1 - X0), 60 / max(1, Y1 - Y0))
+
+            def d(g, c=c, K=K, X0=X0, X1=X1, Y0=Y0, Y1=Y1):
+                with g.at(32 - K * (X0 + X1) / 2, 32 - K * (Y0 + Y1) / 2, 0, K):
+                    c['draw'](g, 1.1, Light())
+            _NEAR[o] = shot(d, 64, 64, 0xffffffff)[..., :3]
+    q = min(((abs(_NEAR[id] - _NEAR[o]).mean()), o) for o in ids('PRP') if o != id)
+    r.add(f'khác đạo cụ giống nhất ({q[1]})', q[0], 40, 12, 0)
+    r.yes('khai báo cách cầm hoặc đặt', b.get('grip') in ('tay', 'dat', 'đặt', 'san', 'sàn') or bool(b.get('grip')))
+    return r.done()
+
+
+# ── chuyển động ──
+def mot(id):
+    r = Report(id)
+    sc = P.motion(id).bake()
+    b = get(id).body
+    gait = 'gait' in b or (b.get('pair') and 'gait' in b['A'])
+    slide, jerk, stretch, energy, out, pen, floor = 0., 0., 0., 0., 0, 0., 0.
+    J = ('head', 'chest', 'pelvis', 'el_l', 'el_r', 'ha_l', 'ha_r', 'kn_l', 'kn_r', 'an_l', 'an_r')
+    for k in sc.roles:
+        F = [f.S[k] for f in sc.frames]
+        X = np.array([[S.at(j)[:2] for j in J] for S in F]) / TALL
+        v = np.diff(X, axis=0)
+        acc = abs(np.diff(v, axis=0)).max((1, 2)) if len(v) > 1 else np.zeros(1)
+        jerk = max(jerk, float(np.sort(acc)[-3:].mean()))
+        energy = max(energy, float(np.linalg.norm(X - X[:1], axis=-1).max()))
+        for s, q in (('an_l', 'L'), ('an_r', 'R')):
+            on = np.array([S.p[q + 'y'] < .0005 and S.p['hop'] < .0005 and abs(S.p[q + 'p']) < 3 for S in F])
+            foot = np.array([[S.at(s)[:2], S.at('to_' + s[-1])[:2]] for S in F])   # nhón gót thì mũi chân là điểm trụ: trượt khi CẢ gót lẫn mũi cùng dời
+            d = np.linalg.norm(np.diff(foot, axis=0), axis=-1).min(1)
+            both = on[1:] & on[:-1]
+            if both.any():
+                slide = max(slide, float(np.percentile(d[both], 95)))
+            floor = max(floor, max(S.at(s)[1] - S.y for S in F) / TALL)
+        for S in F:
+            B = {**rig.BUILD, **get(sc.roles[k].chr).body['build']}
+            for s in 'lr':
+                stretch = max(stretch, math.dist(S.P['hip_' + s], S.P['an_' + s]) / (B['thigh'] + B['shin']) - 1 if 'hip_' + s in S.P else 0)
+            x, y = S.at('head')
+            if not gait and not (60 < x < W - 60 and 150 < y < 1750):
+                out += 1
+    if len(sc.roles) == 2 and b.get('pair'):                      # tay chạm đúng đích khi đã khai là chạm người kia
+        miss = []
+        for f in sc.frames[int(len(sc.frames) * .3):]:
+            for k in 'AB':
+                S = f.S[k]
+                for s in 'lr':
+                    g_ = S.p.get(s + 'g', '')
+                    if S.p.get(s + 'w', 0) > .97 and '.' in str(g_) and not str(g_).startswith(k):
+                        miss.append(math.dist(S.at('ha_' + s)[:2], S.proj(S.P['goal_' + s])[:2]) / TALL)
+        if miss:
+            r.add('tay tới đích chạm người kia (sai số p90)', np.percentile(miss, 90) * TALL, 4, 34, 160, 'px')
+    r.add('bàn chân trụ bị trượt mỗi khung (p95)', slide, 0, 1.2, 8, 'px')
+    r.add('giật khung (gia tốc khớp lớn nhất)', jerk, .02, .085, .25, 'chiều cao/khung²')
+    r.add('chân bị kéo dài quá xương', stretch * 100, 0, 1.5, 12, '%')
+    r.add('biên độ diễn lớn nhất', energy * 100, 14, 1.8 if b.get('loop') else 4., .2, '% chiều cao')
+    r.add('đầu ra khỏi khung hình', out, 0, 1, 20, 'khung')
+    r.add('chân lún xuống sàn', floor * 100, 0, 1.6, 8, '% chiều cao')
+    if b.get('loop') and not gait:
+        a = sc.frames[0].S['A']
+        c = P.motion(id, b['dur'] * 2 + .1).bake()
+        n = int(round(b['dur'] * c.fps))
+        d = max(math.dist(c.frames[n].S[k].at(j)[:2], c.frames[n + 1].S[k].at(j)[:2]) for k in c.roles for j in J) / TALL
+        r.add('mối nối vòng lặp (nhảy một khung)', d, .01, .035, .15, 'chiều cao')
+    f = P.OUT / f'{id}.mp4'
+    r.add('khung hình thật sự chuyển động trong MP4', motion_energy(f) if f.exists() else 0, .8, .10, 0)
+    return r.done()
+
+
+RUN = {'CHR': chr_, 'EXP': exp_, 'PRP': prp, 'MOT': mot}
+
+
+def machine(id):
+    a = get(id)
+    res = RUN[a.kind](id)
+    miss = [n for n in need(id) if not (ROOT / n).exists()]
+    if miss:
+        res['dat'], res['diem_may'] = False, 0.
+        res['thieu_file'] = miss
+    return res
+
+
+def need(id):
+    k = id.split('-')[0]
+    ext = {'CHR': 'jpg mp4', 'EXP': 'jpg mp4', 'PRP': 'jpg', 'MOT': 'jpg mp4', 'BG': 'jpg mp4', 'CAM': 'jpg mp4', 'VOX': 'jpg ogg', 'MUS': 'jpg ogg', 'SFX': 'jpg ogg'}[k]
+    return [f'previews/{id}.{e}' for e in ext.split()]

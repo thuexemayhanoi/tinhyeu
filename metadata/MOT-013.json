@@ -1,0 +1,31 @@
+{
+ "id": "MOT-013",
+ "name": "Giậm chân bực bội",
+ "group": "motions",
+ "source": "assets/motions/mot_mot_minh.py",
+ "source_sha256": "c8b11971ea05b801389c51dce335bc6ad9d29e5befc59dde62ede1b35f64baae",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "đơn",
+  "giận",
+  "hài"
+ ],
+ "use": "Ấm ức vì bị trêu hoặc bị cho leo cây; hài.",
+ "seconds": 2.4,
+ "loop": false,
+ "preview": [
+  "previews/MOT-013.jpg",
+  "previews/MOT-013.mp4"
+ ],
+ "qa": {
+  "diem_may": 8.89,
+  "diem_xem": 8.25,
+  "diem_cuoi": 8.25,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "giật khung (gia tốc khớp lớn nhất) = 0.0488 chiều cao/khung²",
+  "ghi_chu": ""
+ }
+}

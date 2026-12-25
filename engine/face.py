@@ -78,8 +78,9 @@ def _eye(g, S, C, f, side, lash, t):
         box = poly([(-rx * 2, top + ry * .10 * s * 0), (rx * 2, top), (rx * 2, bot + ry * .0), (-rx * 2, bot)])
         # mí trên và mí dưới là hai cung cong
         lid = spline([(-rx * 1.6, top + ry * .20), (0, top - ry * .02), (rx * 1.6, top + ry * .20)])
-        lid.lineTo(rx * 1.6, bot + ry * .12)
-        lid.cubicTo(rx * .8, bot - ry * .18 * lo, -rx * .8, bot - ry * .18 * lo, -rx * 1.6, bot + ry * .12)
+        dip = ry * (.06 + .42 * lo)                             # má đẩy mí dưới lên thành cung, không cắt phẳng
+        lid.lineTo(rx * 1.6, bot + dip)
+        lid.cubicTo(rx * .75, bot - dip * .42, -rx * .75, bot - dip * .42, -rx * 1.6, bot + dip)
         lid.close()
         with g.clip(lid if (shut > .02 or lo > .02) else box):
             g.fill(el, rad((0, ry * .35), ry * 1.5, (0, C('#5b4560')), (.62, ink), (1, ink)), a=a)
@@ -96,8 +97,8 @@ def _eye(g, S, C, f, side, lash, t):
         if lash and top < ry * .6:
             for q, d in ((.96, .34), (1.05, .02)):
                 g.line([(s * rx * q * .92, top + ry * (.42 - d)), (s * rx * (q + .52), top + ry * (.24 - d))], r * .036, ink, a=a)
-        if lo > .25:
-            g.curve([(-rx * .95, bot + ry * .10), (0, bot - ry * .05), (rx * .95, bot + ry * .10)], r * .030, ink, a=a * clamp(lo * 1.6 - .3))
+        if lo > .18:
+            g.curve([(-rx * 1.02, bot + dip * .52), (0, bot - dip * .22), (rx * 1.02, bot + dip * .52)], r * .034, ink, a=a * clamp(lo * 3.2 - .5))
 
 
 def _brow(g, S, C, f, side, thick):

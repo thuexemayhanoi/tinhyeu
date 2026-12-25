@@ -1,0 +1,31 @@
+{
+ "id": "MOT-018",
+ "name": "Vừa đi vừa nghe điện thoại",
+ "group": "motions",
+ "source": "assets/motions/mot_mot_minh.py",
+ "source_sha256": "c8b11971ea05b801389c51dce335bc6ad9d29e5befc59dde62ede1b35f64baae",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "đơn",
+  "yêu xa",
+  "gọi điện"
+ ],
+ "use": "Gọi điện đêm khuya, đi qua đi lại trong phòng.",
+ "seconds": 1.0,
+ "loop": true,
+ "preview": [
+  "previews/MOT-018.jpg",
+  "previews/MOT-018.mp4"
+ ],
+ "qa": {
+  "diem_may": 10.0,
+  "diem_xem": 8.12,
+  "diem_cuoi": 8.12,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "bàn chân trụ bị trượt mỗi khung (p95) = 0.0 px",
+  "ghi_chu": ""
+ }
+}

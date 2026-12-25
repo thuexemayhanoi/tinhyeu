@@ -1,0 +1,31 @@
+{
+ "id": "PRP-004",
+ "name": "Điện thoại",
+ "group": "props",
+ "source": "assets/props/prp_doithuong.py",
+ "source_sha256": "ac75d607b14ae054496990cef9e464dd707bec441c16a35e5d047ec97dbb5b1b",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "đạo cụ",
+  "yêu xa",
+  "nhắn tin"
+ ],
+ "use": "Nhắn tin, gọi video, chờ hồi âm. mode chat|typing|call|love|dark.",
+ "grip": "tay",
+ "states": "mode, glow",
+ "emit": true,
+ "preview": [
+  "previews/PRP-004.jpg"
+ ],
+ "qa": {
+  "diem_may": 10.0,
+  "diem_xem": 8.62,
+  "diem_cuoi": 8.62,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "cạnh dài nhất ở cỡ dùng thật = 127.0 px",
+  "ghi_chu": ""
+ }
+}

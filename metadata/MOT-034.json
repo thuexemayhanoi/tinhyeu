@@ -1,0 +1,31 @@
+{
+ "id": "MOT-034",
+ "name": "Đút kem cho nhau",
+ "group": "motions",
+ "source": "assets/motions/mot_doi.py",
+ "source_sha256": "9033d515011d8441068163bd7d69a13037aba64a04688e04077c24fa6ead9ab1",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "đôi",
+  "hẹn hò",
+  "hài"
+ ],
+ "use": "Hẹn hò, làm hòa bằng đồ ăn; đổi prop sang PRP-008 hoặc PRP-016 được.",
+ "seconds": 3.8,
+ "loop": false,
+ "preview": [
+  "previews/MOT-034.jpg",
+  "previews/MOT-034.mp4"
+ ],
+ "qa": {
+  "diem_may": 9.6,
+  "diem_xem": 8.25,
+  "diem_cuoi": 8.25,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "tay tới đích chạm người kia (sai số p90) = 8.7997 px",
+  "ghi_chu": ""
+ }
+}

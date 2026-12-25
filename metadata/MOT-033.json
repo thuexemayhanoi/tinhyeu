@@ -1,0 +1,30 @@
+{
+ "id": "MOT-033",
+ "name": "Xoa đầu",
+ "group": "motions",
+ "source": "assets/motions/mot_doi.py",
+ "source_sha256": "9033d515011d8441068163bd7d69a13037aba64a04688e04077c24fa6ead9ab1",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "đôi",
+  "chăm sóc"
+ ],
+ "use": "An ủi, khen ngoan; người thấp hơn rụt cổ thích thú.",
+ "seconds": 3.4,
+ "loop": false,
+ "preview": [
+  "previews/MOT-033.jpg",
+  "previews/MOT-033.mp4"
+ ],
+ "qa": {
+  "diem_may": 9.54,
+  "diem_xem": 8.07,
+  "diem_cuoi": 8.07,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "tay tới đích chạm người kia (sai số p90) = 9.5589 px",
+  "ghi_chu": "Cẳng tay Đậu che cằm khi xoa"
+ }
+}

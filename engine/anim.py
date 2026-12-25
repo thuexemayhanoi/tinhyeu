@@ -28,6 +28,9 @@ LAG = {'nod': .035, 'tilt': .06, 'turn': .0, 'la': .045, 'ra': .045, 'lb': .05, 
        'lq': .11, 'rq': .11, 'lh': .02, 'rh': .02, 'bend': .025}
 
 
+HANDS = (('lx', 'ly', 'lz', 'lg', 'lw', 'lG'), ('rx', 'ry_', 'rz', 'rg', 'rw', 'rG'))
+
+
 class Clip:
     def __init__(self, keys, dur=None, loop=False, lag=1., back=None, base=None):
         self.dur = dur or max(k[0] for k in keys)
@@ -77,7 +80,51 @@ class Clip:
         return lerp(prev[1], nxt[1], EASE[nxt[2]](clamp(x)))
 
     def at(self, t):
-        return {c: self.channel(c, t) for c in self.tracks}
+        out = {c: self.channel(c, t) for c in self.tracks}
+        for h in HANDS:
+            self._hand(out, h, t)
+        return out
+
+    def _around(self, c, t):
+        """Hai mốc kề nhau của kênh c quanh thời điểm t (đã tính vòng lặp)."""
+        ks = self.tracks[c]
+        if self.loop:
+            ks = [(ks[-1][0] - self.dur, *ks[-1][1:]), *ks, (ks[0][0] + self.dur, *ks[0][1:])]
+        a = max((k for k in ks if k[0] <= t), key=lambda k: k[0], default=ks[0])
+        b = min((k for k in ks if k[0] > t), key=lambda k: k[0], default=ks[-1])
+        return a, b
+
+    def _value(self, c, t, base=0.):
+        return self.channel(c, t + (0. if c in TEXT else LAG.get(c, 0.) * self.lag)) if c in self.tracks else base
+
+    def _hand(self, out, h, t):
+        """Đích của tay (neo + lệch) không nội suy như số thường: đang buông thì đi thẳng tới đích mới, đổi neo thì trộn hai điểm."""
+        x, y, z, g, w, _ = h
+        if w not in self.tracks and g not in self.tracks:
+            return
+        t -= LAG.get(x, 0.) * self.lag
+        if self.loop:
+            t %= self.dur
+        elif self.back is not None and t > self.dur:
+            t = self.back + (t - self.back) % (self.dur - self.back)
+
+        def aim(u):
+            u = min(u, self.dur - 1e-5) if u >= self.dur and self.loop else u
+            return self._value(g, u, ''), self._value(x, u), self._value(y, u), self._value(z, u)
+        if w in self.tracks:
+            a, b = self._around(w, t)
+            if a[0] <= t < b[0] and (a[1] < .02) != (b[1] < .02):
+                q = aim(b[0] if a[1] < .02 else a[0])
+                out[g], out[x], out[y], out[z] = q
+                return
+        if g in self.tracks:
+            _, b = self._around(g, t)
+            if b[0] > t:
+                a = max(self._around(c, b[0] - 1e-5)[0][0] for c in (x, y, z, g, w) if c in self.tracks)
+                p, q = aim(a), aim(b[0])
+                if a <= t and p[0] != q[0]:
+                    e = EASE[b[2]](clamp((t - a) / max(1e-6, b[0] - a)))
+                    out[h[5]] = ((1 - e, *p), (e, *q))
 
 
 def mix_pose(a, b, k):
@@ -87,7 +134,22 @@ def mix_pose(a, b, k):
     out = dict(a)
     for c in set(a) | set(b):
         p, q = a.get(c, REST.get(c, 0.)), b.get(c, REST.get(c, 0.))
+        if c in ('lG', 'rG'):
+            continue
         out[c] = (q if k > .5 else p) if isinstance(p, str) or isinstance(q, str) else lerp(p, q, k)
+    for h in HANDS:
+        x, y, z, g, w, G = h
+        out.pop(G, None)
+        val = lambda d: d.get(G) or ((1., d.get(g, ''), d.get(x, 0.), d.get(y, 0.), d.get(z, 0.)),)
+        wa, wb = a.get(w, 0.), b.get(w, 0.)
+        one = b if wa < .02 else a if wb < .02 else None
+        if one is not None:
+            for c in (x, y, z, g):
+                out[c] = one.get(c, REST.get(c, 0.))
+            if one.get(G):
+                out[G] = one[G]
+        elif val(a) != val(b):
+            out[G] = tuple((i[0] * (1 - k), *i[1:]) for i in val(a)) + tuple((i[0] * k, *i[1:]) for i in val(b))
     return out
 
 

@@ -34,7 +34,7 @@ exp('EXP-005', 'Ngại ngùng đỏ mặt', 'yêu', dict(ul=.26, ur=.26, gx=.45,
     live=lambda t: dict(gx=.45 if (t % 2.6) < 1.7 else -.25, gy=-.65 if (t % 2.6) < 1.7 else -.1, mz=.25 * (1 - smooth(t / .8))), use='Được khen, chạm tay lần đầu.')
 exp('EXP-006', 'Say đắm', 'yêu', dict(es=1.10, ul=0., ur=0., ll=.12, lr=.12, hl=1.65, shim=.35, byl=.38, byr=.38, bal=.3, bar=.3, bc=.6, mc=.85, mo=.16, mw=.80, mr=.2, mt=0., blush=.95, acc=1.), body=dict(tilt=7, nod=-2), fx=('hearts',),
     use='Yêu từ cái nhìn đầu, ngắm người kia.')
-exp('EXP-007', 'Ngóng chờ', 'mong', dict(ul=-.25, ur=-.25, gy=.35, byl=.55, byr=.55, bal=.45, bar=.45, hl=1.25, mc=.42, mo=.0, mw=.72, blush=.4, acc=.25), body=dict(nod=-7, bend=3),
+exp('EXP-007', 'Ngóng chờ', 'mong', dict(ul=-.45, ur=-.45, es=1.10, gy=.25, byl=.85, byr=.85, bal=.60, bar=.60, hl=1.45, mc=.55, mo=.13, mr=.5, mw=.60, blush=.5, acc=.3), body=dict(nod=-9, bend=3, lean=3, lh=.35, rh=.35),
     move=lambda t: dict(ry=.006 * smooth(math.sin(t * 3.4) * .5 + .5), nod=-1.5 * math.sin(t * 1.7)), use='Chờ tin nhắn, chờ ở điểm hẹn.')
 exp('EXP-008', 'Ngạc nhiên', 'bất ngờ', dict(ul=-.8, ur=-.8, es=1.16, byl=.95, byr=.95, bc=.8, hl=.85, mo=.62, mr=.85, mw=.72, mc=0., mt=0., mg=.2, blush=.2, acc=.2), body=dict(nod=-8, bend=-4, lh=.7, rh=.7), fade=.12, fx=('shock',),
     live=lambda t: dict(es=1.16 + .12 * math.exp(-t * 6) * math.cos(t * 22), mo=.62 + .2 * math.exp(-t * 5)), use='Bất ngờ gặp, nhận quà không báo trước.')

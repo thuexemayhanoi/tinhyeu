@@ -1,0 +1,30 @@
+{
+ "id": "MOT-026",
+ "name": "Nhón chân gọi với theo",
+ "group": "motions",
+ "source": "assets/motions/mot_mot_minh.py",
+ "source_sha256": "c8b11971ea05b801389c51dce335bc6ad9d29e5befc59dde62ede1b35f64baae",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "đơn",
+  "gọi"
+ ],
+ "use": "Gọi người yêu giữa đám đông, đuổi theo chuyến xe.",
+ "seconds": 2.8,
+ "loop": false,
+ "preview": [
+  "previews/MOT-026.jpg",
+  "previews/MOT-026.mp4"
+ ],
+ "qa": {
+  "diem_may": 9.25,
+  "diem_xem": 8.12,
+  "diem_cuoi": 8.12,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "bàn chân trụ bị trượt mỗi khung (p95) = 0.3611 px",
+  "ghi_chu": ""
+ }
+}

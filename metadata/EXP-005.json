@@ -1,0 +1,29 @@
+{
+ "id": "EXP-005",
+ "name": "Ngại ngùng đỏ mặt",
+ "group": "expressions",
+ "source": "assets/expressions/exp_library.py",
+ "source_sha256": "a882a7ca51c88854b2211e8aa415e1eb44a22a341a809d4a34deffa5e4ca3867",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "biểu cảm",
+  "yêu"
+ ],
+ "use": "Được khen, chạm tay lần đầu.",
+ "mood": "yêu",
+ "preview": [
+  "previews/EXP-005.jpg",
+  "previews/EXP-005.mp4"
+ ],
+ "qa": {
+  "diem_may": 9.52,
+  "diem_xem": 8.5,
+  "diem_cuoi": 8.5,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "khung đổi khi đang giữ biểu cảm (không đóng băng) = 0.4135",
+  "ghi_chu": "Vạch đỏ mặt đọc rõ"
+ }
+}

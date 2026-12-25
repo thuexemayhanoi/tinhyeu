@@ -41,7 +41,10 @@ def asset(id, name, *, group, tags=(), use='', license=OWN, origin='Vẽ và l�
         raise ValueError(f'mã sai: {id}')
 
     def keep(body):
-        file = src or sys._getframe(1).f_globals['__file__']
+        fr = sys._getframe(1)
+        while Path(fr.f_globals['__file__']).stem.startswith('kit'):      # hàm rút gọn trong kit.py không phải nguồn của tài sản
+            fr = fr.f_back
+        file = src or fr.f_globals['__file__']
         if id in _ALL and _ALL[id].source != str(Path(file).resolve().relative_to(ROOT)):
             raise ValueError(f'trùng mã {id}')
         _ALL[id] = Asset(id, name, group, body, str(Path(file).resolve().relative_to(ROOT)), tuple(tags), use, license, origin, extra)

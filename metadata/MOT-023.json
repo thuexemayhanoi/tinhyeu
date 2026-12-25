@@ -1,0 +1,32 @@
+{
+ "id": "MOT-023",
+ "name": "Ngồi viết thư",
+ "group": "motions",
+ "source": "assets/motions/mot_mot_minh.py",
+ "source_sha256": "c8b11971ea05b801389c51dce335bc6ad9d29e5befc59dde62ede1b35f64baae",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "đơn",
+  "yêu xa",
+  "thư",
+  "ngồi"
+ ],
+ "use": "Viết thư tay ở bàn (PRP-020 hoặc bàn học); dừng bút nghĩ ngợi.",
+ "seconds": 4.0,
+ "loop": true,
+ "preview": [
+  "previews/MOT-023.jpg",
+  "previews/MOT-023.mp4"
+ ],
+ "qa": {
+  "diem_may": 9.4,
+  "diem_xem": 8.12,
+  "diem_cuoi": 8.12,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "khung hình thật sự chuyển động trong MP4 = 0.6307",
+  "ghi_chu": ""
+ }
+}

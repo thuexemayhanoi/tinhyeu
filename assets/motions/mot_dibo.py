@@ -14,7 +14,7 @@ mot('MOT-002', 'Đi thong thả', 1., gait=dict(stride=.54, arm=22, elbow=18, bo
     use='Dạo phố, đi về nhà. Tùy chọn speed, stop.', tags=('đi',))
 mot('MOT-003', 'Chạy tới', 1., gait=dict(stride=1.02, lift=.075, bounce=.026, sway=.008, lean=13, arm=52, elbow=78, duty=.40, crouch=.030, kick=.14, head=2.4), speed=1.75, yaw=70., turn=-24,
     use='Chạy ra đón, chạy theo xin lỗi, đuổi kịp chuyến tàu.', tags=('chạy', 'gấp'))
-mot('MOT-004', 'Rón rén', 1., gait=dict(stride=.36, lift=.105, bounce=.012, sway=.010, lean=15, duty=.62, crouch=.048, toe=8, head=2.5), speed=.25, yaw=64., turn=-26,
+mot('MOT-004', 'Rón rén', 1., gait=dict(stride=.36, lift=.105, bounce=.012, sway=.010, lean=15, duty=.62, crouch=.048, toe=0, head=2.5), speed=.25, yaw=64., turn=-26,
     over=[(0, {**R(.13, -.035, -.045, k=20, q=40, s='relax'), **L(.17, -.055, .03, k=20, q=40, s='relax'), 'lh': .7, 'rh': .7, 'turn': -20}),
           (.72, {'ry_': -.060, 'ly': -.030, 'turn': -34}, 'io'), (1.44, {'ry_': -.035, 'ly': -.055, 'turn': -20}, 'io')], over_dur=1.44, over_add=False,
     use='Lén tới gần để tạo bất ngờ, trốn khi đang bị giận.', tags=('đi', 'hài'))

@@ -362,7 +362,7 @@ def scooter(g, t, L, held=False, roll=0., lamp=0., **_):
 
 
 prp('PRP-003', 'Ô vàng', umbrella, use='Che mưa đôi; open 0..1 bung ô; color đổi màu.', tags=('mưa', 'chăm sóc'), states='open, color')
-prp('PRP-004', 'Điện thoại', phone, use='Nhắn tin, gọi video, chờ hồi âm. mode chat|typing|call|love|dark.', tags=('yêu xa', 'nhắn tin'), states='mode, glow')
+prp('PRP-004', 'Điện thoại', phone, use='Nhắn tin, gọi video, chờ hồi âm. mode chat|typing|call|love|dark.', tags=('yêu xa', 'nhắn tin'), states='mode, glow', emit=True)
 prp('PRP-007', 'Cốc cà phê nóng', mug, use='Hẹn hò quán, bữa sáng; steam 0..1.', tags=('quán',), states='steam, color')
 prp('PRP-008', 'Cốc trà sữa', boba, use='Hẹn hò học trò; level 0..1 lượng còn lại.', tags=('hẹn hò',), states='level')
 prp('PRP-009', 'Kem ốc quế', icecream, use='Đút kem; bite 1 là đã cắn viên trên.', tags=('hẹn hò', 'hài'), states='bite')

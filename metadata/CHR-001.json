@@ -1,0 +1,30 @@
+{
+ "id": "CHR-001",
+ "name": "Đậu",
+ "group": "characters",
+ "source": "assets/characters/chr_001_dau.py",
+ "source_sha256": "900e7d6b46ee7f249ba236339da9ac6a21236f1b3fb719c415ab085ae8ffb81c",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "nam",
+  "cao gầy",
+  "hiền",
+  "vụng về"
+ ],
+ "use": "Nam chính. Mầm trên đầu là đồng hồ cảm xúc: kênh acc −1 rũ, +1 chụm thành tim.",
+ "preview": [
+  "previews/CHR-001.jpg",
+  "previews/CHR-001.mp4"
+ ],
+ "qa": {
+  "diem_may": 8.64,
+  "diem_xem": 8.62,
+  "diem_cuoi": 8.62,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "khác màu trung bình với nhân vật kia = 37.1378",
+  "ghi_chu": "Mầm đậu và hoodie xanh nhận ra ngay ở mọi góc"
+ }
+}

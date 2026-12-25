@@ -1,0 +1,29 @@
+{
+ "id": "PRP-021",
+ "name": "Ghế gỗ lưng tim",
+ "group": "props",
+ "source": "assets/props/prp_doithuong.py",
+ "source_sha256": "ac75d607b14ae054496990cef9e464dd707bec441c16a35e5d047ec97dbb5b1b",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "đạo cụ",
+  "nội thất"
+ ],
+ "use": "Quán, phòng học; mặt ngồi 205 px; face đổi hướng.",
+ "grip": "sàn",
+ "states": "face",
+ "preview": [
+  "previews/PRP-021.jpg"
+ ],
+ "qa": {
+  "diem_may": 8.35,
+  "diem_xem": 8.12,
+  "diem_cuoi": 8.12,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "diện tích mực trong khung bao = 10.8066 %",
+  "ghi_chu": ""
+ }
+}

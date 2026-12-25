@@ -1,0 +1,30 @@
+{
+ "id": "MOT-007",
+ "name": "Đứng lên khỏi ghế",
+ "group": "motions",
+ "source": "assets/motions/mot_dibo.py",
+ "source_sha256": "be78bccb7d9f40d419961cd250b9b82d492d9be22ad6c945187542c9211b5dfd",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "đơn",
+  "đứng"
+ ],
+ "use": "Đứng dậy khi người kia tới, hoặc bỏ đi vì dỗi.",
+ "seconds": 1.6,
+ "loop": false,
+ "preview": [
+  "previews/MOT-007.jpg",
+  "previews/MOT-007.mp4"
+ ],
+ "qa": {
+  "diem_may": 9.64,
+  "diem_xem": 8.12,
+  "diem_cuoi": 8.12,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "giật khung (gia tốc khớp lớn nhất) = 0.0293 chiều cao/khung²",
+  "ghi_chu": ""
+ }
+}

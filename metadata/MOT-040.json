@@ -1,0 +1,31 @@
+{
+ "id": "MOT-040",
+ "name": "Khiêu vũ xoay một vòng",
+ "group": "motions",
+ "source": "assets/motions/mot_doi.py",
+ "source_sha256": "9033d515011d8441068163bd7d69a13037aba64a04688e04077c24fa6ead9ab1",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "đôi",
+  "khiêu vũ",
+  "yêu"
+ ],
+ "use": "Ngày kỷ niệm, sân thượng, phòng khách; hợp nhạc valse MUS.",
+ "seconds": 4.8,
+ "loop": true,
+ "preview": [
+  "previews/MOT-040.jpg",
+  "previews/MOT-040.mp4"
+ ],
+ "qa": {
+  "diem_may": 7.79,
+  "diem_xem": 8.2,
+  "diem_cuoi": 7.79,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "tay tới đích chạm người kia (sai số p90) = 30.5169 px",
+  "ghi_chu": "Tay ôm eo hơi co khi bắt đầu xoay"
+ }
+}

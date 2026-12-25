@@ -1,0 +1,30 @@
+{
+ "id": "CHR-002",
+ "name": "Mây",
+ "group": "characters",
+ "source": "assets/characters/chr_002_may.py",
+ "source_sha256": "2b5e4de2b09367b7301b4c8183000b8422bc282a077bd82c97201cd8a9be3463",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "nữ",
+  "nhỏ nhắn",
+  "lém lỉnh",
+  "hay dỗi"
+ ],
+ "use": "Nữ chính. Mây nhỏ trên đầu đổi thời tiết theo kênh acc và storm: mưa khi buồn, chớp khi giận, hồng khi yêu.",
+ "preview": [
+  "previews/CHR-002.jpg",
+  "previews/CHR-002.mp4"
+ ],
+ "qa": {
+  "diem_may": 8.64,
+  "diem_xem": 8.62,
+  "diem_cuoi": 8.62,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "khác màu trung bình với nhân vật kia = 37.1378",
+  "ghi_chu": "Tóc búp và đám mây nhỏ rất riêng; tóc sau lưng hơi phẳng"
+ }
+}

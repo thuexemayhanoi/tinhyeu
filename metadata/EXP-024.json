@@ -1,0 +1,29 @@
+{
+ "id": "EXP-024",
+ "name": "Nhớ nhung mơ màng",
+ "group": "expressions",
+ "source": "assets/expressions/exp_library.py",
+ "source_sha256": "a882a7ca51c88854b2211e8aa415e1eb44a22a341a809d4a34deffa5e4ca3867",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "biểu cảm",
+  "nhớ"
+ ],
+ "use": "Nhìn trời, đọc lại tin nhắn cũ.",
+ "mood": "nhớ",
+ "preview": [
+  "previews/EXP-024.jpg",
+  "previews/EXP-024.mp4"
+ ],
+ "qa": {
+  "diem_may": 9.13,
+  "diem_xem": 8.12,
+  "diem_cuoi": 8.12,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "khung đổi khi đang giữ biểu cảm (không đóng băng) = 0.3441",
+  "ghi_chu": "Cần nhạc và khung lửng để đọc trọn ý"
+ }
+}

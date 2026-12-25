@@ -124,6 +124,7 @@ class Role:
     fx: list = field(default_factory=list)               # [(t0, t1, tên)]
     alive: float = 1.
     y: float = 0.                                        # lệch đứng khỏi mặt đất chung
+    pose: dict = None                                    # kênh tư thế ghi đè suốt cảnh, ví dụ tay cầm đồ (viết cho người quay phải)
 
 
 class _Mover:
@@ -233,6 +234,9 @@ class _Mover:
         for c in ('lg', 'rg'):
             if p.get(c):
                 p[c] = self.anchor(p[c], it, t)
+            G = p.get(c[0] + 'G')
+            if G:
+                p[c[0] + 'G'] = tuple((w, self.anchor(g, it, t) if g else g, *o) for w, g, *o in G)
         return p
 
     def anchor(self, a, it, t):
@@ -377,6 +381,8 @@ class Scene:
                 mb = mood[k].body(t)
                 f, _, u = mood[k].at(t)
                 face, turned, was = mov[k].face_at(t)
+                if r.pose:
+                    p.update(mirror(r.pose) if face < 0 else r.pose)
                 w = lerp(was < 0, face < 0, turned)              # phần soi gương của nét mặt khi đang quay người
                 if w > 0:
                     mb = mirror(mb) if w >= 1 else mix_pose({**dict.fromkeys(mirror(mb), 0.), **mb}, {**dict.fromkeys(mb, 0.), **mirror(mb)}, w)

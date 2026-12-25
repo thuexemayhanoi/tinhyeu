@@ -1,0 +1,29 @@
+{
+ "id": "EXP-010",
+ "name": "Lo lắng",
+ "group": "expressions",
+ "source": "assets/expressions/exp_library.py",
+ "source_sha256": "a882a7ca51c88854b2211e8aa415e1eb44a22a341a809d4a34deffa5e4ca3867",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "biểu cảm",
+  "lo"
+ ],
+ "use": "Đợi mãi không thấy trả lời.",
+ "mood": "lo",
+ "preview": [
+  "previews/EXP-010.jpg",
+  "previews/EXP-010.mp4"
+ ],
+ "qa": {
+  "diem_may": 9.32,
+  "diem_xem": 8.25,
+  "diem_cuoi": 8.25,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "khác nét mặt nền EXP-001 (điểm ảnh đổi rõ) = 2.4048 %",
+  "ghi_chu": ""
+ }
+}

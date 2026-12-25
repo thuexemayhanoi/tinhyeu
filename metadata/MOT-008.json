@@ -1,0 +1,31 @@
+{
+ "id": "MOT-008",
+ "name": "Ngồi đung đưa chân",
+ "group": "motions",
+ "source": "assets/motions/mot_dibo.py",
+ "source_sha256": "be78bccb7d9f40d419961cd250b9b82d492d9be22ad6c945187542c9211b5dfd",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "đơn",
+  "ngồi",
+  "vui"
+ ],
+ "use": "Ngồi ghế cao, thành cầu, lan can; tâm trạng vui hoặc hồi hộp chờ.",
+ "seconds": 1.5,
+ "loop": true,
+ "preview": [
+  "previews/MOT-008.jpg",
+  "previews/MOT-008.mp4"
+ ],
+ "qa": {
+  "diem_may": 9.02,
+  "diem_xem": 8.25,
+  "diem_cuoi": 8.25,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "biên độ diễn lớn nhất = 9.2338 % chiều cao",
+  "ghi_chu": ""
+ }
+}

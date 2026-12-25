@@ -1,0 +1,29 @@
+{
+ "id": "PRP-017",
+ "name": "Khung ảnh hai đứa",
+ "group": "props",
+ "source": "assets/props/prp_tangvat.py",
+ "source_sha256": "484d0441ce4634c51802c23d2d9efa4482631b0db157d7f483c9325de4a6c826",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "đạo cụ",
+  "hồi tưởng"
+ ],
+ "use": "Hồi tưởng, bàn làm việc của người ở xa.",
+ "grip": "sàn",
+ "states": "",
+ "preview": [
+  "previews/PRP-017.jpg"
+ ],
+ "qa": {
+  "diem_may": 10.0,
+  "diem_xem": 8.38,
+  "diem_cuoi": 8.38,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "cạnh dài nhất ở cỡ dùng thật = 135.0 px",
+  "ghi_chu": ""
+ }
+}

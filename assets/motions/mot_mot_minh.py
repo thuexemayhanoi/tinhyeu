@@ -14,7 +14,7 @@ mot('MOT-009', 'Vẫy tay chào', 2.4, _vay + [(1.80, dict(lx=.12, ly=.13, side=
 _gai = [(.45 + i * .17, dict(ry_=.022 if i % 2 else -.014, rx=-.012 if i % 2 else .008, tilt=9 if i % 2 else 6), 'io') for i in range(7)]
 mot('MOT-010', 'Ngại ngùng gãi đầu', 3., [
     (0, dict(**fk('r', 6), **fk('l', 6))),
-    (.38, dict(**R(.0, .0, .0, 'occ_n', k=60, s='relax'), **L(-.055, -.215, .01, k=40, s='fist'), tilt=7, nod=8, bend=4, turn=-32, lh=.35, rh=.5, rs=.010), 'io'),
+    (.55, dict(**{'or': 1.}, **R(-.015, .0, -.02, 'side_n', k=60, s='relax'), **L(-.055, -.215, .01, k=40, s='fist'), tilt=7, nod=8, bend=4, turn=-32, lh=.35, rh=.5, rs=.010), 'io'),
     *_gai, (1.75, dict(tilt=8, nod=10, Rp=0., rs=.012), 'io'), (2.0, dict(Rx=.060, Rp=26, side=2), 'io'), (2.25, dict(Rx=.045, Rz=-.055, Rp=30), 'io'), (2.5, dict(Rx=.065, Rz=-.040, Rp=26), 'io'),
     (3., dict(Rx=.05, Rp=24, nod=8, tilt=6))], back=1.7,
     use='Được khen, lỡ nói thích người ta; mũi chân di di dưới đất.', tags=('ngại',), moods=[(0, 'EXP-001'), (.25, 'EXP-005')])
@@ -86,13 +86,13 @@ mot('MOT-017', 'Đứng nhắn tin', 4.8, [
 mot('MOT-018', 'Vừa đi vừa nghe điện thoại', 1., gait=dict(stride=.40, arm=14, elbow=16, bounce=.010, sway=.014, lean=1), speed=.27, turn=-34,
     over=[(0, {**R(.02, -.035, -.022, 'ear_n', k=45, q=0, s='hold'), 'tilt': 7, 'nod': 2, **L(.13, -.12, .06, k=10, s='open')}), (1., dict(ly=-.07, lx=.17, lq=-14, nod=-3, tilt=5), 'io'), (2., dict(ly=-.12, lx=.12, lq=8, nod=4, tilt=9), 'io'),
           (3., dict(ly=-.10, lx=.15, lq=0, nod=0, tilt=6), 'io'), (4., dict(ly=-.12, lx=.13, lq=0, nod=2, tilt=7), 'io')], over_dur=4., over_add=False,
-    props=[(0, None, 'n', 'PRP-004', dict(mode='call', rot=-6, glow=.3))], use='Gọi điện đêm khuya, đi qua đi lại trong phòng.', tags=('yêu xa', 'gọi điện'), moods=[(0, 'EXP-002')])
+    props=[(0, None, 'n', 'PRP-004', dict(mode='dark', rot=-6, glow=0.))], use='Gọi điện đêm khuya, đi qua đi lại trong phòng.', tags=('yêu xa', 'gọi điện'), moods=[(0, 'EXP-002')])
 
 mot('MOT-019', 'Giơ máy gọi video', 4., [
     (0, dict(tilt=5, nod=-3, side=0)), (.9, dict(tilt=8, nod=-5, side=2), 'soft'),
-    *[(1.2 + .2 * i, dict(rx=.12 if i % 2 else .04, rq=18 if i % 2 else -16), 'io') for i in range(7)],
-    (2.8, dict(tilt=-4, nod=0, side=-2, rx=.08, rq=0, ly=.100), 'soft'), (4., dict(tilt=5, nod=-3, side=0, ly=.090), 'soft')], loop=True,
-    base=dict(yaw=50, turn=-6, **L(.262, .090, .030, k=8, q=-20, s='hold'), **R(.07, .055, -.150, k=40, s='open'), rs=.008),
+    *[(1.2 + .2 * i, dict(rz=-.300 if i % 2 else -.225, rq=18 if i % 2 else -16), 'io') for i in range(7)],
+    (2.8, dict(tilt=-4, nod=0, side=-2, rz=-.26, rq=0, ly=.100), 'soft'), (4., dict(tilt=5, nod=-3, side=0, ly=.090), 'soft')], loop=True,
+    base=dict(yaw=50, turn=-6, **L(.262, .090, .030, k=8, q=-20, s='hold'), **R(.02, .075, -.26, k=55, s='open'), rs=.008),
     props=[(0, None, 'f', 'PRP-004', dict(mode='call', s=1.12, rot=4))], use='Gọi video, vẫy vào màn hình; cặp với CAM-012 chia đôi khung hình.', tags=('yêu xa', 'video'), moods=[(0, 'EXP-003')])
 
 mot('MOT-020', 'Ngước nhìn trời', 5., [
@@ -104,16 +104,17 @@ mot('MOT-020', 'Ngước nhìn trời', 5., [
 
 def _nhay(t, h):
     up = dict(**R(.0, .190, -.195, k=35, s='fist'), **L(.05, .190, .195, k=35, s='fist'))
-    return [(t, dict(ry=-.058, lean=8, nod=10, bend=8, Lk=14, Rk=14, **fk('r', -46, 14, 24, s='fist'), **fk('l', -46, 14, 24, s='fist')), 'out'),
-            (t + .13, dict(ry=.0, hop=.02, lean=-3, nod=-10, bend=-5, Lp=30, Rp=30, **up), 'in'),
+    up['rw'] = up['lw'] = (1., 'io')
+    return [(t, dict(ry=-.058, lean=8, nod=10, bend=8, Lk=14, Rk=14, **fk('r', -20, 14, 40, s='fist'), **fk('l', -20, 14, 40, s='fist')), 'io'),
+            (t + .13, dict(ry=.0, hop=.02, lean=-3, nod=-10, bend=-5, Lp=30, Rp=30), 'in'),
             (t + .30, dict(**up, hop=h, Ly=.050, Lx=-.09, Ry=.030, Rx=.04, Lp=40, Rp=26, nod=-14), 'out'),
             (t + .45, dict(**up, hop=.02, Ly=.0, Lx=-.02, Ry=0., Rx=.02, Lp=10, Rp=10, nod=-4), 'in'),
-            (t + .54, dict(**R(.10, .05, -.12, k=20, s='fist'), **L(.11, .05, .11, k=20, s='fist'), hop=0., ry=-.044, lean=5, nod=9, bend=6, Lp=0., Rp=0.), 'out')]
+            (t + .60, dict(rw=1., lw=1., rx=(.05, 'io'), ry_=(.13, 'io'), rz=(-.215, 'io'), lx=(.06, 'io'), ly=(.13, 'io'), lz=(.215, 'io'), hop=0., ry=-.044, lean=5, nod=9, bend=6, Lp=0., Rp=0.), 'out')]
 
 
-mot('MOT-021', 'Nhảy cẫng lên mừng', 2.2, [(0, dict(**fk('r', 5), **fk('l', 5))), *_nhay(.22, .115), *_nhay(.92, .135),
-                                          (1.8, dict(ry=0., lean=-2, nod=-5, bend=-3, **R(.07, .02, -.105, k=20, s='fist'), **L(.09, .02, .100, k=20, s='fist')), 'back'), (2.2, dict(nod=-4), 'soft')],
-    use='Người ấy đồng ý hẹn, được tha lỗi, vé máy bay đã đặt.', tags=('vui', 'hài'), moods=[(0, 'EXP-003')], cues=[(.38, 'SFX-028', .9), (.78, 'SFX-004', .7), (1.08, 'SFX-028', .9), (1.48, 'SFX-004', .7)])
+mot('MOT-021', 'Nhảy cẫng lên mừng', 2.4, [(0, dict(**fk('r', 5), **fk('l', 5))), *_nhay(.22, .115), *_nhay(1.06, .135),
+                                          (2.0, dict(ry=0., lean=-2, nod=-5, bend=-3, **R(.07, .02, -.105, k=20, s='fist'), **L(.09, .02, .100, k=20, s='fist')), 'back'), (2.4, dict(nod=-4), 'soft')],
+    use='Người ấy đồng ý hẹn, được tha lỗi, vé máy bay đã đặt.', tags=('vui', 'hài'), moods=[(0, 'EXP-003')], cues=[(.38, 'SFX-028', .9), (.78, 'SFX-004', .7), (1.22, 'SFX-028', .9), (1.62, 'SFX-004', .7)])
 
 mot('MOT-022', 'Giấu quà sau lưng rồi chìa ra', 3.6, [
     (0, dict(**L(-.095, -.190, .020, k=30, q=0, s='hold'), **fk('r', 4), ol=-1, nod=2, tilt=6)),
@@ -154,13 +155,13 @@ mot('MOT-025', 'Bung ô', 2.4, [
 
 mot('MOT-026', 'Nhón chân gọi với theo', 2.8, [
     (0, dict(**fk('r', 6), **fk('l', 6))),
-    (.32, dict(ry=-.022, lean=4, nod=6, **fk('l', -14, 10, 30)), 'io'),
-    (.60, dict(yaw=42, turn=-10, ry=.024, Lp=24, Rp=20, Rx=-.050, Lx=.060, lean=6, nod=-10, **L(.155, .165, .150, k=15, s='open', q=-10), **R(.055, -.016, -.055, 'mouth', k=35, s='flat', q=-30)), 'back'),
-    (.85, dict(lx=.205, ly=.175, lq=16, nod=-7), 'io'), (1.10, dict(lx=.165, ly=.205, lq=-14, nod=-12), 'io'), (1.35, dict(lx=.205, ly=.175, lq=16, nod=-7), 'io'), (1.60, dict(lx=.165, ly=.205, lq=-14, nod=-12), 'io'),
+    (.30, dict(ry=-.022, lean=4, nod=6, **fk('l', 4, 10, 40)), 'io'),
+    (.76, dict(yaw=42, turn=-10, ry=.024, Lp=24, Rp=20, Rx=-.050, Lx=.060, lean=6, nod=-10, **L(.155, .165, .150, k=15, s='open', q=-10), **R(.055, -.016, -.055, 'mouth', k=35, s='flat', q=-30)), 'io'),
+    (.92, dict(lx=.205, ly=.175, lq=16, nod=-7), 'io'), (1.10, dict(lx=.165, ly=.205, lq=-14, nod=-12), 'io'), (1.35, dict(lx=.205, ly=.175, lq=16, nod=-7), 'io'), (1.60, dict(lx=.165, ly=.205, lq=-14, nod=-12), 'io'),
     (2.1, dict(ry=0., Lp=0., Rp=0., lx=.16, ly=.06, lean=3, nod=0), 'io'), (2.8, dict(yaw=58, turn=-24, **fk('l', 14, 7, 20), **R(.09, -.10, -.02, s='relax'), lean=0), 'soft')],
     use='Gọi người yêu giữa đám đông, đuổi theo chuyến xe.', tags=('gọi',), moods=[(0, 'EXP-007'), (.5, 'EXP-003')])
 
 mot('MOT-027', 'Gục xuống bàn ngủ quên', 4., [
-    (0, dict(bend=40, ry=0., tilt=42)), (1.8, dict(bend=37.5, ry=.004, tilt=40), 'soft'), (4., dict(bend=40, ry=0., tilt=42), 'soft')], loop=True,
+    (0, dict(bend=41, ry=0., tilt=43, lh=0., rh=0.)), (1.8, dict(bend=36, ry=.006, tilt=39, lh=.35, rh=.35), 'soft'), (4., dict(bend=41, ry=0., tilt=43, lh=0., rh=0.), 'soft')], loop=True,
     base=dict(**SIT, lean=24, turn=-66, nod=-30, ol=1., **R(.150, -.045, .030, k=66, s='relax'), **L(.215, -.060, .055, k=66, s='relax')),
     use='Chờ tin nhắn đến ngủ quên trên bàn; ghép với PRP-012 để người kia khoác áo cho.', tags=('mệt', 'chờ', 'ngồi'), moods=[(0, 'EXP-020')])

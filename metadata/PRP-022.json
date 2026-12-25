@@ -1,0 +1,29 @@
+{
+ "id": "PRP-022",
+ "name": "Xe đạp giỏ hoa",
+ "group": "props",
+ "source": "assets/props/prp_doithuong.py",
+ "source_sha256": "ac75d607b14ae054496990cef9e464dd707bec441c16a35e5d047ec97dbb5b1b",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "đạo cụ",
+  "hẹn hò"
+ ],
+ "use": "Đèo nhau, dắt bộ; roll là quãng lăn.",
+ "grip": "sàn",
+ "states": "roll, basket",
+ "preview": [
+  "previews/PRP-022.jpg"
+ ],
+ "qa": {
+  "diem_may": 9.88,
+  "diem_xem": 8.5,
+  "diem_cuoi": 8.5,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "khác đạo cụ giống nhất (PRP-021) = 38.6199",
+  "ghi_chu": ""
+ }
+}

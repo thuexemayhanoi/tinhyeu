@@ -7,8 +7,8 @@ from engine.registry import asset
 OL = 5.
 
 
-def prp(id, name, draw, *, use, tags=(), grip='tay', seat=None, follow=None, rot=0., flip=True, states=''):
-    asset(id, name, group='props', tags=('đạo cụ', *tags), use=use, grip=grip, states=states)(
+def prp(id, name, draw, *, use, tags=(), grip='tay', seat=None, follow=None, rot=0., flip=True, states='', **extra):
+    asset(id, name, group='props', tags=('đạo cụ', *tags), use=use, grip=grip, states=states, **extra)(
         dict(draw=draw, seat=seat, follow=follow, rot=rot, flip=flip, grip=grip))
 
 

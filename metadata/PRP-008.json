@@ -1,0 +1,29 @@
+{
+ "id": "PRP-008",
+ "name": "Cốc trà sữa",
+ "group": "props",
+ "source": "assets/props/prp_doithuong.py",
+ "source_sha256": "ac75d607b14ae054496990cef9e464dd707bec441c16a35e5d047ec97dbb5b1b",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "đạo cụ",
+  "hẹn hò"
+ ],
+ "use": "Hẹn hò học trò; level 0..1 lượng còn lại.",
+ "grip": "tay",
+ "states": "level",
+ "preview": [
+  "previews/PRP-008.jpg"
+ ],
+ "qa": {
+  "diem_may": 8.78,
+  "diem_xem": 8.62,
+  "diem_cuoi": 8.62,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "khác đạo cụ giống nhất (PRP-009) = 26.296",
+  "ghi_chu": ""
+ }
+}

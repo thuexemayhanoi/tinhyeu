@@ -1,0 +1,31 @@
+{
+ "id": "MOT-028",
+ "name": "Nắm tay đi dạo",
+ "group": "motions",
+ "source": "assets/motions/mot_doi.py",
+ "source_sha256": "9033d515011d8441068163bd7d69a13037aba64a04688e04077c24fa6ead9ab1",
+ "license": "Tự sáng tác cho dự án Tình Yêu; © chủ dự án, dùng thương mại được",
+ "origin": "Vẽ và lập trình trong repo này",
+ "tags": [
+  "đôi",
+  "hẹn hò",
+  "đi"
+ ],
+ "use": "Đi dạo phố, công viên; người đi trước ngoái lại cười.",
+ "seconds": 1.0,
+ "loop": false,
+ "preview": [
+  "previews/MOT-028.jpg",
+  "previews/MOT-028.mp4"
+ ],
+ "qa": {
+  "diem_may": 9.03,
+  "diem_xem": 8.38,
+  "diem_cuoi": 8.38,
+  "trang_thai": "ĐẠT",
+  "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
+  "nghe_thuc_te": "không áp dụng",
+  "phep_do_thap_nhat": "tay tới đích chạm người kia (sai số p90) = 15.6333 px",
+  "ghi_chu": "Hai mặt đều thấy, tay nắm liền"
+ }
+}
