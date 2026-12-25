@@ -75,3 +75,12 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 | CLAP htsat-unfused | Apache-2.0 | chỉ QA |
 | Audiobox-Aesthetics | CC BY 4.0 (phần WavLM: MIT) | chỉ QA |
 | Be Vietnam Pro, Patrick Hand | OFL | chữ |
+
+## Sân khấu 3D bằng three.js
+
+- Bật bằng `"engine": "three"` ở đầu file kịch bản (ví dụ `scenes/TY-003.json`). Không ghi thì phim dựng phẳng bằng Skia như trước; cảnh chia đôi màn hình (CAM-012) luôn dựng phẳng.
+- `engine/stage3d.py` diễn nhân vật, tính máy quay và mở Chromium có sẵn; `engine/three/stage.js` dựng cảnh bằng WebGL (SwiftShader, chạy CPU). Máy chủ chỉ nghe ở 127.0.0.1. three.js r188 để sẵn trong `engine/three/vendor/` (MIT, kèm LICENSE), không tải gì khi dựng.
+- Tranh nền được chiếu từ máy quay gốc lên khối thật: tường đứng xa, nền nằm ngang. Bóng đổ và phản chiếu đường ướt tính bằng lần tia trong shader. Cả 20 bối cảnh dùng được; `SETS` trong `stage3d.py` ghi vật thể 3D riêng (BG-004 đèn lồng, BG-006 ánh trăng), bụi sáng, độ ướt.
+- Nhân vật vẫn là hình 2D trên một mặt phẳng, nên máy lượn quanh tối đa khoảng 9 độ mỗi bên.
+- Tùy chọn từng cảnh, khóa `three`: `orbit` [ngang đầu, ngang cuối, dọc đầu, dọc cuối] theo độ; `hearts` [[từ, đến, x, số tim]]. Khung tin nhắn dùng khóa `chat`.
+- Tốc độ đo ngày 2026-12-25, 4 vCPU: 450 khung 1080×1920 mất 142 giây, tức 3,2 khung/giây với 2 tiến trình (dựng phẳng 16–25). Đặt đường dẫn trình duyệt khác bằng biến `TY_CHROMIUM`.

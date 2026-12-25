@@ -8,9 +8,15 @@ from pathlib import Path
 import numpy as np
 import skia
 
+from .registry import get
 from .stage import FPS, H, W
 
 INFO = skia.ImageInfo.Make
+
+
+def flat(scene):
+    """Cảnh dựng phẳng bằng Skia, không qua three.js (mặc định, và cảnh chia đôi màn hình)."""
+    return scene.three is None or any(get(c[1]).body.get('kind') == 'split' for c in scene.cams)
 
 
 def frame(scene, i, scale=1.):
@@ -19,7 +25,15 @@ def frame(scene, i, scale=1.):
     c = s.getCanvas()
     c.clear(0xff000000)
     c.scale(scale, scale)
-    scene.draw(c, i)
+    if flat(scene):
+        scene.draw(c, i)
+        return s
+    from .stage3d import View
+    if not scene.frames:
+        scene.bake()
+    with View(scene, w, h) as v:
+        for n, px in v.frames(i, i + 1):
+            v.finish(c, n, px)
     return s
 
 
@@ -41,14 +55,23 @@ def _segment(scene, a, b, path, scale, crf, preset):
     c = s.getCanvas()
     buf = np.empty((h, w, 4), np.uint8)
     info = INFO(w, h, skia.kRGBA_8888_ColorType, skia.kPremul_AlphaType)
-    for i in range(a, b):
+
+    def put(paint):
         c.save()
         c.clear(0xff000000)
         c.scale(w / W, h / H)
-        scene.draw(c, i)
+        paint()
         c.restore()
         s.readPixels(info, buf, w * 4)
         enc.stdin.write(buf)
+    if flat(scene):
+        for i in range(a, b):
+            put(lambda: scene.draw(c, i))
+    else:
+        from .stage3d import View
+        with View(scene, w, h) as v:
+            for i, px in v.frames(a, b):
+                put(lambda: v.finish(c, i, px))
     enc.stdin.close()
     if enc.wait():
         raise RuntimeError('ffmpeg lỗi khi mã hóa đoạn')

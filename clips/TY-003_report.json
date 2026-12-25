@@ -1,0 +1,108 @@
+{
+ "id": "TY-003",
+ "file": "clips/TY-003.mp4",
+ "khung": [
+  1080,
+  1920
+ ],
+ "fps": "30/1",
+ "so_khung": 450,
+ "so_khung_can": 450,
+ "giay": 15.0,
+ "lufs_mp4": -15.0,
+ "true_peak_mp4": -1.77,
+ "lech_hinh_tieng_ms": 0.0,
+ "tron": {
+  "lufs": -15.01,
+  "true_peak": -1.8,
+  "gain_db": 5.58,
+  "limiter_max_db": 1.68,
+  "limiter_over_3db_pct": 0.0,
+  "thoai_hon_nhac_db": [
+   13.0,
+   13.0
+  ],
+  "thoai_hon_tieng_dong_db": [
+   13.3,
+   13.9
+  ],
+  "so_cau": 5,
+  "so_tieng_dong": 22,
+  "canh_bao": []
+ },
+ "thoai": [
+  {
+   "giay": 0.15,
+   "cau": "Anh thích em. Thôi, xóa đi!",
+   "may_chep": "Anh thích em, thôi xóa đi.",
+   "cer": 0.0
+  },
+  {
+   "giay": 4.6,
+   "cau": "Thôi chết! Gửi mất rồi!",
+   "may_chep": "Thôi chết, gửi mất rồi.",
+   "cer": 0.0
+  },
+  {
+   "giay": 7.05,
+   "cau": "Mây ơi! Anh gửi nhầm!",
+   "may_chep": "Mây ơi, anh gửi nhầm.",
+   "cer": 0.0
+  },
+  {
+   "giay": 8.96,
+   "cau": "Gửi nhầm à? Thế em khỏi gửi tin này nhé.",
+   "may_chep": "Cửi nhầm à, thế em khỏi gửi tin này nhé",
+   "cer": 0.034
+  },
+  {
+   "giay": 11.29,
+   "cau": "Ơ, gửi đi em!",
+   "may_chep": "Ờ, gửi đi em.",
+   "cer": 0.125
+  }
+ ],
+ "canh_dung_lai": 0,
+ "thoi_gian": {
+  "thoại và khẩu hình": 0.1,
+  "hình": 141.76,
+  "trộn tiếng": 4.21
+ },
+ "tai_san": [
+  "BG-004",
+  "BG-006",
+  "CAM-001",
+  "CAM-003",
+  "CAM-009",
+  "CAM-010",
+  "CHR-001",
+  "CHR-002",
+  "EXP-002",
+  "EXP-003",
+  "EXP-005",
+  "EXP-008",
+  "EXP-009",
+  "EXP-010",
+  "EXP-021",
+  "EXP-022",
+  "MOT-003",
+  "MOT-010",
+  "MOT-017",
+  "MOT-021",
+  "MOT-026",
+  "MUS-016",
+  "SFX-002",
+  "SFX-004",
+  "SFX-009",
+  "SFX-010",
+  "SFX-024",
+  "SFX-026",
+  "SFX-028",
+  "SFX-034",
+  "SFX-038",
+  "VOX-001",
+  "VOX-002"
+ ],
+ "dat": true,
+ "sha256_mp4": "c45e5daf35dc810b3365eb0ec49748aab4993370471b184b19f028346413c948"
+}

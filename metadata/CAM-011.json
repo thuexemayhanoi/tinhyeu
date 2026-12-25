@@ -17,13 +17,13 @@
   "previews/CAM-011.mp4"
  ],
  "qa": {
-  "diem_may": 8.95,
+  "diem_may": 9.2,
   "diem_xem": 8.38,
   "diem_cuoi": 8.38,
   "trang_thai": "ĐẠT",
   "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
   "nghe_thuc_te": "không áp dụng",
-  "phep_do_thap_nhat": "thời gian vẽ trọn một khung 1080×1920 = 305.5521 ms",
+  "phep_do_thap_nhat": "khung cuối trả lại cảnh sạch = 2.8942",
   "ghi_chu": "Trắng kín ở đỉnh, tia sáng và ám vàng khi mở lại"
  }
 }

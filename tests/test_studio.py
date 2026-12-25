@@ -163,4 +163,28 @@ def test_matrix_chi_dung_ma_co_that():
     assert len(rows) == 10 and len({r['tieu_de'] for r in rows}) == 10
     used = {i for r in rows for v in r.values() for i in re.findall(r'\b(?:%s)-\d{3}\b' % '|'.join(GROUPS), v or '')}
     assert used <= set(ALL)
-    assert all(r['trang_thai'] == 'CHỜ LỆNH SẢN XUẤT' and not r['mp4'] for r in rows)
+    for r in rows:                                      # chưa dựng thì không được ghi có MP4; đã ghi thì file phải có thật
+        assert (ROOT / r['mp4']).stat().st_size > 1e6 if r['mp4'] else r['trang_thai'] == 'CHỜ LỆNH SẢN XUẤT', r['id']
+
+
+def test_san_khau_three_js():
+    """Trang WebGL dựng đúng khung cần, hai lần ra như nhau, và thật sự có chiều sâu: máy lượn thì nền trượt khác nhân vật."""
+    from engine.stage import Role, Scene
+    from engine.stage3d import View
+
+    def shot(yaw):
+        sc = Scene('BG-006', 1., {'A': Role('CHR-001', x=540, moves=[(0, 'MOT-001')])}, cams=[(0, 'CAM-001')], three=dict(orbit=[yaw, yaw], motes=None))
+        sc.bake()
+        with View(sc, 216, 384) as v:
+            return [px[..., :3].astype(int) for _, px in v.frames(10, 12)]
+    a, b, c = shot(0.), shot(0.), shot(6.)
+    assert len(a) == 2 and a[0].shape == (384, 216, 3) and a[0].std() > 20
+    assert np.abs(a[0] - b[0]).max() <= 2
+    assert np.abs(a[0] - c[0]).mean() > 3
+
+
+def test_chu_trong_khung_chat():
+    from engine.film import typed
+    st = [(0, 'Anh thích em'), (2, 'Em ngủ chưa?')]
+    assert typed(st, .1).startswith('An') and typed(st, 1.9) == 'Anh thích em' and typed(st, 4) == 'Em ngủ chưa?'
+    assert len(typed(st, 2.15)) < 12

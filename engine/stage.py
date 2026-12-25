@@ -407,9 +407,10 @@ class Scene:
     """bg: ID bối cảnh. roles: {'A': Role, 'B': Role}. cams: [(t0, 'CAM-xxx', {tùy chọn})]. items: đạo cụ đặt trong cảnh
     [(ID, x, {trạng thái, 'front': bool, 'y': lệch})]."""
 
-    def __init__(self, bg, dur, roles, cams=(), items=(), fps=FPS, subs=(), extra=None, size=1.):
+    def __init__(self, bg, dur, roles, cams=(), items=(), fps=FPS, subs=(), extra=None, size=1., three=None):
         self.back = Backdrop(bg)
         self.dur, self.fps, self.roles, self.items, self.subs, self.extra = dur, fps, roles, list(items), subs, extra
+        self.three = three                              # None: dựng phẳng; dict: dựng bằng three.js (engine/stage3d.py)
         self.n = int(round(dur * fps))
         self.cams = [(c[0], c[1], c[2] if len(c) > 2 else {}) for c in cams]
         self.light = self.back.light
@@ -667,7 +668,7 @@ class Scene:
         self.back.draw(canvas, cam, t, front=True)
         self.post(canvas, i, t, cam)
 
-    def world(self, g, i, t):
+    def world(self, g, i, t, shadow=True):
         F = self.frames[i]
         gy = self.back.ground
         mid = [i_ for i_ in self.items if i_[2].get('mid')]          # mặt bàn: đè lên thân và chân, nằm dưới tay
@@ -682,7 +683,7 @@ class Scene:
                     held[hand] = self._held(pid, t - t0, st, t1 - t)
             acts[k] = Actor(get(r.chr).body, F.S[k], F.face[k], self.light, t, F.dyn[k], held)
         order = sorted(acts, key=lambda k: F.S[k].zb)
-        for k in order:
+        for k in order if shadow else ():
             acts[k].shadow(g, gy + self.roles[k].y)
         near = len(order) > 1 and abs(F.S[order[0]].x - F.S[order[1]].x) < TALL * .42
         if near or mid:

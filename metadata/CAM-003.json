@@ -17,13 +17,13 @@
   "previews/CAM-003.mp4"
  ],
  "qa": {
-  "diem_may": 10.0,
+  "diem_may": 9.86,
   "diem_xem": 8.75,
   "diem_cuoi": 8.75,
   "trang_thai": "ĐẠT",
   "cach_xem": "xem khung hình preview đã dựng; không xem phát thời gian thực",
   "nghe_thuc_te": "không áp dụng",
-  "phep_do_thap_nhat": "giật máy (gia tốc lớn nhất) = 0.2303 px/khung²",
+  "phep_do_thap_nhat": "thời gian vẽ trọn một khung 1080×1920 = 171.2798 ms",
   "ghi_chu": "Đẩy vào khuôn mặt rưng rưng, nền mờ dần"
  }
 }

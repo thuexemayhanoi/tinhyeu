@@ -94,7 +94,7 @@ def fingerprint(id, extra=''):
     audio = a.kind in ('VOX', 'MUS', 'SFX')
     h = hashlib.sha256((id + sha(a.path) + extra).encode())
     for f in sorted((ROOT / 'engine').rglob('*.py')):
-        if ('audio' in f.parts) == audio and f.name not in ('mix.py', 'film.py'):    # khâu ghép phim không làm đổi tài sản
+        if ('audio' in f.parts) == audio and f.name not in ('mix.py', 'film.py', 'stage3d.py'):    # khâu ghép phim không làm đổi tài sản
             h.update(f.read_bytes())
     for f in a.extra.get('files', ()):
         h.update((ROOT / f).read_bytes())
